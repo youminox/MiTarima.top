@@ -1,0 +1,184 @@
+{
+  "id": 254,
+  "slug": "como-colocar-losetas-vinilicas-autoadhesivas-desde-centro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cómo Colocar Losetas Vinílicas Autoadhesivas desde el Centro",
+  "metaDescription": "Método de ejes perpendiculares con cordel entizado para lograr bordes simétricos, máxima adherencia con rodillo y cero burbujas.",
+  "primaryKeyword": "como colocar losetas vinilicas autoadhesivas",
+  "secondaryKeywords": [
+    "trazar ejes en cruz centro habitacion",
+    "compactar con rodillo vinilo",
+    "cortes perimetrales losetas"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como colocar losetas vinilicas autoadhesivas con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Losetas vinílicas autoadhesivas (Peel & Stick)",
+    "thicknessOrSpec": "Trazado en cruz 90° | Compactación con rodillo | Ajuste bordes",
+    "useCase": "Baños, cocinas y habitaciones con paredes descuadradas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A diferencia del suelo laminado, las losetas vinílicas autoadhesivas nunca deben empezarse desde una esquina de la pared: casi ninguna habitación está a escuadra perfecta a 90° y terminarías con tiras oblicuas antiestéticas. El método profesional consiste en trazar dos ejes perpendiculares en cruz desde el centro geométrico con cordel entizado, presentar en seco para evitar recortes finales menores de 10 cm y compactar cada loseta con rodillo de presión.",
+  "comparisonTable": {
+    "caption": "Secuencia técnica de replanteo e instalación desde el centro",
+    "headers": [
+      "Paso",
+      "Herramienta clave",
+      "Medida o tolerancia",
+      "Por qué evita fallos"
+    ],
+    "rows": [
+      [
+        "1. Trazado eje principal",
+        "Metro + cordel entizado (bota)",
+        "Punto medio de dos paredes opuestas",
+        "Centra el dibujo en la estancia"
+      ],
+      [
+        "2. Escuadra a 90° (3-4-5)",
+        "Escuadra grande o regla 3-4-5",
+        "Desviación < 1 mm en 2 m",
+        "Garantiza cuadrícula sin escalones"
+      ],
+      [
+        "3. Prueba en seco",
+        "Losetas sin despegar papel",
+        "Recorte perimetral ≥ 10 cm",
+        "Evita tiras finas frágiles junto al muro"
+      ],
+      [
+        "4. Asentado y rodillo",
+        "Rodillo de goma o laminador",
+        "Presión firme del centro hacia fuera",
+        "Expulsa aire y activa adhesivo acrílico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roberts 10-952 Rodillo Extensible para Vinilo",
+      "badge": "Compactación Profesional Sin Burbujas",
+      "bestFor": "Asentar losetas autoadhesivas y suelos vinílicos encolados activando el adhesivo por presión",
+      "priceRange": "28 € – 42 €",
+      "keySpecs": [
+        "Rodillo de goma segmentado que se adapta a micro-desniveles",
+        "Mango extensible de acero hasta 68 cm para presionar con el peso del cuerpo",
+        "No marca ni raya la capa superficial del vinilo"
+      ],
+      "pros": [
+        "Multiplica por tres la fuerza de adherencia frente a presionar solo con las manos",
+        "Elimina bolsas de aire atrapadas en el centro de la loseta",
+        "Permite trabajar de rodillas o semi-erguido sin machacarse las muñecas"
+      ],
+      "cons": [
+        "Para un aseo de 3 m² puede sustituirse por un rodillo de mano pequeño",
+        "Ocupa algo de espacio en la caja de herramientas"
+      ],
+      "analysis": "El 80 % de las losetas autoadhesivas que se despegan por las esquinas al cabo de un mes no fallan por el pegamento, sino por falta de presión inicial al colocarlas. Los adhesivos acrílicos sensibles a la presión (PSA) necesitan carga mecánica uniforme para fluir en los microporos del soporte. Pasar el rodillo extensible Roberts 10-952 en cruz sobre cada cuadrante garantiza una unión homogénea desde el centro hasta las cuatro esquinas.",
+      "queryES": "Roberts 10-952 rodillo vinilo suelos",
+      "queryUS": "Roberts 10-952 extendable floor roller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-empezar-desde-el-centro",
+      "heading": "Por qué empezar desde la pared arruina las losetas cuadradas",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas de más de 15 años (y muchas de obra nueva), los tabiques no forman ángulos exactos de 90 grados. Si apoyas la primera fila de losetas cuadradas contra una pared ligeramente torcida, el error angular se amplifica en cada fila y al llegar a la pared opuesta o a la puerta del pasillo tendrás juntas abiertas en cuña imposibles de disimular.",
+        "Al trazar una cruz perfecta en el centro de la habitación, absorbes cualquier descuadre de las paredes de forma simétrica en los recortes perimetrales, manteniendo las líneas centrales del pavimento completamente rectas."
+      ]
+    },
+    {
+      "id": "como-trazar-ejes-en-cruz-y-regla-345",
+      "heading": "Cómo trazar la cruz central y comprobar los 90° con el método 3-4-5",
+      "level": 2,
+      "paragraphs": [
+        "Mide el ancho y el largo de la habitación, marca el punto medio exacto en las cuatro paredes y lanza una línea recta entre paredes opuestas usando un cordel entizado o regla larga con lápiz. Para verificar que el cruce central forma un ángulo exacto de 90 grados, aplica el teorema de Pitágoras: marca 60 cm en un eje, 80 cm en el eje perpendicular y comprueba que la diagonal mide exactamente 100 cm (proporción 3-4-5).",
+        "Antes de quitar ningún papel protector, coloca en seco una fila de losetas a lo largo de ambos ejes hasta llegar a las paredes. Si ves que junto a la pared te queda una tira finísima de menos de 8-10 cm, desplaza el eje central media loseta (15 cm): así conseguirás piezas perimetrales anchas y resistentes."
+      ],
+      "bullets": [
+        "Limpia el soporte con desengrasante y alcohol antes de marcar para que la tiza no manche el adhesivo.",
+        "Si las baldosas originales tienen juntas anchas (> 3 mm), alísalas primero con pasta niveladora."
+      ]
+    },
+    {
+      "id": "colocacion-en-piramide-y-compactacion",
+      "heading": "Colocación en pirámide por cuadrantes y compactación sin burbujas",
+      "level": 2,
+      "paragraphs": [
+        "Empieza en el cuadrante más alejado de la puerta de salida. Retira el papel protector de la primera loseta, alinea dos de sus lados exactamente sobre las líneas de la cruz central (sin cubrir la línea de lápiz para seguir viéndola) y deja caer la pieza desde un borde hacia el otro para expulsar el aire.",
+        "Avanza colocando las piezas en forma de pirámide o escalera desde el centro hacia los lados, comprobando siempre las flechas de orientación en el reverso para que la veta o el dibujo hidráulico no queden girados. Presiona cada loseta con un rodillo de goma insistiendo en las cuatro esquinas y juntas."
+      ],
+      "callout": {
+        "label": "Tip para cortes difíciles",
+        "text": "Para recortar losetas junto a paredes torcidas o marcos, coloca la loseta nueva exactamente encima de la última pieza ya pegada, pon otra loseta tocando la pared y úsala como regla para marcar la línea de corte exacta con cúter."
+      }
+    },
+    {
+      "id": "remate-perimetral-y-sellado-humedo",
+      "heading": "Cortes perimetrales, cálculo de cajas y sellado final",
+      "level": 2,
+      "paragraphs": [
+        "Deja los recortes contra la pared para el final de cada cuadrante. Corta con cúter afilado y escuadra metálica haciendo dos pasadas: una primera suave para marcar la capa de desgaste y una segunda firme para seccionar el cuerpo vinílico. En baños y cocinas, deja 2 mm de holgura contra la pared y sella el perímetro con silicona neutra antimoho.",
+        "Para saber cuántas cajas pedir antes de empezar (sumando el 10 % de merma por estos recortes perimetrales), introduce las medidas de tu estancia en nuestra Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "preparacion-previa-del-soporte-y-climatizacion",
+      "heading": "Preparación previa del soporte, juntas de gres y temperatura ambiente",
+      "level": 2,
+      "paragraphs": [
+        "Antes de trazar la cruz central en el suelo, asegúrate de que el soporte está completamente limpio, seco y liso. Las losetas vinílicas autoadhesivas tienen un espesor habitual de 1,2 a 2,0 mm, por lo que cualquier grano de arena, resto de mortero o junta de baldosa cerámica mayor de 3 mm de ancho acabará marcándose en la superficie con el paso de los meses. Si colocas sobre gres antiguo, desengrasa con alcohol o limpiador alcalino, aclara bien y rellena las juntas profundas con una pasta de alisado fino aplicada a llana.",
+        "Además, deja reposar las cajas cerradas dentro de la habitación durante al menos 48 horas a una temperatura ambiente de entre 18 °C y 24 °C. El vinilo frío se vuelve rígido y su adhesivo acrílico pierde capacidad de agarre inicial; si instalas por debajo de 15 °C es muy probable que las esquinas se levanten en cuanto cambie el tiempo."
+      ],
+      "bullets": [
+        "Sobre soleras de hormigón porosas o madera, aplica previamente una imprimación acrílica tapaporos y deja secar 4 horas.",
+        "Evita instalar en habitaciones recién fregadas o con humedad relativa superior al 70 %.",
+        "Si vas a colocar en diagonal a 45 grados, traza primero la cruz ortogonal y luego bisectrices a 45° con escuadra o cordel."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-sanitarios-y-marcos",
+      "heading": "Cómo bordear inodoros, tuberías y marcos de puerta con plantillas",
+      "level": 2,
+      "paragraphs": [
+        "Los recortes curvos alrededor del pie del inodoro o del pedestal del lavabo son el punto donde más piezas se desperdician. En lugar de cortar a ojo sobre la loseta definitiva, recorta primero un cuadrado de cartón fino o papel kraft del mismo tamaño exacto que la loseta (30,5 × 30,5 cm) y ve realizando cortes radiales en el borde hasta que abrace la porcelana sin huecos mayores de 2 mm.",
+        "Una vez que la plantilla de cartón encaja perfecta, trasládala sobre la loseta vinílica con lápiz antes de despegar el papel protector. En los marcos de las puertas de madera, si no puedes rebajar la jamba con multiherramienta oscilante, haz el recorte ajustado y remata la pequeña rendija con silicona acrílica del mismo tono que el vinilo o el marco.",
+        "Guarda siempre dos o tres losetas sobrantes de la misma caja y lote de fabricación en un lugar plano y seco: si en el futuro cae un objeto pesado y daña una pieza puntual, podrás calentarla suavemente con secador para retirarla y pegar un repuesto idéntico en diez minutos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Debo dejar junta de dilatación de 10 mm en losetas autoadhesivas como en la tarima?",
+      "answer": "No hace falta una junta de 10 mm porque las losetas van pegadas de forma independiente y no flotan en bloque. Basta con dejar 1 a 2 mm contra la pared o el sanitario para absorber micro-movimientos y poder sellar con silicona."
+    },
+    {
+      "question": "¿Qué hago si pego una loseta torcida por un milímetro?",
+      "answer": "Si te das cuenta al instante antes de pasar el rodillo, puedes levantarla tirando suave desde una esquina (un poco de calor con secador ayuda si ya agarró). Nunca intentes forzar la siguiente loseta para compensar, porque arrastrarás el error por toda la fila."
+    },
+    {
+      "question": "¿Puedo fregar el suelo justo al terminar de colocar las losetas?",
+      "answer": "Es mejor esperar entre 48 y 72 horas sin fregar con agua para que el adhesivo acrílico alcance su curado completo y no se filtre humedad por las juntas recién asentadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

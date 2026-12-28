@@ -1,0 +1,169 @@
+{
+  "id": 250,
+  "slug": "quitar-manchas-pintura-silicona-adhesivo-suelo-laminado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cómo Quitar Pintura, Silicona y Adhesivo del Suelo Laminado",
+  "metaDescription": "Guía de disolventes seguros y rasquetas plásticas para eliminar manchas de obra sin borrar el papel decorativo ni opacar la capa de melamina.",
+  "primaryKeyword": "quitar pintura adhesivo silicona suelo laminado",
+  "secondaryKeywords": [
+    "rasqueta plastico no rayar",
+    "acetona suave vs disolvente prohibido",
+    "limpiar cola montaje seca"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder quitar pintura adhesivo silicona suelo laminado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima laminada melamínica y suelo vinílico SPC",
+    "thicknessOrSpec": "Rasqueta POM/plástica | Alcohol isopropílico | Acetona puntual",
+    "useCase": "Limpieza fin de obra sin dañar el overlay protector"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar manchas secas de pintura plástica, silicona o adhesivo de montaje en suelo laminado sin rayar la melamina, utiliza siempre una rasqueta de plástico duro (POM o nylon) en ángulo bajo de 15-20°, nunca cuchillas metálicas de vitrocerámica. Acompaña con agua templada y jabón neutro para pintura plástica, alcohol isopropílico para restos de cola acrílica o un toque mínimo de acetona solo en laminado (jamás en vinilo SPC).",
+  "comparisonTable": {
+    "caption": "Guía segura de productos y herramientas según el tipo de mancha en obra",
+    "headers": [
+      "Tipo de mancha seca",
+      "Herramienta mecánica",
+      "Producto químico seguro",
+      "Producto PROHIBIDO"
+    ],
+    "rows": [
+      [
+        "Pintura plástica al agua",
+        "Rasqueta plástica + microfibra",
+        "Agua templada + jabón neutro o alcohol",
+        "Estropajo verde / lija / aguarrás fuerte"
+      ],
+      [
+        "Silicona neutra o acética",
+        "Rasqueta plástica biselada",
+        "Eliminador específico de silicona neutra",
+        "Cuchilla metálica (raya la textura)"
+      ],
+      [
+        "Adhesivo montaje / cola blanca",
+        "Espátula de nylon + paño",
+        "Alcohol isopropílico o aceite cítrico",
+        "Disolvente nitro / tricloroetileno"
+      ],
+      [
+        "Espuma de poliuretano",
+        "Corte al ras con rasqueta plástica",
+        "Limpiador de espuma curada puntual",
+        "Disolventes agresivos sobre vinilo SPC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bona Spray Mop para Suelos Laminados y Vinílicos",
+      "badge": "Acabado Sin Cercos Post-Obra",
+      "bestFor": "Limpieza final tras retirar manchas de obra para eliminar velos químicos y huellas",
+      "priceRange": "34 € – 44 €",
+      "keySpecs": [
+        "Limpiador pH neutro listo para usar sin aclarado",
+        "Mopa articulada con almohadilla de microfibra lavable",
+        "Certificado GREENGUARD Gold, seguro para laminado y SPC"
+      ],
+      "pros": [
+        "Elimina los cercos opacos que dejan el alcohol o el agua jabonosa tras limpiar manchas",
+        "Dosifica la humedad justa para no hinchar las juntas del tablero HDF",
+        "Apto para mantenimiento semanal sin acumular ceras"
+      ],
+      "cons": [
+        "No disuelve gotas secas de pintura o silicona por sí solo (requiere rasqueta previa)",
+        "Los recambios originales son algo más caros que un limpiador genérico"
+      ],
+      "analysis": "Después de retirar gotas de pintura o adhesivo con rasqueta plástica y alcohol, es muy habitual que quede una aureola mate alrededor de la zona frotada. La Bona Spray Mop para Laminados y Vinílicos es el remate perfecto para el fin de obra: su fórmula neutra de secado rápido disuelve la película de polvo fino y restos de limpiadores sin mojar en exceso las juntas en clic ni dejar residuos jabonosos.",
+      "queryES": "Bona Spray Mop suelos laminados vinilicos",
+      "queryUS": "Bona Hard Surface Floor Spray Mop"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-cuchilla-metalica",
+      "heading": "Por qué jamás debes usar cuchillas de vitrocerámica ni estropajos",
+      "level": 2,
+      "paragraphs": [
+        "La capa superior de un suelo laminado (overlay de melamina con óxido de aluminio) es muy dura frente a la abrasión plana, pero su relieve texturizado imitación veta de madera tiene microcrestas que una cuchilla de acero afilada decapita al instante.",
+        "Pasar una rasqueta metálica de cristalero deja líneas blancas brillantes irreversibles que rompen el sellado superficial. Del mismo modo, el estropajo verde abrasivo apaga el acabado mate y crea un parche opaco visible a contraluz frente a la ventana."
+      ]
+    },
+    {
+      "id": "quitar-pintura-plastica-y-esmalte",
+      "heading": "Cómo quitar gotas de pintura plástica y esmalte",
+      "level": 2,
+      "paragraphs": [
+        "Para pintura plástica al agua, coloca un paño húmedo con agua tibia y unas gotas de lavavajillas neutro sobre la mancha durante 5 a 10 minutos para reblandecer el polímero acrílico sin inundar las juntas de la lama. Luego empuja suavemente con una rasqueta de plástico duro en ángulo de 15 grados.",
+        "Si se trata de esmalte sintético o laca seca, humedece un bastoncillo o paño con alcohol isopropílico (o acetona pura únicamente en laminado melamínico, nunca en suelo vinílico SPC porque derrite el PVC) y limpia de fuera hacia dentro para no extender la mancha."
+      ],
+      "bullets": [
+        "Haz siempre una prueba previa en una zona oculta bajo el sofá o dentro de un armario.",
+        "No viertas disolvente directamente sobre la junta entre dos lamas.",
+        "Aclara enseguida con un paño ligeramente humedecido en agua limpia."
+      ]
+    },
+    {
+      "id": "eliminar-silicona-y-polimero-ms",
+      "heading": "Cómo retirar silicona y adhesivo de montaje (No Más Clavos / MS)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando rebosa adhesivo acrílico de rodapiés y ya se ha secado, el alcohol isopropílico o un limpiador cítrico ablandan la cola en pocos minutos sin atacar la melamina. En el caso de silicona curada o polímero MS, retira primero el cordón grueso levantando un borde con la rasqueta plástica y tirando en paralelo al suelo.",
+        "Para la película aceitosa residual de silicona, aplica un gel quitamanchas específico para silicona curada durante 10 minutos y retira con papel absorbente y limpiador neutro."
+      ],
+      "callout": {
+        "label": "Alerta en suelos vinílicos",
+        "text": "La acetona y los disolventes universales atacan al instante la capa de desgaste de PVC de los suelos vinílicos SPC y autoadhesivos, dejándolos pegajosos y descoloridos. En vinilo usa solo alcohol isopropílico muy diluido o limpiadores cítricos suaves."
+      }
+    },
+    {
+      "id": "espuma-poliuretano-y-cinta-carrocero",
+      "heading": "Espuma de poliuretano y pegamento de cinta de carrocero",
+      "level": 2,
+      "paragraphs": [
+        "Si ha caído una gota de espuma expansiva de poliuretano al sellar un marco, no intentes limpiarla en fresco con un trapo porque la extenderás por media habitación. Déjala curar por completo hasta que esté rígida, córtala al ras con rasqueta plástica sin tocar la tarima y elimina la sombra restante con alcohol isopropílico.",
+        "Para restos pegajosos de cinta de embalar o cinta de carrocero dejada al sol, unas gotas de aceite vegetal doméstico o limpiador cítrico disuelven el adhesivo en dos minutos sin dañar ni el laminado ni el vinilo. Si estás planificando una reforma completa y quieres evitar manchas desde el inicio, protege el suelo con cartón ondulado y consulta en la Calculadora de MiTarima.top si te conviene guardar algunas lamas de repuesto por si alguna pieza sufre un daño irreversible."
+      ]
+    },
+    {
+      "id": "prevencion-limpieza-final-sin-ceras",
+      "heading": "Limpieza final post-obra sin ceras ni abrillantadores",
+      "level": 2,
+      "paragraphs": [
+        "Una vez eliminadas todas las manchas puntuales, aspira a fondo con boquilla de cepillo blando para retirar cualquier partícula de arena o yeso que pueda rayar el suelo al fregar. Realiza una última pasada con mopa ligeramente humedecida en limpiador pH neutro específico y evita por completo ceras o jabones aceitosos, que crean velos pegajosos difíciles de retirar sobre la melamina."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar quitaesmalte de uñas con acetona en tarima laminada?",
+      "answer": "En tarima laminada melamínica de calidad, una cantidad mínima de acetona en un bastoncillo aplicada de forma puntual durante pocos segundos no daña el overlay. Sin embargo, evita quitaesmaltes con aceites o colorantes y nunca lo uses en suelo vinílico ni en parquet barnizado."
+    },
+    {
+      "question": "¿Cómo quito una mancha de cemento o mortero autonivelante seco?",
+      "answer": "Nunca rasques en seco porque la arena del mortero raya el suelo como una lija. Humedece la mancha con una mezcla de agua y vinagre blanco al 10 % durante 5 minutos para ablandar la cal del cemento y retírala con rasqueta plástica y esponja suave."
+    },
+    {
+      "question": "¿Qué hago si ya he dejado un cerco mate al frotar con estropajo?",
+      "answer": "Si el daño es superficial en un área pequeña, un reparador o rotulador de retoque satinado específico para laminados puede disimular el cambio de brillo, aunque la abrasión mecánica del overlay no se recupera por completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

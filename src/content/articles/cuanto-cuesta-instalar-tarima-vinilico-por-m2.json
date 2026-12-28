@@ -1,0 +1,167 @@
+{
+  "id": 144,
+  "slug": "cuanto-cuesta-instalar-tarima-vinilico-por-m2",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Cuánto Cuesta Instalar Tarima o Vinílico SPC por m² (Desglose)",
+  "metaDescription": "Desglose real de costes en España y Latinoamérica entre materiales, base, rodapiés, nivelación y mano de obra frente al ahorro instalándolo tú mismo.",
+  "primaryKeyword": "cuanto cuesta instalar tarima flotante por m2",
+  "secondaryKeywords": [
+    "presupuesto poner suelo laminado spc",
+    "precio mano obra instalador vs diy",
+    "desglose reforma piso"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder cuanto cuesta instalar tarima flotante por m2 con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Suelo laminado AC4/AC5 y Vinílico SPC clic",
+    "thicknessOrSpec": "Presupuesto integral por m² · España y LATAM",
+    "useCase": "Cálculo real de reforma profesional vs bricolaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Instalar tarima laminada o suelo vinílico SPC con materiales de gama media y mano de obra profesional cuesta entre 38 € y 62 € por m² en España (unos 35 USD a 58 USD por m² en Latinoamérica), incluyendo pavimento, base aislante, rodapiés y merma. Si realizas el montaje tú mismo, ahorras entre 12 € y 20 € por m² en mano de obra, incluso comprando herramientas de corte básicas que amortizas en una sola vivienda de 60 m².",
+  "comparisonTable": {
+    "caption": "Desglose orientativo de costes por m² (vivienda estándar de 70 m²)",
+    "headers": [
+      "Partida del presupuesto",
+      "Laminado AC5 (8–10 mm)",
+      "Vinílico SPC clic (5 mm)",
+      "Notas clave de cálculo"
+    ],
+    "rows": [
+      [
+        "Pavimento (con 10 % de merma)",
+        "18 € – 28 € / m²",
+        "24 € – 36 € / m²",
+        "Añadir un 12 % si hay instalación en diagonal"
+      ],
+      [
+        "Base aislante + barrera vapor",
+        "2,5 € – 5,5 € / m²",
+        "3,5 € – 6 € / m² (o IXPE)",
+        "Muchas lamas SPC ya incluyen IXPE de 1 mm"
+      ],
+      [
+        "Rodapiés, perfiles y adhesivo",
+        "4 € – 7 € / m²",
+        "4,5 € – 8 € / m²",
+        "Calculado según 1 metro lineal por cada m² aprox."
+      ],
+      [
+        "Mano de obra (si contratas)",
+        "12 € – 18 € / m²",
+        "14 € – 20 € / m²",
+        "No incluye cepillado de puertas ni nivelación"
+      ],
+      [
+        "Total llave en mano",
+        "36,5 € – 58,5 € / m²",
+        "46 € – 70 € / m²",
+        "Ahorro DIY directo: 840 € – 1.400 € en 70 m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft VLC 800 Guillotina Profesional para Laminado y SPC",
+      "badge": "Amortizada en 1 reforma",
+      "bestFor": "Cortar tarima laminada hasta 11 mm y lamas vinílicas SPC sin polvo ni ruido",
+      "priceRange": "135 € – 165 €",
+      "keySpecs": [
+        "Corta lamas de hasta 11 mm de grosor y 465 mm de ancho",
+        "Cuchilla especial para vinilo SPC/LVT sin astillar la capa decorativa",
+        "Trabajo silencioso dentro del piso sin generar polvo de sierra"
+      ],
+      "pros": [
+        "Cuesta menos de una décima parte de lo que ahorras en mano de obra",
+        "Permite trabajar en fin de semana o pisos habitados sin molestar a vecinos",
+        "Revendible en segunda mano tras terminar la reforma"
+      ],
+      "cons": [
+        "No sirve para cortes longitudinales largos ni para cortar rodapiés gruesos"
+      ],
+      "analysis": "Al calcular el ahorro de instalar el suelo por tu cuenta, la herramienta que más tiempo y dinero ahorra es una guillotina profesional como la Wolfcraft VLC 800. En una vivienda de 70 m², pagar 15 €/m² de montaje supone 1.050 € de mano de obra; invertir unos 150 € en la VLC 800 deja un ahorro neto de 900 € y evita llenar toda la casa de serrín fino de HDF o polvo plástico de SPC.",
+      "queryES": "wolfcraft vlc 800 guillotina",
+      "queryUS": "wolfcraft vlc 800 vinyl laminate cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "partidas-ocultas-presupuesto",
+      "heading": "Los cuatro costes ocultos que suelen inflar el presupuesto final",
+      "level": 2,
+      "paragraphs": [
+        "Muchos catálogos anuncian ofertas llamativas de tarima a 12 € o 15 €/m², pero ese importe corresponde únicamente a la caja de lamas neta. Al trasladarlo a un presupuesto real de vivienda, aparecen cuatro partidas obligatorias que suman fácilmente entre 10 € y 22 €/m² adicionales.",
+        "La primera es la merma por cortes, esquinas y pasillos, que oscila entre el 7 % y el 10 % en colocación recta, y sube al 12 % o 15 % en espiga o diagonal. La segunda es la base aislante adecuada al soporte: colocar una espuma barata de 1 € sobre un SPC o sobre suelo radiante anula la garantía del fabricante."
+      ],
+      "bullets": [
+        "Rebaje y cepillado de puertas de madera: entre 25 € y 45 € por hoja si lo hace el carpintero.",
+        "Pasta autonivelante por baches superiores a 3 mm en regla de 2 m: de 12 € a 22 €/m² material incluido.",
+        "Perfiles de transición en puertas y mamperlanes de escalón: entre 15 € y 45 € cada pieza.",
+        "Retirada de suelo antiguo o rodapié cerámico picado: partida aparte que suele cotizarse por horas."
+      ],
+      "callout": {
+        "label": "Herramienta gratuita",
+        "text": "Antes de pedir presupuesto o comprar cajas, introduce las medidas de tus estancias y el porcentaje de desperdicio en la Calculadora de MiTarima.top para saber el número exacto de paquetes."
+      }
+    },
+    {
+      "id": "diferencias-espana-latinoamerica",
+      "heading": "Comparativa de precios reales en España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En España (Madrid, Barcelona, Valencia o Sevilla), la mano de obra cualificada de un instalador autónomo para suelo laminado oscila entre 12 € y 18 €/m², subiendo a 15 €–22 €/m² si incluye montaje de rodapié con ingletadora y sellado. En suelo vinílico SPC los precios suben ligeramente porque cortar núcleos minerales desgasta más discos y exige mayor precisión en la nivelación.",
+        "En mercados latinoamericanos como México, Colombia, Chile o Argentina, el coste de la instalación profesional de piso laminado o SPC suele situarse entre 8 USD y 16 USD por m², mientras que el metro cuadrado de material SPC de buena calidad (5 mm con capa de desgaste de 0,5 mm) ronda los 22 USD a 35 USD por m²."
+      ]
+    },
+    {
+      "id": "diy-vs-instalador-profesional",
+      "heading": "Cuándo compensa hacerlo tú mismo y cuándo contratar a un profesional",
+      "level": 2,
+      "paragraphs": [
+        "El montaje por cuenta propia (DIY) es altamente rentable en viviendas diáfanas o con habitaciones rectangulares, soporte ya nivelado (terrazo, gres plano o solera limpia) y sin escaleras complejas. Con una guillotina, una multiherramienta para marcos y un kit básico de cuñas y barra tiradora, dos personas sin experiencia previa pueden instalar 40 a 50 m² en un fin de semana.",
+        "Por el contrario, conviene contratar a un profesional si la solera presenta desniveles graves que exigen verter autonivelante, si hay que revestir peldaños de escalera con mamperlanes a inglete, o si instalas parquet de madera maciza encolado o tarima en espiga con tolerancias mínimas."
+      ]
+    },
+    {
+      "id": "lista-herramientas-amortizables",
+      "heading": "Inversión inicial en herramientas si decides instalarlo tú",
+      "level": 2,
+      "paragraphs": [
+        "Incluso comprando equipo de calidad en Amazon, el desembolso en herramientas rara vez supera los 240 €–280 € en total: unos 145 € en una guillotina silenciosa, 60 €–90 € en una multiherramienta con cable para jambas, 20 € en un kit de instalación con barra tiradora y 25 € en rodilleras de gel.",
+        "En un piso de 65 m², la mano de obra ahorrada supera los 900 €, lo que deja un beneficio neto superior a 600 € desde la primera reforma y te deja las herramientas listas para futuros arreglos en casa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cobran por poner solo el rodapié por metro lineal?",
+      "answer": "Cuando se contrata por separado, la instalación de rodapié de DM lacado o PVC con cortes a inglete suele cobrarse entre 4 € y 7 € por metro lineal, más el adhesivo de montaje."
+    },
+    {
+      "question": "¿Es más caro instalar suelo vinílico SPC que tarima laminada?",
+      "answer": "El material SPC suele costar entre 5 € y 10 €/m² más que un laminado AC5 equivalente. La mano de obra también puede ser un 10 % a 15 % superior si requiere una preparación más exigente del soporte."
+    },
+    {
+      "question": "¿Cuántas cajas extra debo comprar para no quedarme corto?",
+      "answer": "Añade siempre un 10 % adicional sobre los metros cuadrados netos en colocación recta. Si las lamas son muy largas (más de 1,80 m) o hay muchos pasillos estrechos, sube ese margen al 12 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

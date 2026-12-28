@@ -1,0 +1,241 @@
+{
+  "id": 239,
+  "slug": "cajas-ingletes-altas-rodapies-zocalos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cajas de Ingletes Altas para Rodapiés de 8 a 12 cm",
+  "metaDescription": "Qué caja de ingletes comprar si no tienes ingletadora eléctrica y necesitas cortar rodapiés altos de MDF o PVC en esquinas perfectas.",
+  "primaryKeyword": "cajas ingletes cortar rodapies altos",
+  "secondaryKeywords": [
+    "cortar zocalos 10 cm 12 cm a mano",
+    "caja ingletes con serrucho",
+    "cortar rodapie 45 grados"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre cajas ingletes cortar rodapies altos",
+  "amazonBrandsModels": [
+    "Wolfcraft 6948200",
+    "Stanley 1-20-600",
+    "Bessey / Nobex Champion"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Rodapiés MDF, Madera y PVC de 8 a 12 cm",
+    "thicknessOrSpec": "Altura útil 100-140 mm / Ángulos 45° a 135°",
+    "useCase": "Cortar esquinas limpias sin polvo ni ingletadora eléctrica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las cajas de ingletes de plástico baratas de ferretería miden apenas 5-6 cm de alto y no sirven para rodapiés modernos de 8 a 12 cm. Si no quieres comprar o alquilar una ingletadora eléctrica, necesitas una caja de ingletes alta con mordazas de sujeción: la Wolfcraft 6948200 admite zócalos de hasta 100 mm y copia ángulos de pared no escuadrados (85°-180°); la Stanley 1-20-600 ofrece gran rigidez con pasadores de apriete para hasta 100 mm; y la Nobex Champion (o Bessey) es la sierra de ingletes manual profesional capaz de cortar hasta 110-120 mm con precisión de máquina.",
+  "comparisonTable": {
+    "caption": "Comparativa de cajas y sierras de ingletes manuales para rodapiés altos",
+    "headers": [
+      "Modelo",
+      "Altura máxima de rodapié",
+      "Rango de ángulos",
+      "Sistema de sujeción",
+      "Serrucho incluido"
+    ],
+    "rows": [
+      [
+        "Wolfcraft 6948200 (Falsa escuadra + Caja)",
+        "Hasta 100 mm",
+        "85° a 180° (bisectriz automática)",
+        "Base con patas antideslizantes y guía de pines",
+        "No (admite serrucho de costilla estándar)"
+      ],
+      [
+        "Stanley 1-20-600",
+        "Hasta 100 mm (según versión Dynagrip)",
+        "Fijos 90°, 45° y bisel 45°",
+        "2 pasadores excéntricos bloqueantes",
+        "Sí (en kits con serrucho 560 mm)"
+      ],
+      [
+        "Nobex Champion 180 / Proman",
+        "110 a 120 mm (según modelo)",
+        "Topes fijos 90°, 45°, 30°, 22,5° + libres",
+        "Mordaza rápida integrada",
+        "Sí (sierra de precisión tensada de fábrica)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6948200",
+      "badge": "Mejor en Esquinas Descuadradas",
+      "bestFor": "Pisos antiguos con paredes que no están a 90° exactos y rodapiés de hasta 10 cm",
+      "priceRange": "28 € – 38 €",
+      "keySpecs": [
+        "Combina falsa escuadra integrada y caja de ingletes en una sola herramienta",
+        "Apta para rodapiés de hasta 100 mm de altura y 30 mm de grosor",
+        "Pasadores guía metálicos que calculan automáticamente la bisectriz exacta"
+      ],
+      "pros": [
+        "Resuelve el mayor dolor de cabeza del bricolaje: esquinas de 87° o 93° que dejan huecos a 45°",
+        "Evita tener que hacer cuentas matemáticas ni probar tres cortes por esquina",
+        "Compacta, ligera y sin polvo fino en suspensión"
+      ],
+      "cons": [
+        "No incluye serrucho de costilla (necesitas uno fino de carpintero)",
+        "Rodapiés de 12 cm sobresalen 2 cm por arriba, aunque pueden guiarse con cuidado"
+      ],
+      "analysis": "La Wolfcraft 6948200 es una de las herramientas más inteligentes jamás diseñadas para colocar rodapiés sin ingletadora eléctrica. En el 80 % de las viviendas, las esquinas de yeso no forman 90° exactos; si cortas dos tiras a 45° fijos en una caja tradicional, al juntarlas queda una grieta abierta arriba o abajo. Esta caja abre sus dos brazos como una falsa escuadra para copiar el ángulo real de tu pared y, al introducir el serrucho entre los pasadores guía centrales, divide automáticamente el ángulo por la mitad exacta (la bisectriz). Así ambos rodapiés encajan a la perfección en esquinas interiores y exteriores de hasta 100 mm de altura.",
+      "queryES": "Wolfcraft 6948200 caja ingletes falsa escuadra",
+      "queryUS": "Wolfcraft miter box bevel gauge 6948000"
+    },
+    {
+      "name": "Stanley 1-20-600",
+      "badge": "Clásica con Mordazas",
+      "bestFor": "Cortar rodapiés de MDF o madera hasta 10 cm con sujeción firme sin que se muevan",
+      "priceRange": "22 € – 35 € (con o sin serrucho)",
+      "keySpecs": [
+        "Cuerpo de ABS de alto impacto con ranuras de 90°, 45° y corte horizontal",
+        "Incluye 2 pasadores excéntricos amarillos que fijan el rodapié contra la pared",
+        "Base con orificios para atornillar a un tablero o banco de trabajo"
+      ],
+      "pros": [
+        "Los pasadores de apriete evitan que el rodapié baile mientras sierras con una mano",
+        "El plástico resistente soporta bien el roce si usas serrucho de costilla con tope",
+        "Muy económica y fácil de encontrar en packs con su propio serrucho Stanley"
+      ],
+      "cons": [
+        "Solo ofrece ángulos fijos de 45° y 90° (no compensa paredes torcidas)",
+        "Con el paso de muchos cortes en MDF las ranuras guía van cogiendo algo de holgura"
+      ],
+      "analysis": "La Stanley 1-20-600 es la evolución práctica de la caja de ingletes clásica. Su gran acierto frente a las cajas amarillas o azules sin sujeción son las dos clavijas excéntricas que se encajan en los agujeros de la base para apretar el rodapié contra la pared trasera de la caja. Cuando sierras un zócalo alto de 9 o 10 cm de MDF con una mano, evitar que la tira se desplace o cabecee es fundamental para que el corte quede vertical. Si la fijas con dos sargentos a una banqueta o mesa portátil y usas un serrucho de diente fino (11-14 TPI), conseguirás cortes sorprendentemente limpios.",
+      "queryES": "Stanley 1-20-600 caja ingletes serrucho",
+      "queryUS": "Stanley 1-20-600 clamping miter box"
+    },
+    {
+      "name": "Nobex Champion",
+      "badge": "Precisión de Carpintero",
+      "bestFor": "Rodapiés altos de hasta 12 cm en pisos completos con acabado profesional sin electricidad",
+      "priceRange": "110 € – 155 €",
+      "keySpecs": [
+        "Estructura metálica rígida de aluminio fundido con sierra tensada sobre varillas guía",
+        "Capacidad de altura de hasta 110-120 mm y ancho de hasta 180 mm",
+        "Mordaza de bloqueo rápido y topes calibrados en 90°, 45°, 30°, 22,5° y 15°"
+      ],
+      "pros": [
+        "La hoja va guiada por casquillos metálicos sin holgura: corte igual de exacto que una eléctrica",
+        "Permite cortar zócalos altos de 12 cm sin que sobresalgan ni se tuerza la hoja",
+        "Cero ruido, ideal para trabajar en comunidades de vecinos en fin de semana"
+      ],
+      "cons": [
+        "Precio cercano al de una ingletadora eléctrica económica básica",
+        "Requiere cambiar la hoja tensada cuando se desafila tras muchos metros de MDF"
+      ],
+      "analysis": "Si quieres el acabado perfecto de una ingletadora profesional pero no puedes hacer ruido ni llenar la casa de serrín volátil en suspensión, la sierra de ingletes manual sueca Nobex Champion juega en otra división respecto a las cajas de plástico. Al incorporar una sierra de marquetería grande guiada sobre dos columnas de acero calibradas, la hoja no puede torcerse ni abrir la ranura de la guía por muchos cortes que hagas. Su altura útil de hasta 110-120 mm abarca los rodapiés altos más demandados hoy en día, y su mordaza rápida inmoviliza perfiles lacados sin marcarlos.",
+      "queryES": "Nobex Champion sierra ingletes manual",
+      "queryUS": "Nobex Champion miter saw"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-caja-estandar",
+      "heading": "Por qué las cajas de ingletes de 10 € arruinan los rodapiés de 10-12 cm",
+      "level": 2,
+      "paragraphs": [
+        "Las cajas de ingletes básicas diseñadas para molduras de cuadros miden apenas 50 o 60 mm de altura interior. Si metes dentro un rodapié moderno de 100 o 120 mm, la mitad superior de la tira queda al aire por encima de las ranuras guía.",
+        "En cuanto empiezas a serrar desde arriba, la hoja del serrucho entra inclinada esos primeros centímetros sin apoyo lateral, provocando que el corte a 45° quede abierto arriba y cerrado abajo. Además, al carecer de mordazas, la vibración mueve el zócalo en cada vaivén."
+      ],
+      "callout": {
+        "label": "Alternativa para rodapiés de 12 cm",
+        "text": "Si tu rodapié mide 12 cm y usas una caja de 10 cm, puedes hacer primero el corte por la parte superior guiándote con la ranura y girar con cuidado o usar un serrucho de costilla alto, aunque lo ideal es acudir a una sierra guiada tipo Nobex."
+      }
+    },
+    {
+      "id": "serrucho-adecuado-mdf-pvc",
+      "heading": "Qué serrucho usar para no desportillar la laca blanca del MDF o el PVC",
+      "level": 2,
+      "paragraphs": [
+        "La caja de ingletes es solo la mitad del trabajo; si metes un serrucho grueso de podar o de obra de 7 dientes por pulgada, arrancarás el papel lacado blanco del rodapié en cada pasada.",
+        "Utiliza un serrucho de costilla (con refuerzo metálico en el lomo para que la hoja no flexe) de diente fino (12 a 15 TPI / dientes por pulgada). Empuja con pasadas largas y suaves sin apretar hacia abajo: deja que el peso y el filo de los dientes corten la melamina limpiamente."
+      ],
+      "table": {
+        "caption": "Guía rápida de serrucho manual según el material del rodapié",
+        "headers": [
+          "Material del rodapié",
+          "Dientes por pulgada (TPI)",
+          "Consejo de corte limpio"
+        ],
+        "rows": [
+          [
+            "MDF lacado blanco / rechapado",
+            "12 – 15 TPI (serrucho de costilla)",
+            "Cinta de carrocero en la línea si la laca es muy fina"
+          ],
+          [
+            "Madera maciza (pino / roble)",
+            "11 – 13 TPI",
+            "Lijado suave de grano 180 en la arista cortada"
+          ],
+          [
+            "PVC macizo o espumado",
+            "14 – 18 TPI (diente muy fino)",
+            "Cortar despacio para no atascar la hoja"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-cortar-esquinas-sin-liarse",
+      "heading": "Cómo colocar el rodapié en la caja para no equivocar el 45° interior y exterior",
+      "level": 2,
+      "paragraphs": [
+        "Equivocarse de sentido al cortar un inglete a 45° es el rito de iniciación de casi todo instalador. Para no desperdiciar tiras enteras de 2,40 m, aplica esta regla visual sencilla dentro de la caja:",
+        "Apoya siempre el rodapié de pie contra la pared trasera de la caja como si esa pared trasera fuera la pared real de tu habitación, con la cara lacada mirando hacia ti. Dibuja una pequeña línea diagonal en la parte superior del rodapié con lápiz imitando la dirección de la esquina antes de meter el serrucho."
+      ],
+      "bullets": [
+        "Esquina interior (rincón): la parte trasera pegada a la pared queda más larga que la cara vista.",
+        "Esquina exterior (pilar o saliente): la cara vista queda más larga que la parte trasera.",
+        "Marca siempre un retal corto de 15 cm y úsalo de plantilla de prueba para todas las esquinas."
+      ]
+    },
+    {
+      "id": "caja-manual-vs-ingletadora",
+      "heading": "Cuándo basta una caja manual y cuándo alquilar ingletadora eléctrica",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a cambiar el rodapié de una o dos habitaciones (entre 10 y 25 metros lineales, unas 8-12 esquinas), una caja de ingletes alta como la Wolfcraft 6948200 o la Stanley 1-20-600 te resuelve toda la obra en una tarde por menos de 35 euros, sin ruido y sin polvo.",
+        "En cambio, si vas a instalar 70-100 metros lineales de rodapié alto de 12 cm en un piso entero con decenas de esquinas, pilares y retornos, una ingletadora telescópica eléctrica (o una Nobex Champion) te ahorrará horas de serrado manual y cansancio en el brazo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué caja de ingletes alta comprar en Amazon",
+    "paragraphs": [
+      "Si vives en un piso antiguo con paredes poco escuadradas y rodapiés de hasta 10 cm, la Wolfcraft 6948200 te ahorrará muchísima masilla en las esquinas gracias a su bisectriz automática.",
+      "Si buscas sujeción firme económica con serrucho incluido para ángulos estándar, elige la Stanley 1-20-600; y si necesitas cortar zócalos de hasta 12 cm con acabado profesional en silencio, la Nobex Champion es insuperable."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve una caja de ingletes manual para cortar tarima laminada?",
+      "answer": "No es práctica para cortar lamas anchas de 190-240 mm ni para la capa melamínica dura del laminado, que desafila rápido el serrucho manual. La caja de ingletes está pensada específicamente para rodapiés, junquillos y molduras."
+    },
+    {
+      "question": "¿Cómo evito que el serrucho desgaste los bordes de la caja de plástico?",
+      "answer": "No fuerces la hoja hacia los lados al empezar el corte y utiliza un serrucho de costilla con dientes sin triscado excesivo. En modelos como Wolfcraft 6948200, los pasadores metálicos de guía reducen ese desgaste."
+    },
+    {
+      "question": "¿Qué hago si la esquina de la pared tiene 94° en vez de 90°?",
+      "answer": "Con una caja fija de 45° quedará una rendija abierta de unos milímetros que tendrás que rellenar con masilla acrílica blanca pintable. Con la Wolfcraft 6948200 copias los 94° reales y cortas cada lado a 47° exactos sin esfuerzo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

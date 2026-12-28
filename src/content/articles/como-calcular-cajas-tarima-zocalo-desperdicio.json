@@ -1,0 +1,180 @@
+{
+  "id": 37,
+  "slug": "como-calcular-cajas-tarima-zocalo-desperdicio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Cómo Calcular Cajas de Tarima, Zócalos y Porcentaje de Merma",
+  "metaDescription": "Fórmula paso a paso para calcular paquetes de suelo laminado o vinílico, metros lineales de zócalo y porcentaje exacto de desperdicio (7%, 12% o 15%).",
+  "primaryKeyword": "como calcular cajas tarima desperdicio",
+  "secondaryKeywords": [
+    "cuantos paquetes suelo laminado comprar",
+    "calcular metros zocalo rodapie",
+    "porcentaje merma espiga diagonal"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como calcular cajas tarima desperdicio con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado, Vinílico SPC y Parquet",
+    "thicknessOrSpec": "Merma 7% · 12% · 15%",
+    "useCase": "Cálculo exacto de material y rodapié"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular las cajas de tarima exactas, mide el largo por el ancho de cada estancia en metros, suma un 7 % de desperdicio en habitaciones rectangulares rectas, un 10–12 % si hay pasillos o columnas, o un 15 % en colocación diagonal o en espiga, y divide el total entre los metros cuadrados que trae cada paquete redondeando siempre hacia arriba. Para el zócalo, suma el perímetro menos el ancho de las puertas y añade un 10 % extra.",
+  "comparisonTable": {
+    "caption": "Porcentaje de merma recomendado según geometría de la estancia y patrón de montaje",
+    "headers": [
+      "Tipo de estancia y colocación",
+      "Porcentaje de merma",
+      "Factor multiplicador",
+      "Motivo principal del desperdicio"
+    ],
+    "rows": [
+      [
+        "Habitaciones rectangulares (recto 0°)",
+        "7 %",
+        "× 1,07",
+        "Recortes de última fila y trabado mínimo de 30 cm"
+      ],
+      [
+        "Pisos con pasillos, recovecos o pilares",
+        "10 % – 12 %",
+        "× 1,10 – 1,12",
+        "Ajustes en marcos de puertas y paredes no escuadradas"
+      ],
+      [
+        "Colocación en diagonal (45°)",
+        "15 %",
+        "× 1,15",
+        "Triángulos de arranque y remate no reutilizables"
+      ],
+      [
+        "Colocación en espiga (Herringbone)",
+        "15 % – 18 %",
+        "× 1,15 – 1,18",
+        "Descarte de puntas izquierda/derecha en cada encuentro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft LC 600 (6937000)",
+      "badge": "Herramienta Recomendada",
+      "bestFor": "Realizar cortes limpios sin perder 2–3 mm de diente de sierra y aprovechar mejor cada caja",
+      "priceRange": "38 € – 52 €",
+      "keySpecs": [
+        "Corte limpio sin espesor de hoja ni serrín",
+        "Hasta 11 mm de espesor y 465 mm de ancho",
+        "Ideal para aprovechar retales de fin de fila"
+      ],
+      "pros": [
+        "Reduce ligeramente la merma al no desperdiciar ancho de disco",
+        "Permite trabajar dentro de la misma habitación sin polvo"
+      ],
+      "cons": [
+        "No sirve para cortes longitudinales en la última fila",
+        "Limitada a suelo laminado (no recomendada para vinilo SPC)"
+      ],
+      "analysis": "Cuando ajustas el presupuesto al máximo para no comprar una caja de más, la herramienta de corte influye en el aprovechamiento real. Una guillotina manual como la Wolfcraft LC 600 realiza un corte por cizalla de espesor prácticamente nulo, evitando los 2,5 a 3 mm que se pierden en polvo con cada pasada de sierra circular o caladora. Además, al cortar de forma rápida y limpia junto a la pared donde estás montando, resulta mucho más cómodo medir y reutilizar el retal sobrante de fin de fila para arrancar la siguiente hilera, manteniendo el desperdicio real dentro del 7 % previsto.",
+      "queryES": "Wolfcraft LC 600 6937000 cortador laminado",
+      "queryUS": "Wolfcraft LC 600 laminate cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "formula-paso-a-paso-metros-cuadrados-y-cajas",
+      "heading": "Fórmula paso a paso para calcular paquetes de tarima sin quedarte corto",
+      "level": 2,
+      "paragraphs": [
+        "El error más costoso en una reforma de suelo es pedir las cajas justas según los metros útiles de la escritura de la vivienda. Las superficies útiles no incluyen el solape de cortes ni la imposibilidad de reutilizar piezas menores de 30 cm al iniciar una fila. Para obtener el pedido exacto, mide cada estancia con cinta métrica o medidor láser tomando siempre el largo y el ancho máximos, incluso si hay un pequeño pilar o un armario empotrado que no vas a desmontar.",
+        "Una vez sumados los metros cuadrados netos de todas las habitaciones, aplica el factor de desperdicio adecuado y divide el resultado entre el rendimiento por caja que indica la etiqueta del fabricante (habitualmente entre 1,85 m² y 2,48 m² por paquete según el formato de la lama). Redondea siempre al entero superior y, si el resultado queda a menos de 0,15 cajas del límite, añade una caja de reserva del mismo lote de fabricación."
+      ],
+      "bullets": [
+        "Paso 1: Superficie neta (m²) = Largo × Ancho de cada estancia.",
+        "Paso 2: Superficie con merma = Superficie neta × 1,07 (o 1,12 / 1,15).",
+        "Paso 3: Número de cajas = Superficie con merma ÷ m² por caja (redondear hacia arriba)."
+      ],
+      "callout": {
+        "label": "Usa nuestra herramienta",
+        "text": "Si quieres evitar errores de redondeo, introduce las medidas de tus habitaciones, el formato de caja y el tipo de colocación en la Calculadora de MiTarima.top para obtener al instante el número exacto de cajas, rollos de manta aislante y tiras de rodapié."
+      }
+    },
+    {
+      "id": "como-calcular-metros-lineales-de-zocalo-y-rodapie",
+      "heading": "Cómo calcular los metros lineales de zócalo o rodapié y las esquinas",
+      "level": 2,
+      "paragraphs": [
+        "El rodapié se calcula por perímetro lineal y no por superficie. Mide todas las paredes donde irá colocado el zócalo, suma sus longitudes y resta el ancho libre de los huecos de paso (habitualmente 0,72 m o 0,82 m por puerta interior, más unos 0,90 m en la puerta de entrada). No restes el ancho de los armarios empotrados si sus puertas correderas o abatibles llegan hasta el suelo y vas a rematar contra las jambas.",
+        "Sobre el perímetro neto obtenido, aplica un 10 % adicional de margen para absorber los cortes a inglete de 45 grados en esquinas exteriores e interiores y los posibles fallos de corte. Si compras tiras estándar de 2,40 metros de largo, divide el total con merma entre 2,40 y redondea hacia arriba. En viviendas con muchas mochetas o pilares salientes, conviene subir ese margen al 12 %."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-vivienda-65-metros-cuadrados",
+      "heading": "Ejemplo real de cálculo para una vivienda de 65 m²",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos una reforma de 65 m² netos repartidos en salón, pasillo y dos dormitorios con colocación recta tradicional. Al existir pasillo y cuatro marcos de puerta, aplicamos un 10 % de merma: 65 × 1,10 = 71,50 m² necesarios. Si el laminado elegido viene en cajas de 2,13 m² (9 lamas de 1285 × 192 mm), dividimos 71,50 ÷ 2,13 = 33,56, por lo que necesitaremos 34 cajas completas (72,42 m²).",
+        "Para la manta aislante bajo tarima se calcula exactamente la misma superficie con un pequeño margen de solape lateral: 65 × 1,05 = 68,25 m², es decir, 5 rollos estándar de 15 m² (75 m²). En cuanto al zócalo, si el perímetro bruto suma 68 metros y descontamos 5 puertas de 0,80 m (4 metros), quedan 64 metros netos; sumando un 10 % de cortes llegamos a 70,4 metros lineales, equivalentes a 30 tiras de 2,40 m."
+      ]
+    },
+    {
+      "id": "por-que-importa-guardar-una-caja-de-repuesto-del-mismo-lote",
+      "heading": "Por qué conviene guardar medio paquete de repuesto del mismo lote",
+      "level": 2,
+      "paragraphs": [
+        "Los suelos laminados y vinílicos SPC se fabrican por partidas o lotes de tintada. Dos cajas de la misma referencia comercial pero producidas con seis meses de diferencia pueden presentar ligeras variaciones de tono, brillo o incluso pequeños cambios en el perfil del clic que impidan encajarlas entre sí. Además, los modelos cambian de catálogo cada dos o tres años.",
+        "Guardar entre 3 y 5 lamas intactas en un armario o trastero en posición horizontal te permite sustituir una tabla dañada por un golpe fuerte o por una fuga de agua puntual sin tener que levantar toda la habitación ni cambiar el pavimento entero."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-disparan-el-desperdicio",
+      "heading": "Errores de replanteo que disparan el desperdicio por encima del 15 %",
+      "level": 2,
+      "paragraphs": [
+        "El primer error habitual es no medir la anchura de la última fila antes de empezar a colocar la primera. Si la habitación mide 3,86 m y las lamas tienen 0,192 m de ancho, dividir 3,86 ÷ 0,192 da 20,10 filas: terminarías con una tira ridícula de apenas 1,5 cm junto a la pared opuesta que es casi imposible de encajar y se rompe con facilidad. Si recortas 8 cm la primera fila longitudinalmente, tanto la primera como la última fila quedarán equilibradas en unos 10 cm de ancho.",
+        "El segundo fallo es desechar los retales de final de fila cuando miden entre 35 y 50 cm por estética mal entendida. Respetando siempre una separación mínima de 30 cm entre juntas transversales de filas contiguas, reutilizar esos sobrantes mantiene el patrón trabado resistente y evita abrir cajas innecesarias."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de confirmar tu pedido de material",
+    "paragraphs": [
+      "Antes de pasar por caja en almacén o tienda online, verifica siempre tres cifras en la ficha del producto: los m² exactos por caja, la longitud de las tiras de rodapié (2,20 m o 2,40 m) y si necesitas perfiles de transición en los cambios de pavimento hacia cocina o baño.",
+      "Comprueba también si la manta aislante viene integrada en la lama (muy común en vinílico SPC) o si debes pedir rollos aparte junto con cinta de aluminio vapor-barrera para unir las juntas sobre soleras de hormigón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto desperdicio debo añadir si coloco la tarima sin juntas de dilatación entre habitaciones?",
+      "answer": "El porcentaje de merma sigue situándose entre el 10 % y el 12 % por los recortes en los pasos de puerta, pero ten muy en cuenta que la mayoría de fabricantes exigen junta de dilatación con perfil de transición si superas los 8–10 metros lineales continuos para no perder la garantía."
+    },
+    {
+      "question": "¿Puedo devolver las cajas que me sobren si están sin abrir?",
+      "answer": "La mayoría de grandes superficies de bricolaje admiten la devolución de cajas intactas, cerradas y sin golpes en las esquinas dentro de un plazo de 30 a 90 días con el ticket. Aun así, es muy recomendable conservar al menos una caja o media caja de reserva del mismo lote para futuras reparaciones."
+    },
+    {
+      "question": "¿Cómo se calcula la manta aislante bajo tarima?",
+      "answer": "La manta se calcula sobre la superficie neta más un 5 % adicional para pequeños recortes en esquinas. No es necesario aplicar el 10–15 % de merma de las lamas porque los rollos se aprovechan prácticamente al 100 % y las juntas entre tiras se sellan con cinta adhesiva de aluminio."
+    },
+    {
+      "question": "¿Cuántos clips o metros de silicona necesito para el rodapié?",
+      "answer": "Si fijas el zócalo con adhesivo de montaje (polímero MS o poliuretano sin disolventes), calcula aproximadamente un cartucho de 290 ml por cada 10 a 12 metros lineales de rodapié. Si usas grapas o clips metálicos atornillados, coloca un clip cada 40–50 cm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

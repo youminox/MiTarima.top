@@ -1,0 +1,229 @@
+{
+  "id": 131,
+  "slug": "tesa-cinta-aluminio-antihumedad",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Tesa Cinta de Aluminio Profesional: Sellado de Barrera Vapor",
+  "metaDescription": "Por qué sellar las uniones de la base aislante con cinta aluminizada Tesa en lugar de cinta americana evita humedades por condensación.",
+  "primaryKeyword": "tesa cinta aluminio barrera vapor tarima",
+  "secondaryKeywords": [
+    "sellar juntas manta aislante",
+    "cinta adhesiva aluminio antihumedad",
+    "tesa 50565 laminado"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre tesa cinta aluminio barrera vapor tarima",
+  "amazonBrandsModels": [
+    "Tesa Cinta Aluminio 50565",
+    "Roberts Moisture Barricade Tape",
+    "Arbiton Alu Tape"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Mantas aislantes, Film PE y Suelo radiante",
+    "thicknessOrSpec": "50 mm × 50 m · Lámina aluminio 30 µm · Acrílico",
+    "useCase": "Sellado estanco al vapor de agua"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cinta de aluminio profesional Tesa 50565 es el estándar técnico para sellar las uniones entre paños de manta aislante y barreras de vapor bajo tarima flotante o suelo radiante. A diferencia de la cinta americana de tela o la cinta de embalar, su lámina de aluminio puro de 30 micras bloquea por completo el paso de vapor de agua y su adhesivo acrílico resiste hasta +160 °C sin resecarse ni despegarse con los años.",
+  "comparisonTable": {
+    "caption": "Tesa 50565 frente a cintas selladoras de barrera de vapor en Amazon",
+    "headers": [
+      "Modelo",
+      "Material soporte",
+      "Tipo de adhesivo",
+      "Resistencia térmica",
+      "Dimensiones rollo",
+      "Uso óptimo"
+    ],
+    "rows": [
+      [
+        "Tesa Cinta Aluminio 50565",
+        "Aluminio puro (30 µm)",
+        "Acrílico de alta adherencia",
+        "-40 °C a +160 °C",
+        "50 mm × 50 m",
+        "Barreras de vapor, suelo radiante y mantas XPS"
+      ],
+      [
+        "Arbiton Alu Tape",
+        "Aluminio / metalizado reforzado",
+        "Acrílico solvente",
+        "-20 °C a +80 °C",
+        "50 mm × 25 m / 50 m",
+        "Placas Arbiton Secura y Multiprotec"
+      ],
+      [
+        "Roberts Moisture Barricade Tape",
+        "Polipropileno / film barrera",
+        "Acrílico transparente/rojo",
+        "Hasta +70 °C",
+        "48 mm × 30 m",
+        "Uniones de film plástico y base foam en EE. UU."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Tesa Cinta de Aluminio 50565 (50 mm × 50 m)",
+      "badge": "Ganadora profesional",
+      "bestFor": "Sellar juntas de mantas antihumedad, placas XPS y sistemas de suelo radiante",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Lámina de aluminio flexible de 30 µm con papel protector siliconado",
+        "Adhesivo acrílico resistente al envejecimiento y hasta +160 °C",
+        "Rollo de 50 metros lineales por 50 mm de ancho"
+      ],
+      "pros": [
+        "Estanqueidad real al vapor de agua (impermeable a difusión)",
+        "No se cristaliza ni pierde pegamento tras años bajo suelo radiante",
+        "Se rasga con la mano o tijera y se adapta a esquinas y solapas"
+      ],
+      "cons": [
+        "Exige retirar el papel protector trasero conforme avanzas",
+        "No tiene elasticidad si la aplicas tensando en huecos mal apoyados"
+      ],
+      "analysis": "En muchas reformas domésticas se comete el error de unir las mantas aislantes con cinta de embalar transparente o cinta americana de tela. Al cabo de dos inviernos con calefacción, el adhesivo de caucho de esas cintas se seca, se vuelve quebradizo y se suelta, dejando rendijas abiertas por donde sube la humedad residual de la solera directamente hacia las juntas del laminado. La Tesa 50565 resuelve esto de raíz: utiliza un soporte de aluminio real de 30 micras recubierto de adhesivo acrílico técnico diseñado para conductos térmicos y barreras de vapor. Su ancho de 50 mm cubre con holgura 2,5 cm a cada lado de la unión a tope entre placas de poliestireno o rollos de poliuretano. Además, su resistencia térmica de hasta 160 °C garantiza que sobre calefacción por suelo radiante el pegamento jamás reblandezca ni pierda adherencia.",
+      "queryES": "tesa cinta aluminio 50565",
+      "queryUS": "tesa aluminum foil tape 50565 vapor barrier"
+    },
+    {
+      "name": "Arbiton Alu Tape Cinta Aluminizada",
+      "badge": "Complemento de marca",
+      "bestFor": "Instaladores que ya compran bases Arbiton Secura o Multiprotec",
+      "priceRange": "10 € – 15 €",
+      "keySpecs": [
+        "Ancho de 50 mm optimizado para bases de tarima",
+        "Alta adherencia sobre superficies metalizadas y PE",
+        "Aplicación directa sin papel protector en versiones estándar"
+      ],
+      "pros": [
+        "Más rápida de desenrollar al no llevar liner trasero en muchos formatos",
+        "Adhesión instantánea sobre la cara metalizada de mantas Arbiton",
+        "Buen equilibrio entre flexibilidad y resistencia al desgarro"
+      ],
+      "cons": [
+        "Menor resistencia térmica máxima que la Tesa 50565 industrial",
+        "Algo más fina en lámina metálica si tiras fuerte"
+      ],
+      "analysis": "Arbiton Alu Tape está formulada específicamente para acompañar sus propias bases aislantes de poliuretano mineral y XPS. Su ventaja práctica es la rapidez de aplicación en obra al desenrollar directamente sobre el suelo sin ir acumulando metros de papel siliconado desechable. Cumple sobradamente en viviendas con suelo radiante convencional (donde no se superan los 28–30 °C superficiales), aunque la Tesa 50565 sigue siendo superior en pureza de aluminio y longevidad del adhesivo.",
+      "queryES": "arbiton cinta aluminio tarima",
+      "queryUS": "arbiton aluminum tape underlayment"
+    },
+    {
+      "name": "Roberts Moisture Barricade Cinta Selladora",
+      "badge": "Referencia en Amazon.com",
+      "bestFor": "Sellar solapas de polietileno 6-mil y mantas de espuma en Norteamérica",
+      "priceRange": "11 € – 16 € ($10 – $14 USD)",
+      "keySpecs": [
+        "Film plástico impermeable con adhesivo acrílico agresivo",
+        "Rollo de 1,87\" × 100 ft (aprox. 48 mm × 30 m)",
+        "Desenrollado directo sin papel protector"
+      ],
+      "pros": [
+        "Muy flexible para adaptarse a curvas y rodapiés sin arrugarse",
+        "No se rasga accidentalmente al pisar encima durante el montaje",
+        "Fácil de conseguir en Amazon.com junto a kits Roberts"
+      ],
+      "cons": [
+        "Menor longitud por rollo (30 m frente a 50 m de Tesa)",
+        "No aporta reflexión térmica ni rigidez metálica"
+      ],
+      "analysis": "Roberts Moisture Barricade Tape es una cinta plástica de barrera antihumedad muy popular en Estados Unidos para unir láminas de polietileno y mantas foam. Al no ser metálica, no se rasga si la pisas con calzado de obra sobre una pequeña piedrecilla, pero aporta menos metros por rollo y en Europa resulta más cara y difícil de encontrar que la Tesa 50565.",
+      "queryES": "roberts moisture barricade tape",
+      "queryUS": "roberts moisture barricade tape"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-cinta-americana-ni-embalaje",
+      "heading": "Por qué la cinta americana y el precinto arruinan la barrera de vapor",
+      "level": 2,
+      "paragraphs": [
+        "Es muy tentador aprovechar el rollo de cinta de embalar marrón o cinta americana gris que sobró de la mudanza para pegar las juntas de la manta aislante. Sin embargo, ambos materiales están fabricados para un uso temporal y fallan bajo un pavimento cerrado.",
+        "La cinta de embalar utiliza adhesivo acrílico económico o hot-melt que se despega en cuanto hay una mínima humedad ascendente o polvo fino de obra. La cinta americana lleva un soporte textil que absorbe humedad por los bordes y un adhesivo de caucho que se degrada y convierte en polvo seco en menos de tres años. Cuando eso ocurre, el vapor de agua de la solera se cuela por esa línea exacta y hincha las juntas de la tarima."
+      ],
+      "bullets": [
+        "El aluminio puro de Tesa 50565 tiene una permeabilidad al vapor prácticamente nula (SD muy elevado).",
+        "El adhesivo acrílico de alta gama mantiene la cohesión incluso sobre hormigón ligeramente frío.",
+        "Su acabado liso de 30 micras no crea escalones ni bultos apreciables bajo lamas finas de SPC."
+      ],
+      "callout": {
+        "label": "Cuántos rollos comprar",
+        "text": "Un rollo de 50 metros de Tesa 50565 cubre aproximadamente las juntas de 45 a 55 m² de manta aislante estándar (rollos de 1 m de ancho). Para una vivienda de 80 m², compra dos rollos."
+      }
+    },
+    {
+      "id": "como-aplicar-cinta-aluminio-sin-arrugas",
+      "heading": "Cómo colocar la cinta de aluminio sin crear arrugas ni bolsas de aire",
+      "level": 2,
+      "paragraphs": [
+        "La Tesa 50565 incluye un papel protector siliconado en el reverso que evita que las capas de aluminio se peguen entre sí en el rollo. Para aplicarla con rapidez, desenrolla un tramo de 1 metro, despega solo los primeros 20 cm de papel protector y centra la cinta exactamente sobre la unión a tope de las dos tiras de manta.",
+        "A medida que avanzas retirando el papel por debajo con una mano, presiona y alisa la cinta con un trapo seco o con una espátula de plástico con la otra mano. Ese frotado activa la presión del adhesivo acrílico y expulsa cualquier burbuja de aire que pudiera quedar atrapada."
+      ]
+    },
+    {
+      "id": "uso-en-suelo-radiante-y-perimetros",
+      "heading": "Rendimiento sobre suelo radiante y sellado de perímetros",
+      "level": 2,
+      "paragraphs": [
+        "En instalaciones con calefacción por suelo radiante por agua o folio eléctrico, las juntas de la manta térmica sufren ciclos diarios de dilatación y calentamiento. Al soportar hasta +160 °C en continuo, la Tesa 50565 trabaja totalmente sobrada y además contribuye a reflejar el calor de manera uniforme en las uniones entre láminas metalizadas.",
+        "Si estás instalando sobre una planta baja o un garaje sin barrera de vapor integrada en las paredes, utiliza también la cinta para sellar el encuentro entre la solapa del film antihumedad que sube 2 cm por la pared y el propio rodapié antes de recortar el sobrante."
+      ]
+    },
+    {
+      "id": "compatibilidad-con-tipos-de-manta",
+      "heading": "Compatibilidad con espuma PE, XPS, caucho y corcho",
+      "level": 2,
+      "paragraphs": [
+        "La cinta de aluminio Tesa adhiere con firmeza sobre películas de polietileno (PE), superficies aluminizadas, láminas de XPS de celda cerrada y mantas de poliuretano mineral (PUM). Únicamente debes asegurarte de limpiar con una brocha o aspirador el polvo de yeso o serrín que haya caído sobre el borde de la manta antes de pegar la cinta.",
+        "En mantas naturales de corcho o fibra de madera muy porosa que sueltan partículas sueltas, presiona con mayor firmeza y evita caminar justo encima de la unión hasta que hayas colocado la primera fila de tarima."
+      ]
+    },
+    {
+      "id": "veredicto-tesa-50565",
+      "heading": "Veredicto final: cuándo elegir Tesa 50565",
+      "level": 2,
+      "paragraphs": [
+        "Por apenas 12–17 euros por rollo de 50 metros, la Tesa 50565 es el seguro de vida más barato para cualquier instalación flotante de tarima laminada, parquet o SPC sobre solera de cemento.",
+        "Solo puedes prescindir de ella si tu base aislante ya trae solapa con banda autoadhesiva integrada (como algunas placas plegadas de gama alta) y aun así resulta muy útil tener un rollo a mano para sellar los cortes transversales en esquinas y pilares."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué especificaciones buscar en una cinta para barrera de vapor",
+    "paragraphs": [
+      "Comprueba en la ficha técnica que el soporte sea aluminio real (mínimo 25–30 micras) y no plástico metalizado pintado en plata, y que el adhesivo sea acrílico en lugar de caucho sintético.",
+      "Un ancho de 50 mm es el mínimo recomendable para cubrir juntas a tope con seguridad si una lama de manta se mueve un par de milímetros durante el montaje."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar cinta de aluminio Tesa 50565 para pegar la manta al suelo?",
+      "answer": "No se pega la manta al suelo; se pegan únicamente los paños de manta entre sí para formar una sábana continua estanca al vapor de agua."
+    },
+    {
+      "question": "¿Sirve también para reparar un corte accidental en el film antihumedad?",
+      "answer": "Sí, si se rasga el plástico barrera de vapor durante el montaje, basta colocar un parche de cinta Tesa 50565 cubriendo ampliamente el corte para restaurar la estanqueidad."
+    },
+    {
+      "question": "¿Corta las manos al aplicarla?",
+      "answer": "Al ser aluminio puro de 30 micras, el borde puede ser algo afilado si deslizas el dedo desnudo con fuerza. Alísala siempre con un paño doblado o una espátula de plástico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "id": 146,
+  "slug": "aislar-termicamente-suelo-frio-planta-baja-garaje",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Cómo Aislar un Suelo Muy Frío sobre Garaje o Planta Baja",
+  "metaDescription": "Qué materiales ofrecen mayor valor R térmico real bajo tarima flotante para ganar confort al caminar descalzo en invierno.",
+  "primaryKeyword": "aislar suelo frio encima garaje tarima",
+  "secondaryKeywords": [
+    "mejor aislante termico bajo laminado",
+    "xps 5 mm vs fibra madera",
+    "reducir perdida calor suelo"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder aislar suelo frio encima garaje tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima laminada HDF y Vinílico SPC sobre forjado frío",
+    "thicknessOrSpec": "Resistencia térmica R >= 0,14 m²K/W · XPS 5–6 mm / Fibra",
+    "useCase": "Rotura de puente térmico en plantas bajas y techos de garaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aislar un suelo muy frío sobre un garaje o planta baja sin hacer obra pesada, necesitas una base aislante de alta resistencia térmica (valor R igual o superior a 0,14 m²K/W) como placas de poliestireno extruido (XPS) de 5 a 6 mm o tableros de fibra de madera de 5–7 mm, siempre con barrera de vapor integrada (SD > 75 m). Evita espumas finas de polietileno de 2 mm y combina el sistema con tarima laminada HDF de 8–12 mm, mucho más cálida al tacto que el gres o el SPC fino.",
+  "comparisonTable": {
+    "caption": "Capacidad de aislamiento térmico real de las bases bajo tarima (a mayor valor R, más aislamiento)",
+    "headers": [
+      "Material de base aislante",
+      "Grosor habitual",
+      "Resistencia térmica (R)",
+      "Resistencia a compresión (CS)",
+      "Apta sobre garaje frío"
+    ],
+    "rows": [
+      [
+        "Espuma PE estándar",
+        "2 – 3 mm",
+        "0,04 – 0,06 m²K/W",
+        "10 – 30 kPa",
+        "No (insuficiente y se aplasta)"
+      ],
+      [
+        "Poliestireno Extruido (XPS)",
+        "5 – 6 mm",
+        "0,14 – 0,18 m²K/W",
+        "90 – 120 kPa",
+        "Excelente (máximo valor R por mm)"
+      ],
+      [
+        "Fibra de madera prensada",
+        "5 – 7 mm",
+        "0,10 – 0,15 m²K/W",
+        "100 – 150 kPa",
+        "Muy buena (alta inercia y acústica)"
+      ],
+      [
+        "Corcho natural en rollo",
+        "4 – 6 mm",
+        "0,09 – 0,13 m²K/W",
+        "150 – 200 kPa",
+        "Buena (requiere film PE antihumedad aparte)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm (XPS)",
+      "badge": "Máximo aislamiento térmico",
+      "bestFor": "Viviendas en planta baja o encima de garajes comunitarios sin calefacción",
+      "priceRange": "3,80 € – 5,20 € / m²",
+      "keySpecs": [
+        "Resistencia térmica de 0,18 m²K/W en solo 5 mm de espesor",
+        "Barrera de vapor integrada con solape autoadhesivo (SD > 75 m)",
+        "Resistencia a la compresión de 90 kPa y nivelación de irregularidades hasta 4 mm"
+      ],
+      "pros": [
+        "Frena la fuga de calor hacia el garaje inferior reduciendo la sensación de suelo helado",
+        "Formato en acordeón con cuadrícula impresa muy fácil de cortar con cúter",
+        "Cinta integrada para sellar juntas contra humedad ascendente"
+      ],
+      "cons": [
+        "No es apta para suelos vinílicos SPC finos (< 4 mm) porque cede demasiado para su clic"
+      ],
+      "analysis": "Cuando un piso descansa sobre un garaje abierto o una cámara sanitaria ventilada, el forjado actúa como un sumidero constante de calor. Las placas de XPS de alta densidad como la Arbiton Secura Extra Aquastop Smart de 5 mm alcanzan una resistencia térmica de 0,18 m²K/W —cuatro veces superior a una espuma blanca básica— sin obligarte a cepillar en exceso las puertas de paso. Además, su lámina metalizada integrada bloquea la humedad capilar habitual en plantas bajas.",
+      "queryES": "arbiton secura extra aquastop 5mm",
+      "queryUS": "xps 5mm laminate underlayment vapor barrier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suelo-garaje-esta-helado",
+      "heading": "Por qué el forjado sobre un garaje roba tanto calor en invierno",
+      "level": 2,
+      "paragraphs": [
+        "Un piso situado encima de un garaje o una planta baja sobre terreno no pierde calor solo por el aire de la estancia, sino por conducción directa a través del hormigón y la bovedilla del forjado. Mientras el aire del salón está a 21 °C, la losa inferior suele rondar los 8 °C o 10 °C durante el invierno.",
+        "Si colocas gres porcelánico o un vinílico delgado directamente sobre ese soporte frío, la alta conductividad térmica del pavimento absorbe el calor de tus pies en segundos. Para cortar esa fuga necesitas interponer una cámara de aire estanca mediante un material con conductividad térmica baja (lambda entre 0,030 y 0,040 W/mK) y una barrera antivapor continua."
+      ],
+      "bullets": [
+        "La regla de oro en bases aislantes: busca siempre un valor R >= 0,14 m²K/W (a la inversa que en suelo radiante).",
+        "En plantas bajas sobre tierra es obligatorio incluir lámina de polietileno SD >= 75 m para frenar la humedad capilar.",
+        "Nunca dupliques dos capas de espuma blanda: crearías efecto colchón y romperías el machihembrado al pisar."
+      ],
+      "callout": {
+        "label": "Regla térmica",
+        "text": "En suelos fríos SIN calefacción radiante buscas la resistencia térmica (valor R) MÁS ALTA posible que admita la altura de tus puertas."
+      }
+    },
+    {
+      "id": "xps-5mm-vs-fibra-madera",
+      "heading": "XPS de 5–6 mm frente a placas de fibra de madera: cuál aísla más",
+      "level": 2,
+      "paragraphs": [
+        "El poliestireno extruido (XPS) de 5 a 6 mm es el campeón en aislamiento térmico puro por milímetro instalado. Su estructura de celda cerrada atrapa gas aislante en el interior y logra valores R de 0,15 a 0,18 m²K/W, además de resistir perfectamente el agua accidental si hay condensación desde abajo.",
+        "Las placas de fibra de madera prensada de 5 a 7 mm ofrecen un valor R algo inferior (0,10 a 0,14 m²K/W) pero destacan por su elevada masa acústica (hasta 19–22 dB de reducción de ruido de pisada) y su rigidez frente a cargas puntuales. Si el problema principal es el frío extremo del garaje, gana el XPS con barrera de vapor; si sufres frío moderado y ruido a hueco, la fibra de madera da una pisada más maciza."
+      ]
+    },
+    {
+      "id": "laminado-vs-spc-en-suelos-frios",
+      "heading": "Qué pavimento elegir encima: tarima laminada HDF vs vinílico SPC",
+      "level": 2,
+      "paragraphs": [
+        "La elección de la lama influye casi tanto como la base. Una tarima laminada con tablero HDF de 8 a 12 mm aporta una resistencia térmica adicional de unos 0,07 a 0,10 m²K/W y admite bases gruesas de XPS de 5 mm con total seguridad estructural.",
+        "En cambio, un suelo vinílico SPC de núcleo mineral (piedra caliza + PVC) es muy conductor térmico y exige bases muy delgadas y ultradensas (1 a 1,5 mm con > 400 kPa de resistencia a la compresión) para no partir las pestañas del clic. Si pones XPS de 5 mm bajo un SPC fino de 4 mm, el suelo cederá al pisar y romperá las juntas en pocos meses. Calcula los m² exactos de base y tarima necesaria en la Calculadora de MiTarima.top antes de encargar el pedido."
+      ]
+    },
+    {
+      "id": "solucion-extrema-rastrel-o-techo-garaje",
+      "heading": "Qué hacer si el techo del garaje es tuyo o puedes subir 3 centímetros",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una casa unifamiliar y el garaje inferior te pertenece, la solución térmica definitiva no está arriba sino pegando planchas de XPS o lana de roca de 40 a 60 mm directamente en el techo del garaje. De ese modo eliminas el puente térmico sin tocar la altura de las puertas de la vivienda.",
+        "Si solo puedes actuar desde dentro de la vivienda y dispones de 20 a 30 mm de margen en puertas, puedes instalar tableros de madera contrachapada o OSB sobre lámina aislante de 10 mm antes de colocar la tarima flotante, multiplicando por tres el confort térmico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner dos capas de manta aislante de 3 mm para conseguir 6 mm?",
+      "answer": "No es recomendable. Superponer dos mantas blandas genera un exceso de compresión bajo el peso de muebles y pisadas, provocando que las uniones clic de la tarima flexen, chirríen y terminen abriéndose."
+    },
+    {
+      "question": "¿El papel de aluminio reflectante de la base sirve de algo bajo tarima?",
+      "answer": "Su función real bajo una tarima flotante no es reflejar calor por radiación (al no haber cámara de aire abierta), sino actuar como barrera estanca al vapor de agua (efecto Aquastop) para proteger el tablero HDF de la humedad ascendente del forjado."
+    },
+    {
+      "question": "¿Cuánto sube la temperatura del suelo con un XPS de 5 mm?",
+      "answer": "La percepción térmica superficial mejora entre 2 °C y 4 °C respecto a una baldosa cerámica o una espuma fina, eliminando el choque frío al pisar descalzo y reduciendo la pérdida de calefacción hacia el forjado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

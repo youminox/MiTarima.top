@@ -1,0 +1,172 @@
+{
+  "id": 53,
+  "slug": "como-hacer-subestructura-rastreles-tarima-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Cómo Diseñar la Subestructura de Rastreles para Tarima Exterior",
+  "metaDescription": "Separación exacta entre ejes (30–35 cm en WPC), pendiente de evacuación del 1.5%, apoyo doble en testas y ventilación perimetral obligatoria.",
+  "primaryKeyword": "separacion rastreles tarima exterior pendiente",
+  "secondaryKeywords": [
+    "distancia entre ejes 30 40 cm",
+    "pendiente drenaje 1.5 por ciento",
+    "ventilacion bajo deck"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder separacion rastreles tarima exterior pendiente con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Subestructura Deck Exterior",
+    "thicknessOrSpec": "Ejes 30–35 cm / Pendiente 1,5 %",
+    "useCase": "Drenaje y estabilidad del deck"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para diseñar una subestructura de rastreles duradera en tarima exterior debes respetar una separación máxima entre ejes de 30 a 35 cm en tarima WPC (y 40 cm en madera maciza de 21 mm), dar una pendiente mínima de evacuación del 1,5 % (1,5 cm por metro) hacia el desagüe, colocar doble rastrel paralelo en cada unión de testa entre lamas y garantizar una cámara inferior ventilada de al menos 30–40 mm.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de subestructura según material del deck y del rastrel",
+    "headers": [
+      "Tipo de tarima exterior",
+      "Separación máx. entre ejes",
+      "Rastrel recomendado",
+      "Pendiente drenaje",
+      "Junta entre testas (dilatación)"
+    ],
+    "rows": [
+      [
+        "WPC alveolar o macizo (20–25 mm)",
+        "30 – 35 cm",
+        "Aluminio o WPC macizo (nunca pino blando)",
+        "1,5 % – 2,0 %",
+        "5 – 8 mm (con doble rastrel)"
+      ],
+      [
+        "Madera tropical (Ipé / Cumarú 21 mm)",
+        "40 cm",
+        "Madera tropical o aluminio",
+        "1,5 %",
+        "1 – 2 mm (con doble rastrel)"
+      ],
+      [
+        "Madera de pino tratado (22–28 mm)",
+        "40 – 45 cm",
+        "Pino autoclave Clase 4 o aluminio",
+        "1,5 % – 2,0 %",
+        "2 – 3 mm"
+      ],
+      [
+        "WPC en diagonal (45°)",
+        "20 – 25 cm",
+        "Aluminio estructural",
+        "1,5 %",
+        "Doble rastrel obligatorio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Plots Regulables en Altura para Rastreles de Tarima Exterior",
+      "badge": "Soporte Profesional",
+      "bestFor": "Nivelar subestructuras de aluminio o madera sobre terrazas con pendiente sin taladrar",
+      "priceRange": "28 € – 42 € (pack 20 uds.)",
+      "keySpecs": [
+        "Regulación milimétrica roscada (rangos habituales de 25–40 mm o 40–70 mm)",
+        "Cabezal superior con pestaña de apoyo para atornillar lateralmente el rastrel",
+        "Polipropileno resistente a heladas (-30 °C) y radiación UV (+60 °C)"
+      ],
+      "pros": [
+        "Permiten absorber la pendiente del 1,5 % del desagüe dejando el deck perfectamente horizontal",
+        "Elevan los rastreles del suelo evitando que queden sumergidos en agua de lluvia"
+      ],
+      "cons": [
+        "Requieren base firme de hormigón, baldosa o grava compactada",
+        "En cubiertas con tela asfáltica hay que interponer calzos protectores EPDM"
+      ],
+      "analysis": "Atornillar rastreles directamente pegados a una solera exterior provoca dos problemas graves: los rastreles quedan inmersos en cada lluvia impidiendo el paso del agua hacia el sumidero, y el deck copia la inclinación del suelo. Usar plots regulables permite elevar los rastreles por encima de la lámina de agua, regular la altura punto por punto para lograr un deck plano y mantener una ventilación inferior continua que alarga la vida de la tarima.",
+      "queryES": "plots regulables tarima exterior rastreles",
+      "queryUS": "adjustable deck pedestals joist support"
+    }
+  ],
+  "sections": [
+    {
+      "id": "separacion-entre-ejes-por-que-el-wpc-exige-30-35-cm",
+      "heading": "Separación entre ejes: por qué el WPC exige 30–35 cm y no 50 cm",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos estructurales más frecuentes en decks exteriores de composite (WPC) es espaciar los rastreles a 45 o 50 cm como si se tratase de madera maciza gruesa. El WPC contiene polímero termoplástico: en los meses de verano, cuando el sol calienta la terraza a 50–60 °C, el material se ablanda ligeramente y tiende a combarse entre apoyos.",
+        "Para evitar que las tablas ondeen bajo las pisadas o cedan bajo las patas de una mesa, la distancia máxima de centro a centro entre rastreles en WPC colocado a 90° debe ser de 30 a 35 cm (y bajar a 20–25 cm si instalas las lamas en diagonal a 45°)."
+      ]
+    },
+    {
+      "id": "material-del-rastrel-aluminio-vs-madera-vs-wpc",
+      "heading": "Qué material elegir para los rastreles: aluminio, madera tropical o WPC",
+      "level": 2,
+      "paragraphs": [
+        "La subestructura debe durar al menos tanto como la tarima que soporta; montar un WPC encapsulado de 25 años de vida útil sobre rastreles baratos de pino sin tratar es condenar la terraza a pudrirse por debajo en cinco años. Si optas por rastreles de madera, deben ser de madera tropical (Ipé, Elondo) o pino tratado en autoclave Clase de Uso 4, siempre elevados del suelo.",
+        "El rastrel de aluminio estructural es la opción más estable y duradera en obra moderna: no se pudre, no se tuerce con la humedad, disipa el calor y ofrece un agarre firme para los tornillos inoxidables A2/A4 de las grapas. Si usas rastreles de WPC, recuerda que NO son autoportantes: deben apoyar de forma continua o sobre plots cada 30–35 cm."
+      ],
+      "callout": {
+        "label": "Regla de tornillería inoxidable",
+        "text": "Usa exclusivamente tornillos de acero inoxidable A2 (o A4 cerca del mar o piscinas salinas) para fijar grapas y rastreles. Los tornillos cincados normales se oxidan y parten por cizallamiento con la dilatación de la madera."
+      }
+    },
+    {
+      "id": "doble-rastrel-en-testas-y-juntas-de-dilatacion-longitudinal",
+      "heading": "Doble rastrel obligatorio en testas y control de dilatación",
+      "level": 2,
+      "paragraphs": [
+        "Cuando dos lamas de tarima exterior se encuentran punta con punta (unión de testa), nunca deben compartir un único rastrel de 40 mm de ancho. Con apenas 15 mm de apoyo por lado, los tornillos de las grapas quedan demasiado cerca del borde de la lama y acaban rajando la punta.",
+        "La regla profesional exige colocar un doble rastrel paralelo en cada línea de encuentro de testas, de modo que cada extremo de lama tenga su propio rastrel independiente, su propia grapa de fijación y un hueco libre de dilatación entre puntas de 5 a 8 mm en WPC (o 1–2 mm en madera tropical)."
+      ],
+      "bullets": [
+        "No atornilles nunca una misma grapa sujetando dos puntas de lama a la vez.",
+        "Deja entre 10 y 15 mm de separación libre entre el deck y cualquier muro o pilar.",
+        "Calcula los metros lineales de rastrel (aprox. 3,3 m de rastrel por cada m² de deck a 30 cm) en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "pendiente-de-drenaje-y-ventilacion-cruzada",
+      "heading": "Pendiente del 1,5 % y ventilación perimetral: cómo evitar el efecto barquillo",
+      "level": 2,
+      "paragraphs": [
+        "El agua de lluvia y baldeo nunca debe estancarse debajo de la tarima. La solera inferior debe tener una pendiente mínima del 1,5 % (1,5 cm de caída por cada metro) hacia los sumideros, y los rastreles deben colocarse siempre en el sentido de la caída del agua —nunca atravesados formando presas— o elevados sobre plots.",
+        "Además, deja una cámara libre mínima de 30–40 mm bajo las lamas y evita cerrar herméticamente los laterales con tabicas sin rejillas. Si el aire no circula por debajo, el sol seca la cara superior de la tabla mientras la cara inferior sigue húmeda, provocando que la madera se abarquille hacia arriba."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de medidas para tu plano de rastreles",
+    "paragraphs": [
+      "Dibuja un croquis sencillo antes de pedir material: rastreles de aluminio o Clase 4 cada 30–35 cm entre ejes en WPC (40 cm en madera), doble rastrel allí donde empalmen lamas en largo y separación de 10–15 mm contra paredes.",
+      "Si vas a instalar sobre terraza impermeable con caída, usa plots regulables y calzos de goma EPDM para nivelar sin hacer un solo taladro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo atornillar los rastreles directamente al suelo de hormigón de mi jardín?",
+      "answer": "Es mejor no pegarlos directamente al hormigón: interpone al menos calzos plásticos o de goma EPDM de 5–8 mm cada 40 cm para que el agua de lluvia circule por debajo y el rastrel no esté encharcado."
+    },
+    {
+      "question": "¿Cuántos metros de rastrel necesito por metro cuadrado de tarima?",
+      "answer": "Con una separación estándar de 30 cm entre ejes más los dobles rastreles de empalme y remates perimetrales, calcula entre 3,5 y 4,0 metros lineales de rastrel por cada m² de superficie."
+    },
+    {
+      "question": "¿Qué tornillos debo usar para sujetar la tarima exterior?",
+      "answer": "Siempre acero inoxidable A2 en terrazas interiores o urbanas, y acero inoxidable A4 (marino) en zonas costeras o alrededor de piscinas de cloración salina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

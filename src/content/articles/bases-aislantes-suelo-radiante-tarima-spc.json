@@ -1,0 +1,293 @@
+{
+  "id": 147,
+  "slug": "bases-aislantes-suelo-radiante-tarima-spc",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Bases Aislantes para Suelo Radiante y Refrescante (Bajo R)",
+  "metaDescription": "Qué bases aislantes de resistencia térmica inferior a 0.015 m²K/W dejan pasar el calor eficiente de tu suelo radiante sin disparar la factura.",
+  "primaryKeyword": "bases aislantes suelo radiante tarima",
+  "secondaryKeywords": [
+    "baja resistencia termica m2kw",
+    "manta calefaccion suelo radiante",
+    "aislante compatible folio radiante"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre bases aislantes suelo radiante tarima",
+  "amazonBrandsModels": [
+    "Arbiton Multiprotec 1000",
+    "Arbiton Multiprotec Vinyl Click 1.5 mm",
+    "Arbiton Secura Thermo Aquastop"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tarima laminada y Suelo vinílico SPC sobre suelo radiante",
+    "thicknessOrSpec": "Resistencia térmica R <= 0,015 m²K/W · Poliuretano mineral PUM",
+    "useCase": "Máxima conductividad térmica para calefacción y suelo refrescante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para suelo radiante y refrescante por agua o eléctrico debes elegir bases aislantes de baja resistencia térmica (valor R <= 0,015 m²K/W), fabricadas en poliuretano mineral (PUM) de alta densidad o XPS perforado específico. La referencia absoluta para tarima laminada es la Arbiton Multiprotec 1000 (0,006 m²K/W), mientras que para suelos vinílicos SPC de clic destaca la Arbiton Multiprotec Vinyl Click 1.5 mm (0,009 m²K/W). Nunca instales espumas gruesas ni XPS cerrado de 5 mm sobre calefacción radiante.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de bases compatibles con suelo radiante en Amazon",
+    "headers": [
+      "Modelo de base",
+      "Material y grosor",
+      "Resistencia térmica (R)",
+      "Compresión (CS)",
+      "Aislamiento acústico",
+      "Pavimento compatible"
+    ],
+    "rows": [
+      [
+        "Arbiton Multiprotec 1000",
+        "PUM mineral · 1,5 mm",
+        "0,006 m²K/W",
+        "320 kPa",
+        "16 dB (muy silenciosa)",
+        "Tarima laminada HDF y madera"
+      ],
+      [
+        "Arbiton Multiprotec Vinyl Click",
+        "PUM mineral · 1,5 mm",
+        "0,009 m²K/W",
+        "400 kPa",
+        "18 dB",
+        "Vinílico SPC / LVT clic"
+      ],
+      [
+        "Arbiton Secura Thermo Aquastop",
+        "XPS perforado · 1,6 mm",
+        "0,045 m²K/W",
+        "60 kPa",
+        "17 dB",
+        "Tarima laminada (uso moderado)"
+      ],
+      [
+        "Arbiton Multiprotec Acoustic 3in1",
+        "PUM mineral · 2,0 mm",
+        "0,010 m²K/W",
+        "280 kPa",
+        "20 dB",
+        "Laminado y parquet flotante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec 1000 (Poliuretano Mineral 1,5 mm)",
+      "badge": "Mejor conductividad térmica",
+      "bestFor": "Tarima laminada AC4/AC5 y parquet multicapa sobre suelo radiante y refrescante",
+      "priceRange": "4,50 € – 6,50 € / m²",
+      "keySpecs": [
+        "Resistencia térmica ultrabaja de solo 0,006 m²K/W (la más eficiente del mercado)",
+        "Núcleo PUM (poliuretano + minerales) de 1,5 mm con 320 kPa de resistencia a la compresión",
+        "Barrera de vapor integrada Aquastop con lámina metalizada (SD >= 75 m)"
+      ],
+      "pros": [
+        "Deja pasar el calor de la caldera o aerotermia casi sin pérdidas, reduciendo la factura energética",
+        "Apta para suelo refrescante en verano sin riesgo de condensación bajo la tarima",
+        "Reduce drásticamente el sonido hueco a tacón al caminar sobre suelo laminado"
+      ],
+      "cons": [
+        "Precio por m² superior a las mantas de polietileno o XPS perforado",
+        "Por su fino espesor de 1,5 mm exige una solera bien nivelada (desniveles <= 1,5 mm)"
+      ],
+      "analysis": "Cuando inviertes en aerotermia con suelo radiante de baja temperatura (agua circulando a 32 °C – 38 °C), colocar una manta aislante inadecuada actúa como una manta sobre un radiador: el calor se queda atrapado en el mortero y la bomba de calor trabaja el doble para calentar la habitación. La Arbiton Multiprotec 1000 resuelve este cuello de botella gracias a su composición mineral de poliuretano de alta densidad. Con un valor R de apenas 0,006 m²K/W, permite que el flujo térmico suba de forma rápida y homogénea hasta la superficie del laminado. Además, su densidad de 320 kPa evita cualquier aplastamiento bajo muebles pesados y mejora el confort acústico en 16 dB frente a las bases rígidas convencionales.",
+      "queryES": "arbiton multiprotec 1000",
+      "queryUS": "underlayment radiant floor heating low thermal resistance"
+    },
+    {
+      "name": "Arbiton Multiprotec Vinyl Click 1.5 mm",
+      "badge": "Especial suelo SPC clic",
+      "bestFor": "Suelos vinílicos rígidos SPC y LVT clic sin base integrada sobre calefacción radiante",
+      "priceRange": "5,20 € – 7,20 € / m²",
+      "keySpecs": [
+        "Resistencia térmica de 0,009 m²K/W compatible con suelo radiante y refrescante",
+        "Resistencia extrema a la compresión de 400 kPa para proteger pestañas de vinilo",
+        "Superficie superior antideslizante que evita el desplazamiento de las lamas"
+      ],
+      "pros": [
+        "Soporta tráfico intenso y sillas de oficina sin que el clic del SPC sufra fatiga",
+        "No requiere añadir film plástico adicional si el fabricante de SPC no lo exige por humedad",
+        "Excelente respuesta térmica en encendidos y apagados de calefacción"
+      ],
+      "cons": [
+        "No debe instalarse debajo de lamas SPC que ya traigan espuma IXPE pegada de fábrica",
+        "No absorbe irregularidades pronunciadas de baldosas antiguas"
+      ],
+      "analysis": "Los suelos vinílicos SPC combinan muy bien con el suelo radiante porque su núcleo de piedra caliza transmite el calor con rapidez, pero tienen un talón de Aquiles mecánico: si los apoyas sobre una base blanda o espumada de más de 1,5 mm, el clic fino del vinilo flexa bajo las pisadas y acaba partiendo. La Arbiton Multiprotec Vinyl Click alcanza 400 kPa de resistencia a la compresión con apenas 0,009 m²K/W de resistencia térmica, formando el soporte rígido, plano y conductor que exigen marcas como Quick-Step, BerryAlloc o Gerflor. Además, su capa superior antideslizante evita que las lamas se desplacen durante el golpeo con maza.",
+      "queryES": "arbiton multiprotec vinyl click 1.5 mm",
+      "queryUS": "arbiton multiprotec vinyl click underlay"
+    },
+    {
+      "name": "Arbiton Secura Thermo Aquastop 1.6 mm (XPS Perforado)",
+      "badge": "Opción económica",
+      "bestFor": "Presupuestos ajustados con suelo radiante por agua tradicional en tarima laminada",
+      "priceRange": "2,40 € – 3,50 € / m²",
+      "keySpecs": [
+        "Placas de XPS de 1,6 mm con microperforaciones térmicas para convección",
+        "Resistencia térmica combinada de 0,045 m²K/W",
+        "Formato en acordeón con barrera de vapor integrada"
+      ],
+      "pros": [
+        "Cuesta casi la mitad por metro cuadrado que las bases minerales PUM",
+        "Instalación muy rápida en placas desplegables sin enrollado"
+      ],
+      "cons": [
+        "Su valor R (0,045 m²K/W) es siete veces mayor que el de Multiprotec 1000, restando eficiencia",
+        "Resistencia a la compresión limitada (60 kPa): prohibida para vinilo SPC"
+      ],
+      "analysis": "La Secura Thermo Aquastop resuelve el paso del calor en instalaciones antiguas mediante microperforaciones en una lámina fina de XPS que permiten la convección térmica. Es funcional, ligera de cortar con cúter y económica para presupuestos ajustados con caldera de gas y tarima laminada de 8 mm, pero en sistemas modernos de aerotermia y suelo refrescante conviene dar el salto a una base mineral PUM para no perder rendimiento estacional ni arriesgar la estabilidad del clic en zonas de mucho paso.",
+      "queryES": "arbiton secura thermo aquastop",
+      "queryUS": "perforated xps underlayment radiant heat"
+    },
+    {
+      "name": "Arbiton Multiprotec Acoustic 3in1 (2 mm)",
+      "badge": "Máximo silencio radiante",
+      "bestFor": "Pisos con vecinos abajo que combinan suelo radiante y tarima laminada ruidosa",
+      "priceRange": "5,50 € – 7,50 € / m²",
+      "keySpecs": [
+        "Espesor de 2 mm en poliuretano mineral con valor R de 0,010 m²K/W",
+        "Reducción del ruido de pisada hasta 20 dB (RWS)",
+        "Cinta autoadhesiva incorporada en el solape de barrera de vapor"
+      ],
+      "pros": [
+        "Combina transmisión térmica sobresaliente con el mejor silencio en sala de la gama",
+        "El grosor de 2 mm disimula mínimas rugosidades del mortero"
+      ],
+      "cons": [
+        "Demasiado gruesa (2 mm) y blanda (280 kPa) para algunos vinílicos SPC ultrafinos"
+      ],
+      "analysis": "Si quieres eliminar el clásico sonido hueco de la tarima flotante sin sacrificar la eficiencia de tu suelo radiante, la Multiprotec Acoustic 3in1 ofrece un equilibrio sobresaliente. Su resistencia térmica de 0,010 m²K/W mantiene el conjunto muy por debajo del límite máximo de 0,15 m²K/W fijado por la normativa europea para pavimento más base, mientras sus 2 mm de poliuretano mineral absorben pequeñas rugosidades del mortero y reducen hasta 20 dB el ruido de impacto hacia la vivienda inferior.",
+      "queryES": "arbiton multiprotec acoustic 2mm",
+      "queryUS": "acoustic polyurethane mineral underlayment radiant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "normativa-015-m2kw-suelo-radiante",
+      "heading": "La regla de los 0,15 m²K/W: cómo sumar suelo y base aislante",
+      "level": 2,
+      "paragraphs": [
+        "La norma europea EN 1264 y los fabricantes de calderas establecen que la resistencia térmica total del conjunto instalado encima del mortero (base aislante + pavimento + cámara de aire) nunca debe superar los 0,15 m²K/W en calefacción radiante, y debe situarse idealmente por debajo de 0,10 m²K/W si además tienes suelo refrescante.",
+        "Un suelo laminado estándar de 8 mm ya consume entre 0,06 y 0,08 m²K/W por sí solo, mientras que un parquet flotante multicapa de 14 mm puede consumir entre 0,10 y 0,12 m²K/W. Eso te deja un margen muy estricto para la base aislante: si pones una base mineral de 0,006 a 0,015 m²K/W, el conjunto se queda en 0,075 m²K/W y la calefacción rinde al máximo; si pones una espuma gruesa de 0,09 m²K/W, superas el límite y disparas el consumo de la bomba de calor.",
+        "Además, reducir la resistencia térmica del pavimento mejora la velocidad de respuesta del termostato. Con una base de poliuretano mineral PUM, la estancia alcanza la temperatura de consigna mucho antes que con una manta de polietileno o corcho, evitando que el agua de retorno vuelva demasiado caliente a la aerotermia y reduciendo los ciclos de arranque del compresor."
+      ],
+      "bullets": [
+        "Laminado 8 mm (0,07) + Multiprotec 1000 (0,006) = 0,076 m²K/W (Rendimiento óptimo).",
+        "SPC 5 mm (0,025) + Multiprotec Vinyl Click (0,009) = 0,034 m²K/W (Transmisión casi instantánea).",
+        "Laminado 12 mm (0,10) + XPS 3 mm (0,09) = 0,19 m²K/W (Exceso térmico, suelo lento y caro de calentar)."
+      ],
+      "callout": {
+        "label": "Dato crítico en suelo refrescante",
+        "text": "En verano, el suelo refrescante puede generar condensación bajo la tarima si baja el punto de rocío; exige siempre bases con barrera de vapor SD >= 75 m y sellado en las juntas."
+      }
+    },
+    {
+      "id": "suelo-radiante-agua-vs-folio-electrico",
+      "heading": "Suelo radiante por agua vs folio radiante eléctrico bajo tarima",
+      "level": 2,
+      "paragraphs": [
+        "En suelo radiante hidráulico (tubos embebidos en mortero), la base se coloca siempre encima del mortero seco, justo debajo de la tarima. Es obligatorio respetar el protocolo de encendido progresivo previo a la instalación y comprobar que la humedad residual del mortero no supera el 1,8 % CM (o 0,3 % en anhidrita). En este escenario buscas la mínima resistencia térmica posible para que la energía del agua caliente atraviese la base sin pérdidas.",
+        "En folio radiante eléctrico en seco (láminas calefactoras de poliéster instaladas directamente bajo tarima laminada), la arquitectura térmica cambia por completo: primero va una base aislante térmica de XPS de 5 o 6 mm sobre el forjado para dirigir el calor hacia arriba (aquí sí interesa aislar hacia abajo para no calentar el techo del vecino), encima se extiende el folio eléctrico conectado a la sonda de temperatura y sobre él únicamente un film protector fino de polietileno de 0,2 mm antes de montar la tarima laminada."
+      ]
+    },
+    {
+      "id": "errores-que-anulan-garantia",
+      "heading": "Tres errores habituales que estropean la tarima sobre calefacción",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es instalar sin barrera de vapor sobre un mortero nuevo creyendo que el calor lo secará todo: al encender la calefacción, la humedad residual asciende de golpe en forma de vapor y hincha las juntas de la tarima en cuestión de días, provocando abombamientos irreversibles en los biseles.",
+        "El segundo fallo es superar los 27 °C de temperatura superficial en el pavimento (28 °C en algunos SPC). El exceso de temperatura reseca la madera natural, abre las juntas en invierno o deforma las lamas vinílicas junto a ventanales soleados. El tercer error es colocar alfombras muy gruesas o muebles sin patas sobre zonas de paso radiantes, acumulando calor puntual que puede superar los 35 °C bajo el mueble y dañar el clic.",
+        "Por último, recuerda no clavar ni atornillar nunca perfiles de transición o topes de puerta sobre el pavimento cuando hay tuberías de suelo radiante debajo; fija las guías de los perfiles exclusivamente con adhesivo elástico de polímero MS."
+      ]
+    },
+    {
+      "id": "protocolo-encendido-previo-humedad",
+      "heading": "Protocolo de encendido previo y control de humedad en morteros nuevos",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desenrollar cualquier base aislante sobre una solera de mortero cemento o anhidrita con tubos de calefacción, es obligatorio completar el protocolo de puesta en marcha térmica. Esto consiste en subir la temperatura del agua de forma gradual (5 °C por día) hasta alcanzar el máximo de servicio, mantenerla estable durante varios días para expulsar la humedad profunda y volver a enfriar hasta unos 18–20 °C antes de instalar.",
+        "Una vez enfriada la solera, mide la humedad residual con un higrómetro de carburo (CM) o un medidor electrónico calibrado en zonas sin tubos cerca: el mortero de cemento debe marcar por debajo del 1,8 % CM (1,5 % con calefacción) y la anhidrita por debajo del 0,3 % CM. Además, sella todas las uniones entre tiras de base aislante con cinta aluminizada estanca al vapor para evitar que la humedad o el aire frío se filtren por las costuras."
+      ],
+      "table": {
+        "caption": "Combinación recomendada de base + pavimento según tipo de calefacción",
+        "headers": [
+          "Sistema térmico",
+          "Pavimento encima",
+          "Base aislante ideal",
+          "Resistencia térmica total estimada"
+        ],
+        "rows": [
+          [
+            "Aerotermia + Suelo refrescante",
+            "Vinílico SPC 5 mm (sin IXPE)",
+            "Arbiton Multiprotec Vinyl Click (0,009)",
+            "~0,034 m²K/W (Óptima)"
+          ],
+          [
+            "Aerotermia / Caldera condensación",
+            "Tarima laminada HDF 8 mm",
+            "Arbiton Multiprotec 1000 (0,006)",
+            "~0,076 m²K/W (Muy eficiente)"
+          ],
+          [
+            "Caldera gas radiante tradicional",
+            "Tarima laminada HDF 8 mm",
+            "Secura Thermo Aquastop (0,045)",
+            "~0,115 m²K/W (Aceptable)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-suelo-refrescante-verano",
+      "heading": "Qué cambia cuando la instalación incluye suelo refrescante en verano",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez más viviendas nuevas con aerotermia utilizan el circuito del suelo no solo para calentar en invierno, sino para hacer circular agua fresca a unos 17–19 °C en verano. Este modo refrescante introduce un riesgo técnico que no existe en calefacción: si la humedad ambiental de la habitación es alta, puede formarse microcondensación justo en la cara inferior fría de la tarima.",
+        "Para evitar que el tablero HDF se hinche desde abajo durante julio y agosto, la base aislante debe combinar una resistencia térmica ultrabaja (<= 0,015 m²K/W) con una barrera de vapor certificada (SD >= 75 m) perfectamente encintada en todo el perímetro. Las bases de poliuretano mineral con lámina metalizada integrada son las únicas que ofrecen garantías sólidas en modo frío."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular y elegir tu base para suelo radiante",
+    "paragraphs": [
+      "Revisa la ficha técnica de tu tarima o vinilo SPC antes de comprar el rollo: si tu SPC ya trae incorporada una base IXPE o corcho pegada en el reverso, no añadas ninguna otra base acolchada debajo (salvo un film fino de polietileno de 0,2 mm si el fabricante pide barrera antihumedad). Superponer dos bases blandas anula la rigidez del apoyo y dispara la resistencia térmica.",
+      "Comprueba también la resistencia a la compresión (CS) indicada en el envase: para tarima laminada HDF basta con >= 90–150 kPa, pero para suelos vinílicos SPC de clic sobre suelo radiante exige siempre >= 400 kPa para que las pestañas no cedan cuando el plástico se temple con la calefacción.",
+      "Calcula los metros cuadrados exactos añadiendo un 5 % extra para solapes y cortes en esquinas, o usa la Calculadora de MiTarima.top para ajustar el pedido. Aunque una base PUM de 0,006 m²K/W cueste unos 250 € más que una espuma barata en un piso de 80 m², ahorrarás esa diferencia en pocos inviernos gracias a la menor temperatura de impulsión de tu caldera o aerotermia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner base de corcho natural sobre suelo radiante?",
+      "answer": "No es la mejor opción. El corcho es un aislante térmico natural (su valor R en 2–3 mm ronda los 0,05–0,07 m²K/W), por lo que frena el paso del calor mucho más que una base de poliuretano mineral PUM."
+    },
+    {
+      "question": "¿La base aislante debe llevar los agujeros hacia arriba o hacia abajo?",
+      "answer": "En bases perforadas tipo Secura Thermo, sigue la cara impresa del fabricante (normalmente el lado metalizado o impreso queda hacia arriba). En bases minerales PUM macizas como Multiprotec, la cara con la película protectora metalizada suele ir hacia arriba o según indique el pictograma del rollo."
+    },
+    {
+      "question": "¿Qué pasa si pongo una manta aislante normal de 3 mm sobre suelo radiante?",
+      "answer": "La habitación tardará horas en alcanzar la temperatura, la bomba de calor consumirá más electricidad y, en casos extremos de exceso térmico retenido en la losa, el fabricante de la tarima rechazará cualquier garantía por juntas abiertas."
+    },
+    {
+      "question": "¿Se puede usar base de polietileno mineral PUM sobre baldosa antigua con suelo radiante?",
+      "answer": "Sí, siempre que las baldosas estén firmes y las juntas entre azulejos sean estrechas (menos de 3 mm). Si las llagas son anchas y profundas, conviene alisar primero con pasta niveladora fina antes de extender la base mineral de 1,5 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

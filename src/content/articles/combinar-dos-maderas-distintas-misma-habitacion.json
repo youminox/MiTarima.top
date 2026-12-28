@@ -1,0 +1,166 @@
+{
+  "id": 168,
+  "slug": "combinar-dos-maderas-distintas-misma-habitacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Cómo Combinar Dos Maderas Distintas sin que Choquen",
+  "metaDescription": "Trucos de subtonos (amarillo, rojizo o neutro) y uso de alfombras de fibra natural para separar visualmente el suelo del mobiliario.",
+  "primaryKeyword": "como combinar dos tipos de madera salon",
+  "secondaryKeywords": [
+    "suelo roble mesa nogal",
+    "subtonos calidos frios madera",
+    "regla 60 30 10 decoracion"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como combinar dos tipos de madera salon con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Diseño Interior y Suelos de Madera / Laminado / SPC",
+    "thicknessOrSpec": "Subtonos cálidos vs fríos | Contraste tonal | Regla 60-30-10",
+    "useCase": "Armonizar tarima, puertas y muebles de distintas maderas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para combinar dos maderas distintas en la misma habitación sin que choquen visualmente, debes respetar el mismo subtono (cálido con cálido, o frío con frío) pero buscar un contraste claro de luminosidad (suelo claro con mueble oscuro, o viceversa). Nunca pongas dos tonos casi iguales pero ligeramente distintos; si suelo y mesa compiten, intercala una alfombra de fibra natural lisa (yute o lana neutra) que actúe como ruptura visual.",
+  "comparisonTable": {
+    "caption": "Matriz rápida de compatibilidad entre subtonos de suelo y mobiliario",
+    "headers": [
+      "Suelo principal",
+      "Subtono real",
+      "Maderas que combinan bien",
+      "Maderas a evitar"
+    ],
+    "rows": [
+      [
+        "Roble natural / miel",
+        "Cálido (amarillo/dorado)",
+        "Nogal oscuro, roble claro lavado, pino miel",
+        "Haya rosada, roble grisáceo ceniza"
+      ],
+      [
+        "Roble gris / ceniza",
+        "Frío / Neutro",
+        "Fresno blanco, roble ahumado, negro mate",
+        "Cerezo rojizo, sapeli naranja"
+      ],
+      [
+        "Nogal / Wengué oscuro",
+        "Cálido profundo",
+        "Abedul claro, roble natural suave, fresno",
+        "Maderas oscuras casi iguales con otro matiz"
+      ],
+      [
+        "Cerezo / Jatoba / Elondo",
+        "Rojizo / Naranja",
+        "Maderas muy claras neutras o negras",
+        "Robles amarillos miel o grises fríos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gerflor Senso Natural Roble Claro",
+      "badge": "Base Neutra Versátil",
+      "bestFor": "Salones con muebles de nogal, hierro negro o puertas lacadas en blanco",
+      "priceRange": "32 € – 44 € (caja ~2,2 m²)",
+      "keySpecs": [
+        "Tono roble natural equilibrado sin exceso de amarillo ni gris artificial",
+        "Acabado mate texturizado que reduce brillos bajo ventanales",
+        "Formato lama estándar fácil de instalar en reformas sin obra"
+      ],
+      "pros": [
+        "Sirve como lienzo neutro que acepta tanto muebles oscuros como textiles cálidos",
+        "Superficie resistente a patas de mesas y sillas con fieltros protectores"
+      ],
+      "cons": [
+        "Al ser autoadhesivo, exige base lisa y limpia para un acabado impecable"
+      ],
+      "analysis": "Elegir un suelo de tono medio-claro neutro como el roble natural de Gerflor Senso es la estrategia más segura cuando ya tienes muebles heredados de nogal o cerezo oscuro que no quieres cambiar. Su subtono equilibrado evita el efecto amarillo pasado de moda y crea un contraste elegante y luminoso debajo de mesas oscuras o sofás tapizados.",
+      "queryES": "Gerflor Senso roble natural suelo vinilico",
+      "queryUS": "Gerflor Senso natural oak vinyl plank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-error-de-buscar-maderas-casi-iguales",
+      "heading": "Por qué intentar igualar dos maderas distintas casi siempre sale mal",
+      "level": 2,
+      "paragraphs": [
+        "El fallo decorativo más habitual al reformar un salón es intentar comprar una tarima laminada o vinílica «casi del mismo color» que la mesa del comedor o las puertas de paso antiguas. Cuando dos maderas comparten una luminosidad muy parecida pero difieren un 10 % en matiz o veta, el ojo percibe inmediatamente que algo no encaja, como si hubiera un error de tintada.",
+        "La regla profesional es apostar por el contraste intencionado: si tienes una mesa maciza de nogal oscuro, elige un suelo de roble claro o abedul. Si por el contrario tu parquet es oscuro o muy veteado, introduce muebles ligeros en madera clara o lacados en blanco roto."
+      ],
+      "bullets": [
+        "Evita mezclar más de dos o tres especies de madera visibles en una misma estancia.",
+        "Limita las maderas con nudos muy marcados a un solo elemento protagonista (el suelo o la mesa, nunca ambos)."
+      ]
+    },
+    {
+      "id": "identificar-el-subtono-calido-frio-neutro",
+      "heading": "El secreto técnico: alinear los subtonos (amarillo, rojizo o ceniza)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque busques contraste entre claro y oscuro, ambas maderas deben pertenecer a la misma temperatura cromática. Toda madera tiene un subtono dominante: cálido dorado/amarillo (roble miel, pino), cálido rojizo/naranja (cerezo, sapeli, jatoba) o frío/neutro (roble ceniza, fresno blanco, roble ahumado).",
+        "Pon una muestra de la lama del suelo junto a la pata de tu mueble bajo la luz natural real del salón (no bajo los focos fríos de la tienda). Si el suelo tira a gris frío y la mesa tira a naranja rojizo, chocarán por mucha diferencia de tono que haya. En cambio, un roble natural neutro combina con casi todo."
+      ],
+      "callout": {
+        "label": "Truco del folio blanco",
+        "text": "Coloca un folio blanco puro encima de la tarima junto a la luz de la ventana: al instante verás si el suelo tiene un trasfondo amarillo, rosado, verdoso o gris."
+      }
+    },
+    {
+      "id": "regla-60-30-10-en-suelos-y-mobiliario",
+      "heading": "Cómo aplicar la regla 60-30-10 para equilibrar la habitación",
+      "level": 2,
+      "paragraphs": [
+        "En interiorismo, la proporción visual evita la saturación. El 60 % del espacio debe corresponder al color dominante (paredes claras y suelo principal); el 30 % a un tono secundario (sofá, cortinas, mueble principal en otra madera contrastada); y el 10 % restante a acentos en metal negro, latón o textiles.",
+        "Si las puertas de paso son de una madera rojiza antigua que no vas a cambiar todavía, píntalas o lácalas en blanco satinado (o usa rodapié blanco de 70-90 mm): así neutralizas ese conflicto y dejas que la nueva tarima dialogue solo con el mobiliario."
+      ]
+    },
+    {
+      "id": "usar-alfombras-como-puente-visual",
+      "heading": "Alfombras de fibra natural: el separador infalible bajo mesas y sofás",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no queda más remedio que convivir con una mesa de comedor cuya madera choca ligeramente con el suelo heredado, la solución más rápida y efectiva es interponer una alfombra lisa y amplia entre ambos planos.",
+        "Una alfombra de yute natural, sisal o lana en tono crema/arena rompe el contacto directo entre la pata del mueble y la lama del suelo, actuando como un marco neutro que suaviza la transición. Asegúrate de que sobresalga al menos 60 cm por cada lado de la mesa para que las sillas no tropiecen al retirarse."
+      ]
+    },
+    {
+      "id": "planificar-cantidad-y-sentido-de-las-lamas",
+      "heading": "Sentido de colocación y cálculo exacto antes de pedir la tarima",
+      "level": 2,
+      "paragraphs": [
+        "La dirección en la que instalas las lamas también influye en cómo se percibe el contraste con muebles largos como aparadores o mesas. Colocar las lamas paralelas a la entrada principal de luz natural reduce las sombras en los biseles y hace que el suelo se vea más uniforme y tranquilo frente a muebles protagonistas. Antes de hacer tu pedido, calcula los metros cuadrados y la merma por cortes con la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner suelo de roble claro si tengo puertas de sapeli o cerezo?",
+      "answer": "Es una combinación difícil porque el roble amarillo y el sapeli rojizo tienen subtonos opuestos. Si no puedes cambiar las puertas, elige un suelo de roble muy neutro/desaturado o lacar los marcos y hojas en blanco roto suele ser la solución más estética."
+    },
+    {
+      "question": "¿El rodapié debe ir del color del suelo o del color de la pared/puertas?",
+      "answer": "Hoy en día la tendencia mayoritaria es instalar el rodapié en blanco (a juego con paredes claras o puertas lacadas), porque enmarca el suelo como una alfombra limpia y evita añadir un tercer tono de madera en el perímetro."
+    },
+    {
+      "question": "¿Qué color de suelo disimula mejor tener varios muebles de maderas distintas?",
+      "answer": "Un roble natural mate de tono medio-claro con pocos nudos y acabado ligeramente cepillado. Al no tener un subtono extremo ni un dibujo estridente, actúa como base neutra que unifica muebles claros y oscuros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

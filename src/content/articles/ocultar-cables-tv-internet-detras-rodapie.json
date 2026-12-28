@@ -1,0 +1,152 @@
+{
+  "id": 108,
+  "slug": "ocultar-cables-tv-internet-detras-rodapie",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Cómo Ocultar Cables de Fibra, Red y TV Detrás del Rodapié",
+  "metaDescription": "Sistemas con canal interior desmontable frente a fresado trasero en MDF, respetando radios de curvatura en esquinas para fibra óptica.",
+  "primaryKeyword": "ocultar cables fibra tv detras rodapie",
+  "secondaryKeywords": [
+    "zocalo pasacables desmontable",
+    "canalizar cable ethernet salon",
+    "esquineros registrables pvc"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder ocultar cables fibra tv detras rodapie con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Rodapiés PVC Pasacables y MDF Fresado",
+    "thicknessOrSpec": "Canal 15–22 mm · Radio fibra ≥ 30 mm",
+    "useCase": "Canalización oculta de red, antena y fibra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma más limpia y registrable de ocultar cables de fibra óptica, Ethernet Cat6 o antena TV es instalar un rodapié de PVC con canal interior y tapa frontal desmontable, fijando la base a la pared mediante tacos o adhesivo sin bloquear la tapa. Si prefieres rodapié de MDF blanco, elige modelos con fresado trasero de al menos 15×12 mm y redondea las esquinas interiores de 90° para respetar el radio mínimo de curvatura (30 mm) de la fibra óptica.",
+  "comparisonTable": {
+    "caption": "Comparativa de sistemas para canalizar cables tras el rodapié",
+    "headers": [
+      "Sistema de rodapié",
+      "Capacidad típica de cables",
+      "¿Es registrable sin romper?",
+      "Mejor uso recomendado"
+    ],
+    "rows": [
+      [
+        "Rodapié PVC pasacables con tapa clic",
+        "3 a 5 cables (2× Ethernet + fibra + antena)",
+        "Sí, tapa frontal extraíble al instante",
+        "Salones, despachos y zonas donde cambias equipos"
+      ],
+      [
+        "Rodapié MDF con fresado trasero oculto",
+        "1 a 2 cables finos (fibra + 1 Cat6)",
+        "No (hay que despegar el zócalo o pasar guía)",
+        "Cableado definitivo de estética minimalista lacada"
+      ],
+      [
+        "Canaleta PVC adhesiva sobre rodapié actual",
+        "2 a 4 cables",
+        "Sí, tapa superior abatible",
+        "Pisos de alquiler sin cambiar el zócalo existente"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cezar / Arbiton Rodapié PVC Pasacables Blanco con Accesorios",
+      "badge": "Solución Registrable Recomendada",
+      "bestFor": "Llevar fibra óptica y cable de red por todo el perímetro del salón sin hacer rozas",
+      "priceRange": "18 € – 28 € (pack tiras 2 m / 2,2 m)",
+      "keySpecs": [
+        "Cámara central oculta con tapa frontal a presión",
+        "Piezas de esquina interior, exterior, uniones y tapas finales a juego",
+        "Labio de goma blanda superior e inferior que sella pequeñas irregularidades"
+      ],
+      "pros": [
+        "Permite añadir o retirar cables en cualquier momento sin despegar el rodapié",
+        "100 % impermeable frente al fregado y sin hinchazones"
+      ],
+      "cons": [
+        "El acabado plástico se nota ligeramente más que un MDF lacado si se mira de cerca"
+      ],
+      "analysis": "Los rodapiés de PVC con cámara desmontable tipo Cezar o Arbiton son la alternativa más práctica cuando necesitas llevar varios cables hasta el mueble del televisor o el despacho sin picar tabiques. Al contar con piezas de esquina específicas, no tienes que ingletar a 45° con sierra de precisión y la goma flexible del borde superior disimula las pequeñas ondas del yeso.",
+      "queryES": "rodapie pvc blanco pasacables",
+      "queryUS": "PVC baseboard cable channel raceway"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-critica-de-fibra-optica-y-electricidad",
+      "heading": "Precaución obligatoria con la fibra óptica y cables de 230 V",
+      "level": 2,
+      "paragraphs": [
+        "Antes de meter cables detrás de un zócalo conviene separar dos conceptos clave: baja tensión/datos (fibra óptica, cable Ethernet Cat6/Cat7, HDMI, cable coaxial de antena) frente a corriente eléctrica de 230 V. Por normativa y seguridad, nunca debes meter cables eléctricos domésticos sin manguera homologada ni empalmes sueltos detrás de un rodapié de madera o MDF.",
+        "En el caso de la fibra óptica, el problema no es eléctrico sino mecánico: si doblas el latiguillo en un ángulo recto cerrado de 90° en una esquina de pared, el núcleo de vidrio se atenúa o se parte dejando el router sin señal. Respeta siempre un radio de curvatura suave de al menos 30 mm en cada rincón."
+      ],
+      "bullets": [
+        "Usa conectores o esquineros con curva suave o rebaja ligeramente la esquina del yeso con una lima si usas MDF.",
+        "Nunca fijes un cable de fibra con grapas metálicas apretadas ni lo aplastes al presionar el rodapié contra la pared."
+      ]
+    },
+    {
+      "id": "pvc-desmontable-vs-mdf-fresado-trasero",
+      "heading": "Rodapié de PVC pasacables frente a MDF con canal trasero",
+      "level": 2,
+      "paragraphs": [
+        "Si priorizas la estética pura de un zócalo lacado blanco liso de 9 o 10 cm, el MDF hidrofugo con fresado trasero ofrece un acabado arquitectónico superior. Sin embargo, tiene una limitación importante: una vez pegado a la pared con polímero MS, el canal queda cerrado y no podrás sacar ni meter un cable nuevo con conector RJ45 ya crimpado.",
+        "Con un rodapié de PVC pasacables, la base se atornilla o pega a la pared dejando el canal abierto por delante; tiendes los cables con total comodidad y cierras con la tapa frontal a presión. Es la opción más inteligente en despachos, zonas de gaming o salones donde el equipamiento cambia cada pocos años."
+      ]
+    },
+    {
+      "id": "como-salvar-puertas-y-marcos-en-el-recorrido",
+      "heading": "Cómo cruzar marcos de puertas sin dejar cables a la vista",
+      "level": 2,
+      "paragraphs": [
+        "El gran obstáculo de cualquier canalización por rodapié es encontrarse con una puerta de paso en medio del recorrido. Tienes tres soluciones limpias según el estado de tu reforma: si estás instalando suelo flotante nuevo en ese momento, aprovecha la junta de dilatación de 10 mm bajo el marco de la puerta para pasar un cable fino de fibra o Ethernet plano protegido bajo la tapajunta.",
+        "Si el suelo ya está colocado, puedes rodear el marco por encima usando una microcanaleta pintable pegada al canto de la jamba o taladrar de forma limpia en diagonal desde el rodapié de una habitación al de la habitación contigua a través del tabique."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si usas rodapié de MDF con canal trasero y necesitas pegarlo con adhesivo de montaje, aplica el cordón de polímero exclusivamente en la banda superior e inferior de la trasera del zócalo, jamás sobre el canal central donde reposan los cables."
+      }
+    },
+    {
+      "id": "calculo-de-metros-y-esquineros",
+      "heading": "Cálculo de tiras, esquineros y salida limpia en el punto final",
+      "level": 2,
+      "paragraphs": [
+        "Para que la salida del cable hacia el router o la televisión no quede mordida entre el zócalo y la pared, realiza una pequeña muesca semicircular de 10 mm en la parte superior del rodapié o coloca una caja de superficie con cepillo pasacables justo encima de la línea del zócalo.",
+        "Mide el perímetro descontando puertas y calcula las tiras necesarias más un 10 % de desperdicio usando la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe un cable HDMI con el cabezal puesto dentro de un rodapié pasacables?",
+      "answer": "En la mayoría de rodapiés de PVC pasacables estándar, la cámara mide entre 12×18 mm, suficiente para el cuerpo del cable pero estrecha para pasar el cabezal HDMI ya montado. Tendrás que encajar el cable dentro del canal antes de cerrar la tapa frontal (lo que sí permite el sistema desmontable)."
+    },
+    {
+      "question": "¿Se puede poner rodapié pasacables sobre pared con gotelé?",
+      "answer": "Sí. Los rodapiés de PVC con labios flexibles superiores se adaptan bastante bien a pequeñas irregularidades, aunque conviene atornillar la base con taco y tornillo cada 40 cm en lugar de fiarlo solo a adhesivo si el gotelé es muy grueso."
+    },
+    {
+      "question": "¿Puedo pasar el cable de red por la junta de dilatación de la tarima?",
+      "answer": "Solo de forma puntual para cruzar el umbral de una puerta y si el cable es plano o fino (≤ 4 mm) para no bloquear el movimiento de dilatación de la lama. Nunca metas cables gruesos a lo largo de todo el perímetro dentro de la junta de dilatación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": 140,
+  "slug": "que-perfil-transicion-usar-t-reductor-terminal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Tipos de Perfiles de Transición: En T, Reductor y Terminal en U",
+  "metaDescription": "Guía visual de los 4 perfiles metálicos esenciales en una instalación profesional para pasos de puerta, desniveles y ventanales.",
+  "primaryKeyword": "tipos perfiles transicion tarima t reductor",
+  "secondaryKeywords": [
+    "perfil dilatacion mismo nivel",
+    "perfil desnivel baldosa",
+    "perfil terminal u ventanas"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder tipos perfiles transicion tarima t reductor con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Perfil Transición Aluminio Anodizado / Roble Autoadhesivo o con Guía"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado, SPC y Parquet flotante",
+    "thicknessOrSpec": "Aluminio / Latón · Perfil T, Reductor, Terminal U, Mamperlán",
+    "useCase": "Juntas de dilatación y cambios de pavimento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En una instalación profesional de tarima o suelo vinílico SPC se utilizan cuatro perfiles metálicos según cada encuentro: el perfil en T para unir dos suelos al mismo nivel respetando la junta de dilatación; el perfil reductor (desnivel) cuando la tarima queda más alta que una baldosa contigua; el perfil terminal en U para rematar contra ventanales correderos o platos de ducha; y el mamperlán para cantos de escalón.",
+  "comparisonTable": {
+    "caption": "Guía técnica de selección de perfiles de transición para suelos flotantes",
+    "headers": [
+      "Tipo de perfil",
+      "Situación en obra",
+      "Desnivel que absorbe",
+      "Sistema de fijación recomendado"
+    ],
+    "rows": [
+      [
+        "Perfil en T (Mismo nivel)",
+        "Paso de puerta o corte dilatación en salón > 10 m",
+        "0 a 2 mm",
+        "Base/guía atornillada al suelo + perfil clic (sin pegar a lamas)"
+      ],
+      [
+        "Perfil Reductor (Desnivel / Rampa)",
+        "Encuentro tarima (10 mm) con baldosa o moqueta baja",
+        "3 a 15 mm",
+        "Guía regulable atornillada o perfil adhesivo en suelo firme"
+      ],
+      [
+        "Perfil Terminal en U (L / Remate)",
+        "Ventanales hasta el suelo, guías de armario, chimeneas",
+        "Cierra el canto visto (7–14 mm)",
+        "Fijado a la solera o marco, dejando 8–10 mm internos libres"
+      ],
+      [
+        "Perfil Mamperlán (Nariz de escalón)",
+        "Borde frontal de peldaños y altillos",
+        "Cubre canto vertical y pisada",
+        "Atornillado y/o encolado con polímero MS en el peldaño"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Perfil de Transición Aluminio Anodizado con Guía Oculta (90–100 cm)",
+      "badge": "Acabado sin tornillos vistos",
+      "bestFor": "Rematar pasos de puerta de 80–90 cm con fijación firme y estética limpia",
+      "priceRange": "14 € – 22 € / unidad",
+      "keySpecs": [
+        "Aluminio anodizado resistente al desgaste (plata, negro mate, bronce o efecto roble)",
+        "Sistema de carril base oculto con tacos/tornillos y pletina superior a presión",
+        "Ancho habitual de 35 a 42 mm para cubrir juntas de 10–15 mm"
+      ],
+      "pros": [
+        "No deja cabezas de tornillos a la vista en mitad del paso de puerta",
+        "Permite que ambas estancias dilaten libremente bajo las alas del perfil",
+        "Resiste mucho mejor el tráfico intenso que los perfiles autoadhesivos finos"
+      ],
+      "cons": [
+        "Exige taladrar 4 o 5 agujeros en la solera (cuidado si hay suelo radiante)",
+        "Debe cortarse a medida exacta con sierra de metal o ingletadora"
+      ],
+      "analysis": "Aunque existen perfiles planos autoadhesivos muy rápidos de colocar, en pasos de puerta con mucho tránsito terminan despegándose si el adhesivo toca las lamas móviles. Un perfil de aluminio anodizado con carril base independiente —como los sistemas de pletina regulable de 90 o 100 cm— se atornilla o pega firmemente únicamente a la solera dentro de la junta de dilatación de 15 mm, dejando que las dos alas laterales floten suavemente sobre la tarima sin bloquear su movimiento.",
+      "queryES": "perfil transicion aluminio tarima guia oculta",
+      "queryUS": "aluminum floor transition strip t-molding"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-en-t-pasos-de-puerta",
+      "heading": "1. Perfil en T: cuándo es obligatorio cortar la continuidad en puertas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos clientes piden instalar toda la casa de corrido sin juntas en las puertas, los fabricantes de laminados y SPC limitan la longitud continua máxima (habitualmente entre 8 y 12 metros según el producto) y exigen juntas de dilatación en los pasos de puerta estrechos para evitar tensiones cruzadas entre habitaciones.",
+        "El perfil en T tiene una pestaña central que baja dentro de la ranura de 12–15 mm dejada entre dos habitaciones y dos alas simétricas de unos 18 mm a cada lado que tapan los cortes. Se utiliza siempre cuando ambos pavimentos quedan a la misma altura (diferencia máxima de 1–2 mm)."
+      ],
+      "bullets": [
+        "Coloca el perfil centrado exactamente debajo de la hoja de la puerta cerrada para que no se vea al entrar.",
+        "No pegues nunca las alas del perfil en T encima de las lamas; fíjalo solo mediante su guía central a la solera."
+      ]
+    },
+    {
+      "id": "perfil-reductor-o-desnivel",
+      "heading": "2. Perfil reductor (desnivel): salvar escalones hacia baldosa o terraza",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas una tarima de 8 mm más 2 mm de manta encima de un suelo antiguo y decides dejar la cocina o el baño con su baldosa original, aparece un escalón recto de 10 mm que resulta peligroso para tropezar y deja a la vista el canto crudo del tablero HDF.",
+        "El perfil reductor tiene un ala plana que apoya sobre la tarima y otra ala inclinada en rampa suave que baja hasta tocar la baldosa inferior. Muchos modelos modernos articulados permiten absorber desniveles desde 3 mm hasta 15 mm con una sola pieza."
+      ],
+      "callout": {
+        "label": "Precaución con suelo radiante",
+        "text": "Si tienes calefacción por suelo radiante y no puedes taladrar la solera para fijar la guía del perfil, pégala directamente a la junta de mortero usando polímero MS de alta resistencia (nunca sobre las lamas)."
+      }
+    },
+    {
+      "id": "perfil-terminal-en-u-ventanales",
+      "heading": "3. Perfil terminal en U: el remate limpio en ventanales y armarios",
+      "level": 2,
+      "paragraphs": [
+        "En grandes ventanales correderos que llegan hasta el suelo, frentes de armarios empotrados sin zócalo o bases de chimenea, no es posible colocar un rodapié vertical de 7 cm. Ahí es donde entra el perfil terminal en U (también llamado perfil en L o de remate).",
+        "Este perfil envuelve el borde final de la tarima con una solapa superior de unos 10–12 mm y deja espacio hueco en su interior para que la lama entre y salga varios milímetros al dilatarse. Recuerda medir el grosor exacto de tu suelo (por ejemplo 5 mm en SPC o 8–10 mm en laminado) para comprar el terminal con la apertura interior adecuada."
+      ]
+    },
+    {
+      "id": "mamperlan-y-calculo-de-metros",
+      "heading": "4. Mamperlán en escaleras y cómo calcular los perfiles necesarios",
+      "level": 2,
+      "paragraphs": [
+        "Si tu vivienda tiene un peldaño aislado de bajada al salón o una escalera revestida con la misma tarima, necesitarás perfiles mamperlán (nariz de escalón) con superficie antideslizante estriada para proteger la esquina del peldaño contra golpes.",
+        "Antes de hacer el pedido, cuenta uno por uno los huecos de puerta (midiendo si son de 72,5 cm, 82,5 cm o dobles de 145 cm) y anota el ancho de los ventanales. Introduce las medidas de tus estancias en la calculadora de MiTarima.top para cuadrar tanto las cajas de tarima como la lista exacta de perfiles y metros de rodapié."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Aluminio anodizado vs MDF recubierto: cuál dura más",
+    "paragraphs": [
+      "Los perfiles de MDF forrados con papel decorativo igualan exactamente el color de tu tarima, pero se pelan y hinchan en pocos años si están en pasos de puerta muy transitados o cerca de la fregona del baño.",
+      "Para un resultado duradero, elige perfiles de aluminio anodizado en tono plata mate, negro mate, champán o bronce a juego con las manillas de tus puertas; resisten décadas sin perder el color."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un perfil autoadhesivo plano en lugar de un perfil en T con guía?",
+      "answer": "En zonas sin dilatación fuerte o sobre suelos muy estables como el SPC en habitaciones pequeñas puede funcionar temporalmente, pero si el adhesivo pega las dos hojas de tarima entre sí acabará despegándose o bloqueando la junta. Siempre es más fiable la guía fijada solo a la solera."
+    },
+    {
+      "question": "¿Qué ancho de perfil necesito para tapar una junta de dilatación de 10 mm?",
+      "answer": "Si la junta entre dos estancias mide 10–12 mm, elige un perfil en T de al menos 35 a 40 mm de ancho total para que cada ala cubra unos 14 mm de tabla aunque las lamas se contraigan ligeramente en invierno."
+    },
+    {
+      "question": "¿Cómo corto los perfiles de aluminio en casa?",
+      "answer": "Con una sierra de arco manual para metal (hoja de 24 o 32 dientes por pulgada) apoyada en una caja de ingletes, o con una ingletadora eléctrica equipada con disco específico para aluminio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

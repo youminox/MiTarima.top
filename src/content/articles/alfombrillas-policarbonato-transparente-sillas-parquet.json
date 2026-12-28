@@ -1,0 +1,222 @@
+{
+  "id": 251,
+  "slug": "alfombrillas-policarbonato-transparente-sillas-parquet",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Alfombrillas de Policarbonato Transparente para Sillas Parquet",
+  "metaDescription": "Por qué el policarbonato rígido (no PVC barato que desprende plastificantes) es el único protector seguro bajo sillas sobre tarima y suelo radiante.",
+  "primaryKeyword": "alfombrilla protectora silla parquet policarbonato",
+  "secondaryKeywords": [
+    "protector suelo escritorio transparente",
+    "policarbonato vs pvc amarillea",
+    "alfombra rigida silla gaming"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre alfombrilla protectora silla parquet policarbonato",
+  "amazonBrandsModels": [
+    "Floortex Cleartex Policarbonato",
+    "Anidaroel Protector Policarbonato",
+    "Esmeyer Protector Suelo Duro"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Protectores de silla para parquet, laminado y SPC",
+    "thicknessOrSpec": "Policarbonato virgen 1,8 – 2,2 mm | Sin PVC ni ftalatos",
+    "useCase": "Despachos, habitaciones gaming y teletrabajo sobre madera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tienes parquet barnizado, tarima laminada o suelo vinílico SPC y usas silla de oficina o gaming, descarta las alfombrillas económicas de PVC enrollado: se agrietan, amarillean y sus plastificantes pueden reaccionar químicamente con el barniz o el vinilo. El único material seguro, plano desde el primer día y apto para suelo radiante es el policarbonato virgen rígido de 1,8 a 2,2 mm, liderado por Floortex Cleartex Advantagemat.",
+  "comparisonTable": {
+    "caption": "Comparativa de alfombrillas protectoras rígidas para suelos duros",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Espesor",
+      "Envío plano o enrollado",
+      "Apto suelo radiante"
+    ],
+    "rows": [
+      [
+        "Floortex Cleartex Policarbonato",
+        "100 % Policarbonato virgen",
+        "1,8 – 2,0 mm",
+        "Plano o semi-flexible sin memoria",
+        "Sí (100 % seguro)"
+      ],
+      [
+        "Anidaroel Protector Suelo Duro",
+        "Policarbonato / PET rígido",
+        "2,0 mm",
+        "Plano (o despliegue rápido)",
+        "Sí"
+      ],
+      [
+        "Esmeyer Protector Suelo Duro",
+        "Policarbonato transparente",
+        "1,8 mm",
+        "Plano con bordes redondeados",
+        "Sí"
+      ],
+      [
+        "Alfombrilla PVC genérica (referencia)",
+        "PVC con plastificantes",
+        "1,5 mm",
+        "Enrollada (cuesta aplanar)",
+        "No recomendado (amarillea)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Floortex Cleartex Policarbonato",
+      "badge": "Ganador Absoluto Calidad y Transparencia",
+      "bestFor": "Parquet natural barnizado, suelos vinílicos SPC y escritorios con suelo radiante",
+      "priceRange": "55 € – 85 € (según medida 90×120 o 120×150 cm)",
+      "keySpecs": [
+        "100 % policarbonato virgen libre de PVC, ftalatos, estaño y plomo",
+        "Claridad óptica superior que deja ver la veta real del parquet",
+        "Superficie lisa antideslizante por abajo y micro-texturizada arriba"
+      ],
+      "pros": [
+        "No se riza en las esquinas ni forma surcos permanentes bajo las ruedas",
+        "Inodoro desde el primer minuto y certificado GREENGUARD",
+        "Resiste calor de suelo radiante sin deformarse ni pegarse al barniz"
+      ],
+      "cons": [
+        "Precio aproximadamente el doble que una alfombrilla básica de PVC",
+        "Al ser transparente y lisa, se notan las pelusas si no se pasa la mopa debajo cada mes"
+      ],
+      "analysis": "Floortex Cleartex es el estándar profesional en oficinas y estudios domésticos con suelos delicados. Fabricada en policarbonato puro (el mismo polímero de los escudos antidisturbios y cristales irrompibles), ofrece una rigidez superficial que permite rodar la silla sin esfuerzo mientras distribuye el peso de las cinco ruedas sobre una superficie amplia, evitando que las juntas del clic del suelo laminado o del SPC sufran esfuerzos cortantes puntuales. A diferencia del PVC barato, no contiene plastificantes volátiles, por lo que jamás mancha ni reblandece el barniz poliuretano de un parquet natural ni migra sobre el vinilo. Su base sin púas se adhiere por micro-succión a suelos duros sin resbalar.",
+      "queryES": "Floortex Cleartex policarbonato protector silla",
+      "queryUS": "Floortex Cleartex polycarbonate chair mat hard floor"
+    },
+    {
+      "name": "Anidaroel Protector Policarbonato",
+      "badge": "Mejor Alternativa Amplia (120×150 cm)",
+      "bestFor": "Sillas gaming y escritorios grandes en L sobre tarima laminada",
+      "priceRange": "42 € – 62 €",
+      "keySpecs": [
+        "Disponible en formatos amplios 90×120 cm y 120×150 cm",
+        "Bordes biselados suaves para subir y bajar la silla sin tropiezos",
+        "Alta resistencia al impacto y al desgaste por rodadura"
+      ],
+      "pros": [
+        "Excelente relación superficie-precio en medidas grandes para setups gaming",
+        "No se agrieta ni astilla en los bordes con el uso diario",
+        "Fácil de limpiar con un paño húmedo y limpiador neutro"
+      ],
+      "cons": [
+        "Algunas variantes vienen enrolladas y requieren 24 horas con peso en las esquinas",
+        "Ligero brillo satinado bajo focos de techo muy directos"
+      ],
+      "analysis": "Anidaroel se ha ganado un hueco destacado en Amazon gracias a ofrecer protectores de policarbonato en formatos generosos pensados para quienes mueven mucho la silla entre dos pantallas o una mesa en esquina. Un error frecuente al comprar protector de escritorio es quedarse corto con un tamaño de 75×100 cm: en cuanto te echas hacia atrás para levantarte, las ruedas traseras salen del borde y rayan la tarima justo fuera de la alfombrilla. Con los formatos de 120×150 cm de Anidaroel cubres todo el radio de giro de una silla gaming pesada manteniendo el suelo laminado impecable.",
+      "queryES": "Anidaroel protector suelo silla policarbonato",
+      "queryUS": "Anidaroel polycarbonate office chair mat"
+    },
+    {
+      "name": "Esmeyer Protector Suelo Duro",
+      "badge": "Mejor Diseño Compacto Europeo",
+      "bestFor": "Despachos domésticos compactos y dormitorios juveniles",
+      "priceRange": "38 € – 54 €",
+      "keySpecs": [
+        "Policarbonato alemán de 1,8 mm con alta transparencia",
+        "Esquinas redondeadas R30 para evitar levantamientos",
+        "Compatible con calefacción por suelo radiante"
+      ],
+      "pros": [
+        "Se entrega plano en caja protectora sin necesidad de enderezarlo",
+        "Espesor contenido de 1,8 mm que casi no se nota bajo los pies descalzos",
+        "Muy estable sobre suelo laminado texturizado sin moverse al rodar"
+      ],
+      "cons": [
+        "Catálogo de tamaños más limitado que Floortex",
+        "No apto para moquetas o alfombras de pelo largo (solo suelos duros)"
+      ],
+      "analysis": "Esmeyer ofrece una alfombrilla sobria, muy bien rematada en las esquinas y pensada específicamente para suelos duros lisos o ligeramente texturizados (parquet, laminado AC4/AC5, gres o vinilo). Al enviarse plana en embalaje rígido, la sacas de la caja y queda asentada al instante sin esas ondas molestas que hacen tropezar las ruedas durante semanas. Su micro-textura superior controla la rodadura de la silla para que no salga disparada al sentarte, pero sin frenar el desplazamiento suave.",
+      "queryES": "Esmeyer protector suelo policarbonato transparente",
+      "queryUS": "clear polycarbonate chair mat hard floor 36x48"
+    }
+  ],
+  "sections": [
+    {
+      "id": "policarbonato-vs-pvc-peligro-plastificantes",
+      "heading": "Policarbonato vs PVC: por qué el PVC barato puede arruinar tu parquet o vinilo",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de protectores de 20-25 euros en internet están hechos de PVC flexible o vinilo reciclado con alto contenido en plastificantes (ftalatos). Con el paso de los meses, el calor corporal o la calefacción radiante hacen que esos plastificantes migren fuera de la alfombrilla y reaccionen con el barniz del parquet o con la capa superior del suelo vinílico SPC, dejando manchas amarillentas imborrables.",
+        "Además, el PVC se deforma bajo presión constante: las ruedas acaban marcando cinco surcos permanentes que frenan la silla, y al cabo de un año los bordes se vuelven quebradizos y se parten. El policarbonato puro es un termoplástico rígido sin plastificantes: no amarillea, no reacciona químicamente con ningún suelo y soporta más de 10 años de uso diario."
+      ]
+    },
+    {
+      "id": "que-medida-elegir-y-ruedas-poliuretano",
+      "heading": "Cómo elegir el tamaño correcto y el extra de las ruedas de poliuretano",
+      "level": 2,
+      "paragraphs": [
+        "Mide el ancho libre entre las patas de tu mesa y añade al menos 40-50 cm por detrás de la posición normal de sentado. Para un escritorio estándar de 120-140 cm, la medida mínima práctica es 90 × 120 cm; si usas silla gaming reclinable o escritorio amplio, sube a 120 × 150 cm.",
+        "Como complemento perfecto, sustituye las ruedas de plástico duro negro que traen casi todas las sillas de serie por un juego de 5 ruedas de poliuretano blando (tipo patín en línea). La combinación de policarbonato + ruedas blandas reduce el ruido de rodadura a casi cero y elimina el desgaste prematuro incluso si alguna vez sales del borde de la alfombrilla."
+      ],
+      "bullets": [
+        "Elige siempre modelos SIN púas inferiores (las púas son para moqueta y perforan el parquet).",
+        "Comprueba que el grosor esté entre 1,8 y 2,2 mm para que soporte peso sin combarse.",
+        "Si vas a renovar todo el despacho con tarima nueva, calcula los m² y cajas exactas con nuestra Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-limpieza-bajo-alfombrilla",
+      "heading": "Mantenimiento para evitar micro-arañazos por polvo atrapado",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor alfombrilla de policarbonato puede provocar micro-marcas si entra arena o gravilla fina de la suela de los zapatos por debajo y se queda atrapada bajo el peso de la silla. Levanta la alfombrilla una vez al mes, pasa la mopa seca por el parquet y limpia la cara inferior del protector con un paño húmedo antes de volver a apoyarla."
+      ],
+      "callout": {
+        "label": "Dato importante",
+        "text": "Si acabas de barnizar o aceitar un parquet natural nuevo, espera al menos 15 a 21 días de curado completo del barniz antes de colocar cualquier alfombrilla encima para no impedir la evaporación final de los disolventes."
+      }
+    },
+    {
+      "id": "errores-al-comprar-protector-escritorio",
+      "heading": "Tres errores habituales al comprar protector de escritorio en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es comprar un modelo con púas inferiores pensando que sujetará mejor: esas púas están diseñadas exclusivamente para moqueta y perforan el parquet o el suelo laminado desde el primer día en que te sientas. Verifica siempre que la ficha indique 'para suelos duros' o 'base lisa'.",
+        "El segundo error es elegir formatos pequeños de 75×100 cm para ahorrar diez euros; en cuanto te echas hacia atrás para levantarte, las ruedas traseras caen fuera del borde y acaban rayando la madera justo en el perímetro. El tercer fallo es no revisar el envío: los protectores de policarbonato de calidad se envían planos o con baja memoria elástica para asentarse en minutos sin esquinas levantadas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de comprar tu protector transparente",
+    "paragraphs": [
+      "Asegúrate en la ficha del producto de que pone explícitamente 100 % Policarbonato y apto para suelos duros (sin púas antideslizantes de moqueta). Desconfía de los protectores que pesan muy poco y vienen enrollados en tubos estrechos de 10 cm, ya que suelen ser PVC o PET fino de menos de 1,5 mm.",
+      "Si tienes calefacción por suelo radiante, el policarbonato es obligatorio: no bloquea la transmisión térmica y no desprende olores al calentarse."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se resbala la alfombrilla de policarbonato sobre el suelo laminado?",
+      "answer": "No si el suelo está limpio. Las alfombrillas de policarbonato para suelos duros tienen una cara inferior lisa de alta adherencia por contacto que se asienta firmemente sobre el laminado o el parquet sin moverse al rodar la silla."
+    },
+    {
+      "question": "¿Puedo usarla encima de suelo vinílico SPC?",
+      "answer": "Sí, el policarbonato puro libre de PVC y ftalatos es completamente compatible con suelos vinílicos SPC y LVT, protegiendo las juntas en clic de las tensiones repetitivas de las ruedas de la silla."
+    },
+    {
+      "question": "¿Por qué no usar solo ruedas de silicona/poliuretano sin alfombrilla?",
+      "answer": "Las ruedas blandas ayudan mucho en suelos laminados AC5, pero en parquet de madera natural (roble o pino barnizado) la presión concentrada de 5 ruedas acaba hundiendo ligeramente la veta con los años en la zona fija del escritorio. La alfombrilla reparte esa carga y protege también frente a piedrecitas en las suelas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "id": 161,
+  "slug": "stanley-fatmax-fcl-g",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Stanley FatMax FCL-G: Análisis del Láser Verde Autonivelante",
+  "metaDescription": "Análisis técnico del Stanley FatMax FCL-G para comprobar desniveles en habitaciones, replantear arranques en espiga y nivelar plots exteriores.",
+  "primaryKeyword": "stanley fatmax fcl-g opiniones",
+  "secondaryKeywords": [
+    "nivel laser stanley verde",
+    "stanley cubix vs fatmax",
+    "nivelacion suelos stanley"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre stanley fatmax fcl-g opiniones",
+  "amazonBrandsModels": [
+    "Stanley FatMax FCL-G",
+    "DeWalt DW088CG",
+    "Huepar FL360G"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Herramienta de Replanteo y Nivelación",
+    "thicknessOrSpec": "Diodo verde 515 nm | Alcance 20 m | Precisión ±4 mm/10 m",
+    "useCase": "Replanteo de arranques, verificación de soleras y plots"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Stanley FatMax FCL-G es un nivel láser de líneas cruzadas con diodo verde pensado para instaladores y reformistas que necesitan replantear líneas maestras, verificar cotas en soleras y alinear rodapiés o plots exteriores sin gastar lo que cuesta un equipo rotativo de 360°. Frente al Cubix básico, ofrece mayor alcance útil (20 m) y carcasa engomada resistente a caídas en obra, aunque no proyecta plano horizontal completo en 360 grados.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Stanley FatMax FCL-G frente a sus rivales directos en obra",
+    "headers": [
+      "Modelo",
+      "Tipo de haz",
+      "Alcance interior",
+      "Precisión",
+      "Protección / Rosca"
+    ],
+    "rows": [
+      [
+        "Stanley FatMax FCL-G",
+        "Cruz verde (1H + 1V)",
+        "20 m (50 m con receptor)",
+        "±4 mm a 10 m",
+        "IP54 / Rosca 1/4\""
+      ],
+      [
+        "DeWalt DW088CG",
+        "Cruz verde (1H + 1V)",
+        "20 m (50 m con receptor)",
+        "±3 mm a 10 m",
+        "IP54 / Rosca 1/4\" + imán"
+      ],
+      [
+        "Huepar FL360G",
+        "360° horizontal + 1V verde",
+        "30 m (45 m con receptor)",
+        "±3 mm a 10 m",
+        "IP54 / Batería Li-ion"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stanley FatMax FCL-G",
+      "badge": "Equilibrio Obra-Precio",
+      "bestFor": "Instaladores de tarima, parquetistas y montaje de rodapiés en estancias medianas",
+      "priceRange": "115 € – 145 €",
+      "keySpecs": [
+        "Diodo láser verde clase 2 (510-530 nm) hasta 4 veces más visible que el rojo",
+        "Autonivelación ±4° con bloqueo de péndulo para planos inclinados",
+        "Carcasa sobremoldeada IP54 contra polvo de corte y salpicaduras"
+      ],
+      "pros": [
+        "Visibilidad nítida incluso en salones con luz natural de ventanales",
+        "Incluye soporte magnético QuickLink adaptable a perfiles metálicos",
+        "Consumo contenido con 4 pilas AA fáciles de sustituir en cualquier obra"
+      ],
+      "cons": [
+        "No proyecta línea horizontal continua de 360° en toda la habitación",
+        "La precisión de ±4 mm/10 m exige validar con regla de 2 m en grandes naves"
+      ],
+      "analysis": "En el día a día de una instalación de tarima laminada o vinílico SPC, el Stanley FatMax FCL-G brilla especialmente en dos tareas críticas: comprobar si una solera tiene caída hacia una esquina y trazar la línea de arranque en habitaciones con paredes totalmente descuadradas. Su diodo verde de 515 nm marca una diferencia enorme frente a los niveles rojos antiguos cuando trabajas en pisos sin cortinas a mediodía. Al proyectar una cruz frontal de amplio ángulo, puedes colocar el equipo en una esquina sobre el suelo o sobre un trípode bajo y medir con un flexómetro la distancia desde el haz horizontal hasta la solera en distintos puntos. Si ves variaciones superiores a 3 mm en dos metros, sabes exactamente dónde verter pasta autonivelante antes de abrir las cajas de tarima. Su chasis engomado absorbe bien el polvo fino de sierra y pequeños golpes, mientras que el bloqueo de péndulo permite inclinarlo para alinear peldaños o rampas de transición entre cocina y salón. Como contrapartida, al no ser de 360°, tendrás que girarlo cuando replantees pasillos en L.",
+      "queryES": "Stanley FatMax FCL-G nivel laser verde",
+      "queryUS": "Stanley FatMax FCL-G green cross line laser"
+    },
+    {
+      "name": "DeWalt DW088CG",
+      "badge": "Alternativa Profesional",
+      "bestFor": "Uso diario intensivo en reformas integrales y carpintería exigente",
+      "priceRange": "175 € – 220 €",
+      "keySpecs": [
+        "Precisión superior de ±3 mm a 10 m",
+        "Base pivotante magnética integrada con rosca de 1/4\"",
+        "Modo pulso permanente compatible con detector exterior"
+      ],
+      "pros": [
+        "Mayor exactitud en tiradas largas de pasillos y salones diáfanos",
+        "Soporte magnético muy estable en esquineros de pladur",
+        "Construcción robusta pensada para cajas de herramientas pesadas"
+      ],
+      "cons": [
+        "Precio notablemente más elevado que el Stanley FatMax FCL-G",
+        "Tampoco ofrece cobertura horizontal completa de 360 grados"
+      ],
+      "analysis": "El DeWalt DW088CG comparte filosofía con el Stanley FatMax FCL-G, pero sube un escalón en precisión (±3 mm a 10 m) y robustez mecánica. Su soporte magnético integrado con ajuste fino facilita fijarlo directamente a premarcos metálicos o perfiles de aluminio sin accesorios sueltos. Para instaladores que trabajan cada semana replanteando suelos técnicos, tarimas en espiga o rastreles exteriores, ese milímetro extra de tolerancia aporta tranquilidad adicional en estancias de más de 8 metros de largo. No obstante, para reformas residenciales estándar o usuarios avanzados, la diferencia de precio respecto al FatMax FCL-G rara vez se amortiza si ya cuentas con una buena regla de aluminio de 2 metros.",
+      "queryES": "DeWalt DW088CG nivel laser verde",
+      "queryUS": "DeWalt DW088CG green cross line laser"
+    },
+    {
+      "name": "Huepar FL360G",
+      "badge": "Mejor Cobertura 360°",
+      "bestFor": "Nivelación completa de plantas enteras y colocación de plots de terraza",
+      "priceRange": "105 € – 135 €",
+      "keySpecs": [
+        "Proyección horizontal de 360° + línea vertical frontal",
+        "Batería de litio recargable por USB-C con gran autonomía",
+        "Precisión de ±3 mm a 10 m y alcance de 30 m"
+      ],
+      "pros": [
+        "Permite medir cotas en las cuatro paredes sin mover el trípode",
+        "Puerto USB-C práctico para recargar en furgoneta o con powerbank",
+        "Excelente relación prestaciones-precio para nivelar soleras"
+      ],
+      "cons": [
+        "Carcasa algo menos resistente a caídas duras que Stanley o DeWalt",
+        "Servicio técnico postventa menos extendido en ferretería tradicional"
+      ],
+      "analysis": "Si tu prioridad absoluta es nivelar una habitación completa de una sola vez —por ejemplo, para repartir rastreles de madera o regular plots ajustables en una terraza exterior—, el Huepar FL360G resuelve la mayor limitación del Stanley FatMax FCL-G gracias a su torre cónica horizontal de 360°. Te permite colocar el láser en el centro de la estancia y leer la cota en cualquier rincón sin girar la base ni perder la referencia. Además, incluye batería de litio recargable por USB-C en lugar de depender de pilas alcalinas. A cambio, la robustez del encapsulado y el respaldo de marca en obra dura siguen jugando a favor del FatMax.",
+      "queryES": "Huepar FL360G nivel laser 360 verde",
+      "queryUS": "Huepar FL360G 360 green laser level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-diodo-verde-en-obra",
+      "heading": "Construcción, diodo verde y visibilidad real en interiores luminosos",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano percibe la longitud de onda verde (515 nm) con mucha mayor sensibilidad que el rojo clásico de 635 nm. En la práctica, cuando entras en una vivienda vacía sin persianas para revisar la planimetría antes de instalar suelo laminado, el haz del Stanley FatMax FCL-G sigue siendo legible a 12-15 metros sobre tabiques blancos o yeso proyectado, evitando que tengas que trabajar a oscuras o pegar tarjetas reflectantes en cada esquina.",
+        "La carcasa presenta el clásico blindaje amarillo y negro de la gama FatMax con goma termoplástica en las aristas. Su certificación IP54 protege el sistema de péndulo frente al polvo en suspensión habitual al cortar rodapiés o lijar resaltes de mortero. El interruptor lateral actúa simultáneamente como encendido y bloqueo físico del péndulo: cuando lo apagas, el mecanismo queda fijado para que el transporte en la furgoneta no descalibre los espejos internos."
+      ],
+      "bullets": [
+        "Tiempo de autonivelación inferior a 4 segundos tras apoyar el equipo.",
+        "Parpadeo automático del haz si la inclinación supera los ±4° para evitar errores de lectura.",
+        "Rosca estándar de 1/4 de pulgada compatible con cualquier trípode fotográfico o barra telescópica."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si vas a comprobar desniveles en el suelo sin trípode elevado, coloca el láser sobre un taco de madera plano de altura conocida y mide con un metro vertical desde la raya verde hasta la solera cada 1,5 metros."
+      }
+    },
+    {
+      "id": "uso-en-instalacion-de-tarima-y-parquet",
+      "heading": "Aplicaciones clave al instalar tarima flotante, espiga y rodapiés",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos usuarios asocian el nivel láser solo a colgar cuadros o tabicar pladur, en revestimientos de madera y vinilo SPC resulta decisivo en tres momentos. El primero es el arranque: en habitaciones trapezoidales, proyectar la línea vertical sobre el suelo (o usar la cruz frente a la pared de referencia) permite alinear la primera fila de lamas con un cordel o marcas a lápiz sin heredar el descuadre del tabique.",
+        "El segundo uso es el replanteo de suelos en espiga (herringbone o chevron). Aquí cualquier desviación angular de medio grado se multiplica al llegar al pasillo, provocando juntas abiertas o cuñas antiestéticas en los marcos. El tercer escenario es la nivelación de rastreles y plots en terrazas exteriores, donde el haz horizontal a baja altura agiliza la regulación milimétrica de cada apoyo."
+      ],
+      "bullets": [
+        "Comprobación rápida de pendientes en cocinas antes de colocar vinilo SPC de 4-5 mm.",
+        "Alineación continua de perfiles de transición y mamperlanes en escaleras.",
+        "Verificación de plomo en jambas y marcos de puertas antes de recortarlos con multiherramienta."
+      ]
+    },
+    {
+      "id": "stanley-cubix-vs-fatmax-fcl-g",
+      "heading": "Stanley Cubix verde vs FatMax FCL-G: en qué se diferencian realmente",
+      "level": 2,
+      "paragraphs": [
+        "Una duda muy frecuente al buscar opiniones del Stanley FatMax FCL-G es si merece la pena pagar más frente al modelo de entrada Stanley Cubix verde. Aunque ambos proyectan una cruz básica (una línea horizontal y una vertical), el Cubix está diseñado para bricolaje ligero doméstico: su alcance se queda en 12-16 metros, su precisión baja a ±6 mm a 10 metros y su carcasa es más compacta pero menos amortiguada.",
+        "El FatMax FCL-G sube hasta los 20 metros de alcance interior (ampliables a 50 metros en exteriores con receptor), reduce la tolerancia de error a ±4 mm/10 m e incorpora el soporte QuickLink con pinza articulada mucho más versátil en obra. Si solo vas a instalar una habitación pequeña, el Cubix cumple; si vas a reformar un piso completo o trabajar en exteriores a la sombra, el FatMax ofrece un margen de seguridad muy superior."
+      ]
+    },
+    {
+      "id": "limitaciones-y-perfil-de-usuario",
+      "heading": "Para quién sí es este láser y cuándo conviene otro formato",
+      "level": 2,
+      "paragraphs": [
+        "El Stanley FatMax FCL-G es una compra acertada si buscas fiabilidad de marca consolidada, visibilidad verde potente y un equipo que aguante polvo y traslados diarios sin complicaciones de baterías propietarias. Funciona de maravilla para replanteos frontales, comprobación de suelos por estancias y montaje de mobiliario o zócalos.",
+        "Sin embargo, no es la herramienta ideal si necesitas proyectar una línea horizontal continua en las cuatro paredes a la vez para echar pasta autonivelante en una planta diáfana de 60 m²; en ese caso te conviene un 360° como el Huepar FL360G o un láser 3x360° para no tener que mover y recalcular la cota al cambiar de orientación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar el Stanley FatMax FCL-G",
+    "paragraphs": [
+      "Verifica si el paquete que eliges en Amazon incluye el soporte multiposición QuickLink o un trípode telescópico, ya que apoyarlo directamente en el suelo limita la proyección vertical en esquinas estrechas. También conviene tener siempre un juego de pilas alcalinas AA de repuesto o pilas recargables NiMH de baja autodescarga, dado que el diodo verde consume más energía que el rojo tradicional.",
+      "Por último, recuerda que un nivel láser mide desniveles globales de cota, pero no sustituye a una regla de albañil de 2 metros para detectar pequeños baches puntuales bajo la tarima. Combinando el FatMax FCL-G para el plano general y una regla rígida para las ondas locales tendrás un diagnóstico exacto antes de comprar manta aislante o mortero."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se ve bien el láser verde del Stanley FatMax FCL-G en terrazas exteriores?",
+      "answer": "A la sombra o al atardecer se distingue hasta unos 10-12 metros, pero bajo sol directo ningún láser de línea visible se ve a simple vista. Para nivelar tarima exterior a pleno día necesitarás activar el modo pulso y usar un receptor láser compatible."
+    },
+    {
+      "question": "¿Sirve para comprobar si necesito mortero autonivelante antes de poner tarima?",
+      "answer": "Sí. Proyectando el haz horizontal a una altura fija y midiendo la distancia hasta el suelo en varios puntos de la habitación sabrás el desnivel total de la estancia. Recuerda que la mayoría de fabricantes de laminado y SPC exigen menos de 2-3 mm de desviación por cada 2 metros."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el FCL-G y un nivel láser de 360 grados?",
+      "answer": "El FCL-G proyecta las líneas hacia delante (aproximadamente 120° de apertura), por lo que si quieres ver la marca en la pared de atrás debes girar el equipo. Un láser 360° dibuja un anillo completo alrededor de toda la habitación sin moverlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

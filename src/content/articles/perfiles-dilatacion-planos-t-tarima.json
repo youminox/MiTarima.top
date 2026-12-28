@@ -1,0 +1,280 @@
+{
+  "id": 201,
+  "slug": "perfiles-dilatacion-planos-t-tarima",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Perfiles de Dilatación Planos en T para Pasos de Puerta",
+  "metaDescription": "Guía de compra de perfiles en T para dividir habitaciones o salones grandes respetando la junta de dilatación sin tropiezos.",
+  "primaryKeyword": "perfiles dilatacion planos t tarima",
+  "secondaryKeywords": [
+    "junta paso puertas tarima flotante",
+    "perfil aluminio efecto roble",
+    "platabanda union mismo nivel"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre perfiles dilatacion planos t tarima",
+  "amazonBrandsModels": [
+    "Perfil T Aluminio Plata/Oro",
+    "Perfil Expansión Efecto Roble",
+    "Perfil PVC Flexible Paso Puerta"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Perfiles en T y Platabandas de Unión",
+    "thicknessOrSpec": "Ancho 30–40 mm / Junta 8–12 mm / Altura 1–2 mm",
+    "useCase": "Pasos de puerta y particiones en salones de más de 8–10 m"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los perfiles de dilatación planos en T son imprescindibles cuando instalas tarima flotante o suelo vinílico SPC entre dos estancias al mismo nivel o en paños continuos superiores a 8–10 metros. Para elegir bien, prioriza aluminio anodizado o lacado con guía base (carril inferior) frente a las pletinas adhesivas finas: la guía permite absorber movimientos de hasta 10–12 mm sin despegarse ni provocar tropiezos.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfiles de dilatación planos en T disponibles en Amazon",
+    "headers": [
+      "Modelo / Tipo",
+      "Material",
+      "Ancho visible",
+      "Sistema de fijación",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Küberit Perfil T Aluminio con Carril 34 mm",
+        "Aluminio anodizado + base PVC/aluminio",
+        "34 mm",
+        "Carril atornillado o pegado + clipaje",
+        "Laminado AC5 y parquet flotante"
+      ],
+      [
+        "Cezar Perfil Transición Efecto Roble 37 mm",
+        "Aluminio recubierto folio CPL",
+        "37 mm",
+        "Carril oculto con tornillos/tacos",
+        "Igualar tono con tarima roble"
+      ],
+      [
+        "Quest Perfil PVC Flexible Autoadhesivo 40 mm",
+        "PVC termoplástico",
+        "40 mm",
+        "Adhesivo acrílico doble cara",
+        "Vinilo SPC fino o reformas rápidas"
+      ],
+      [
+        "Alberts Platabanda Aluminio Cepillado 30 mm",
+        "Aluminio macizo anodizado",
+        "30 mm",
+        "Tornillo avellanado o adhesivo MS",
+        "Zonas de paso muy intenso o comercio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Küberit Perfil T Aluminio Anodizado con Carril Base 34 mm",
+      "badge": "Mejor Solución Profesional",
+      "bestFor": "Pasos de puerta estándar en laminado de 7 a 12 mm y tarima multicapa",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Longitud estándar 900 mm / 1000 mm",
+        "Ancho visible de 34 mm con ala extraplana de 1,8 mm",
+        "Incluye carril base perforado y tacos"
+      ],
+      "pros": [
+        "No bloquea la dilatación de ninguno de los dos paños",
+        "Permite desmontar el perfil superior si hay que sustituir una lama",
+        "Acabado anodizado plata o titanio muy resistente al roce"
+      ],
+      "cons": [
+        "Requiere taladrar la solera si no se pega el carril con polímero MS",
+        "Estética metálica visible si buscas imitación madera"
+      ],
+      "analysis": "El sistema de dos piezas de Küberit es el estándar que utilizan los instaladores profesionales en pasos de puerta porque separa por completo la fijación mecánica del movimiento del suelo. El carril inferior se atornilla o se pega directamente sobre el hormigón en el centro de la junta de dilatación de 10 mm, dejando 5 mm libres a cada lado. Después, el perfil superior en forma de T entra a presión o con un golpe suave de mazo de goma. Al quedar apoyado sobre el carril y no atornillado a las lamas, el laminado puede expandirse y contraerse en verano e invierno sin arrancar el perfil ni generar crujidos.",
+      "queryES": "perfil transicion aluminio T tarima carril 90cm",
+      "queryUS": "aluminum t molding floor transition strip track"
+    },
+    {
+      "name": "Cezar Perfil de Expansión Aluminio Efecto Roble Natural 37 mm",
+      "badge": "Mejor Integración Estética",
+      "bestFor": "Salones y pasillos donde se busca camuflar la junta con el tono de la tarima",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Núcleo de aluminio recubierto con lámina CPL antirrayaduras",
+        "Ancho de 37 mm capaz de cubrir holguras de hasta 14 mm",
+        "Longitud de 90 cm (recortable con sierra de arco)"
+      ],
+      "pros": [
+        "Acabado madera mate realista que disimula el corte en puerta",
+        "Apto para diferencias mínimas de nivel de hasta 1,5 mm",
+        "Buena resistencia a fregonas húmedas y productos neutros"
+      ],
+      "cons": [
+        "El recubrimiento CPL es más sensible a golpes metálicos que el anodizado",
+        "Conviene comprobar el tono bajo luz natural antes de cortar"
+      ],
+      "analysis": "Cuando el cliente no quiere ver una línea plateada o dorada cortando la continuidad visual entre el pasillo y el dormitorio, los perfiles de aluminio recubiertos en efecto roble de Cezar ofrecen el equilibrio exacto entre rigidez y camuflaje. A diferencia de los perfiles de MDF forrado que se hinchan si entra agua al fregar, su alma metálica mantiene la estabilidad dimensional y soporta el paso diario de calzado y carritos sin deformarse. Sus 37 mm de anchura perdonan pequeños descuadres de corte de hasta 2 mm en la sierra circular o caladora junto a las jambas de la puerta.",
+      "queryES": "perfil transicion tarima efecto roble 90 cm",
+      "queryUS": "oak finish t molding transition strip aluminum"
+    },
+    {
+      "name": "Quest Perfil PVC Flexible Autoadhesivo Plano 40 mm",
+      "badge": "Instalación sin Taladro",
+      "bestFor": "Suelos vinílicos SPC de 4–5 mm y viviendas con suelo radiante donde no se puede taladrar",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Ancho 40 mm y espesor ultrafino de 2 mm en bordes biselados",
+        "Doble banda adhesiva acrílica de alta adherencia",
+        "Disponible en rollos de 90 cm, 180 cm y 270 cm"
+      ],
+      "pros": [
+        "Cero riesgo de perforar tuberías de suelo radiante",
+        "Se corta con tijeras de obra o cúter en segundos",
+        "Absorbe pequeñas irregularidades en suelos de cerámica antigua"
+      ],
+      "cons": [
+        "Si se pega a ambos lados de la lama impide parcialmente el movimiento",
+        "Menor vida útil en zonas de paso comercial muy intenso"
+      ],
+      "analysis": "En pisos con calefacción radiante por agua o en suelos vinílicos SPC donde el usuario no quiere sacar el taladro, el perfil plano de PVC flexible es una solución rápida y limpia. Para evitar que bloquee la dilatación del suelo flotante, el truco técnico consiste en adherir únicamente una de las dos bandas laterales (o retirar el film protector de un solo lado y dejar el otro apoyado), permitiendo que la lama contigua deslice libremente por debajo del ala de PVC. Es fundamental desengrasar ambas lamas con alcohol isopropílico antes de presionar el perfil.",
+      "queryES": "perfil transicion pvc autoadhesivo plano suelo",
+      "queryUS": "self adhesive flat floor transition strip pvc"
+    },
+    {
+      "name": "Alberts Platabanda Aluminio Macizo Cepillado 30 mm",
+      "badge": "Máxima Durabilidad",
+      "bestFor": "Zonas de alto tránsito, oficinas domésticas con sillas de ruedas y puertas de entrada",
+      "priceRange": "14 € – 21 €",
+      "keySpecs": [
+        "Aluminio anodizado plata mate F1 de 2,5 mm de espesor",
+        "Bordes rebajados para evitar tropiezos",
+        "Versión perforada avellanada o lisa para pegado con polímero MS"
+      ],
+      "pros": [
+        "Prácticamente indestructible frente a impactos y sillas de oficina",
+        "No pierde color ni se pela con el paso de los años",
+        "Perfil muy estrecho y minimalista de solo 30 mm"
+      ],
+      "cons": [
+        "Los tornillos quedan a la vista en la versión perforada",
+        "Requiere corte preciso con ingletadora o sierra para metal"
+      ],
+      "analysis": "La platabanda maciza de Alberts está pensada para quien prioriza la resistencia mecánica pura sobre la imitación a madera. Su aluminio macizo anodizado de 30 mm resiste perfectamente el paso continuo de aspiradores, carritos de compra o sillas de escritorio sin abollarse. Si instalas la versión lisa sin agujeros, puedes fijarla rellenando el hueco de la junta con un cordón discontinuo de polímero MS aplicado sobre la solera inferior, de modo que la platabanda quede suspendida sobre la junta sin solidarizarse con los bordes del laminado.",
+      "queryES": "platabanda aluminio 30 mm transicion suelo",
+      "queryUS": "brushed aluminum flat floor transition strip 30mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-es-obligatorio-perfil-t",
+      "heading": "Cuándo es obligatorio colocar un perfil de dilatación en T",
+      "level": 2,
+      "paragraphs": [
+        "Todo suelo flotante —sea laminado HDF, parquet multicapa o vinílico rígido SPC— experimenta variaciones dimensionales por cambios de temperatura y humedad relativa. Cuando dos habitaciones se unen sin junta de corte, el movimiento acumulado de 12 o 15 metros de lamas empuja contra las paredes opuestas y acaba provocando abombamientos en el centro o rotura de los clics.",
+        "Por normativa de los principales fabricantes europeos (EPLF y MMFA), es obligatorio interrumpir el paño mediante un perfil en T en todos los pasos de puerta interiores, en cambios de dirección en pasillos estrechos con forma de L o T, y siempre que la longitud o anchura continua supere los 8–10 metros en laminado o los 10–12 metros en SPC estándar."
+      ],
+      "bullets": [
+        "Pasos de puerta de 70 a 90 cm: corte obligado para independizar el microclima de cada estancia.",
+        "Salones con ventanales al sur: la radiación solar directa sobre el SPC puede elevar su temperatura a más de 40 °C.",
+        "Encuentros entre tarima y gres al mismo nivel: el perfil en T tapa la junta elástica de 8–10 mm con acabado limpio."
+      ],
+      "callout": {
+        "label": "Regla de instalador",
+        "text": "Nunca atornilles ni pegues una platabanda directamente sobre las dos lamas enfrentadas. Si fijas ambos lados, conviertes dos suelos independientes en uno solo y anulas la junta de dilatación."
+      }
+    },
+    {
+      "id": "como-elegir-ancho-y-sistema-fijacion",
+      "heading": "Cómo elegir anchura del perfil y sistema de fijación sin dañar el soporte",
+      "level": 2,
+      "paragraphs": [
+        "La anchura mínima recomendable de un perfil en T es de 30 a 38 mm. Si dejas una junta de dilatación reglamentaria de 10 mm entre los dos paños, un perfil de 34 mm cubrirá 12 mm sobre cada lado, dejando margen de seguridad para que la lama no se salga de debajo del ala incluso en invierno cuando el laminado se contrae.",
+        "En cuanto al sistema de fijación, existen tres opciones principales: carril atornillado al forjado, carril pegado con adhesivo de montaje polímero MS (ideal si hay tuberías de calefacción radiante) y pletinas autoadhesivas. Para suelos de madera o laminado de 8 a 12 mm, el carril de clipaje ofrece la mayor estabilidad a largo plazo."
+      ],
+      "table": {
+        "caption": "Guía rápida de anchura de perfil según junta de dilatación",
+        "headers": [
+          "Junta libre entre paños",
+          "Ancho mínimo de perfil T",
+          "Solape por cada lado",
+          "Riesgo de descalce"
+        ],
+        "rows": [
+          [
+            "6 mm (mínimo SPC)",
+            "25 – 30 mm",
+            "9,5 – 12 mm",
+            "Bajo"
+          ],
+          [
+            "10 mm (estándar laminado)",
+            "34 – 38 mm",
+            "12 – 14 mm",
+            "Muy bajo"
+          ],
+          [
+            "12 – 15 mm (paños grandes)",
+            "40 – 45 mm",
+            "14 – 15 mm",
+            "Nulo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "instalacion-paso-a-paso-puerta",
+      "heading": "Instalación limpia bajo las jambas de la puerta",
+      "level": 2,
+      "paragraphs": [
+        "El error estético más habitual al colocar un perfil en T es cortarlo justo entre las caras interiores de las jambas, dejando ver los extremos metálicos o un hueco irregular junto al marco. Lo correcto es rebajar la base del marco con una multiherramienta oscilante antes de poner la tarima y medir el perfil exacto bajo el galce de la puerta, justo en la línea donde queda centrada la hoja cerrada.",
+        "De ese modo, cuando la puerta está cerrada, el perfil queda oculto debajo de ella y no se ve desde ninguna de las dos habitaciones. Antes de fijar el carril, aspira por completo el polvo de cemento y restos de base aislante del canal de 10 mm para que ni el adhesivo ni los tacos fallen."
+      ],
+      "bullets": [
+        "Mide la luz exacta entre jambas y descuenta 1 mm por lado para evitar roces al encajar.",
+        "Usa sierra de arco de diente fino (24–32 TPI) o disco para aluminio en ingletadora para un corte sin rebabas.",
+        "Comprueba que el perfil queda totalmente plano; un borde levantado 2 mm enganchará calcetines y escobas."
+      ]
+    },
+    {
+      "id": "errores-que-levantan-el-perfil",
+      "heading": "Tres errores frecuentes que despegan o abomban el perfil",
+      "level": 2,
+      "paragraphs": [
+        "El primer fallo es usar silicona ácida o cola de contacto rígida directamente dentro de la junta de 10 mm para sujetar el perfil: al endurecer, actúa como cuña sólida y bloquea la expansión del suelo. El segundo fallo es apoyar el perfil autoadhesivo sobre polvo de obra o restos de cera de limpieza, lo que hace que se levante en menos de dos semanas.",
+        "Por último, nunca instales un perfil plano en T cuando exista un desnivel superior a 2 mm entre dos pavimentos (por ejemplo, entre un gres antiguo y una tarima sobre base de 5 mm). En ese caso necesitas un perfil de desnivel o transición inclinada para no romper el ala del perfil al pisar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar perfiles de dilatación en T",
+    "paragraphs": [
+      "Antes de añadir perfiles al carrito, mide todas las puertas de la vivienda (suelen ser de 72,5 cm o 82,5 cm de hoja, por lo que una barra de 90 cm te sobra para cualquier puerta estándar, mientras que en pasos dobles o salones necesitarás barras de 180 o 270 cm). Verifica también si tu suelo tiene calefacción radiante: en ese caso descarta los carriles con taco y tornillo largo y opta por carril pegado con polímero MS.",
+      "Si buscas la máxima discreción visual, elige un perfil de aluminio anodizado en tono plata mate o bronce champagne que combine con las manillas de tus puertas, o un modelo recubierto en folio CPL del mismo tono de roble que tu tarima. Recuerda dejar siempre el espacio libre correcto calculando tus metros de juntas y remates."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner tarima continua sin perfiles en T si uso suelo vinílico SPC?",
+      "answer": "En estancias cuadradas pequeñas o medias de hasta 10 x 10 metros sin cambios bruscos de temperatura, algunos fabricantes de SPC de gama alta (6 mm o más) permiten prescindir del perfil en pasos de puerta amplios. Sin embargo, si hay puertas estrechas, orientación sur muy soleada o suelo radiante, seguir colocando el perfil en T evita tensiones en los clics y mantiene vigente la garantía del fabricante."
+    },
+    {
+      "question": "¿Cómo se corta un perfil de aluminio sin dañar el acabado?",
+      "answer": "Coloca cinta de carrocero sobre la zona de corte para que la mordaza o la sierra no rayen el anodizado ni el folio efecto madera. Utiliza una caja de ingletes con sierra manual de metal de diente fino (32 TPI) y remata las aristas con una lima suave."
+    },
+    {
+      "question": "¿Qué hago si el carril de plástico del perfil no agarra bien en la solera?",
+      "answer": "Si el hormigón es muy poroso o hay riesgo de tuberías bajo el suelo, aspira bien el canal de 10 mm, aplica dos cordones de adhesivo de montaje polímero MS (tipo Pattex SP101 o Sikaflex) en el fondo del canal y presiona el carril base dejándolo curar 12 horas antes de encajar el perfil superior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

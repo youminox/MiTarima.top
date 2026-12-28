@@ -1,0 +1,167 @@
+{
+  "id": 49,
+  "slug": "tendencias-suelos-laminados-vinilicos-roble-ultramate",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Tendencias en Suelos Laminados y Vinílicos: Roble y Ultramate",
+  "metaDescription": "Las claves que dominan las reformas en España y Latam: adiós al gris frío, triunfo del roble natural cálido, tonos greige y acabados sin brillo.",
+  "primaryKeyword": "tendencias suelos laminados vinilicos",
+  "secondaryKeywords": [
+    "suelo roble miel greige calido",
+    "adios suelos grises frios",
+    "acabado ultramate excimer"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder tendencias suelos laminados vinilicos con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Diseño Laminado y Vinílico SPC",
+    "thicknessOrSpec": "Roble cálido + Ultramate menos de 5 GU",
+    "useCase": "Reformas interiores actuales"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las tendencias actuales en suelos laminados y vinílicos dejan atrás los grises fríos y los barnices brillantes de años anteriores para apostar por tonos roble natural cálido, miel suave y greige neutro, combinados con acabados ultramates (menos de 5 unidades de brillo GU) y textura de poro sincronizado (EIR) en lamas anchas o formato espiga moderna.",
+  "comparisonTable": {
+    "caption": "Evolución estética en pavimentos: qué queda obsoleto y qué domina las reformas",
+    "headers": [
+      "Elemento estético",
+      "Estilo en retroceso",
+      "Tendencia actual dominante",
+      "Ventaja práctica en vivienda"
+    ],
+    "rows": [
+      [
+        "Paleta de color",
+        "Gris cemento frío y wengué muy oscuro",
+        "Roble natural cálido, miel claro y greige",
+        "Aporta luz, disimula polvo y combina con paredes blancas o piedra"
+      ],
+      [
+        "Nivel de brillo",
+        "Satinado medio o alto brillo (más de 20 GU)",
+        "Ultramate / Excimer (menos de 5 GU)",
+        "No refleja velos de pisadas ni micro-arañazos al trasluz"
+      ],
+      [
+        "Textura superficial",
+        "Relieve genérico repetitivo o liso plástico",
+        "Poro sincronizado (EIR) profundo",
+        "Tacto indistinguible de madera aceitada real"
+      ],
+      [
+        "Formato de lama",
+        "Lama estrecha 150 mm sin bisel",
+        "Lama ancha 200–240 mm con microbisel 4V",
+        "Menos juntas visuales y mayor sensación de amplitud"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gerflor Senso Self-Adhesive Roble Natural (Losetas Vinílicas)",
+      "badge": "Renovación Rápida",
+      "bestFor": "Actualizar suelos antiguos con estética roble mate cálido sin obras ni ruido",
+      "priceRange": "28 € – 38 € (caja 2,2 m²)",
+      "keySpecs": [
+        "Lamas vinílicas autoadhesivas de 2 mm con capa de uso de 0,20 mm",
+        "Acabado mate texturizado con microbiselado en los cuatro lados",
+        "Instalación rápida con cúter sobre soporte liso e imprimado"
+      ],
+      "pros": [
+        "No requiere rebajar puertas gracias a su mínimo grosor de 2 mm",
+        "Tonos roble natural muy logrados para dormitorios o pisos de alquiler"
+      ],
+      "cons": [
+        "Exige soporte perfectamente liso sin juntas de baldosa abiertas",
+        "Menor resistencia a impactos fuertes que un SPC clic de 5 mm"
+      ],
+      "analysis": "Para quienes buscan sumarse a la estética de roble natural mate sin meterse en una reforma pesada con sierras ni rebaje de puertas, la gama Gerflor Senso autoadhesiva ofrece un punto de partida muy práctico en habitaciones de tráfico residencial moderado. Sus lamas con biselado discreto y tono cálido eliminan al instante el aspecto frío de un gres antiguo, siempre que el subsuelo esté liso, seco e imprimado correctamente.",
+      "queryES": "Gerflor Senso autoadhesivo roble",
+      "queryUS": "Gerflor Senso self adhesive vinyl planks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "adios-al-gris-frio-por-que-vuelve-el-roble-calido",
+      "heading": "Adiós al gris frío: el regreso del roble natural, miel y greige",
+      "level": 2,
+      "paragraphs": [
+        "Durante casi una década, los laminados gris ceniza y decapé blanco dominaron los catálogos, pero en vivienda real han demostrado dos inconvenientes claros: en estancias con orientación norte generan un ambiente frío e impersonal, y los tonos muy oscuros o grises planos evidencian cada mota de polvo o pelo de mascota.",
+        "Hoy la demanda gira hacia maderas de roble europeo en tonos miel suave, arena, roble crudo sin amarillear y matices greige (un equilibrio entre gris cálido y beige). Esta paleta aporta calidez inmediata, combina igual de bien con carpintería blanca o negra y amplía visualmente salones integrados con cocina."
+      ]
+    },
+    {
+      "id": "acabado-ultramate-y-tecnologia-excimer-antihuellas",
+      "heading": "Acabado ultramate (menos de 5 GU): estética de madera aceitada sin mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "El nivel de brillo de un suelo se mide en Unidades de Brillo (GU, Gloss Units) con un brillómetro a 60°. Los laminados antiguos rondaban los 15–25 GU, lo que provocaba reflejos plásticos frente a los ventanales y hacía muy visibles las pisadas descalzas o los cercos de fregona.",
+        "Los nuevos recubrimientos ultramates curados mediante tecnología Excimer reducen el brillo por debajo de 3–5 GU. Visualmente imitan a la perfección un parquet de roble aceitado al agua recién instalado, pero mantienen la dureza AC4–AC5 o vinílica sin tener que volver a aceitar nunca."
+      ],
+      "callout": {
+        "label": "Ventaja frente al sol directo",
+        "text": "En salones con grandes ventanales al sur o al oeste, un acabado ultramate con poro sincronizado reduce los reflejos molestos y oculta infinitamente mejor las micro-rayas del uso diario que cualquier suelo satinado."
+      }
+    },
+    {
+      "id": "lamas-anchas-espiga-y-suelos-sin-nudos",
+      "heading": "Lamas anchas, vetas limpias sin nudos excesivos y nueva espiga clic",
+      "level": 2,
+      "paragraphs": [
+        "En diseño de veta, la tendencia se aleja de los estilos rústicos cargados de nudos negros gigantes y grietas marcadas. Predominan los robles limpios («select» o «nature») con nudos pequeños discretos y variación cromática suave entre tablas.",
+        "En cuanto a formato, ganan terreno las lamas anchas de 200 a 240 mm con microbisel 4V muy fino y también el regreso de la espiga francesa o húngara en versión clic (tanto en laminado como en SPC), ideal para dar protagonismo al salón sin el coste del parquet macizo encolado."
+      ],
+      "bullets": [
+        "El microbisel 4V sutil enmarca cada lama sin crear ranuras profundas donde se acumule suciedad.",
+        "En pisos pequeños, elige lamas de roble claro con baja variación de tono para ganar sensación espacial.",
+        "Calcula la merma real de tu formato (7–10 % en recto, 15 % en espiga) en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "continuidad-total-mismo-suelo-en-salon-cocina-y-banos",
+      "heading": "Continuidad visual en toda la casa: el auge del salón-cocina abierto",
+      "level": 2,
+      "paragraphs": [
+        "Las reformas integrales buscan eliminar las fronteras visuales entre el salón, el pasillo y la cocina abierta. Colocar un único pavimento continuo sin perfiles ni cortes cerámicos en la zona de cocción multiplica la percepción de metros cuadrados.",
+        "Para lograr esa continuidad con tranquilidad frente a salpicaduras o fugas del lavavajillas, los compradores optan cada vez más por suelos vinílicos SPC de 5–6 mm o laminados hidrófugos de última generación que resisten 24–72 horas de agua en superficie con la misma estética cálida de roble ultramate."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir un suelo que no pase de moda en 5 años",
+    "paragraphs": [
+      "Apuesta por un roble natural neutro (ni demasiado amarillo naranja ni gris frío) con acabado ultramate y textura sincronizada discreta.",
+      "Pide siempre ver una lama completa junto a la luz natural de tu salón antes de decidir: las muestras pequeñas de 15 cm en tienda artificial suelen engañar bastante en el subtono."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El acabado ultramate se ensucia más que el satinado?",
+      "answer": "Al contrario: aunque requiere limpieza con mopa y limpiador de pH neutro sin ceras, el ultramate disimula mucho mejor las huellas de pies descalzos, el polvo ligero y los reflejos de la fregona."
+    },
+    {
+      "question": "¿Qué tono de suelo da más luz a un piso interior oscuro?",
+      "answer": "Un roble claro natural o miel muy suave en acabado mate. Evita los blancos puros (ensucian mucho) y los grises azulados (hacen la estancia más fría)."
+    },
+    {
+      "question": "¿Sigue llevándose la espiga en suelos laminados y SPC?",
+      "answer": "Sí, especialmente en salones amplios y recibidores, pero ten en cuenta que su instalación es más lenta y genera alrededor de un 15 % de desperdicio en cortes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

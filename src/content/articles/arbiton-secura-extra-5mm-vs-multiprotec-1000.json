@@ -1,0 +1,214 @@
+{
+  "id": 227,
+  "slug": "arbiton-secura-extra-5mm-vs-multiprotec-1000",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Arbiton Secura 5 mm vs Multiprotec 1000: Cuál Necesitas",
+  "metaDescription": "Enfrentamos el aislamiento térmico del XPS de 5 mm frente a la conducción térmica y reducción acústica del poliuretano-mineral Multiprotec 1000.",
+  "primaryKeyword": "arbiton secura 5mm vs multiprotec 1000",
+  "secondaryKeywords": [
+    "xps 5mm vs poliuretano mineral",
+    "aislar frio vs suelo radiante",
+    "diferencia secura multiprotec"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre arbiton secura 5mm vs multiprotec 1000",
+  "amazonBrandsModels": [
+    "Arbiton Secura Extra Aquastop Smart 5 mm",
+    "Arbiton Multiprotec 1000"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tarima Laminada HDF y Parquet Multicapa",
+    "thicknessOrSpec": "XPS 5 mm (R=0,14) vs PUM 1,5 mm (R=0,006)",
+    "useCase": "Aislar del frío sin radiante vs exprimir suelo radiante y acústica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Arbiton Secura Extra Aquastop Smart 5 mm y Arbiton Multiprotec 1000 no compiten por el mismo piso: cumplen funciones opuestas. Elige Secura Extra 5 mm (XPS) si tu vivienda no tiene suelo radiante y necesitas aislar del frío o disimular irregularidades de hasta 4 mm. Elige Multiprotec 1000 (poliuretano mineral de 1,5 mm) si tienes suelo radiante, buscas el menor ruido hueco al caminar (22 % RWS) o quieres máxima protección de las juntas clic (310 kPa).",
+  "comparisonTable": {
+    "caption": "Cara a cara técnico: Arbiton Secura Extra Aquastop 5 mm vs Multiprotec 1000",
+    "headers": [
+      "Parámetro técnico",
+      "Arbiton Secura Extra Aquastop 5 mm",
+      "Arbiton Multiprotec 1000"
+    ],
+    "rows": [
+      [
+        "Material y formato",
+        "Poliestireno extruido (XPS) en acordeón",
+        "Poliuretano mineral (PUM) en rollo"
+      ],
+      [
+        "Espesor nominal",
+        "5,0 mm",
+        "1,5 mm"
+      ],
+      [
+        "Resistencia térmica (R)",
+        "0,140 m²K/W (Aislante térmico)",
+        "0,006 m²K/W (Conductor para radiante)"
+      ],
+      [
+        "Resistencia a la compresión (CS)",
+        "90 kPa",
+        "310 kPa (muy alta densidad)"
+      ],
+      [
+        "Reducción ruido reflejado (RWS)",
+        "Hasta 10 %",
+        "Hasta 22 % (eliminación de sonido hueco)"
+      ],
+      [
+        "Reducción ruido impacto (IS)",
+        "22 dB",
+        "16 dB"
+      ],
+      [
+        "Nivelación de solera (PC)",
+        "Hasta 4,0 mm",
+        "Hasta 0,6 mm (exige solera plana)"
+      ],
+      [
+        "Barrera de vapor integrada",
+        "Sí (SD > 75 m + cinta adhesiva)",
+        "No (requiere film PE aparte en hormigón)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Rey del Aislamiento Frío",
+      "bestFor": "Plantas bajas, pisos sobre garajes y suelos fríos sin calefacción radiante",
+      "priceRange": "32 € – 45 € (5,5 m²)",
+      "keySpecs": [
+        "Resistencia térmica R = 0,140 m²K/W para frenar la pérdida de calor hacia el forjado",
+        "Capacidad de absorción de irregularidades puntuales de hasta 4,0 mm",
+        "Sistema 3 en 1: plancha acordeón, barrera de vapor integrada y cinta adhesiva"
+      ],
+      "pros": [
+        "Aporta una barrera térmica notable bajo los pies en viviendas frías",
+        "Salva pequeñas imperfecciones del terrazo o juntas anchas de baldosa antigua",
+        "Instalación rapidísima gracias al formato desplegable Smart y solape adhesivo"
+      ],
+      "cons": [
+        "Prohibida sobre suelo radiante porque actúa como manta aislante e impide calentar",
+        "Sus 90 kPa ofrecen menor protección al clic bajo muebles muy pesados que el PUM"
+      ],
+      "analysis": "La Arbiton Secura Extra Aquastop Smart de 5 mm es la solución ideal cuando el problema de la vivienda es una solera helada —como un bajo sobre sótano o un primero encima de un local comercial— o un pavimento cerámico antiguo con ligeras cejas. Su espesor de 5 mm en XPS de célula cerrada aporta una resistencia térmica de 0,140 m²K/W que evita que la calefacción convencional se escape por el suelo. Además, incluye la lámina Aquastop y la cinta de unión incorporadas, lo que ahorra dinero y tiempo frente a comprar rollo de plástico aparte. Eso sí, al tener 5 mm de altura debes comprobar el rebaje necesario en las puertas y tener claro que nunca debe combinarse con suelo radiante ni con lamas de vinilo SPC finas.",
+      "queryES": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "queryUS": "Arbiton Secura Extra 5mm underlayment"
+    },
+    {
+      "name": "Arbiton Multiprotec 1000",
+      "badge": "Rey del Suelo Radiante y Acústica",
+      "bestFor": "Viviendas con suelo radiante, oficinas o salones donde molesta el taconeo",
+      "priceRange": "55 € – 75 € (8 m²)",
+      "keySpecs": [
+        "Resistencia térmica ultrabaja R = 0,006 m²K/W (transmisión casi directa del calor)",
+        "Resistencia compresiva extrema de 310 kPa para proteger las juntas clic",
+        "Atenuación del sonido reflejado en estancia (RWS) de hasta el 22 %"
+      ],
+      "pros": [
+        "Exprime la eficiencia de calderas y aerotermia en suelo radiante sin pérdidas",
+        "Su alta densidad convierte el sonido hueco del laminado en una pisada sólida tipo parquet",
+        "Solo 1,5 mm de espesor: apenas sube la cota del suelo respecto a puertas y umbrales"
+      ],
+      "cons": [
+        "Requiere solera bien nivelada (no absorbe cejas o baches mayores de 0,6 mm)",
+        "Exige colocar debajo una barrera de vapor PE de 0,2 mm si la solera es mineral"
+      ],
+      "analysis": "La Arbiton Multiprotec 1000 juega en otra liga técnica gracias a su composición de poliuretano mineral (PUM) de alta densidad. Con solo 1,5 mm de grosor, pesa casi tanto como una plancha gruesa de goma, lo que se traduce en dos beneficios inmediatos en obra: primero, una resistencia térmica de apenas 0,006 m²K/W que deja pasar el calor del suelo radiante prácticamente sin resistencia; segundo, una rigidez compresiva de 310 kPa que impide que las lengüetas del laminado flexen cuando pasas con un sofá o una estantería pesada. Al pisar con zapatos duros o tacones, la diferencia acústica frente al XPS se nota desde el primer paso: desaparece el clásico chasquido agudo del plástico hueco y se percibe una pisada sorda y firme.",
+      "queryES": "Arbiton Multiprotec 1000",
+      "queryUS": "Arbiton Multiprotec 1000 underlay"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-termica-r",
+      "heading": "Resistencia térmica (R): aislar el frío frente a dejar pasar el calor",
+      "level": 2,
+      "paragraphs": [
+        "El parámetro más incomprendido al comprar una base aislante es la resistencia térmica (R). Muchos compradores asocian 'más resistente' o 'más gruesa' con 'mejor para todo', cuando en realidad la física funciona exactamente al revés según tengas suelo radiante o no.",
+        "La Secura Extra de 5 mm tiene un valor R de 0,140 m²K/W: es un escudo térmico excelente para frenar el frío que sube desde un garaje. En cambio, si la pones encima de un suelo radiante, bloquearás el calor y obligarás a la caldera a trabajar más horas. La Multiprotec 1000 tiene R = 0,006 m²K/W —más de 23 veces menos resistencia—, dejando que la energía pase directa a la tarima."
+      ],
+      "callout": {
+        "label": "Límite normativo en suelo radiante",
+        "text": "La suma de la resistencia térmica de la tarima más la de la base nunca debe superar 0,15 m²K/W. Un laminado de 8 mm ya consume unos 0,07 m²K/W, por lo que la Secura 5 mm (0,14) te hace superar el límite de golpe."
+      }
+    },
+    {
+      "id": "acustica-rws-vs-is",
+      "heading": "Ruido dentro de la habitación (RWS) frente a ruido al vecino de abajo (IS)",
+      "level": 2,
+      "paragraphs": [
+        "En acústica de suelos existen dos mediciones distintas que suelen confundirse en las fichas comerciales. El índice IS (Impact Sound) mide cuántos decibelios se reducen hacia el piso inferior; aquí el XPS grueso de 5 mm logra 22 dB frente a 16 dB de la Multiprotec 1000.",
+        "Sin embargo, el confort que tú percibes al caminar por tu salón depende del índice RWS (Reflected Walking Sound), es decir, el eco o taconeo que rebota hacia arriba. En ese parámetro, la masa mineral de la Multiprotec 1000 reduce hasta un 22 % el ruido percibido (más del doble que el XPS de 5 mm), eliminando la sensación de suelo plástico."
+      ]
+    },
+    {
+      "id": "resistencia-compresion-muebles",
+      "heading": "Resistencia a la compresión (kPa): protección de las juntas clic",
+      "level": 2,
+      "paragraphs": [
+        "Con el paso de los años, las bases espumadas blandas se aplastan bajo zonas de tráfico intenso (pasillos, entrada de cocina, delante del sofá), dejando un pequeño vacío bajo las juntas machihembradas del laminado.",
+        "La Secura Extra de 5 mm alcanza unos dignos 90 kPa, suficientes para un uso doméstico estándar si la solera es estable. La Multiprotec 1000 dispara esa cifra hasta los 310 kPa: más del triple de soporte estructural, lo que la convierte en la elección superior si tienes muebles pesados, librerías grandes o tarima de gama alta que quieres mantener intacta durante 20 años."
+      ]
+    },
+    {
+      "id": "nivelacion-y-altura-puertas",
+      "heading": "Nivelación de irregularidades y altura final de las puertas",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a colocar tarima encima de un gres antiguo con juntas profundas de 4-5 mm o pequeños escalones entre baldosas, la Multiprotec 1000 de 1,5 mm no podrá absorber esos baches y te obligará a dar primero una pasta alisadora.",
+        "En ese escenario sin suelo radiante, la Secura Extra de 5 mm absorbe hasta 4,0 mm de irregularidad puntual, ahorrándote obra previa. Eso sí, ten en cuenta que 5 mm de base + 8 mm de tarima suben 13 mm el nivel del suelo (frente a 9,5 mm con Multiprotec 1000), lo que suele exigir cepillar todas las hojas de las puertas de paso."
+      ]
+    },
+    {
+      "id": "veredicto-perfil-vivienda",
+      "heading": "Veredicto final: cuál comprar según tu tipo de vivienda",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre ambas bases de Arbiton no admite dudas si miras las condiciones reales de tu piso:",
+        "Compra Arbiton Secura Extra Aquastop Smart 5 mm si NO tienes suelo radiante, vives en una planta baja o piso frío, instalas sobre baldosa con pequeñas irregularidades y buscas un montaje todo-en-uno rápido y económico.",
+        "Compra Arbiton Multiprotec 1000 si tienes calefacción por suelo radiante, si tu solera ya está bien plana y quieres la mejor acústica sólida sin sonido a hueco, o si no quieres rebajar tanto las puertas de paso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido antes de añadir al carrito",
+    "paragraphs": [
+      "Recuerda comprobar si necesitas añadir barrera de vapor aparte: la Secura Extra 5 mm ya la trae integrada con solape adhesivo, mientras que la Multiprotec 1000 requiere extender previamente un film de polietileno de 0,20 mm sobre cualquier solera de hormigón, terrazo o cerámica.",
+      "Ninguna de estas dos bases está pensada para suelo vinílico SPC clic fino; si vas a montar SPC, debes acudir a la versión específica Arbiton Multiprotec Vinyl Click de 1,5 mm (> 400 kPa)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner Arbiton Secura Extra 5 mm si tengo suelo radiante pero lo uso poco?",
+      "answer": "No es recomendable. Aunque uses el suelo radiante solo los meses más fríos, la capa XPS de 5 mm retendrá el calor debajo, aumentando tu factura de calefacción y pudiendo provocar sobrecalentamiento en el circuito de agua."
+    },
+    {
+      "question": "¿La Arbiton Multiprotec 1000 sirve para suelo vinílico SPC?",
+      "answer": "Aunque soporta 310 kPa, para suelo vinílico SPC clic de 4 a 5 mm Arbiton fabrica específicamente la gama Multiprotec Vinyl Click (400 kPa) o Secura Vinyl Click, con superficie antideslizante pensada para que las lamas vinílicas no se separen."
+    },
+    {
+      "question": "¿Qué cinta se usa para unir los rollos de Multiprotec 1000?",
+      "answer": "Utiliza cinta adhesiva metalizada o cinta de polipropileno impermeable de 50 mm de ancho (no cinta de carrocero de papel) para sellar las uniones entre tiras sin solaparlas nunca una encima de otra."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "id": 220,
+  "slug": "rodapie-mdf-hidrofugo-vs-pvc-vs-duropolimero-hdps",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Rodapié MDF Hidrófugo vs PVC Espumado vs Duropolímero HDPS",
+  "metaDescription": "Comparativa completa de resistencia al agua de fregona, impactos de aspiradora, estética de lacado y precio por metro lineal.",
+  "primaryKeyword": "rodapie mdf hidrofugo vs pvc vs duropolimero",
+  "secondaryKeywords": [
+    "mejor material zocalo golpes humedad",
+    "poliestireno alta densidad hdps",
+    "comparativa precios zocalos"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder rodapie mdf hidrofugo vs pvc vs duropolimero con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Comparativa de Materiales para Rodapiés Blancos",
+    "thicknessOrSpec": "MDF Hidrófugo vs PVC Espumado vs Duropolímero HDPS",
+    "useCase": "Elegir el zócalo más duradero según humedad, golpes y presupuesto por metro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El MDF hidrófugo lacado ofrece la mejor estética de carpintería y el precio más equilibrado para salones y dormitorios secos, pero puede hincharse ante fugas de agua prolongadas. El duropolímero (HDPS) es la opción superior en durabilidad total porque combina estética idéntica al lacado con 100 % impermeabilidad y máxima resistencia a golpes de aspiradora. El PVC espumado es también impermeable y económico, pero más blando frente a impactos fuertes y con acabado más plástico.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica por material: MDF hidrófugo, PVC espumado y Duropolímero HDPS",
+    "headers": [
+      "Parámetro técnico",
+      "MDF Hidrófugo Lacado",
+      "PVC Espumado / Rígido",
+      "Duropolímero (HDPS)"
+    ],
+    "rows": [
+      [
+        "Resistencia al agua / inundación",
+        "Media-Alta (solo humedad ligera)",
+        "100 % impermeable",
+        "100 % impermeable"
+      ],
+      [
+        "Resistencia a golpes (aspiradora)",
+        "Media (puede saltar la laca en cantos)",
+        "Media-Baja (se abolla si es espumado)",
+        "Muy Alta (densidad ~400 kg/m³)"
+      ],
+      [
+        "Estética y tacto blanco",
+        "Excelente (igual a puerta lacada)",
+        "Media (brillo o aspecto plástico)",
+        "Muy Buena (mate pre-imprimado o pintable)"
+      ],
+      [
+        "Precio orientativo por metro lineal",
+        "3,50 € – 5,50 €/m",
+        "2,50 € – 4,50 €/m",
+        "4,50 € – 7,50 €/m"
+      ],
+      [
+        "Facilidad de corte e instalación",
+        "Requiere ingletadora y hoja fina",
+        "Muy fácil (cúter fuerte o sierra)",
+        "Fácil (sierra manual o ingletadora)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pattex SP101 Polímero MS Adhesivo de Montaje (Válido para MDF, PVC y HDPS)",
+      "badge": "Adhesivo Universal Zócalos",
+      "bestFor": "Pegar cualquier tipo de rodapié (MDF hidrófugo, PVC o duropolímero) sin clavos ni tacos",
+      "priceRange": "9 € – 14 €",
+      "keySpecs": [
+        "Polímero MS elástico libre de disolventes (no ataca al poliestireno HDPS)",
+        "Agarre inicial inmediato y resistencia final superior a 300 kg/10 cm²",
+        "Apto para paredes pintadas, ladrillo, pladur y zonas húmedas"
+      ],
+      "pros": [
+        "No disuelve ni derrite los rodapiés de duropolímero HDPS o PVC",
+        "Absorbe ligeras irregularidades de la pared gracias a su cuerpo pastoso",
+        "Rinde unos 10–12 metros lineales de rodapié por cartucho"
+      ],
+      "cons": [
+        "Requiere pistola extrusora de buena calidad por su alta viscosidad",
+        "Tarda 24 horas en alcanzar el curado completo"
+      ],
+      "analysis": "Un error muy común al instalar rodapiés de duropolímero HDPS es pegarlos con colas de montaje con disolventes: los disolventes reblandecen el poliestireno de alta densidad y deforman el zócalo. El polímero MS Pattex SP101 es químicamente neutro, pega con igual fuerza MDF hidrófugo, PVC y HDPS, y resiste la humedad de baños y cocinas sin despegarse.",
+      "queryES": "pattex sp101 polimero ms cartucho",
+      "queryUS": "ms polymer construction adhesive baseboard"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mdf-hidrofugo-pros-y-limites-reales",
+      "heading": "MDF hidrófugo lacado: el rey estético del salón (con un límite claro)",
+      "level": 2,
+      "paragraphs": [
+        "El MDF hidrófugo (reconocible por su núcleo verde) es tablero de fibras de madera prensadas con resinas antihumedad y recubierto con varias capas de laca blanca satinada o mate. Estéticamente es imbatible cuando tienes puertas de paso lacadas en blanco, porque refleja la luz exactamente igual que las jambas de madera.",
+        "Su punto débil está en el canto inferior sin lacar que apoya contra el suelo y en los cortes de inglete: aunque aguanta sin problemas el paso semanal de una fregona bien escurrida, si se produce una fuga en un radiador o en el lavavajillas el tablero acabará absorbiendo agua por capilaridad y se hinchará."
+      ]
+    },
+    {
+      "id": "pvc-espumado-cuando-compensa",
+      "heading": "PVC espumado y PVC celular: rápido, impermeable y práctico",
+      "level": 2,
+      "paragraphs": [
+        "El rodapié de PVC es completamente inmune al agua, al moho y a las termitas. Las versiones huecas con canal pasacables permiten esconder cables de red o televisión y vienen con piezas de esquina que evitan tener que hacer cortes a inglete de 45 grados.",
+        "Por el contrario, los rodapiés de PVC espumado macizo son más blandos en superficie: un golpe fuerte con el aspirador o una pata de silla metálica puede dejar una marca hundida en el canto superior, y su blanco suele tener un matiz ligeramente más frío o sintético que el de una puerta de madera lacada."
+      ]
+    },
+    {
+      "id": "duropolimero-hdps-alternativa-definitiva",
+      "heading": "Duropolímero HDPS: por qué se ha convertido en el favorito de las reformas",
+      "level": 2,
+      "paragraphs": [
+        "El duropolímero es poliestireno extruido de altísima densidad (alrededor de 380–420 kg/m³), muy distinto del porexpán blando de las molduras de techo. Es duro como la madera maciza frente a impactos de aspiradora o juguetes, pesa muy poco para pegarlo solo con adhesivo y es 100 % impermeable.",
+        "Viene de fábrica con una imprimación blanca mate muy lisa: puedes dejarlo tal cual o darle una mano de esmalte al agua del mismo color que las puertas o las paredes para integrarlo por completo."
+      ],
+      "callout": {
+        "label": "Precaución al cortar HDPS con ingletadora",
+        "text": "Al cortar duropolímero con sierra ingletadora eléctrica, haz el corte con decisión y sin detener el disco a mitad del perfil: si te detienes, la fricción funde ligeramente el polímero dejando rebaba."
+      }
+    },
+    {
+      "id": "combinar-materiales-y-calculo-metros",
+      "heading": "¿Se pueden combinar materiales y cómo calcular el pedido?",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas con tarima laminada en dormitorios y suelo vinílico SPC en cocina y baños, es muy habitual instalar MDF hidrófugo lacado de 90 x 15 mm en zonas secas y duropolímero HDPS del mismo perfil y altura en baños y cocina para tener exactamente el mismo diseño visual con seguridad total frente al agua.",
+        "Para calcular los metros lineales, mide el perímetro de las paredes descontando los anchos de puertas, suma un 10 % para cortes a 45° y verifica en la calculadora de MiTarima.top los metros de junta perimetral que necesitas cubrir."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Cuál es más barato a largo plazo: MDF hidrófugo o duropolímero HDPS?",
+      "answer": "El MDF hidrófugo cuesta entre 1 y 2 euros menos por metro lineal al comprarlo, pero en zonas húmedas o pasillos con mucho trote de aspiradora y sillas, el duropolímero HDPS dura mucho más sin saltarse la laca ni hincharse."
+    },
+    {
+      "question": "¿Se puede pintar encima de un rodapié de PVC o de duropolímero?",
+      "answer": "El duropolímero HDPS viene pre-imprimado de fábrica para pintarse directamente con pintura acrílica de pared o esmalte al agua. En cambio, el PVC liso requiere una imprimación especial todo-terreno antes de pintar o la pintura se pelará al primer roce."
+    },
+    {
+      "question": "¿Qué grosor mínimo necesito en cualquiera de los tres materiales para tapar la junta de la tarima?",
+      "answer": "Exige siempre un espesor mínimo de 15 mm en la base inferior del rodapié para cubrir cómodamente la junta de dilatación de 8–10 mm de suelos laminados y vinílicos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

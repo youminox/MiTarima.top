@@ -1,0 +1,244 @@
+{
+  "id": 113,
+  "slug": "huepar-s04cg-nivel-laser-4d",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Huepar S04CG: Análisis del Láser 4D de 16 Líneas con Base Baja",
+  "metaDescription": "Revisión completa del nivel láser 4D Huepar S04CG con línea horizontal inferior ultrabaja para soleras, rastreles de terraza y zócalos.",
+  "primaryKeyword": "huepar s04cg analisis",
+  "secondaryKeywords": [
+    "nivel laser 16 lineas 4d suelo",
+    "huepar pantalla lcd bateria litio",
+    "s04cg opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre huepar s04cg analisis",
+  "amazonBrandsModels": [
+    "Huepar S04CG",
+    "Huepar FL360G",
+    "DeWalt DCE089D1G"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Nivelación de Soleras, Rastreles y Zócalos",
+    "thicknessOrSpec": "4D 16 líneas verdes · Base elevadora",
+    "useCase": "Control de planitud y replanteo de suelos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Huepar S04CG es uno de los niveles láser 4D más completos para trabajos de suelos, autonivelantes y tarimas de exterior gracias a su diodo verde de alta visibilidad, su línea horizontal inferior ultrabaja (específica para revisar soleras y nivelar rastreles) y su pantalla LCD retroiluminada. Incluye base elevadora metálica, batería de litio con carga USB-C y mando a distancia Bluetooth por una fracción del precio de marcas tradicionales.",
+  "comparisonTable": {
+    "caption": "Huepar S04CG frente a Huepar FL360G y DeWalt DCE089D1G",
+    "headers": [
+      "Modelo",
+      "Planos / Líneas",
+      "Línea horizontal baja para suelo",
+      "Batería / Carga",
+      "Alcance interior",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Huepar S04CG",
+        "4 planos 360° (16 líneas verdes)",
+        "Sí, base inferior a ~15 mm del suelo",
+        "Litio 7,4V 2600 mAh + USB-C + pilas AA",
+        "20 m (40 m con receptor)",
+        "170 € – 230 €"
+      ],
+      [
+        "Huepar FL360G",
+        "1 plano 360° horizontal bajo + 1 vertical",
+        "Sí, dedicada para suelos (~8 mm)",
+        "Litio integrada USB-C",
+        "20 m",
+        "95 € – 130 €"
+      ],
+      [
+        "DeWalt DCE089D1G",
+        "3 planos 360° (12 líneas verdes)",
+        "No (solo plano superior e intermedio)",
+        "DeWalt 10,8V / 12V XR",
+        "30 m (50 m con detector)",
+        "380 € – 460 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar S04CG",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Instaladores de suelos, nivelación con pasta autonivelante, rastreles de terraza y replanteo de rodapiés",
+      "priceRange": "170 € – 230 € (kit completo con maletín rígido)",
+      "keySpecs": [
+        "4 planos completos de 360°: 2 horizontales (techo y suelo) + 2 verticales en cruz",
+        "Precisión nominal de ± 2 mm a 10 metros con autonivelación ± 3,5°",
+        "Pantalla LCD con inclinación en ejes X/Y, estado de batería y control Bluetooth"
+      ],
+      "pros": [
+        "La línea horizontal inferior permite medir baches en la solera y nivelar plots de terraza al milímetro",
+        "Kit completísimo: base elevadora de tijera, soporte magnético, diana y maletín rígido",
+        "Alimentación triple: batería de litio, cable USB-C directo o adaptador a pilas AA"
+      ],
+      "cons": [
+        "Al tener 4 torretas de cristal, requiere cuidado frente a golpes directos",
+        "La app Bluetooth es básica aunque el mando físico incluido funciona muy bien"
+      ],
+      "analysis": "Para un instalador de pavimentos o un usuario que afronta la reforma integral de una vivienda, un láser convencional de 2 o 3 líneas se queda corto en cuanto necesitas comprobar la planitud del suelo antes de extender un autonivelante o nivelar los rastreles de una tarima exterior. El Huepar S04CG incorpora una cuarta torreta en la parte inferior del chasis que proyecta un plano verde de 360° a ras de suelo. Apoyado sobre la base elevadora metálica tipo tijera incluida en el maletín, puedes subir o bajar esa línea entre 2 cm y 8 cm de altura con un giro suave para marcar exactamente la cota de vertido del mortero o comprobar con un metro en qué esquinas la solera cae 5 o 6 mm. A esto se suma la pantalla LCD integrada que muestra el grado de inclinación si trabajas en modo manual (ideal para dar pendiente del 1,5 % en terrazas exteriores) y los dos planos verticales a 90° que facilitan el arranque recto de lamas en espiga o salón-pasillo.",
+      "queryES": "Huepar S04CG nivel laser 4D 16 lineas",
+      "queryUS": "Huepar S04CG 4D laser level 16 lines"
+    },
+    {
+      "name": "Huepar FL360G",
+      "badge": "Alternativa Compacta Solo Suelos",
+      "bestFor": "Quien busca específicamente proyectar una línea horizontal muy pegada al suelo al menor precio",
+      "priceRange": "95 € – 130 €",
+      "keySpecs": [
+        "Línea horizontal de 360° a solo ~8 mm del suelo",
+        "1 línea vertical frontal de apoyo",
+        "Autonivelante con péndulo bloqueable"
+      ],
+      "pros": [
+        "Más barata y ligera si no necesitas 4 planos completos",
+        "La línea inferior está aún más pegada al pavimento que en el S04CG"
+      ],
+      "cons": [
+        "Solo tiene un plano vertical, por lo que no genera escuadra de 90° en toda la habitación"
+      ],
+      "analysis": "Si tu único objetivo es revisar baches en el forjado o alinear rodapiés perimetrales sin hacer tabiquería ni techos, el Huepar FL360G te ahorra casi 100 euros manteniendo la famosa línea baja de 360° de la marca.",
+      "queryES": "Huepar FL360G nivel laser suelos",
+      "queryUS": "Huepar FL360G floor laser level"
+    },
+    {
+      "name": "DeWalt DCE089D1G",
+      "badge": "Alternativa Obra Pesada",
+      "bestFor": "Profesionales de reformas que ya usan baterías DeWalt 12V y priorizan carcasa ultrarresistente",
+      "priceRange": "380 € – 460 €",
+      "keySpecs": [
+        "3 planos 360° (12 líneas) con diodo verde de alta potencia",
+        "Carcasa sobremoldeada IP65 resistente a caídas de obra",
+        "Base magnética pivotante integrada"
+      ],
+      "pros": [
+        "Robustez superior frente a polvo y golpes accidentales",
+        "Excelente visibilidad a larga distancia"
+      ],
+      "cons": [
+        "Cuesta más del doble y carece de la cuarta línea baja dedicada a suelos"
+      ],
+      "analysis": "El DeWalt DCE089D1G es un tanque de obra para tabiquería y techos, pero para el especialista en pavimentos el Huepar S04CG resulta más práctico gracias a su torreta inferior y a los accesorios de elevación incluidos de serie.",
+      "queryES": "DeWalt DCE089D1G nivel laser",
+      "queryUS": "DeWalt DCE089D1G 3x360 green laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-la-linea-inferior-en-suelos",
+      "heading": "Por qué una línea horizontal inferior 4D cambia la preparación del soporte",
+      "level": 2,
+      "paragraphs": [
+        "Los láseres de 3 líneas (3D) proyectan el plano horizontal por la parte superior de la carcasa, a unos 10–12 cm del suelo como mínimo. Para comprobar si una solera cumple la tolerancia máxima de 2 mm en 2 metros antes de instalar SPC o laminado, trabajar a ras de suelo con la cuarta torreta del S04CG es muchísimo más rápido y preciso.",
+        "Solo tienes que encender la línea inferior, apoyarte con un flexómetro vertical o una regleta graduada en distintos puntos de la habitación y anotar al milímetro dónde hay que fresar una cresta o verter pasta autonivelante."
+      ],
+      "bullets": [
+        "Permite nivelar plots regulables y rastreles de tarima exterior sin agacharse con niveles de burbuja.",
+        "Facilita el trazado de rodapiés altos en paredes antiguas donde el suelo cae varios milímetros."
+      ]
+    },
+    {
+      "id": "visibilidad-verde-y-modo-pulso-exterior",
+      "heading": "Diodo verde Osram, pantalla LCD y modo pulso en terrazas",
+      "level": 2,
+      "paragraphs": [
+        "El Huepar S04CG monta diodos láser verdes que se perciben hasta cuatro veces más nítidos que el láser rojo en habitaciones luminosas. Aun así, en una terraza exterior a pleno sol del mediodía ningún láser visible se ve a 10 metros a simple vista.",
+        "Para solucionar esto en decks de exterior, el S04CG incorpora modo pulso compatible con receptor láser Huepar (hasta 40–50 metros de alcance) y además permite inclinar los planos en modo manual leyendo el ángulo exacto en su pantalla LCD."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Cuando uses la base elevadora de tijera para nivelar una solera, coloca el S04CG cerca de una esquina estable y realiza las mediciones con una regla milimetrada fija: así detectarás al instante cualquier bache superior a 3 mm antes de abrir las cajas de tarima."
+      }
+    },
+    {
+      "id": "autonomia-y-triple-alimentacion",
+      "heading": "Autonomía real, carga USB-C y respaldo con pilas AA",
+      "level": 2,
+      "paragraphs": [
+        "Con las 4 líneas encendidas simultáneamente a máxima potencia, la batería de litio de 2600 mAh ofrece alrededor de 5 horas de trabajo continuo; si activas solo el plano que necesitas (por ejemplo, el horizontal inferior), la autonomía supera las 8–9 horas.",
+        "Su gran acierto en obra es la versatilidad eléctrica: puedes cargarlo con cualquier cargador de móvil USB-C, conectarlo directamente a la corriente si la batería se agotó, o usar el cartucho adaptador para 4 pilas AA incluido en el maletín."
+      ],
+      "table": {
+        "caption": "Modos de trabajo del Huepar S04CG aplicados a instalación de suelos",
+        "headers": [
+          "Tarea en obra",
+          "Líneas activas recomendadas",
+          "Accesorio clave del kit",
+          "Ventaja obtenida"
+        ],
+        "rows": [
+          [
+            "Comprobar planitud de solera",
+            "Horizontal inferior 360°",
+            "Base elevadora de tijera",
+            "Lectura directa de desniveles al mm"
+          ],
+          [
+            "Arranque de lamas en salón-pasillo",
+            "2 verticales a 90°",
+            "Mando a distancia",
+            "Escuadra perfecta sin tiralíneas"
+          ],
+          [
+            "Nivelar rastreles con pendiente 1,5 %",
+            "Horizontal inferior (modo manual)",
+            "Pantalla LCD ángulos",
+            "Desagüe controlado hacia sumidero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "¿Para quién sí es el Huepar S04CG?",
+      "level": 2,
+      "paragraphs": [
+        "Es una compra sobresaliente para instaladores autónomos, reformistas y particulares exigentes que van a nivelar soleras, montar tarimas de exterior sobre plots o alinear suelos en espiga y tabiquería.",
+        "Si únicamente vas a poner un par de baldas o comprobar un rodapié en una habitación pequeña, te bastará con un láser de líneas cruzadas básico de 50 euros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en el anuncio antes de pedir el Huepar S04CG",
+    "paragraphs": [
+      "Comprueba que el vendedor incluya el maletín rígido completo con la base elevadora de aluminio, el soporte magnético de pared, el cargador USB-C y el mando a distancia. Algunos vendedores ofrecen versiones con una batería o dos baterías; para uso doméstico una basta gracias a la carga USB-C.",
+      "Si vas a nivelar un jardín o terraza grande a pleno sol, añade al pedido el receptor láser Huepar LR-5RG o LR-6RG para localizar la línea a distancia sin esperar al atardecer."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la altura mínima a la que proyecta la línea inferior el Huepar S04CG?",
+      "answer": "Apoyado directamente sobre su base sin elevador, la línea láser horizontal inferior queda aproximadamente a 15–17 mm del suelo, suficiente para librar pequeños resaltes y medir directamente la cota del pavimento."
+    },
+    {
+      "question": "¿Puedo bloquear el péndulo para marcar una pendiente en terraza?",
+      "answer": "Sí. Manteniendo el interruptor lateral en posición de bloqueo y pulsando el botón superior de modo manual, el láser proyecta líneas inclinadas fijas sin parpadear, mostrando el ángulo en la pantalla LCD."
+    },
+    {
+      "question": "¿Qué precisión tiene para comprobar si hace falta pasta autonivelante?",
+      "answer": "Tiene una precisión de ± 2 mm a 10 metros (es decir, ± 1 mm en una habitación normal de 5 metros), más que suficiente para verificar la tolerancia estándar de 2 mm en 2 metros exigida por los fabricantes de suelos SPC y laminados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

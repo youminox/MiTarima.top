@@ -1,0 +1,166 @@
+{
+  "id": 212,
+  "slug": "desengrasar-terrazo-gres-encerado-antes-vinilo-adhesivo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Cómo Limpiar y Desengrasar Terrazo antes de Vinilo Autoadhesivo",
+  "metaDescription": "Protocolo con decapante de ceras y alcohol isopropílico para garantizar que las losetas adhesivas no se despeguen en las primeras semanas.",
+  "primaryKeyword": "preparar terrazo encerado suelo vinilico adhesivo",
+  "secondaryKeywords": [
+    "quitar cera antigua baldosa",
+    "mejorar agarre losetas autoadhesivas",
+    "desengrasante solera"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder preparar terrazo encerado suelo vinilico adhesivo con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Preparación de Soportes para Vinilo Autoadhesivo",
+    "thicknessOrSpec": "Decapado de ceras + Desengrasado + Imprimación acrílica",
+    "useCase": "Evitar que las losetas o lamas autoadhesivas se levanten por las esquinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-14",
+  "publishedAt": "2027-03-14",
+  "updatedAt": "2027-03-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar suelo vinílico autoadhesivo sobre terrazo o gres antiguo sin que se despegue en pocas semanas, debes eliminar por completo las capas invisibles de cera, abrillantador y grasa doméstica. El protocolo seguro consta de cuatro pasos: barrido y aspirado, fregado con decapante alcalino de ceras, aclarado neutro y repaso final con alcohol isopropílico (o imprimación acrílica tipo primer en terrazo muy poroso o pulido).",
+  "comparisonTable": {
+    "caption": "Productos de limpieza previa y su efecto sobre el agarre del vinilo autoadhesivo",
+    "headers": [
+      "Producto / Método",
+      "Elimina cera antigua",
+      "Elimina grasa de cocina",
+      "¿Deja residuo?",
+      "Recomendación"
+    ],
+    "rows": [
+      [
+        "Decapante alcalino de ceras (ej. HG)",
+        "Sí (disuelve polímeros y ceras)",
+        "Sí",
+        "Requiere aclarado con agua limpia",
+        "Obligatorio en terrazo brillante/encerado"
+      ],
+      [
+        "Alcohol isopropílico 70–99 %",
+        "Parcial (solo capas finas)",
+        "Excelente",
+        "Nulo (evaporación total)",
+        "Ideal como paso final antes de pegar"
+      ],
+      [
+        "Friegasuelos jabonoso / pino / amoniaco perfumado",
+        "No",
+        "Parcial",
+        "Sí (tensoactivos que anulan la cola)",
+        "Prohibido antes de pegar vinilo"
+      ],
+      [
+        "Imprimación acrílica (Primer Gerflor/Mapei)",
+        "No (se aplica tras limpiar)",
+        "No",
+        "Crea película de alto agarre",
+        "Muy recomendada en terrazo o juntas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HG Eliminador de Ceras y Abrillantadores para Suelos 1 L",
+      "badge": "Decapante Eficaz",
+      "bestFor": "Quitar capas antiguas de cera o cristalizado en terrazo y gres antes de poner losetas adhesivas",
+      "priceRange": "11 € – 16 €",
+      "keySpecs": [
+        "Fórmula concentrada alcalina para 1 litro (rinde 25–40 m²)",
+        "Disuelve ceras acrílicas, abrillantadores y suciedad incrustada",
+        "Compatible con terrazo, mármol, gres y hormigón"
+      ],
+      "pros": [
+        "Elimina en una pasada la película invisible que hace patinar el adhesivo",
+        "Fácil aplicación con fregona o estropajo suave sin máquina rotativa",
+        "Deja el poro abierto listo para aclarar y pegar"
+      ],
+      "cons": [
+        "Exige ventilar bien la habitación y usar guantes de goma",
+        "Obligatorio aclarar dos veces con agua limpia para neutralizar"
+      ],
+      "analysis": "El motivo principal por el que las losetas vinílicas autoadhesivas se despegan por las esquinas al cabo de un mes no es la calidad del pegamento, sino haberlas pegado sobre restos microscópicos de abrillantadores o ceras acumuladas durante décadas en el terrazo. Este decapante de HG rompe químicamente esas capas polímeras sin dañar la piedra, dejando una superficie mate y limpia donde la cola acrílica del vinilo agarra con fuerza real.",
+      "queryES": "hg eliminador ceras abrillantadores suelos",
+      "queryUS": "wax stripper floor cleaner prep tile"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-despega-vinilo-sobre-terrazo",
+      "heading": "El enemigo invisible: ceras, cristalizados y siliconas de limpieza",
+      "level": 2,
+      "paragraphs": [
+        "Un suelo de terrazo antiguo puede parecer perfectamente limpio a simple vista y, sin embargo, estar recubierto por capas superpuestas de ceras líquidas, cristalizados con plomo o siliconas de friegasuelos comerciales. Los adhesivos acrílicos sensibles a la presión que traen las lamas autoadhesivas (como Gerflor Senso o Artens) no pueden adherirse químicamente sobre esos recubrimientos.",
+        "Al principio parece que la loseta ha pegado bien, pero en cuanto bajan las temperaturas por la noche o entra sol por la ventana, los bordes se curvan ligeramente hacia arriba y se cuela polvo debajo, perdiendo el agarre para siempre."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-limpieza",
+      "heading": "Protocolo en 4 pasos antes de retirar el papel protector del vinilo",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden estricto el día anterior a la instalación para asegurar un soporte seco, neutro y libre de polvo:",
+        "1. Aspira a fondo todo el perímetro y las juntas entre baldosas. 2. Aplica un decapante alcalino de ceras diluido en agua tibia según las indicaciones del envase, déjalo actuar 10 minutos sin que se seque y frota con un estropajo verde o cepillo de cerdas duras en zonas de cocina o pasillo. 3. Recoge el líquido sucio y aclara dos veces con agua limpia hasta que no salga espuma ni tacto jabonoso. 4. Una vez seco, pasa un paño limpio humedecido en alcohol isopropílico para eliminar cualquier resto residual de grasa de dedos o vapor de cocina."
+      ],
+      "bullets": [
+        "Tiempo de secado mínimo tras el aclarado: 12 a 24 horas con ventana abierta.",
+        "Comprueba que la humedad del soporte no supere el límite antes de pegar."
+      ]
+    },
+    {
+      "id": "cuando-usar-imprimacion-y-que-hacer-con-juntas",
+      "heading": "Cuándo es obligatorio usar imprimación (Primer) y rellenar juntas",
+      "level": 2,
+      "paragraphs": [
+        "Si el terrazo está extremadamente pulido (efecto espejo) o las baldosas de gres tienen juntas rehundidas de más de 2–3 mm de ancho, limpiar no basta. En juntas anchas, la loseta autoadhesiva hace puente sobre el hueco y con el tiempo marca la cuadrícula de la baldosa debajo (efecto telegrafiado) o se despega justo sobre la llaga.",
+        "En esos casos, aplica primero una imprimación acrílica promotora de adherencia (como Gerflor Primer o Mapei Eco Prim T) y, si las juntas superan los 2 mm, alísalas con aguaplast suelos o pasta niveladora fina antes de empezar a pegar."
+      ],
+      "callout": {
+        "label": "Prueba de la cinta americana",
+        "text": "Antes de empezar a pegar toda la habitación, pega un trozo de cinta americana o cinta de embalaje fuerte sobre el terrazo limpio y tira de golpe: si sale limpia y cuesta despegarla, el suelo está listo; si sale con polvo blanco o se suelta fácil, falta limpieza o imprimación."
+      }
+    },
+    {
+      "id": "calculo-material-y-temperatura-pegado",
+      "heading": "Temperatura de aplicación y cálculo de losetas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso sobre un terrazo impecable, el adhesivo de las losetas vinílicas necesita calor moderado para fluir y morder el soporte. Nunca instales vinilo autoadhesivo por debajo de 15 °C; mantén las cajas atemperadas a 18–22 °C durante 24 horas antes de pegar y presiona cada loseta con un rodillo de goma pesado o con tu propio peso pasando un paño doblado del centro hacia los bordes.",
+        "Antes de hacer el pedido de material, mide la estancia y calcula las cajas necesarias con un 10 % de margen para cortes perimetrales usando la calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo desengrasar el terrazo solo con lejía o amoniaco antes de pegar vinilo?",
+      "answer": "La lejía desinfecta pero no disuelve ceras acrílicas ni grasas densas. El amoniaco puro sin perfumes ayuda a desengrasar, pero si el terrazo fue encerado o cristalizado en el pasado, solo un decapante específico de ceras garantiza eliminar la película por completo."
+    },
+    {
+      "question": "¿Es necesario lijar el terrazo antes de poner suelo vinílico autoadhesivo?",
+      "answer": "Si está cristalizado con un brillo espejo muy cerrado y las pruebas de adherencia fallan, un matizado suave con lija de grano 80–100 o una mano de imprimación acrílica promotora de agarre soluciona el problema sin levantar polvo excesivo."
+    },
+    {
+      "question": "¿Puedo pegar vinilo autoadhesivo directamente sobre tarima laminada vieja?",
+      "answer": "No es recomendable. Las juntas biseladas de la tarima, su movimiento flotante y la superficie antiadherente de melamina suelen provocar que las losetas autoadhesivas se despeguen o se muevan."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": 235,
+  "slug": "ruedas-goma-10mm-sillas-ikea-parquet",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Ruedas de Goma de 10 mm para Sillas IKEA sobre Parquet",
+  "metaDescription": "Atención al diámetro del pasador: las mejores ruedas de poliuretano de 10×22 mm compatibles con sillas IKEA (Markus, Millberget, Flintan) sin rayar.",
+  "primaryKeyword": "ruedas goma 10mm sillas ikea parquet",
+  "secondaryKeywords": [
+    "ruedas silla markus jarvfjallet parquet",
+    "perno 10 mm vs 11 mm",
+    "ruedas poliuretano ikea"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre ruedas goma 10mm sillas ikea parquet",
+  "amazonBrandsModels": [
+    "Ruedas PU 10 mm IKEA",
+    "Sytopia 10 mm IKEA",
+    "Office Owl 10 mm"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Parquet Barnizado, Tarima Laminada y Vinilo SPC",
+    "thicknessOrSpec": "Perno 10×22 mm (Específico IKEA) / Banda PU blanda",
+    "useCase": "Proteger suelos de madera en teletrabajo con sillas IKEA"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1320,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las sillas de oficina de IKEA (como Markus, Järvfjället, Millberget, Flintan o Renberget) utilizan un perno metálico exclusivo de 10×22 mm, más fino que el estándar universal de 11×22 mm. Para no rayar ni hundir tu parquet o tarima, necesitas sustituir las ruedas de plástico duro de serie por ruedas tipo patín en línea de poliuretano (PU) blando con vástago de 10 mm: los modelos Sytopia 10 mm, Office Owl 10 mm y los packs genéricos de PU de 10×22 mm encajan a presión y ruedan en silencio sin alfombrilla.",
+  "comparisonTable": {
+    "caption": "Comparativa de juegos de 5 ruedas de goma PU de 10 mm compatibles con IKEA",
+    "headers": [
+      "Modelo",
+      "Medida de vástago",
+      "Diámetro y material rueda",
+      "Carga máxima (set 5 uds)",
+      "Freno de seguridad"
+    ],
+    "rows": [
+      [
+        "Sytopia 10 mm IKEA",
+        "10 × 22 mm (IKEA)",
+        "75 mm Poliuretano transparente/negro",
+        "Hasta 290 kg",
+        "Giro libre 360° silencioso (rodamientos ABEC-7)"
+      ],
+      [
+        "Office Owl 10 mm (versión IKEA)",
+        "10 × 22 mm (seleccionar IKEA)",
+        "75 mm Poliuretano blando",
+        "Hasta 295 kg",
+        "Sin freno; rodadura ultrasuave"
+      ],
+      [
+        "Ruedas PU 10 mm IKEA (Tipo Patín)",
+        "10 × 22 mm",
+        "65 – 75 mm PU gris o negro",
+        "200 – 250 kg",
+        "Opciones con bloqueo o giro libre"
+      ],
+      [
+        "Rueda estándar universal (NO compatible)",
+        "11 × 22 mm (NO entra en IKEA)",
+        "50 – 75 mm",
+        "Variable",
+        "Incompatible con arañas IKEA"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sytopia 10 mm IKEA",
+      "badge": "Más Vendido para IKEA",
+      "bestFor": "Sillas IKEA Markus, Järvfjället y Flintan sobre parquet macizo o tarima laminada",
+      "priceRange": "24 € – 32 € (set 5 ruedas)",
+      "keySpecs": [
+        "Pasador específico de 10 × 22 mm con anillo de retención metálico",
+        "Ruedas de poliuretano de 75 mm tipo rollerblade que no dejan marcas negras",
+        "Doble rodamiento sellado de precisión (ABEC) silencioso y sin mantenimiento"
+      ],
+      "pros": [
+        "Encajan en segundos en la base estrella de IKEA sin holguras ni adaptadores",
+        "Deslizan suavemente incluso si el suelo tiene pequeñas juntas o biseles en V",
+        "Eliminan por completo la necesidad de poner alfombrillas plásticas feas"
+      ],
+      "cons": [
+        "Suben la altura mínima de la silla unos 2-2,5 cm respecto a las ruedas de 50 mm",
+        "Al rodar tan suave, en suelos con ligera pendiente la silla puede desplazarse sola"
+      ],
+      "analysis": "Las ruedas Sytopia en su variante de 10 mm son la actualización más agradecida que puedes hacer si trabajas desde casa con una silla IKEA sobre suelo de madera. Las ruedas originales de nylon negro de IKEA llevan un freno por carga que arrastra polvo y arena contra el barniz, creando en pocos meses un círculo desgastado y blanquecino bajo el escritorio. Con la banda de rodadura de poliuretano blando de 75 mm de Sytopia, el peso se reparte sobre una superficie de contacto elástica que absorbe micro-partículas sin clavarlas en la madera. Además, el rodamiento interno gira con suavidad total sin chirridos nocturnos.",
+      "queryES": "Sytopia ruedas silla oficina 10mm IKEA parquet",
+      "queryUS": "Sytopia 10mm IKEA office chair wheels hardwood"
+    },
+    {
+      "name": "Office Owl 10 mm",
+      "badge": "Máxima Robustez",
+      "bestFor": "Usuarios pesados o uso intensivo diario de 8-10 horas sobre tarima y vinilo",
+      "priceRange": "26 € – 36 € (set 5 ruedas)",
+      "keySpecs": [
+        "Soporte de acero estampado de alto espesor con capacidad hasta 295 kg",
+        "Perno de 10 × 22 mm (asegúrate de elegir la variante 'Para IKEA 10 mm')",
+        "Banda de poliuretano transparente que no tiñe tarimas claras ni roble blanqueado"
+      ],
+      "pros": [
+        "Horquilla metálica extremadamente sólida que no coge holgura lateral con los años",
+        "Poliuretano muy estable que no deja cercos amarillentos ni negros en SPC claro",
+        "Garantía amplia del fabricante frente a roturas de rodamiento"
+      ],
+      "cons": [
+        "Hay que fijarse bien al comprar en Amazon para no pedir por error la versión estándar de 11 mm",
+        "Precio ligeramente superior a los packs genéricos"
+      ],
+      "analysis": "Office Owl es una de las marcas mejor valoradas en Amazon precisamente porque separa con claridad su versión estándar de 11 mm de la versión específica de 10 mm para IKEA. Su horquilla de acero grueso soporta sin flexar el empuje lateral al levantarte o reclinarte en sillas pesadas como la Markus, evitando que el vástago se tuerza dentro de la base de aluminio. La banda exterior de poliuretano transparente resulta especialmente segura si tienes un parquet claro de haya o arce, o un suelo vinílico blanco donde las gomas negras baratas pueden transferir manchas con el roce continuo.",
+      "queryES": "Office Owl ruedas silla 10mm IKEA",
+      "queryUS": "Office Owl 10mm IKEA chair caster wheels"
+    },
+    {
+      "name": "Ruedas PU 10 mm IKEA",
+      "badge": "Opción Económica",
+      "bestFor": "Renovar varias sillas juveniles o despachos secundarios con presupuesto contenido",
+      "priceRange": "16 € – 23 € (set 5 ruedas)",
+      "keySpecs": [
+        "Vástago universal 10 × 22 mm compatible con prácticamente todo el catálogo IKEA",
+        "Ruedas de poliuretano de 65 mm o 75 mm con rodamientos sellados",
+        "Instalación plug-and-play tirando de las antiguas con la mano"
+      ],
+      "pros": [
+        "Solución muy barata comparada con el coste de reparar un parquet rayado",
+        "Algunas variantes de 65 mm elevan menos la altura del asiento que las de 75 mm",
+        "Disponibilidad inmediata en Amazon con envío rápido"
+      ],
+      "cons": [
+        "Control de calidad de los rodamientos algo inferior a Sytopia u Office Owl",
+        "Conviene limpiar pelusas del eje cada varios meses"
+      ],
+      "analysis": "Si tienes dos o tres sillas en casa (por ejemplo, una Millberget y una Flintan en habitaciones juveniles), los packs económicos de ruedas de poliuretano de 10×22 mm ofrecen la misma protección fundamental para el suelo a un precio muy contenido. Aunque el acabado estético de la horquilla sea algo más sencillo que en las marcas líderes, lo importante para tu tarima es que la superficie de rodadura sea de poliuretano blando en lugar de polipropileno duro. Al no tener el mecanismo de bloqueo interno de las ruedas de fábrica de IKEA, la silla desliza sin esfuerzo sobre cualquier tarima flotante o vinilo SPC.",
+      "queryES": "ruedas poliuretano 10mm silla IKEA parquet",
+      "queryUS": "10mm stem polyurethane caster wheels IKEA"
+    }
+  ],
+  "sections": [
+    {
+      "id": "trampa-10mm-vs-11mm",
+      "heading": "Cuidado con el pasador: por qué 10 mm y 11 mm NO son intercambiables",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de las devoluciones de ruedas de silla en Amazon ocurren por no comprobar el diámetro del vástago metálico. Casi todas las sillas de oficina del mercado (Secretlab, Herman Miller, Steelcase, sillas gaming genéricas) usan un perno estándar BIFMA de 11 mm de diámetro.",
+        "IKEA, por el contrario, utiliza en prácticamente toda su gama histórica un casquillo más estrecho de 10 mm (con 22 mm de longitud). Si compras ruedas universales de 11 mm para una IKEA Markus o Järvfjället, simplemente no entrarán en el agujero de la base. Y al revés: si metes una rueda de 10 mm en una silla estándar de 11 mm, bailará y se saldrá al levantar la silla."
+      ],
+      "callout": {
+        "label": "Cómo comprobar tu silla en 10 segundos",
+        "text": "Tira fuerte hacia fuera de una rueda actual de tu silla (a veces requiere hacer palanca suave con un destornillador envuelto en trapo) y mide el grosor del pincho metálico con un calibre o una llave fija de 10 mm: si encaja justo en la boca de 10 mm, es IKEA."
+      }
+    },
+    {
+      "id": "por-que-ruedas-ikea-rayan",
+      "heading": "Por qué las ruedas originales de IKEA dañan el parquet y el SPC",
+      "level": 2,
+      "paragraphs": [
+        "Las ruedas negras de serie que vienen en la caja de IKEA cumplen una norma de seguridad europea que bloquea el giro cuando no estás sentado en la silla. Ese mecanismo de freno por fricción junto con el plástico rígido tiene dos efectos perjudiciales sobre un suelo delicado:",
+        "Primero, cuando empujas la silla vacía para apartarla de la mesa, las ruedas no giran sino que patinan arrastrando sobre el barniz. Segundo, la banda dura de plástico atrapa arenilla del calzado y actúa como una lija circular concentrada bajo el escritorio."
+      ],
+      "bullets": [
+        "Las ruedas de poliuretano (PU) blando amortiguan la presión puntual sobre juntas clic.",
+        "Giran libremente en vacío, evitando el arrastre de patas bloqueadas.",
+        "Reducen drásticamente el ruido de rodadura hacia el piso del vecino de abajo."
+      ]
+    },
+    {
+      "id": "como-cambiar-ruedas-sin-herramientas",
+      "heading": "Cómo cambiar las 5 ruedas en dos minutos sin herramientas",
+      "level": 2,
+      "paragraphs": [
+        "Sustituir el juego completo no requiere desmontar el pistón ni usar llaves especiales. Coloca la silla tumbada de lado sobre una alfombra o manta para no golpear los reposabrazos.",
+        "Sujeta la pata de la base estrella con una mano y tira firmemente en línea recta de cada rueda vieja con la otra mano (si lleva años puesta, gira ligeramente mientras tiras). Después introduce el pasador de 10 mm de la rueda nueva hasta oír el clic del anillo de retención."
+      ]
+    },
+    {
+      "id": "ruedas-pu-vs-alfombrilla-protectora",
+      "heading": "Ruedas de goma PU frente a alfombrilla transparente de policarbonato",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente opta por comprar una alfombrilla transparente de plástico para proteger la tarima bajo la silla. Sin embargo, esas alfombrillas suelen acumular polvo debajo que acaba rayando el barniz por micro-fricción, levantan las esquinas con el tiempo y rompen la estética de un buen suelo de madera.",
+        "Con un juego de 5 ruedas de poliuretano de 10 mm, proteges toda la superficie de rodadura por menos dinero, ganas suavidad de movimiento y mantienes el parquet a la vista."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué juego de ruedas de 10 mm comprar para tu silla IKEA",
+    "paragraphs": [
+      "Asegúrate primero de que tu modelo es IKEA (Markus, Järvfjället, Flintan, Millberget, Renberget, Loberget) o mide el perno de 10 mm. Ten en cuenta que algunas colecciones muy recientes de IKEA han empezado a migrar puntualmente al estándar de 11 mm, así que comprobar una rueda antes de pedir te ahorra cambios.",
+      "Si buscas la mejor suavidad y durabilidad, elige Sytopia 10 mm u Office Owl 10 mm; ambos soportan cerca de 300 kg y protegen tanto barnices mates como tarimas laminadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Todas las sillas de IKEA llevan perno de 10 mm?",
+      "answer": "La gran mayoría (Markus, Millberget, Flintan, Renberget, Järvfjället, Alefjäll) llevan 10×22 mm, pero algunos modelos muy recientes o colaboraciones gaming pueden montar 11×22 mm. Extrae una rueda y mídela con una regla antes de hacer el pedido."
+    },
+    {
+      "question": "¿Las ruedas de 75 mm suben mucho la altura de la silla?",
+      "answer": "Suben la silla entre 2 y 2,5 cm en comparación con las ruedas estándar de 50 mm, lo cual suele compensarse bajando ligeramente el pistón de gas. Si ya estás al límite de altura con tu escritorio, busca variantes de PU de 65 mm o 50 mm."
+    },
+    {
+      "question": "¿Puedo usar estas ruedas en suelo vinílico SPC sin miedo a que rompan el clic?",
+      "answer": "Sí, de hecho son muy recomendables en SPC porque reparten el peso mejor que las ruedas dobles finas y evitan el golpeteo rígido sobre las juntas machihembradas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

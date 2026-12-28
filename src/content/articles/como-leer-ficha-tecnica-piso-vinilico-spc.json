@@ -1,0 +1,171 @@
+{
+  "id": 224,
+  "slug": "como-leer-ficha-tecnica-piso-vinilico-spc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Cómo Leer la Ficha Técnica de un Piso Vinílico SPC sin Engaños",
+  "metaDescription": "Los 6 parámetros críticos que separan un SPC duradero de uno barato: capa de desgaste, densidad (> 2000 kg/m³), reacción al fuego y clic.",
+  "primaryKeyword": "como leer ficha tecnica suelo vinilico spc",
+  "secondaryKeywords": [
+    "capa de uso 0.3 mm vs 0.55 mm",
+    "densidad nucleo spc kg m3",
+    "estabilidad dimensional calor"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como leer ficha tecnica suelo vinilico spc con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Suelo Vinílico Rígido SPC",
+    "thicknessOrSpec": "Capa uso 0,30-0,55 mm / Densidad > 2000 kg/m³",
+    "useCase": "Evaluar calidad real antes de comprar tarima vinílica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evaluar un suelo vinílico SPC sin caer en marketing, revisa seis datos de su ficha técnica: capa de uso (0,30 mm mínimo doméstico; 0,55 mm recomendado), densidad del núcleo (superior a 2.000 kg/m³), espesor total (mínimo 4 mm + base, ideal 5 mm), estabilidad dimensional (inferior al 0,15 %), reacción al fuego (Bfl-s1) y sistema de clic con perfil grueso (Uniclic o 5G) para que no rompa la pestaña.",
+  "comparisonTable": {
+    "caption": "Valores técnicos recomendados en la ficha de un suelo SPC de calidad",
+    "headers": [
+      "Parámetro técnico",
+      "SPC gama básica (evitar en uso intenso)",
+      "SPC gama recomendada vivienda",
+      "Norma de ensayo habitual"
+    ],
+    "rows": [
+      [
+        "Capa de desgaste (wear layer)",
+        "0,15 – 0,20 mm",
+        "0,30 mm (uso 23/31) o 0,55 mm (uso 33/42)",
+        "EN ISO 24340"
+      ],
+      [
+        "Espesor total de lama (sin base)",
+        "3,2 – 3,5 mm",
+        "4,0 – 5,5 mm",
+        "EN ISO 24346"
+      ],
+      [
+        "Densidad del núcleo mineral",
+        "Menor de 1.850 kg/m³",
+        "2.000 – 2.150 kg/m³",
+        "EN ISO 1183"
+      ],
+      [
+        "Estabilidad dimensional (80 °C)",
+        "Superior al 0,25 %",
+        "Máximo 0,15 %",
+        "EN ISO 23999"
+      ],
+      [
+        "Reacción al fuego",
+        "Cfl-s1 o sin certificar",
+        "Bfl-s1",
+        "EN 13501-1"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft VLC 800",
+      "badge": "Corte Limpio SPC",
+      "bestFor": "Cortar lamas SPC de hasta 11 mm sin polvo ni rebabas fundidas",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Corta vinilo SPC de hasta 6 mm y laminados de hasta 11 mm",
+        "Mecanismo de guillotina silencioso sin electricidad ni virutas",
+        "Tope de 90° y 45° para cortes repetitivos en pasillos y rodapiés"
+      ],
+      "pros": [
+        "No recalienta ni derrite el núcleo de PVC como hacen las sierras eléctricas",
+        "Permite trabajar dentro de pisos habitados sin ensuciar"
+      ],
+      "cons": [
+        "No realiza cortes curvos ni longitudinales largos (requiere cúter o caladora)"
+      ],
+      "analysis": "Un buen SPC con densidad superior a 2.000 kg/m³ es muy duro y mella rápidamente las cuchillas de cúter convencionales si intentas cortar toda una vivienda a mano. La guillotina Wolfcraft VLC 800 resuelve el problema seccionando la lama de un solo golpe limpio de palanca, sin generar polvo mineral ni rebabas térmicas. Resulta especialmente útil en SPC de 5 mm con base integrada.",
+      "queryES": "Wolfcraft VLC 800 guillotina vinilo laminado",
+      "queryUS": "Wolfcraft VLC 800 vinyl laminate cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "capa-de-uso-espesor",
+      "heading": "1. Capa de uso frente a espesor total: no los confundas",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comparar presupuestos de SPC es mirar únicamente el grosor total de la lama (4 mm, 5 mm, 6 mm). Un suelo de 5 mm puede tener una capa de desgaste transparente de apenas 0,20 mm y desgastarse en las zonas de paso en pocos años.",
+        "La resistencia al rayado y a la abrasión depende exclusivamente de la capa de uso superior de PVC puro con tratamiento poliuretano (PU). Para una vivienda con niños, mascotas o cocina abierta, exige al menos 0,30 mm (clase 23/31) y, si buscas máxima durabilidad o tienes locales comerciales, sube a 0,55 mm (clase 33)."
+      ],
+      "bullets": [
+        "0,20 mm: solo dormitorios de invitados o uso muy ligero.",
+        "0,30 mm: estándar doméstico fiable para salones, pasillos y cocinas.",
+        "0,55 mm: uso doméstico intensivo y comercial (oficinas, tiendas)."
+      ]
+    },
+    {
+      "id": "densidad-nucleo-spc",
+      "heading": "2. Densidad del núcleo mineral (kg/m³) y resistencia del clic",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas SPC significan Stone Polymer Composite: una mezcla de carbonato cálcico (polvo de piedra) y polímero PVC virgen. Cuando un fabricante recorta costes reduciendo el PVC virgen o añadiendo espumantes para abaratar transporte, la densidad cae por debajo de 1.850 kg/m³.",
+        "Un núcleo poco denso vuelve frágiles las lengüetas del sistema clic. Si la lama tiene apenas 3,5 mm de grosor total y baja densidad, la pestaña machihembrada parte con facilidad al pisar sobre la mínima irregularidad de la solera. Busca siempre densidad igual o superior a 2.000 kg/m³ y un espesor estructural mínimo de 4 mm sin contar la manta inferior."
+      ],
+      "callout": {
+        "label": "Prueba rápida en tienda",
+        "text": "Pide una muestra y presiona con el pulgar la lengüeta fina del clic. Si se dobla como goma blanda o se astilla con un chasquido seco al mínimo esfuerzo, desconfía de la resistencia del fresado."
+      }
+    },
+    {
+      "id": "estabilidad-dimensional-sol",
+      "heading": "3. Estabilidad dimensional y comportamiento frente al sol (EN ISO 23999)",
+      "level": 2,
+      "paragraphs": [
+        "El SPC es mucho más estable térmicamente que el vinilo flexible (LVT), pero no es inmune al calor extremo. Detrás de un ventanal orientado al sur sin persianas, la superficie del suelo puede alcanzar los 50-60 °C en verano.",
+        "En la ficha técnica debes comprobar el ensayo EN ISO 23999 (estabilidad tras exposición a 80 °C durante 6 horas). Los buenos SPC declaran una variación dimensional inferior al 0,15 % y un alabeo (curling) menor a 1 mm. Si ves valores superiores al 0,25 %, el suelo corre riesgo de abrir juntas o abombarse junto a terrazas."
+      ]
+    },
+    {
+      "id": "base-integrada-ixpe-resistencia",
+      "heading": "4. Base integrada IXPE, resistencia térmica y emisiones VOC",
+      "level": 2,
+      "paragraphs": [
+        "Muchos modelos actuales indican 5 mm = 4 mm SPC + 1 mm IXPE. Esa lámina de espuma reticulada incorporada mejora el confort acústico (alrededor de 18-20 dB de reducción al impacto), pero exige que compruebes que no añades otra manta blanda debajo que hunda el clic.",
+        "Si tienes calefacción por suelo radiante, verifica que la resistencia térmica total (R) declarada en ficha sea igual o inferior a 0,15 m²K/W (ideal por debajo de 0,06 m²K/W) y comprueba la etiqueta de emisiones interiores A+ o FloorScore para asegurar PVC libre de ftalatos."
+      ],
+      "bullets": [
+        "Resistencia térmica (R) máxima de 0,06 m²K/W para máximo rendimiento en suelo radiante.",
+        "Certificación de emisiones A+ o FloorScore para garantizar aire interior saludable.",
+        "Calcula siempre la superficie neta más un 7-10 % de desperdicio en la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Un suelo SPC de 5 mm con base integrada es mejor que uno de 4 mm sin base?",
+      "answer": "En la práctica tienen el mismo espesor estructural rígido (4 mm de SPC), ya que el milímetro extra corresponde a la espuma IXPE pegada detrás. Si compras el de 4 mm sin base, tendrás que añadir aparte una base de alta densidad específica para vinilo (como Arbiton Multiprotec Vinyl Click de 1,5 mm) que suele dar mejor resistencia compresiva (> 400 kPa)."
+    },
+    {
+      "question": "¿Qué significa clase 23/33 en la ficha técnica de un vinílico?",
+      "answer": "La norma EN ISO 10874 clasifica el uso doméstico del 21 al 23 (23 es uso doméstico intenso: pasillos, cocinas, salones) y el uso comercial del 31 al 33 (33 es tráfico comercial alto). Un SPC con capa de 0,55 mm suele certificar clase 23/33."
+    },
+    {
+      "question": "¿El PVC reciclado en el núcleo SPC es malo?",
+      "answer": "Un exceso de PVC reciclado post-consumo de origen desconocido puede introducir metales pesados, olores químicos y menor cohesión en el fresado del clic. Los fabricantes europeos serios utilizan PVC virgen o reciclado interno controlado con sello FloorScore."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

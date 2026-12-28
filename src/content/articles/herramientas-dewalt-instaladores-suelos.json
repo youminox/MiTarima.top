@@ -1,0 +1,237 @@
+{
+  "id": 273,
+  "slug": "herramientas-dewalt-instaladores-suelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Herramientas DeWalt para Carpinteros e Instaladores de Suelos",
+  "metaDescription": "Selección de la gama DeWalt XR 18V y láseres más rentables para reformas de pisos: DCS355N, DW088CG, DCS334N e ingletadoras DWS.",
+  "primaryKeyword": "herramientas dewalt instalar pisos tarima",
+  "secondaryKeywords": [
+    "dewalt xr 18v suelos",
+    "dewalt dcs355n dw088cg ingletadora",
+    "marca dewalt carpinteria"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar en Google y convertir en Amazon ES/US sobre herramientas dewalt instalar pisos tarima",
+  "amazonBrandsModels": [
+    "DeWalt DCS355N",
+    "DeWalt DW088CG",
+    "DeWalt DCS334N",
+    "DeWalt DWS774"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Herramientas Eléctricas XR 18V y Láseres DeWalt",
+    "thicknessOrSpec": "Multiherramienta, Láser Verde, Caladora Brushless e Ingletadora XPS",
+    "useCase": "Replanteo de ejes, corte de tarima, rodapiés y ajuste de marcos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "8 min de lectura",
+  "wordCount": 1430,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo DeWalt para instaladores de suelos y carpintería interior destacan cuatro máquinas por su ergonomía y precisión de replanteo: el nivel láser verde DW088CG para alinear la primera fila maestra y comprobar desniveles, la multiherramienta DCS355N con gatillo progresivo para rebajar marcos sin dañar tapajuntas, la caladora sin escobillas DCS334N para recortes limpios en esquinas y la ingletadora compacta DWS774 con sistema de sombra XPS para rodapiés perfectos.",
+  "comparisonTable": {
+    "caption": "Selección de herramientas DeWalt más rentables para instalación de pisos y tarimas",
+    "headers": [
+      "Modelo DeWalt",
+      "Categoría",
+      "Especificación clave",
+      "Aplicación directa en tarima y parquet"
+    ],
+    "rows": [
+      [
+        "DeWalt DCS355N",
+        "Multiherramienta XR 18V",
+        "Brushless / Gatillo velocidad variable Dual-Grip",
+        "Rebaje rápido de jambas de madera y cortes de inmersión"
+      ],
+      [
+        "DeWalt DW088CG",
+        "Láser en cruz verde",
+        "Alcance 20 m (50 m con receptor) / ± 0,3 mm/m",
+        "Alineación de primera fila, espiga y control de planitud"
+      ],
+      [
+        "DeWalt DCS334N",
+        "Caladora XR 18V",
+        "Brushless / Soplador integrado / 4 posiciones pendulares",
+        "Cortes curvos en columnas, tubos y cajeados en L"
+      ],
+      [
+        "DeWalt DWS774",
+        "Ingletadora telescópica",
+        "Disco 216 mm / 1.400 W / Indicador de sombra XPS",
+        "Cortes de precisión en rodapiés MDF y tarima hasta 250 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DCS355N Multiherramienta Oscilante XR 18V",
+      "badge": "Control de Gatillo Insuperable",
+      "bestFor": "Rebajar marcos de puertas, recortar rodapiés colocados y hacer cortes de inmersión precisos sin pasarse",
+      "priceRange": "125 € – 160 € (solo cuerpo)",
+      "keySpecs": [
+        "Motor sin escobillas XR 18V hasta 20.000 opm",
+        "Gatillo Dual-Grip de velocidad variable continua sin rueda fija",
+        "Cambio rápido de hoja Quick-Change compatible con múltiples marcas"
+      ],
+      "pros": [
+        "El gatillo progresivo permite arrancar muy despacio sobre la línea exacta sin que la hoja salte",
+        "Incluye luz LED frontal muy útil en rincones oscuros bajo puertas",
+        "Adaptador universal incluido para usar hojas de otras marcas"
+      ],
+      "cons": [
+        "La versión 'N' viene sin batería ni cargador",
+        "Algo ruidosa a máxima velocidad en espacios cerrados"
+      ],
+      "analysis": "Lo que distingue a la DeWalt DCS355N de otras multiherramientas oscilantes es su gatillo progresivo Dual-Grip. En lugar de encender la máquina a tope con un interruptor deslizante y rezar para que la hoja no resbale al tocar el marco barnizado de una puerta, aquí dosificas la oscilación con el dedo índice exactamente igual que en un taladro. Eso resulta oro puro cuando estás cortando a ras de un suelo ya instalado o ajustando un tapajuntas lacado en blanco. Además, su sistema de cambio de hoja permite girar la cuchilla en varios ángulos sin herramientas ni tornillos sueltos.",
+      "queryES": "DeWalt DCS355N multiherramienta 18v",
+      "queryUS": "DEWALT DCS356B 20V MAX oscillating tool"
+    },
+    {
+      "name": "DeWalt DW088CG Nivel Láser Cruz Verde",
+      "badge": "Visibilidad Máxima en Obra",
+      "bestFor": "Comprobar desniveles de la solera y trazar la línea maestra recta en pasillos largos y suelos en espiga",
+      "priceRange": "155 € – 195 €",
+      "keySpecs": [
+        "Diodo láser verde de alta visibilidad (4 veces más visible que el rojo)",
+        "Autonivelante ± 4° con precisión de ± 0,3 mm/m",
+        "Carcasa engomada IP54 con base magnética pivotante"
+      ],
+      "pros": [
+        "El haz verde se distingue claramente incluso en salones con grandes ventanales de día",
+        "Soporte magnético integrado para fijarlo en esquineros metálicos o perfiles",
+        "Robusto frente a caídas accidentales en obra"
+      ],
+      "cons": [
+        "Funciona con 3 pilas AA (no usa batería XR 18V como el DCE088D1G)",
+        "Solo proyecta 2 líneas (cruz frontal), no 360° completos"
+      ],
+      "analysis": "Trazar una primera fila torcida en un pasillo de 9 metros arruina el paralelismo de toda la vivienda. El DeWalt DW088CG proyecta un haz verde nítido que permite alinear la línea de arranque en segundos sin manchar las paredes con cordeles de tiza. También sirve para auditar la solera antes de colocar la tarima: basta poner el láser a ras de suelo (o a una altura fija con un metro vertical) e ir midiendo puntos de la habitación para localizar hondonadas ocultas superiores a 3 mm antes de abrir una sola caja.",
+      "queryES": "DeWalt DW088CG laser verde",
+      "queryUS": "DEWALT DW088CG green cross line laser"
+    },
+    {
+      "name": "DeWalt DCS334N Sierra de Calar XR 18V Brushless",
+      "badge": "Caladora Profesional Sin Cable",
+      "bestFor": "Cortes curvos, cajeados de radiadores y ajustes rápidos en pisos sin corriente o con muchas habitaciones",
+      "priceRange": "165 € – 210 € (solo cuerpo)",
+      "keySpecs": [
+        "Motor Brushless de 18V con hasta 3.200 carreras por minuto",
+        "4 posiciones de acción pendular y zapata inclinable sin llave hasta 45°",
+        "Doble luz LED y soplador de polvo hacia la línea de corte"
+      ],
+      "pros": [
+        "Cambio rápido de hoja con palanca frontal muy cómoda y segura",
+        "Excelente visibilidad de la hoja gracias al diseño abierto del cabezal",
+        "Incluye cubrepatín antiarañazos para deslizar sobre lamas boca arriba sin rayarlas"
+      ],
+      "cons": [
+        "Con baterías grandes de 5,0 Ah resulta algo pesada en la parte trasera",
+        "La versión DCS334N se vende sin maletín TSTAK ni batería"
+      ],
+      "analysis": "Para instaladores que pasan de una habitación a otra constantemente, prescindir del cable de la caladora agiliza muchísimo el ritmo de trabajo. La DeWalt DCS334N combina un motor brushless muy potente capaz de cortar tarima de roble macizo o laminado AC5 sin ahogarse, con un cubrepatín plástico que evita marcar la superficie de las lamas si cortas por la cara vista. Su soplador mantiene limpia la marca de lápiz y el dial de velocidad permite bajar revoluciones al cortar vinilo SPC para no fundir el PVC por fricción.",
+      "queryES": "DeWalt DCS334N caladora 18v",
+      "queryUS": "DEWALT DCS334B 20V MAX jig saw"
+    },
+    {
+      "name": "DeWalt DWS774 Ingletadora Telescópica 216 mm con XPS",
+      "badge": "Precisión XPS para Rodapiés",
+      "bestFor": "Cortar rodapiés blancos de MDF, perfiles metálicos de transición y lamas de hasta 250 mm de ancho",
+      "priceRange": "285 € – 350 €",
+      "keySpecs": [
+        "Sistema de iluminación XPS: proyecta la sombra exacta del disco sobre la madera",
+        "Guías telescópicas internas (no sobresalen por detrás de la máquina)",
+        "Peso ligero de 12 kg con asas integradas"
+      ],
+      "pros": [
+        "La sombra XPS nunca se descalibra y muestra el grosor real del corte",
+        "Puede apoyarse pegada a la pared del pasillo porque sus barras no salen por detrás",
+        "Muy fácil de subir por escaleras gracias a sus 12 kg"
+      ],
+      "cons": [
+        "Ancho máximo de corte de 250 mm (lamas extra anchas de 280 mm requieren corte en dos pasos)",
+        "El disco de 24 dientes de serie debe cambiarse por uno de 60 dientes para acabado fino"
+      ],
+      "analysis": "La DeWalt DWS774 es una de las ingletadoras más queridas por instaladores de suelos urbanos por dos detalles brillantes de diseño: primero, sus barras telescópicas deslizan hacia delante dentro del propio cabezal, lo que permite trabajar en pasillos estrechos pegado a la pared sin chocar; segundo, sustituye el típico láser impreciso por el sistema XPS, una luz LED que proyecta la sombra exacta de los dientes del disco sobre la tabla. Nunca se descalibra con los golpes del transporte y te permite clavar el corte de cada inglete de rodapié al primer intento.",
+      "queryES": "DeWalt DWS774 ingletadora telescopica",
+      "queryUS": "DEWALT DWS774 miter saw XPS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-18v-xr-europa-20v-max-eeuu",
+      "heading": "Compatibilidad DeWalt: 18V XR en Europa frente a 20V MAX en EE. UU.",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas opiniones o repuestos en inglés, verás que exactamente las mismas máquinas se denominan '20V MAX' en Estados Unidos y '18V XR' en Europa. No existe diferencia real de potencia: 18V es el voltaje nominal y 20V el voltaje máximo en vacío recién cargada la batería.",
+        "Lo único que cambia es el código comercial (por ejemplo, DCS355N en Europa frente a DCS356B en EE. UU.) y los cargadores (230V vs 120V), por lo que conviene comprar cargadores y baterías siempre en tu región eléctrica."
+      ]
+    },
+    {
+      "id": "importancia-sombra-xps-vs-laser",
+      "heading": "Por qué el sistema XPS de sombra supera al láser tradicional en ingletadoras",
+      "level": 2,
+      "paragraphs": [
+        "Los láseres de línea incorporados en ingletadoras suelen desviarse con las vibraciones del maletero y obligan a recalibrar tornillos cada pocos meses. Además, muestran una línea teórica, pero no el grosor real del diente del disco (unos 2,4 a 2,8 mm).",
+        "El sistema XPS de la DWS774 ilumina ambos lados de la hoja, proyectando una sombra exacta del ancho de la sierra sobre la línea de lápiz. Puedes alinear el borde izquierdo o derecho de la sombra según qué lado de la pieza vayas a aprovechar."
+      ],
+      "callout": {
+        "label": "Consejo de obra",
+        "text": "Antes de cortar el primer rodapié o la primera fila de lamas, usa el nivel láser DW088CG para detectar si el suelo tiene caídas fuertes hacia una esquina y planifica las cajas necesarias en la Calculadora de MiTarima.top."
+      }
+    },
+    {
+      "id": "orden-inversion-herramientas",
+      "heading": "Qué máquina DeWalt comprar primero si montas suelos ocasionalmente",
+      "level": 2,
+      "paragraphs": [
+        "Si tu presupuesto es escalonado, empieza por la multiherramienta DCS355N y el nivel láser DW088CG: ambos sirven tanto para tarima flotante como para cualquier otra reforma doméstica (puertas, muebles, cuadros, azulejos).",
+        "Añade la caladora DCS334N cuando necesites agilidad sin cables en cortes curvos, y reserva la ingletadora DWS774 para proyectos donde haya madera natural o muchos metros lineales de rodapiés lacados."
+      ]
+    },
+    {
+      "id": "baterias-y-discos-recomendados-dewalt",
+      "heading": "Capacidad de batería ideal y discos finos para no astillar",
+      "level": 2,
+      "paragraphs": [
+        "Para la multiherramienta DCS355N y la caladora DCS334N, las baterías de 4,0 Ah o 5,0 Ah XR ofrecen el mejor equilibrio entre autonomía para toda la jornada y peso manejable en la muñeca.",
+        "En la ingletadora DWS774 (eje de 30 mm en Europa), sustituye el disco de serie por una hoja de 216 mm de 60 u 80 dientes con carburo fino para que los ingletes de rodapiés blancos y las testas de parquet multicapa queden impecables sin astillas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Detalles clave antes de comprar herramientas DeWalt XR",
+    "paragraphs": [
+      "Fíjate en la terminación del código de producto en Amazon España: 'N' significa solo herramienta sin batería ni maletín, 'NT' añade maletín TSTAK, y los packs con dos baterías suelen terminar en 'P2' (5,0 Ah) o 'M2' (4,0 Ah).",
+      "Si vas a cortar suelo vinílico SPC con la caladora DCS334N, desactiva la acción pendular (pon la palanca en 0) y utiliza hojas de diente fino para metal o plástico para evitar astillar o derretir el borde."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La ingletadora DeWalt DWS774 sirve para cortar tarima laminada sin astillar?",
+      "answer": "Sí, siempre que sustituyas el disco de 24 dientes de serie por un disco de 216 mm de 60 u 80 dientes (corte fino) y bajes el cabezal suavemente sin forzar."
+    },
+    {
+      "question": "¿Puedo usar baterías DeWalt PowerStack en la DCS355N y DCS334N?",
+      "answer": "Sí, todas las baterías PowerStack de 18V son 100 % compatibles con la gama XR 18V, ofreciendo un tamaño más compacto y ligero en la multiherramienta."
+    },
+    {
+      "question": "¿El láser DW088CG sirve para nivelar rastreles de tarima exterior a pleno sol?",
+      "answer": "A pleno sol directo en exteriores, incluso los láseres verdes pierden alcance visual más allá de 3–4 metros. Para exteriores diurnos necesitarás usar el modo pulso junto con un receptor láser DE0892G."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "id": 120,
+  "slug": "transicion-creativa-tarima-baldosa-hexagonal-cocina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Transiciones Creativas entre Tarima y Baldosa Hexagonal",
+  "metaDescription": "Cómo ejecutar el encuentro en zigzag entre madera o SPC y cerámica hexagonal en cocinas abiertas respetando la dilatación sin perfiles toscos.",
+  "primaryKeyword": "transicion tarima y baldosa hexagonal cocina",
+  "secondaryKeywords": [
+    "efecto alfombra ceramica madera",
+    "como unir gres hexagonal y laminado",
+    "sellado elastico junta"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder transicion tarima y baldosa hexagonal cocina con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Transición Madera / SPC y Gres Hexagonal",
+    "thicknessOrSpec": "Junta elástica 5–8 mm · Nivelación exacta",
+    "useCase": "Cocinas abiertas sin pletinas metálicas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-27",
+  "publishedAt": "2027-01-27",
+  "updatedAt": "2027-01-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para ejecutar una transición en zigzag entre tarima y baldosa hexagonal en una cocina abierta sin poner pletinas metálicas, ambos pavimentos deben quedar exactamente al mismo nivel (cota 0 mm) preparando la solera previamente, y es obligatorio dejar una junta de dilatación perimetral de 5 a 8 mm siguiendo cada diente del hexágono. Esa hendidura se rellena con masilla de poliuretano o polímero MS elástico del mismo color que la lechada o la madera.",
+  "comparisonTable": {
+    "caption": "Opciones técnicas para ejecutar el encuentro tarima – baldosa hexagonal",
+    "headers": [
+      "Sistema de suelo madera/vinilo",
+      "Junta mínima recomendada",
+      "Material de relleno de la junta",
+      "Riesgo si no se respeta la junta"
+    ],
+    "rows": [
+      [
+        "Parquet multicapa encolado al suelo",
+        "3 – 4 mm",
+        "Sellador polímero MS o corcho líquido",
+        "Mínimo; la madera encolada apenas se desplaza"
+      ],
+      [
+        "Vinílico rígido SPC clic flotante",
+        "5 – 6 mm",
+        "Polímero MS / silicona neutra mate",
+        "Abombamiento si el salón tiene sol directo"
+      ],
+      [
+        "Suelo laminado HDF flotante",
+        "6 – 8 mm",
+        "Masilla acrílica elástica o polímero MS",
+        "Hinchazón en los picos de corte si entra agua al fregar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soudal Fix All / Sikaflex 11 FC Sellador Polímero Elástico (Tono Roble / Gris)",
+      "badge": "Sellado de Junta Zigzag",
+      "bestFor": "Rellenar la junta de dilatación entre cerámica hexagonal y tarima absorbiendo movimiento e impermeabilizando",
+      "priceRange": "9 € – 14 € (cartucho 290–300 ml)",
+      "keySpecs": [
+        "Elasticidad permanente superior al 20 % para absorber dilataciones",
+        "Impermeable al agua de fregado en cocinas abiertas",
+        "Disponible en gris cemento (efecto lechada), blanco o marrón madera"
+      ],
+      "pros": [
+        "Evita que entre agua bajo los cantos cortados de la tarima",
+        "Queda al ras de ambos suelos sin escalones ni perfiles metálicos"
+      ],
+      "cons": [
+        "Requiere encintar ambos bordes con cinta de carrocero para dejar un cordón perfecto"
+      ],
+      "analysis": "En una transición hexagonal vista, el sellador de la junta es el protagonista del acabado final. Nunca uses mortero de rejunte rígido (borada cementosa) para unir cerámica con tarima flotante o madera, porque se agrietará y bloqueará la dilatación. Un polímero MS o poliuretano elástico en el mismo tono gris de la lechada de los hexágonos logra que la unión parezca una junta de baldosa más mientras trabaja como amortiguador flexible.",
+      "queryES": "Soudal Fix All gris sellador elastico juntas",
+      "queryUS": "Sikaflex 11 FC elastic joint sealant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "planificacion-de-cota-cero-en-obra",
+      "heading": "El requisito número uno: igualar alturas al milímetro (cota cero)",
+      "level": 2,
+      "paragraphs": [
+        "Una transición creativa en dientes de sierra solo luce profesional si al pasar la mano de la cerámica a la tarima no existe ningún escalón. Si el gres hexagonal mide 9 mm más 4 mm de cemento cola (13 mm en total) y tu tarima SPC mide 5 mm más 1,5 mm de base (6,5 mm), tendrás un escalón de 6,5 mm imposible de disimular sin perfil.",
+        "La solución en reforma es planificar la solera antes de alicatar: aplica pasta autonivelante en la zona de salón/pasillo para recrecer esos 6,5 mm exactos (o rebaja la cama de cemento cola en cocina) hasta que la cara vista de ambos materiales quede al mismo plano."
+      ],
+      "bullets": [
+        "Coloca siempre primero las baldosas hexagonales hasta dibujar el contorno irregular definitivo.",
+        "Deja secar el adhesivo cerámico 48 horas antes de empezar a recortar la tarima."
+      ]
+    },
+    {
+      "id": "como-cortar-la-tarima-siguiendo-los-hexagonos",
+      "heading": "Cómo cortar los dientes hexagonales en la tarima o SPC",
+      "level": 2,
+      "paragraphs": [
+        "No intentes cortar los dientes a ojo midiendo con metro uno por uno. El método más limpio y rápido es utilizar un medidor de contornos ancho o una plantilla de cartón duro apoyada sobre la última fila encajada para transferir el ángulo exacto de cada hexágono a la lama de tarima.",
+        "Marca la línea de corte restando los 5–6 mm de junta de dilatación en cada lado del polígono. Corta con sierra de calar de diente fino invertido (para no astillar la cara decorativa) o con multiherramienta oscilante, y lija suavemente la arista cortada con grano 180 para matar el filo vivo."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si ejecutas este encuentro con suelo laminado HDF flotante en una cocina, sella todos los cantos recién cortados de los dientes con una fina capa de sellador de juntas para laminado (ClickGuard o barniz D3) antes de colocar el sellador elástico final: así blindas el tablero frente al fregado."
+      }
+    },
+    {
+      "id": "ejecucion-de-la-junta-elastica-en-zigzag",
+      "heading": "Relleno de la junta de dilatación con masilla elástica sin manchar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez encajadas todas las lamas recortadas frente a los hexágonos, aspira a fondo la ranura de 5–6 mm. Pega cinta de carrocero siguiendo con precisión tanto el borde de la cerámica como el borde cortado de la tarima para evitar que el sellador manche el poro de la madera.",
+        "Si el hueco es profundo, introduce un cordón fino de espuma (fondo de junta) para que el sellador trabaje solo en los 4 mm superiores, aplica el polímero MS en tono gris lechada o madera, alisa con espátula húmeda en agua jabonosa y retira la cinta de carrocero inmediatamente antes de que forme piel."
+      ]
+    },
+    {
+      "id": "calculo-de-merma-extra-en-transiciones",
+      "heading": "Cálculo de desperdicio y cuándo conviene encolar el arranque",
+      "level": 2,
+      "paragraphs": [
+        "Cortar los picos de los hexágonos genera un desperdicio adicional en las lamas de encuentro, por lo que conviene calcular al menos un 12 % de merma en la zona de transición utilizando la Calculadora de MiTarima.top.",
+        "Ten en cuenta también que si usas tarima flotante en un salón de más de 8 metros de largo, los picos estrechos encajados entre dos hexágonos pueden sufrir tensión si el paño empuja; por eso las transiciones hexagonales funcionan especialmente bien con parquet encolado o en estancias de longitud moderada con SPC estable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer transición hexagonal sin perfil con suelo laminado flotante?",
+      "answer": "Sí, es posible si respetas una junta de dilatación de al menos 6–8 mm alrededor de cada hexágono, sellas los cantos cortados contra la humedad y la estancia no supera los 7–8 metros lineales de empuje."
+    },
+    {
+      "question": "¿Qué color de sellador elástico queda mejor en la junta?",
+      "answer": "El truco visual más limpio es elegir el sellador elástico del mismo color exacto que la lechada (borada) de las baldosas hexagonales (habitualmente gris claro o gris antracita), de modo que la junta parezca parte de la cuadrícula cerámica."
+    },
+    {
+      "question": "¿Puedo poner baldosas hexagonales de suelo directamente encima de la tarima?",
+      "answer": "No. La cerámica nunca debe pegarse sobre un suelo flotante ni sobre madera que dilata, porque las baldosas se despegarían y el rejunte se quebraría en pocos días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": 98,
+  "slug": "que-es-resistencia-compresion-cs-kpa-bases-aislantes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Qué Significa la Resistencia a la Compresión (CS en kPa)",
+  "metaDescription": "Cómo interpretar el valor CS en las fichas técnicas EN 16354 para evitar que muebles pesados o el tránsito diario cedan el soporte y rompan el clic.",
+  "primaryKeyword": "resistencia compresion cs kpa base aislante",
+  "secondaryKeywords": [
+    "norma en 16354 bases laminado",
+    "diferencia 40 kpa vs 400 kpa",
+    "proteger uniones clic carga muebles"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder resistencia compresion cs kpa base aislante con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Bases aislantes Laminado y SPC",
+    "thicknessOrSpec": "Norma EN 16354 · CS ≥ 60 / ≥ 400 kPa",
+    "useCase": "Protección mecánica de uniones clic"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La resistencia a la compresión CS (Compressive Strength, medida en kPa bajo la norma EN 16354) indica cuánta presión soporta una base aislante antes de aplastarse 0,5 mm. Para suelo laminado estándar (8–12 mm) necesitas un mínimo de CS ≥ 60 kPa (idealmente ≥ 100 kPa), mientras que para suelo vinílico SPC clic fino (4–6 mm) es obligatorio exigir bases de alta densidad con CS ≥ 200–400 kPa para que las pestañas del clic no se rompan.",
+  "comparisonTable": {
+    "caption": "Valores mínimos recomendados de resistencia a la compresión (CS) y carga sostenida (CC) según pavimento",
+    "headers": [
+      "Tipo de suelo flotante",
+      "CS mínima (EN 16354)",
+      "CS óptima recomendada",
+      "Carga sostenida (CC)",
+      "Riesgo si usas CS inferior"
+    ],
+    "rows": [
+      [
+        "Laminado HDF 7–8 mm uso doméstico",
+        "≥ 40 – 60 kPa",
+        "≥ 90 – 120 kPa",
+        "≥ 20 kPa",
+        "Crujidos y apertura de juntas al pisar"
+      ],
+      [
+        "Laminado HDF 10–12 mm / comercial",
+        "≥ 60 kPa",
+        "≥ 150 – 300 kPa",
+        "≥ 30 kPa",
+        "Hundimiento bajo sofás y estanterías"
+      ],
+      [
+        "Vinílico SPC clic rígido (4–6 mm)",
+        "≥ 200 kPa (mejor ≥ 400 kPa)",
+        "≥ 400 kPa",
+        "≥ 40 kPa",
+        "Rotura rápida de labios del clic en 3–6 meses"
+      ],
+      [
+        "Parquet multicapa flotante (14–15 mm)",
+        "≥ 60 kPa",
+        "≥ 100 – 200 kPa",
+        "≥ 25 kPa",
+        "Efecto esponja y flexión en testas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec Vinyl Click 1,5 mm",
+      "badge": "Referencia 400 kPa",
+      "bestFor": "Suelos vinílicos SPC clic que exigen máxima resistencia a la compresión sin sacrificar acústica",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Resistencia a la compresión CS de ~400 kPa (poliuretano mineral PUM)",
+        "Espesor controlado de 1,5 mm para proteger uniones clic finas",
+        "Superficie antideslizante que evita desplazamientos de lamas SPC"
+      ],
+      "pros": [
+        "Soporta mobiliario pesado y tráfico intenso sin ceder ni 0,1 mm",
+        "Excelente conductividad térmica para suelo radiante"
+      ],
+      "cons": [
+        "Exige solera bien nivelada por su escaso grosor de 1,5 mm",
+        "No debe usarse sobre SPC que ya traiga manta IXPE integrada"
+      ],
+      "analysis": "El Arbiton Multiprotec Vinyl Click es el ejemplo perfecto de por qué la cifra CS manda sobre el grosor. Con sus 400 kPa de resistencia a la compresión en apenas 1,5 mm de espesor de poliuretano mineral, ofrece una cama ultrarrígida bajo las uniones clic de los suelos SPC y laminados exigentes, evitando que el tacón o la pata de una mesa hundan la junta.",
+      "queryES": "Arbiton Multiprotec Vinyl Click 1.5 mm",
+      "queryUS": "Arbiton Multiprotec Vinyl Click underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-mide-exactamente-cs-y-cc-en-16354",
+      "heading": "Qué miden exactamente los valores CS y CC de la norma EN 16354",
+      "level": 2,
+      "paragraphs": [
+        "Cuando miras la ficha técnica europea EN 16354 de una base aislante para suelos flotantes, aparecen dos siglas hermanas que casi nadie explica: CS (Compressive Strength) y CC (Compressive Creep). Aunque ambas se expresan en kilopascales (kPa), miden cosas distintas y complementarias.",
+        "El valor CS indica la fuerza puntual por metro cuadrado necesaria para comprimir la manta 0,5 milímetros en un ensayo de corta duración (simula el impacto de tus pisadas, el tacón de un zapato o el paso de una silla con ruedas). Para hacerse una idea práctica, 100 kPa equivalen aproximadamente a soportar 10 toneladas repartidas en un metro cuadrado sin hundirse medio milímetro. El valor CC, en cambio, mide la deformación permanente tras soportar una carga estática continua durante muchos años —como un armario empotrado, una librería o un frigorífico americano— para garantizar que la base no quede aplastada como un papel."
+      ],
+      "bullets": [
+        "10 kPa ≈ 1 tonelada/m² de carga repartida.",
+        "Espuma PE barata de 2 mm: suele rondar apenas 15–30 kPa (insuficiente para uso intenso).",
+        "XPS estándar de 3–5 mm: suele situarse entre 60 y 120 kPa (válido para laminado doméstico).",
+        "Poliuretano mineral (PUM): alcanza entre 300 y 450 kPa (máxima protección del clic)."
+      ]
+    },
+    {
+      "id": "por-que-40-kpa-destruye-un-suelo-spc",
+      "heading": "Por qué una base blanda de 40 kPa destroza un suelo vinílico SPC en meses",
+      "level": 2,
+      "paragraphs": [
+        "Un tablero laminado HDF de 8 o 10 mm tiene un perfil clic grueso y una rigidez estructural propia que reparte el peso de una pisada entre varios centímetros cuadrados. Un suelo vinílico SPC, en cambio, suele medir solo 4 o 5 mm de espesor total: su pestaña de encaje macho-hembra mide apenas 1,5 mm de grosor en el punto más estrecho.",
+        "Si colocas ese SPC de 4 mm encima de una espuma blanda de 3 mm con CS de 30–40 kPa, cada vez que pisas justo encima de una junta la lama cede medio milímetro hacia abajo. Esa microflexión repetida miles de veces fatiga el núcleo mineral rígido del SPC hasta que la pestaña se parte por cizallamiento, dejando bordes levantados que tropiezan al caminar. Por eso los fabricantes de SPC exigen bases de ≤ 1,5 mm con CS ≥ 200–400 kPa."
+      ],
+      "callout": {
+        "label": "No confundas CS con densidad en kg/m³",
+        "text": "Una espuma puede tener densidad aparente aceptable pero celdas muy flexibles. Fíjate siempre en el valor certificado CS en kPa bajo norma EN 16354, no solo en el peso del rollo."
+      }
+    },
+    {
+      "id": "relacion-entre-cs-y-aislamiento-acustico",
+      "heading": "El equilibrio entre resistencia a la compresión y silencio al caminar",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que cuanto más blanda y esponjosa es una manta, más silencio hace. La realidad es justa la contraria para el ruido interior (RWS): las espumas blandas de baja CS amortiguan el golpe hacia el vecino pero crean un tambor hueco bajo tus pies. Las bases de poliuretano mineral de alta CS (300–400 kPa) combinan firmeza mecánica con una masa densa que apaga el sonido agudo dentro de la habitación sin dejar de atenuar 16–20 dB hacia abajo.",
+        "Solo en el caso de soleras ligeramente irregulares (con microbaches de 1,5–2 mm que no vas a nivelar con pasta) conviene buscar un término medio, como planchas de XPS o fibra de madera con CS entre 80 y 120 kPa y parámetro PC (Punctual Conformability) alto para absorber granitos o pequeños desniveles."
+      ]
+    },
+    {
+      "id": "muebles-pesados-islas-cocina-y-cargas",
+      "heading": "Cómo proteger la base y el clic bajo islas de cocina, pianos y librerías",
+      "level": 2,
+      "paragraphs": [
+        "En cocinas abiertas con tarima flotante o SPC, el peso concentrado de los muebles bajos, una isla central de granito o un frigorífico lleno puede superar los 400–600 kg sobre unas pocas patas regulables. Si la base inferior tiene un valor CC bajo, esa zona se hunde más que el pasillo contiguo, bloqueando la dilatación natural del pavimento flotante.",
+        "La solución profesional en cocinas es instalar los muebles fijos e islas directamente sobre la solera de hormigón y recortar la tarima flotante alrededor dejando su junta de dilatación de 8–10 mm oculta bajo el zócalo de la cocina. Para sofás pesados y estanterías en el salón, elige siempre una base con CS ≥ 100–200 kPa y coloca tacos anchos de fieltro bajo las patas."
+      ]
+    },
+    {
+      "id": "como-calcular-rollos-y-comprobar-ficha",
+      "heading": "Dónde mirar el dato CS antes de comprar y cómo calcular tus rollos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos rollos genéricos vendidos en grandes superficies no indican el valor CS en kPa en la etiqueta frontal porque su resistencia es inferior a 30 kPa. Si el fabricante oculta la norma EN 16354 o solo pone «alta densidad» sin cifra en kPa, desconfía para estancias principales.",
+        "Una vez elegida la base con el CS adecuado para tu suelo, calcula los metros cuadrados exactos más el 5 % de margen usando la Calculadora de MiTarima.top junto con tus cajas de tarima y zócalos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla rápida de kPa según tu tipo de pavimento",
+    "paragraphs": [
+      "Para suelo laminado de 8–12 mm: exige CS ≥ 60 kPa (recomendado 90–150 kPa en salones y pasillos). Para suelo vinílico SPC de 4–6 mm sin base integrada: exige CS ≥ 200–400 kPa y espesor máximo de 1,5 mm.",
+      "Verifica también la resistencia térmica (R) si tienes suelo radiante (busca R ≤ 0,05 m²K/W en laminado o ≤ 0,01 m²K/W en PUM) y la barrera de vapor (SD ≥ 75 m) si instalas sobre solera mineral."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué pasa si pongo una base de 40 kPa debajo de un suelo laminado de 8 mm?",
+      "answer": "En dormitorios con poco tránsito puede aguantar unos años, pero en pasillos y salones la espuma cederá progresivamente, provocando crujidos en las juntas y abriendo pequeñas rendijas entre testas."
+    },
+    {
+      "question": "¿Es mejor una base de 400 kPa para cualquier suelo?",
+      "answer": "Mecánicamente sí protege mejor el clic de cualquier suelo flotante. Su único requisito es que la solera esté bien nivelada (< 2 mm en 2 m), ya que estas bases tan firmes y finas (1,5 mm) no absorben baches profundos."
+    },
+    {
+      "question": "¿Qué significa DL25 en la misma ficha técnica EN 16354?",
+      "answer": "DL (Dynamic Load) indica cuántos ciclos de carga dinámica (mínimo 25.000 o 100.000 repeticiones de pisadas y sillas) soporta la base sin perder espesor ni romperse. Busca DL25 ≥ 100.000 ciclos en zonas de uso intenso."
+    },
+    {
+      "question": "¿Puedo usar corcho natural como base aislante? ¿Qué CS tiene?",
+      "answer": "El corcho aglomerado de alta densidad (200–250 kg/m³) en rollos de 2 mm suele tener una CS buena (en torno a 100–200 kPa), siendo apto para laminados y parquet, aunque es menos recomendable bajo SPC fino por su ligera compresibilidad y mayor coste."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

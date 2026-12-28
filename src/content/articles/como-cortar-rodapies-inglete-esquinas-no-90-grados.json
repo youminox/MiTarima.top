@@ -1,0 +1,172 @@
+{
+  "id": 55,
+  "slug": "como-cortar-rodapies-inglete-esquinas-no-90-grados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Cómo Cortar Rodapiés a Inglete en Esquinas que No Son de 90°",
+  "metaDescription": "Cómo medir ángulos reales de paredes antiguas, dividir la bisectriz sin errores y sellar micro-holguras para un encuentro impecable.",
+  "primaryKeyword": "como cortar rodapies esquinas no 90 grados",
+  "secondaryKeywords": [
+    "calcular bisectriz falsa escuadra",
+    "esquina interior y exterior zocalo",
+    "evitar huecos abiertos inglete"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como cortar rodapies esquinas no 90 grados con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Rodapiés MDF, PVC y Madera",
+    "thicknessOrSpec": "Ángulo real / 2 (Bisectriz)",
+    "useCase": "Ingletes sin huecos abiertos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando una esquina de pared no mide exactamente 90°, cortar los dos rodapiés a 45° siempre dejará un hueco abierto por delante o por detrás. Para un encuentro cerrado perfecto, mide el ángulo real de la esquina con una falsa escuadra digital o transportador, resta ese valor a 180° y divide el resultado entre dos para obtener el ángulo exacto de corte en tu ingletadora (o usa falsa escuadra bisectriz).",
+  "comparisonTable": {
+    "caption": "Tabla de cálculo rápido del ángulo de ingletadora según el ángulo real de la pared",
+    "headers": [
+      "Ángulo real medido en pared",
+      "Tipo de desviación",
+      "Fórmula (180° - ángulo) / 2",
+      "Ángulo a marcar en la ingletadora",
+      "Efecto si cortaras a 45°"
+    ],
+    "rows": [
+      [
+        "90° (escuadra perfecta)",
+        "Ninguna",
+        "(180 - 90) / 2",
+        "45,0° en ambos rodapiés",
+        "Cierra perfecto"
+      ],
+      [
+        "94° (esquina abierta)",
+        "+4° de apertura",
+        "(180 - 94) / 2",
+        "43,0° en ambos rodapiés",
+        "Queda abierto por el frente visto"
+      ],
+      [
+        "86° (esquina cerrada)",
+        "-4° de cierre",
+        "(180 - 86) / 2",
+        "47,0° en ambos rodapiés",
+        "Toca la punta y queda abierto atrás"
+      ],
+      [
+        "135° (chaflán típico salón)",
+        "Esquina obtusa",
+        "(180 - 135) / 2",
+        "22,5° en ambos rodapiés",
+        "Imposible unir a 45°"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6948000 / Falsa Escuadra Bisectriz para Ingletadora",
+      "badge": "Cero Cálculos Mentales",
+      "bestFor": "Medir esquinas irregulares y trasladar la bisectriz exacta directamente a la sierra de ingletes",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Mide ángulos interiores y exteriores de 30° a 180° automáticamente",
+        "Guías integradas que dividen el ángulo por la mitad exacta (bisectriz)",
+        "Permite apoyar la sierra manual o ajustar el plato de la ingletadora eléctrica"
+      ],
+      "pros": [
+        "Elimina errores de suma o resta al distinguir entre esquina interior y exterior",
+        "Ahorra desperdicio de tiras largas de rodapié lacado"
+      ],
+      "cons": [
+        "Si la pared tiene abombamiento en los últimos 10 cm hay que comprobar con dos puntos",
+        "Con rodapiés muy altos (> 12 cm) conviene usar ingletadora eléctrica de disco grande"
+      ],
+      "analysis": "En reformas de viviendas con tabiques de yeso o ladrillo antiguo, prácticamente ninguna esquina está a 90 grados exactos, y equivocarse al cortar un rodapié de 2,40 metros cuesta dinero y tiempo. La falsa escuadra bisectriz de Wolfcraft mide directamente el rincón o la esquina saliente y posiciona automáticamente la bisectriz exacta para cortar ambos zócalos sin hacer cálculos trigonométricos ni estropear piezas nuevas.",
+      "queryES": "Wolfcraft falsa escuadra bisectriz rodapie",
+      "queryUS": "Wolfcraft miter angle bevel gauge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-los-ingletes-a-45-grados-en-paredes-reales",
+      "heading": "Por qué fallan los ingletes a 45° en el 80 % de las esquinas reales",
+      "level": 2,
+      "paragraphs": [
+        "La caja de ingletes clásica de plástico naranja tiene ranuras fijas a 45°, asumiendo que los tabiques forman ángulos rectos perfectos de 90°. Sin embargo, los remates de yeso, las esquinas con guardavivos metálicos y las paredes maestras antiguas suelen oscilar entre 86° y 95°.",
+        "Si la esquina mide 94° y cortas ambos rodapiés a 45°, la suma da 90°: las dos piezas chocarán por la cara trasera pegada a la pared y dejarán una grieta triangular abierta de 3 o 4 mm justo en la cara visible frontal. En esquinas salientes (pilares o mochetas), ese defecto resulta todavía más llamativo."
+      ]
+    },
+    {
+      "id": "metodo-con-falsa-escuadra-digital-o-formula-simple",
+      "heading": "Método exacto con falsa escuadra y fórmula sin confusiones",
+      "level": 2,
+      "paragraphs": [
+        "Apoya la falsa escuadra abierta completamente contra las dos paredes justo a la altura que ocupará el rodapié (los primeros 8–10 cm desde el suelo, donde suele acumularse más pasta de yeso). Lee el ángulo interior en la pantalla digital o trasládalo a un transportador.",
+        "Aplica la fórmula según el disco de tu ingletadora: en la mayoría de ingletadoras eléctricas el cero grados (0°) equivale a un corte recto perpendicular a la pieza. Por tanto, el ángulo que debes marcar en el plato giratorio es (180° − Ángulo de la pared) ÷ 2. Por ejemplo, si la pared mide 94°, haces (180 − 94) ÷ 2 = 43° en cada rodapié."
+      ],
+      "callout": {
+        "label": "Truco con retales de prueba",
+        "text": "Antes de cortar el rodapié definitivo de 2,40 metros, haz siempre un corte de prueba con dos retales cortos de 20 cm, preséntalos en la esquina y ajusta medio grado la ingletadora si hace falta."
+      }
+    },
+    {
+      "id": "diferencia-entre-esquina-interior-y-esquina-exterior-saliente",
+      "heading": "Esquina interior vs esquina exterior (saliente): posición en la ingletadora",
+      "level": 2,
+      "paragraphs": [
+        "El corte más limpio en rodapiés altos (8 a 12 cm) o con moldura curva se consigue apoyando el rodapié de pie en vertical contra la guía trasera de la ingletadora, exactamente en la misma posición en que irá pegado a la pared. Así evitas errores de inclinación al girar el cabezal.",
+        "En una esquina interior (rincón), la cara trasera del rodapié es más larga que la cara vista frontal. En una esquina exterior (pilar o columna saliente), la cara vista frontal es más larga que la trasera. En esquinas interiores de rodapiés lisos de madera también puedes usar el método del «corte copiado» (ensamble a tope perfilado con sierra de calar), que no se abre aunque la pared ceda ligeramente."
+      ],
+      "bullets": [
+        "Usa cinta de carrocero sobre la línea de corte en rodapiés lacados blancos para evitar micro-astillas.",
+        "Asegúrate de que no queden pegotes de adhesivo detrás de la esquina al presionar.",
+        "Calcula los metros lineales totales de rodapié (+ 10 % por ingletes) en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "como-sellar-micro-holguras-para-un-acabado-invisible",
+      "heading": "Cómo rematar micro-holguras de 1 mm en rodapiés blancos o madera",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un corte preciso, los desplomes verticales de la pared (cuando la pared está inclinada hacia dentro arriba) pueden dejar una rendija de medio milímetro en la parte superior del inglete. En rodapiés lacados blancos de MDF o PVC, rellena esa micro-junta con masilla acrílica blanca pintable aplicada con el dedo húmedo; nunca uses silicona brillante porque amarillea y no admite pintura.",
+        "En rodapiés chapados en madera o tono roble, utiliza cera blanda o masilla elástica para madera del mismo tono del zócalo. En esquinas exteriores expuestas a golpes de aspirador, aplica una gota de cola de cianoacrilato con activador en el inglete antes de pegarlo a la pared para soldar la unión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramienta recomendada según tu obra",
+    "paragraphs": [
+      "Si vas a instalar rodapiés en toda la vivienda, alquilar o comprar una ingletadora telescópica básica con disco de 48–60 dientes para madera fina y una falsa escuadra bisectriz reduce el tiempo de remate a la mitad.",
+      "Reserva siempre un 10 % extra de metros lineales de rodapié respecto al perímetro neto para cubrir los cortes a inglete y posibles repeticiones."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cómo corto el rodapié en una pared curva o muy desplomada?",
+      "answer": "En paredes ligeramente curvas usa rodapiés flexibles de PVC o MDF fino con cortes parciales en la trasera, y sella la línea superior contra la pared con masilla acrílica pintable."
+    },
+    {
+      "question": "¿Qué ángulo marco en la ingletadora para una esquina abierta de 135°?",
+      "answer": "Aplica la fórmula (180 − 135) ÷ 2 = 22,5°. Cortando ambos rodapiés a 22,5° el encuentro cierra exactamente en 135°."
+    },
+    {
+      "question": "¿Es mejor pegar el inglete entre sí además de pegarlo a la pared?",
+      "answer": "Sí, especialmente en esquinas exteriores salientes: aplicar cola blanca rápida o cianoacrilato en el propio corte a inglete evita que la punta se abra con el paso del tiempo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

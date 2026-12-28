@@ -1,0 +1,166 @@
+{
+  "id": 80,
+  "slug": "como-cortar-suelo-vinilico-spc-cuter-cortes-l",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Cómo Cortar Suelo Vinílico SPC con Cúter y Hacer Cortes en L",
+  "metaDescription": "Domina la técnica score-and-snap (marcado y quiebre) con cúter de hoja trapezoidal y aprende a resolver cortes en L en esquinas y marcos.",
+  "primaryKeyword": "como cortar suelo vinilico spc con cuter",
+  "secondaryKeywords": [
+    "tecnica marcado y quiebre spc",
+    "hacer cortes en l suelo vinilico",
+    "cortar lamas spc sin sierra"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como cortar suelo vinilico spc con cuter con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Stanley FatMax Cúter Retráctil"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Suelo Vinílico Rígido SPC / LVT",
+    "thicknessOrSpec": "Espesores de 3,5 a 6,5 mm",
+    "useCase": "Cortes rectos y en L sin polvo ni herramientas eléctricas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cortar suelo vinílico SPC con cúter mediante la técnica de marcado y quiebre (score-and-snap), apoya una escuadra metálica sobre la cara vista, pasa una cuchilla trapezoidal firme 2 o 3 veces abriendo un surco profundo y dobla la lama hacia abajo sobre el borde de una mesa para partir el núcleo mineral limpio. En cortes en L (marcos de puerta o esquinas), realiza primero un taladro o corte con sierra/multiherramienta en el vértice interior para evitar que el SPC se raje.",
+  "comparisonTable": {
+    "caption": "Qué herramienta usar en suelo vinílico SPC según el tipo de corte",
+    "headers": [
+      "Tipo de corte en SPC",
+      "Herramienta recomendada",
+      "Dificultad y acabado"
+    ],
+    "rows": [
+      [
+        "Corte transversal recto (90°)",
+        "Cúter hoja trapezoidal + escuadra",
+        "Muy fácil / Borde limpio sin polvo"
+      ],
+      [
+        "Corte longitudinal largo (> 4 cm ancho)",
+        "Cúter con regla metálica (3–4 pasadas)",
+        "Media / Requiere apoyo firme al quebrar"
+      ],
+      [
+        "Tira muy estrecha (< 3 cm) o corte en L",
+        "Sierra de calar (hoja metal/PVC) o multiherramienta",
+        "Media / Evita fracturas en el vértice"
+      ],
+      [
+        "Producción rápida en piso grande (> 60 m²)",
+        "Guillotina SPC (Wolfcraft VLC / Mantistol)",
+        "Muy rápida / Cero esfuerzo de muñeca"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cúter Profesional Hoja Trapezoidal + Pack Cuchillas Carburo",
+      "badge": "Herramienta Básica SPC",
+      "bestFor": "Cortes rectos rápidos por marcado y quiebre sin ruido ni polvo en pisos de SPC/LVT",
+      "priceRange": "12 € – 20 €",
+      "keySpecs": [
+        "Cuerpo metálico ergonómico sin holgura lateral en la hoja",
+        "Cuchillas trapezoidales fijas o de gancho (más gruesas que las de 18 mm)",
+        "Compartimento interno para recambios rápidos"
+      ],
+      "pros": [
+        "Permite medir y cortar sentado en el mismo pasillo sin cables",
+        "La hoja trapezoidal no flexa ni se parte lateralmente como las cuchillas segmentadas finas"
+      ],
+      "cons": [
+        "El núcleo mineral calizo del SPC desafila cada filo tras 15–25 cortes",
+        "Cansado en muñecas si cortas más de 70–80 m² solo a mano"
+      ],
+      "analysis": "El error número uno al cortar SPC a mano es intentar usar un cúter escolar o de oficina con hoja segmentada de 18 mm: al presionar contra la piedra caliza del SPC, la hoja se dobla, se sale de la línea de la escuadra o se parte saltando hacia la mano. Un cúter profesional de cuerpo metálico con cuchilla trapezoidal fija (tipo Stanley FatMax) bloquea la hoja sin holgura y transmite toda la fuerza de la mano directo al surco.",
+      "queryES": "Stanley FatMax cuter trapezoidal profesional",
+      "queryUS": "Stanley FatMax utility knife carbide blades"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tecnica-score-and-snap-paso-a-paso",
+      "heading": "La técnica score-and-snap paso a paso sin romper la muñeca",
+      "level": 2,
+      "paragraphs": [
+        "No intentes cortar todo el grosor de una lama SPC de 5 mm a base de pasadas de cúter: no hace falta ni es seguro. El objetivo es únicamente romper la capa de desgaste de poliuretano superior y hacer un surco de 1 a 1,5 mm en el núcleo rígido.",
+        "Apoya la escuadra de aluminio o acero firmemente sobre la cara decorativa de la lama. Haz una primera pasada suave para marcar el carril y evitar que la cuchilla patine, y luego dos pasadas más firmes manteniendo la hoja vertical. Coloca el surco justo sobre el canto recto de una mesa o de otra caja de tarima cerrada y presiona el trozo sobrante hacia abajo con un golpe seco: partirá recto como un cristal rayado."
+      ],
+      "bullets": [
+        "Si tu SPC trae manta acústica IXPE pegada debajo, tras quebrar la piedra pasa el cúter por detrás para seccionar la espuma",
+        "Cambia o gira la cuchilla en cuanto notes que patina sobre la capa superior",
+        "Usa guantes anticorte en la mano que sujeta la escuadra metálica"
+      ]
+    },
+    {
+      "id": "como-hacer-cortes-en-l-sin-rajar-la-lama",
+      "heading": "Cómo resolver cortes en L en esquinas y marcos de puerta",
+      "level": 2,
+      "paragraphs": [
+        "El corte en L es donde fallan casi todos los que intentan hacerlo solo con cúter. Como el SPC es rígido y quebradizo, si marcas los dos lados de una L e intentas doblar la pieza con la mano, la fractura se prolongará en diagonal atravesando toda la lama y arruinando la pieza.",
+        "Para hacer un corte en L perfecto sin sierra eléctrica, primero corta el tramo más corto con una sierra de calar (hoja de diente fino para metal/plástico, tipo T118A) o con una multiherramienta oscilante hasta el vértice interior, o haz un taladro de 6 mm justo en la esquina interior de la L. Una vez liberado el vértice, ya puedes marcar y quebrar el tramo recto largo con el cúter sin riesgo de que raje."
+      ],
+      "callout": {
+        "label": "Alternativa rápida con alicates",
+        "text": "En muescas pequeñas de menos de 2 cm (como el rebaje para una jamba), marca los dos lados con el cúter, haz varios cortes paralelos en el trozo a retirar y párte­lo poco a poco mordiendo con unos alicates de boca plana."
+      }
+    },
+    {
+      "id": "cortes-longitudinales-estrechos",
+      "heading": "Cómo estrechar lamas a lo largo en la última fila",
+      "level": 2,
+      "paragraphs": [
+        "Para la última fila contra la pared, si tienes que cortar una tira de al menos 4 o 5 cm de ancho, el método score-and-snap sigue funcionando muy bien usando una regla metálica larga o el perfil recto de otra lama sujeta con dos sargentos.",
+        "Sin embargo, si la tira sobrante mide menos de 2,5 o 3 cm, no tendrás palanca suficiente con los dedos para quebrarla limpia; en esas tiras estrechas es mucho más rápido y seguro pasar la sierra de calar o usar una guillotina."
+      ]
+    },
+    {
+      "id": "corte-en-frio-vs-invierno",
+      "heading": "Por qué la temperatura de la lama cambia la facilidad de quiebre",
+      "level": 2,
+      "paragraphs": [
+        "El PVC mezclado con piedra caliza se vuelve mucho más dúctil a 24 °C y bastante más quebradizo a 10 °C. Si cortas una lama fría recién entrada de la calle, puede astillarse de forma irregular al quebrarla.",
+        "Por eso es tan importante respetar las 24–48 horas de aclimatación de las cajas dentro de la vivienda a temperatura ambiente antes de empezar a cortar y montar."
+      ]
+    },
+    {
+      "id": "calculo-de-merma-y-herramientas",
+      "heading": "Cuántas cuchillas y qué porcentaje de merma calcular",
+      "level": 2,
+      "paragraphs": [
+        "Para un piso de unos 50 m², calcula gastar alrededor de 10 cuchillas trapezoidales (usando ambas puntas de cada hoja). Tener siempre filo nuevo es lo que evita accidentes por exceso de fuerza.",
+        "Y como algún corte en L siempre puede salir torcido en la primera prueba, incluye un 8–10 % de merma en tu pedido calculando exactamente las cajas con la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede cortar cualquier espesor de SPC con cúter?",
+      "answer": "Funciona muy bien en SPC estándar de 3,5 a 5,5 mm. A partir de 6,5–8 mm (especialmente si llevan base gruesa o núcleo WPC muy denso), quebrarlo a mano requiere mucha fuerza y es mucho más cómodo usar guillotina o sierra."
+    },
+    {
+      "question": "¿Qué hoja de sierra de calar es mejor para los cortes en L de SPC?",
+      "answer": "Las hojas para metal o plástico duro de diente muy fino (como la Bosch T118A o T101A) cortan el SPC sin astillar los bordes y aguantan mucho mejor el desgaste mineral que las hojas de madera."
+    },
+    {
+      "question": "¿Sirve la misma técnica score-and-snap para suelo laminado HDF?",
+      "answer": "No. El suelo laminado tiene un tablero de fibra de madera prensada (HDF) que no se puede marcar ni quebrar con cúter; requiere sierra de calar, circular o guillotina de palanca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

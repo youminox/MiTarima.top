@@ -1,0 +1,174 @@
+{
+  "id": 222,
+  "slug": "rematar-tarima-platos-ducha-inodoros-puertas-correderas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cómo Rematar Tarima o SPC contra Duchas, Inodoros y Correderas",
+  "metaDescription": "Guía práctica de sellado impermeable con cordón de fondo + silicona neutra en zonas húmedas y perfiles terminales junto a guías de terraza.",
+  "primaryKeyword": "rematar suelo vinilico plato ducha inodoro",
+  "secondaryKeywords": [
+    "sellar junta silicona bano spc",
+    "encuentro guia puerta corredera",
+    "cortar lama alrededor sanitario"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder rematar suelo vinilico plato ducha inodoro con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Vinílico SPC y Laminado Hidrófugo",
+    "thicknessOrSpec": "Junta elástica 5-8 mm + Silicona neutra / Perfil U",
+    "useCase": "Encuentros críticos en baños, cocinas y ventanales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los encuentros de tarima o suelo SPC contra platos de ducha, inodoros y puertas correderas nunca deben ir encolados ni pegados a tope: requieren una junta perimetral de dilatación de 5 a 8 mm. En zonas húmedas se rellena con cordón celular de polietileno y silicona neutra antimoho (o polímero MS), mientras que en guías de correderas se remata con perfil terminal en U de aluminio.",
+  "comparisonTable": {
+    "caption": "Soluciones técnicas de remate según el punto de encuentro",
+    "headers": [
+      "Punto de encuentro",
+      "Holgura de dilatación",
+      "Sistema de remate recomendado",
+      "Error frecuente a evitar"
+    ],
+    "rows": [
+      [
+        "Plato de ducha a ras o elevado",
+        "6 a 8 mm",
+        "Cordón de fondo Ø 8 mm + silicona neutra antimoho",
+        "Usar silicona acética o dejar la lama tocando el plato"
+      ],
+      [
+        "Inodoro apoyado en suelo",
+        "5 mm alrededor del pie",
+        "Recorte en plantilla + sellado elástico perimetral",
+        "Atornillar el inodoro apretando la lama contra la solera"
+      ],
+      [
+        "Guía de puerta corredera exterior",
+        "8 a 10 mm",
+        "Perfil terminal en U / L de aluminio atornillado o pegado",
+        "Rellenar solo con silicona en zona de paso y sol directo"
+      ],
+      [
+        "Bañera con faldón cerámico",
+        "6 a 8 mm",
+        "Cordón de fondo + masilla polímero MS pintable o transparente",
+        "Aplicar junta sin fondo, provocando adhesión en 3 caras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000",
+      "badge": "Aliado de Montaje",
+      "bestFor": "Ajustar las últimas lamas junto a sanitarios y mantener holguras uniformes con cuñas",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Incluye tirador metálico de acero para encajar lamas sin espacio de martillo",
+        "Taco de golpeo ergonómico para proteger lengüetas en zonas estrechas",
+        "30 cuñas separadoras para respetar la junta de dilatación"
+      ],
+      "pros": [
+        "El tirador metálico permite cerrar el clic justo contra el plato de ducha",
+        "Las cuñas garantizan los 5-8 mm exactos antes de aplicar el sellado"
+      ],
+      "cons": [
+        "No incluye copiador de contornos para dibujar la curva del inodoro"
+      ],
+      "analysis": "Al rematar un baño con suelo vinílico SPC o laminado hidrófugo, el espacio entre el plato de ducha y la pared opuesta suele ser reducido y dificulta golpear con maza. El kit Wolfcraft 6931000 resuelve el cierre del último tramo gracias a su barra tiradora metálica con base de fieltro, que tracciona la lama sin dañar el borde visto. Sus cuñas de ajuste ayudan además a fijar el hueco exacto de 6 a 8 mm antes de introducir el cordón de relleno y la silicona neutra.",
+      "queryES": "Wolfcraft 6931000 kit instalacion tarima",
+      "queryUS": "Wolfcraft laminate flooring installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sellado-plato-ducha",
+      "heading": "Remate impermeable contra el plato de ducha paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "El encuentro con el plato de ducha es el punto con mayor riesgo de filtración de toda la vivienda. Incluso en un suelo vinílico SPC 100 % impermeable, si el agua se cuela por la junta perimetral hacia debajo de las lamas, quedará estancada sobre la solera generando malos olores y moho.",
+        "Para lograr un sellado elástico duradero sin bloquear la dilatación térmica del suelo, la técnica profesional utiliza el principio de adhesión en dos caras mediante cordón de fondo de célula cerrada (backing rod)."
+      ],
+      "bullets": [
+        "Deja una separación limpia de 6 a 8 mm entre el borde cortado de la lama y el plato de ducha.",
+        "Introduce un cordón de polietileno expandido de 8 mm de diámetro a unos 4-5 mm por debajo del nivel superficial.",
+        "Pega cinta de carrocero en el borde del plato y en el borde del SPC para obtener un cordón recto.",
+        "Aplica silicona neutra sanitaria antimoho o sellador polímero MS hasta enrasar, alisa con el dedo jabonoso y retira las cintas en fresco."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Nunca utilices silicona acética sobre platos acrílicos o suelos vinílicos: su ácido acético puede decolorar el PVC y perder adherencia en menos de un año. Usa siempre silicona neutra o polímero MS."
+      }
+    },
+    {
+      "id": "inodoro-y-lavabo",
+      "heading": "Cómo instalar alrededor de un inodoro sin levantar ni bloquear el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Lo ideal en una reforma integral es desmontar el inodoro, colocar el suelo continuo dejando un margen de 8 mm alrededor del tubo de desagüe y volver a asentar la taza encima. Sin embargo, cuando el sanitario ya está fijo y sellado con cemento o silicona estructural, toca recortar las lamas alrededor de su base.",
+        "Para que la pieza quede perfecta, utiliza una plantilla de cartón o un copiador de contornos, transfiriendo la curva exacta a la lama con una holgura de 5 mm en todo el perímetro. Nunca cortes la lama a cero milímetros contra la porcelana: cualquier dilatación estival levantaría la junta."
+      ],
+      "bullets": [
+        "Si el inodoro lleva tornillos de anclaje al suelo, perfora la lama con una corona de 18-20 mm para que el tornillo pase libre sin aprisionar el pavimento.",
+        "Sella los 5 mm perimetrales entre la porcelana y el SPC con silicona neutra blanca o transparente."
+      ]
+    },
+    {
+      "id": "puertas-correderas-ventanales",
+      "heading": "Encuentro con guías de puertas correderas y ventanales de terraza",
+      "level": 2,
+      "paragraphs": [
+        "Junto a un ventanal corredero de aluminio o PVC se combinan dos factores exigentes: radiación solar directa que dilata el suelo y tránsito continuo de pisadas. Aquí la silicona sola suele despegarse o ensuciarse con rapidez.",
+        "La solución más limpia y resistente es instalar un perfil terminal (en U o en L de aluminio anodizado o lacado) pegado a la solera con adhesivo de montaje MS, dejando entre 8 y 10 mm de cámara interior para que la lama entre y salga libremente según los cambios de temperatura."
+      ],
+      "bullets": [
+        "En ventanales orientados al sur o con fuerte insolación, amplía la holgura oculta bajo el perfil terminal hasta 10 mm.",
+        "Si calculas la superficie total de tu baño o salón antes de comprar, recuerda sumar entre un 8 % y un 10 % de merma en la Calculadora de MiTarima.top debido a los recortes complejos alrededor de sanitarios."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-remates",
+      "heading": "Tres errores de remate que provocan levantamientos en baños",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de reclamaciones por abombamiento en baños de SPC o laminado hidrófugo no se deben a un defecto del material, sino a un bloqueo mecánico en los encuentros rígidos. Basta un solo punto donde la lama toque la pared o un tornillo atraviese el clic para impedir que todo el paño flote.",
+        "Revisa siempre todo el perímetro con una galga o una cuña de 6 mm antes de colocar los perfiles y aplicar el sellado elástico final."
+      ],
+      "bullets": [
+        "Aplicar adhesivo rígido o espuma de poliuretano dentro de la junta perimetral.",
+        "Atornillar topes de puerta atravesando la lama sin taladro previo sobredimensionado.",
+        "Olvidar el cordón de fondo bajo la silicona, lo que hace que la masilla se pegue al suelo base y se desgarre al dilatar."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Es mejor silicona neutra o polímero MS para sellar el suelo contra la ducha?",
+      "answer": "Ambos funcionan muy bien, aunque el polímero MS (como Pattex SP101 o Sikaflex) ofrece mayor resistencia mecánica al roce de la fregona y admite mejor el movimiento de dilatación sin agrietarse. En colores transparentes o blancos sanitarios, la silicona neutra antimoho mantiene un acabado algo más brillante."
+    },
+    {
+      "question": "¿Puedo poner tarima laminada normal alrededor de un plato de ducha?",
+      "answer": "No es recomendable. Una tarima laminada convencional sin núcleo hidrófugo ni sellado de cantos acabará hinchándose en las juntas por la condensación y las salpicaduras. En baños debes usar suelo vinílico SPC o laminado hidrófugo certificado para zonas húmedas."
+    },
+    {
+      "question": "¿Qué hago si el suelo nuevo queda más alto que la guía de la puerta corredera?",
+      "answer": "Debes instalar un perfil de transición o desnivel en rampa atornillado o pegado a la solera justo antes de la guía, evitando que el canto del suelo quede expuesto a golpes de pisada o al arrastre de la hoja corredera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

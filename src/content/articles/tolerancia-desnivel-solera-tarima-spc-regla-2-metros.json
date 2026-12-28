@@ -1,0 +1,181 @@
+{
+  "id": 43,
+  "slug": "tolerancia-desnivel-solera-tarima-spc-regla-2-metros",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Tolerancia Máxima de Desnivel para Tarima y SPC (Regla 2 mm)",
+  "metaDescription": "Cómo medir tu solera con regla de 2 metros, por qué el vinílico SPC tolera menos irregularidad que el laminado y cómo marcar zonas a corregir.",
+  "primaryKeyword": "desnivel maximo instalar tarima flotante",
+  "secondaryKeywords": [
+    "regla 2 mm en 2 metros",
+    "tolerancia planeidad suelo spc",
+    "comprobar baches solera"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder desnivel maximo instalar tarima flotante con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Solera, Laminado y SPC",
+    "thicknessOrSpec": "Regla 2 m: ≤ 2 mm (SPC) / 3 mm",
+    "useCase": "Inspección previa de planeidad"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tolerancia máxima de desnivel para instalar tarima flotante es de 2 a 3 mm medidos con una regla de albañil de 2 metros de longitud en suelo laminado HDF (8–10 mm), y de solo 2 mm estrictos en 2 metros para suelos vinílicos rígidos SPC o parquet multicapa. Si el hueco bajo la regla supera estas cifras, es obligatorio nivelar con mortero autonivelante antes de montar el suelo.",
+  "comparisonTable": {
+    "caption": "Tolerancia máxima de planimetría y humedad residual según tipo de suelo",
+    "headers": [
+      "Pavimento a instalar",
+      "Desnivel máx. (regla 2 m)",
+      "Desnivel máx. puntual (en 20 cm)",
+      "Humedad máx. solera (CM %)",
+      "Riesgo si se supera"
+    ],
+    "rows": [
+      [
+        "Laminado HDF 8–10 mm",
+        "≤ 3 mm",
+        "≤ 1 mm",
+        "≤ 2,0 % CM (cemento)",
+        "Efecto cama elástica, crujidos y apertura de clics"
+      ],
+      [
+        "Vinílico rígido SPC 4–6 mm",
+        "≤ 2 mm",
+        "≤ 0,5 mm",
+        "≤ 2,5 % CM",
+        "Rotura rápida de lengüetas clic y telegrafiado"
+      ],
+      [
+        "Vinílico autoadhesivo 2 mm",
+        "≤ 1 mm (liso espejo)",
+        "0 mm (sin juntas más de 1 mm)",
+        "≤ 2,0 % CM",
+        "Calca todas las irregularidades y se despega"
+      ],
+      [
+        "Parquet flotante multicapa",
+        "≤ 2 – 3 mm",
+        "≤ 1 mm",
+        "≤ 1,8 % CM",
+        "Sonido hueco y pandeo en testas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch UniversalHumid Medidor de Humedad + Regla de 2 Metros",
+      "badge": "Diagnóstico Previo",
+      "bestFor": "Verificar planimetría y humedad residual del soporte antes de instalar tarima o SPC",
+      "priceRange": "45 € – 65 €",
+      "keySpecs": [
+        "Medición de humedad por pines en madera blanda, madera dura y soleras de obra",
+        "Rango de lectura preciso con indicador LED semáforo (verde, ámbar, rojo)",
+        "Pantalla retroiluminada y calibración por grupos de densidad"
+      ],
+      "pros": [
+        "Detecta bolsas de humedad ocultas en tableros de madera y subsuelos antes de cerrar el piso",
+        "Evita instalar tarima sobre soleras recién niveladas que aún no han secado"
+      ],
+      "cons": [
+        "En hormigón endurecido se requiere medición CM o higrómetro capacitivo para certificación oficial",
+        "Los pines dejan dos micro-marcas en madera vista si no se pincha en zona oculta"
+      ],
+      "analysis": "Medir la solera solo con la vista engaña: un suelo de terrazo o mortero puede parecer plano y esconder un bache de 5 mm en el centro del salón o humedad residual atrapada tras una obra reciente. Combinar una regla de aluminio de 2 metros con un medidor fiable como el Bosch UniversalHumid permite descartar tanto las depresiones críticas que parten el clic del SPC como el exceso de humedad en rastreles o soportes previos que hincharían el laminado HDF en cuestión de semanas.",
+      "queryES": "Bosch UniversalHumid medidor humedad",
+      "queryUS": "Bosch UniversalHumid moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-desnivel-puntual-y-pendiente-general",
+      "heading": "Diferencia entre desnivel puntual (baches) y pendiente general de la sala",
+      "level": 2,
+      "paragraphs": [
+        "Muchos propietarios confunden que un piso esté inclinado respecto al nivel del mar con que tenga baches o panzas. Un pavimento flotante puede instalarse perfectamente sobre una habitación que tiene una pendiente continua y plana de 1 cm de punta a punta sin que el sistema clic sufra lo más mínimo, siempre que el plano sea liso.",
+        "Lo que destruye las uniones de una tarima son las irregularidades locales: hoyos, lomos en el mortero, resaltes en juntas de baldosas o desniveles bruscos donde la tabla queda apoyada en dos puntos y el centro queda en el aire. Cada vez que pisas sobre ese hueco, la lama flexa hacia abajo y somete a la lengüeta del clic a un esfuerzo de cizalla para el que no está diseñada."
+      ]
+    },
+    {
+      "id": "como-hacer-la-prueba-de-la-regla-de-2-metros",
+      "heading": "Cómo hacer la prueba de la regla de 2 metros paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Consigue un nivel de burbuja o regla recta de aluminio de 2 metros de longitud (nunca uses un nivel corto de 60 cm porque no detecta ondas largas). Apoya la regla en el suelo sin hacer fuerza hacia abajo y muévela en cuatro direcciones por cada estancia: a lo largo, a lo ancho y en las dos diagonales, prestando especial atención a los pasos de puerta y al centro del salón.",
+        "Donde veas luz pasar por debajo de la regla, introduce una galga de espesores o monedas calibradas (una moneda de 1 céntimo mide 1,67 mm; una de 1 euro mide 2,33 mm). Si la moneda de 1 euro entra holgada bajo la regla en un suelo donde vas a poner vinílico SPC, o si supera los 3 mm en un laminado, marca el contorno de esa zona con tiza o cinta de pintor."
+      ],
+      "bullets": [
+        "Revisa siempre los perímetros junto a los tabiques donde se retiró el rodapié antiguo: suele haber pegotes de yeso o cemento.",
+        "Comprueba las zonas de paso de puerta donde se unían dos suelos distintos.",
+        "Detecta crestas altas haciendo girar la regla como un balancín: si pivota sobre un bulto, marca la cresta para desbastarla."
+      ]
+    },
+    {
+      "id": "por-que-el-vinilico-spc-tolera-menos-desnivel-que-el-laminado",
+      "heading": "Por qué el vinílico SPC tolera menos desnivel que el laminado HDF",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el SPC se comercializa como un núcleo rígido mineral muy resistente, su espesor total suele ser de 4 a 5,5 mm, lo que deja una pestaña de clic mucho más fina y frágil (apenas 1,2–1,5 mm de material útil) que la de un laminado de 8 o 10 mm.",
+        "Si colocas un SPC de 4,5 mm sobre un bache de 4 mm en 2 metros, la tabla cederá ligeramente al pisar y la pestaña rígida de piedra-polímero se partirá en pocos meses con un chasquido seco. Además, la base IXPE integrada de 1 mm no absorbe baches grandes: está diseñada solo para micro-rugosidades de décimas de milímetro y aislamiento acústico."
+      ],
+      "callout": {
+        "label": "Error muy costoso",
+        "text": "Nunca intentes compensar un desnivel de 4 o 5 mm poniendo una base aislante de espuma más gruesa o doblando planchas XPS. La espuma se hunde bajo el peso de los muebles y acelera la rotura de las juntas."
+      }
+    },
+    {
+      "id": "como-corregir-baches-y-crestas-antes-de-instalar",
+      "heading": "Cómo corregir baches y crestas según el tamaño del defecto",
+      "level": 2,
+      "paragraphs": [
+        "Si solo tienes crestas puntuales de mortero o restos de adhesivo de un suelo anterior, puedes rebajarlas en seco con un disco de diamante de copa en amoladora (con aspiración) o con cincel plano. Si las depresiones ocupan menos de 0,5 m² y tienen entre 3 y 5 mm, basta con rellenarlas usando pasta niveladora tixotrópica o cemento cola flexible C2TE aplicado con llana lisa.",
+        "Cuando existen múltiples baches repartidos por toda la habitación o el desnivel supera los 4–5 mm en general, la única solución duradera y rápida es aplicar una capa continua de mortero autonivelante cementoso. Aprovecha también para revisar la medición exacta de tu superficie y calcular cajas sin quedarte corto en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "humedad-del-soporte-el-otro-enemigo-invisible",
+      "heading": "Humedad residual de la solera: el otro requisito que debes medir",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve tener una solera plana al milímetro si todavía retiene agua de obra o capilaridad. En soleras de mortero o cemento, la humedad residual debe ser inferior al 2,0 % CM (o 1,8 % CM si hay suelo radiante) antes de instalar tarima laminada o parquet, y nunca se debe omitir el film de polietileno de 200 micras como barrera de vapor.",
+        "Si has aplicado mortero autonivelante para corregir los baches de 3 a 5 mm, respeta estrictamente el tiempo de secado del fabricante (habitualmente 24 a 72 horas según el espesor y la ventilación) antes de extender el plástico y comenzar a montar las lamas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterio rápido para decidir si nivelar o instalar directo",
+    "paragraphs": [
+      "Si en toda la habitación ninguna holgura bajo la regla de 2 metros supera los 2 mm (para SPC) o 3 mm (para laminado de 8 mm), puedes limpiar, poner barrera de vapor y empezar a instalar.",
+      "Si detectas zonas donde entra holgadamente una moneda de 1 euro (2,33 mm) bajo la regla y vas a poner SPC, dedica una tarde a aplicar autonivelante o emplastecer esos baches antes de abrir las cajas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La base aislante XPS de 5 mm corrige desniveles de 4 o 5 mm?",
+      "answer": "No. Las bases aislantes de 3 a 5 mm están diseñadas para absorber pequeñas rugosidades puntuales de 1 a 2 mm (como granos de arena o juntas de baldosa), nunca depresiones anchas o baches profundos."
+    },
+    {
+      "question": "¿Puedo poner tarima sobre un suelo que está inclinado pero liso?",
+      "answer": "Sí. Mientras el suelo sea plano (sin baches ni lomos superiores a 2–3 mm bajo la regla de 2 metros), una pendiente continua de la estancia no afecta al funcionamiento del sistema clic."
+    },
+    {
+      "question": "¿Qué pasa si instalo SPC sobre baldosas con juntas profundas?",
+      "answer": "Si las juntas entre baldosas miden más de 4 mm de ancho o más de 2 mm de profundidad, con el tiempo pueden marcarse en la superficie del SPC o debilitar los clics que coincidan encima; conviene emplastecerlas previamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

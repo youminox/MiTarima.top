@@ -1,0 +1,215 @@
+{
+  "id": 165,
+  "slug": "suelos-vinilicos-autoadhesivos-impermeables-banos-cocinas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Suelos Vinílicos Autoadhesivos para Baños y Cocinas sin Obra",
+  "metaDescription": "Qué modelos autoadhesivos soportan humedad, vapor y fregado frecuente en cocinas y baños, y cómo sellar su perímetro con silicona neutra.",
+  "primaryKeyword": "suelo vinilico autoadhesivo bano cocina",
+  "secondaryKeywords": [
+    "renovar suelo bano sin obra",
+    "losetas adhesivas resistentes agua",
+    "pegado sobre azulejo cocina"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre suelo vinilico autoadhesivo bano cocina",
+  "amazonBrandsModels": [
+    "Gerflor Senso Self-Adhesive",
+    "Art3d Lamas Impermeables",
+    "FloorPops Peel & Stick"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Vinilo Autoadhesivo PVC (Peel & Stick)",
+    "thicknessOrSpec": "Espesor 1.5 - 2.0 mm | Impermeable | Corte con cúter",
+    "useCase": "Renovación rápida de baños y cocinas sin desescombrar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los suelos vinílicos autoadhesivos de PVC (2 mm de espesor y capa de uso mínima de 0,20 mm) permiten renovar un baño o una cocina en una tarde sin quitar el gres antiguo ni cepillar puertas. Modelos como Gerflor Senso Self-Adhesive destacan por su adhesivo acrílico estable frente al vapor y el fregado diario, siempre que apliques imprimación sobre las juntas de baldosa y selles todo el perímetro con silicona neutra antimoho.",
+  "comparisonTable": {
+    "caption": "Comparativa de suelos vinílicos autoadhesivos aptos para cocinas y baños",
+    "headers": [
+      "Modelo",
+      "Formato y espesor",
+      "Capa de uso",
+      "Resistencia al agua",
+      "Ideal para"
+    ],
+    "rows": [
+      [
+        "Gerflor Senso Self-Adhesive",
+        "Lamas / Losetas 2 mm",
+        "0,20 mm (Uso doméstico intenso)",
+        "100 % PVC impermeable",
+        "Baños completos y cocinas de uso diario"
+      ],
+      [
+        "Art3d Lamas Impermeables",
+        "Lamas 91x15 cm (1,5-1,8 mm)",
+        "0,15 – 0,20 mm",
+        "PVC resistente a humedad",
+        "Cocinas y aseos de presupuesto ajustado"
+      ],
+      [
+        "FloorPops Peel & Stick",
+        "Losetas 30x30 cm (1,5 mm)",
+        "0,15 mm",
+        "Vinilo lavable (uso moderado)",
+        "Aseos de cortesía y pisos de alquiler"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gerflor Senso Self-Adhesive",
+      "badge": "Mejor Calidad y Agarre",
+      "bestFor": "Baños y cocinas principales donde buscas durabilidad de varios años",
+      "priceRange": "34 € – 46 € (caja ~2,2 m²)",
+      "keySpecs": [
+        "Espesor total de 2,0 mm con capa de desgaste transparente de 0,20 mm",
+        "Tratamiento superficial PUR+ resistente a manchas de grasa y productos de limpieza",
+        "Clasificación antideslizante R9/R10 segura incluso con pies húmedos"
+      ],
+      "pros": [
+        "Adhesivo acrílico de alta cohesión que no resbala con el calor de la cocina",
+        "Textura microrelieve realista con bordes biselados muy discretos",
+        "Fabricación europea libre de ftalatos y bajas emisiones (A+)"
+      ],
+      "cons": [
+        "Precio por metro cuadrado superior al de marcas genéricas de Amazon",
+        "Exige imprimación previa si se pega sobre gres con juntas profundas"
+      ],
+      "analysis": "Gerflor Senso Self-Adhesive es la referencia en suelos autoadhesivos para estancias húmedas porque combina un espesor sólido de 2 mm con un adhesivo acrílico sensible a la presión que resiste mucho mejor el vapor de la ducha y el fregado semanal que las lamas finas de importación. Su tratamiento superficial PUR+ evita que las salpicaduras de aceite, café o lejía diluida amarilleen el diseño. Al instalarlo sobre gres cerámico antiguo en una cocina, sus 2 mm de cuerpo ayudan a disimular micro-irregularidades, aunque si las juntas de las baldosas superan 2 mm de ancho o profundidad conviene pasar antes una masilla alisadora fina para que no se calquen con el tiempo. Se corta fácilmente marcando con cúter de hoja trapezoidal y doblando la pieza.",
+      "queryES": "Gerflor Senso Self-Adhesive suelo vinilico autoadhesivo",
+      "queryUS": "Gerflor Senso self adhesive vinyl floor planks"
+    },
+    {
+      "name": "Art3d Lamas Impermeables",
+      "badge": "Mejor Relación Precio",
+      "bestFor": "Cocinas medianas y lavaderos con presupuesto contenido",
+      "priceRange": "28 € – 38 € (caja 1,5 - 2,2 m²)",
+      "keySpecs": [
+        "Formato lama imitación madera de 91,4 x 15,2 cm",
+        "Núcleo de PVC flexible impermeable de 1,5 a 1,8 mm",
+        "Reverso autoadhesivo con papel protector cuadriculado"
+      ],
+      "pros": [
+        "Muy fácil de cortar alrededor de sanitarios y bajantes con tijeras fuertes o cúter",
+        "Amplia variedad de tonos roble claro, gris nórdico y nogal",
+        "Coste reducido para reformas rápidas sin inversión elevada"
+      ],
+      "cons": [
+        "Al ser ligeramente más fino (1,5-1,8 mm), calca antes juntas anchas de baldosa",
+        "Conviene reforzar zonas húmedas con imprimación acrílica previa"
+      ],
+      "analysis": "Las lamas autoadhesivas Art3d son una de las opciones más populares en Amazon para cambiar el aspecto de una cocina anticuada en un fin de semana. Su formato alargado imitación madera aporta continuidad visual y resulta muy manejable para rodear muebles bajos o patas de electrodomésticos. Aunque su soporte es 100 % vinilo impermeable, su espesor algo menor que el de Gerflor exige una base bien limpia, desengrasada y sin juntas de azulejo muy hundidas. Si las pegas en un baño completo, tómate el tiempo de pasar un rodillo de presión manual por todas las juntas para activar al máximo el pegamento y sella el encuentro con la bañera o el plato de ducha.",
+      "queryES": "Art3d suelo vinilico autoadhesivo impermeable",
+      "queryUS": "Art3d peel and stick vinyl floor planks waterproof"
+    },
+    {
+      "name": "FloorPops Peel & Stick",
+      "badge": "Estilo Hidráulico / Aseos",
+      "bestFor": "Aseos de cortesía, baños pequeños y estética hidráulica sin obra",
+      "priceRange": "18 € – 26 € (pack 10 losetas / 0,9 m²)",
+      "keySpecs": [
+        "Losetas cuadradas de 30,5 x 30,5 cm fáciles de alinear en cuadrícula",
+        "Acabado vinílico texturizado lavable de 1,5 mm de espesor",
+        "Diseños geométricos, mármol y baldosa hidráulica clásica"
+      ],
+      "pros": [
+        "Estética decorativa de alto impacto para baños pequeños de 2-4 m²",
+        "Instalación intuitiva en cuadrícula sin escalonados complejos",
+        "Fácil sustitución de una loseta puntual aplicando calor suave con secador"
+      ],
+      "cons": [
+        "Menor resistencia a tráfico intenso o arrastre de sillas pesadas",
+        "Las esquinas de 90° exigen precisión milimétrica para no dejar rendijas"
+      ],
+      "analysis": "Si quieres transformar un aseo pequeño con estética de baldosa hidráulica o mármol blanco sin meter albañiles, las losetas FloorPops Peel & Stick cumplen con nota. Al medir 30x30 cm, resultan comodísimas de manejar en espacios reducidos alrededor del inodoro y el lavabo. Eso sí, no están pensadas para cocinas de uso muy intensivo ni para soportar patas metálicas afiladas sin protección; funcionan mucho mejor en aseos de cortesía o lavaderos poco transitados. Al tener cuatro esquinas por loseta, asegúrate de desengrasar el suelo antiguo con alcohol isopropílico y apretar bien cada cruce para que el agua de fregado no se cuele entre piezas.",
+      "queryES": "FloorPops losetas vinilicas autoadhesivas",
+      "queryUS": "FloorPops peel and stick floor tiles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-del-azulejo-antiguo",
+      "heading": "Cómo preparar el gres o terrazo antiguo antes de pegar vinilo autoadhesivo",
+      "level": 2,
+      "paragraphs": [
+        "El 90 % de los problemas de despegue en baños y cocinas no provienen del adhesivo de la lama, sino de una preparación deficiente del soporte. En cocinas siempre existe una película invisible de grasa aerosolizada; en baños, restos de suavizante, jabón o silicona que actúan como desmoldeantes.",
+        "Antes de despegar el primer papel protector, friega el suelo con un desengrasante alcalino o agua con amoníaco, aclara con agua limpia y deja secar completamente. Si las juntas de las baldosas miden más de 2-3 mm de ancho o tienen más de 1 mm de profundidad, rellénalas con una pasta alisadora rápida para evitar que el dibujo de la cuadrícula se marque sobre el vinilo tras unas semanas de uso."
+      ],
+      "bullets": [
+        "Aplica una mano fina de imprimación acrílica (como Gerflor Primer o similar) si el gres es muy brillante.",
+        "Aclimata las cajas cerradas 24 horas dentro del baño o cocina a 18-24 °C antes de empezar."
+      ]
+    },
+    {
+      "id": "sellado-perimetral-con-silicona-neutra",
+      "heading": "Sellado perimetral con silicona neutra: la clave en baños y duchas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las lamas de PVC son 100 % impermeables, el agua líquida puede colarse por el borde de las paredes, alrededor de la base del inodoro o junto al plato de ducha y debilitar el adhesivo trasero con el paso del tiempo.",
+        "Por ello, una vez instaladas todas las piezas y rodadas con fuerza, aplica un cordón fino y continuo de silicona neutra antimoho (transparente o del color del zócalo) en todo el perímetro del baño, rodeando el pie del WC y el encuentro con el plato de ducha. Evita fregar con agua abundante durante las primeras 48 horas para que el adhesivo alcance su curado completo."
+      ],
+      "callout": {
+        "label": "Regla de instalador",
+        "text": "Nunca uses fregona empapada ni limpiadores a vapor (vaporeta) sobre suelos vinílicos autoadhesivos: el calor extremo de 100 °C reblandece el pegamento acrílico y provoca levantamientos en las puntas."
+      }
+    },
+    {
+      "id": "autoadhesivo-vs-spc-clic-en-estancias-humedas",
+      "heading": "Cuándo elegir vinilo autoadhesivo y cuándo saltar a SPC clic",
+      "level": 2,
+      "paragraphs": [
+        "El vinilo autoadhesivo gana por goleada cuando tienes puertas blindadas o de paso que rozarían si subes el suelo 5-6 mm, cuando buscas una reforma muy económica (menos de 20-25 €/m²) o cuando necesitas terminar en un par de horas sin herramientas eléctricas.",
+        "En cambio, si tu suelo antiguo tiene baldosas rotas, sueltas o muy desniveladas, o si buscas un pavimento para más de 15 años en una cocina familiar muy batallada, te compensará invertir en lamas rígidas SPC de clic de 5 mm con base IXPE. Puedes calcular fácilmente cuántas cajas necesitas para cualquiera de los dos sistemas en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "mantenimiento-diario-y-limpieza-en-zonas-humedas",
+      "heading": "Mantenimiento diario y trucos para prolongar la vida del adhesivo",
+      "level": 2,
+      "paragraphs": [
+        "Durante las primeras 48 horas tras pegar las lamas, evita fregar con agua o arrastrar electrodomésticos pesados como la lavadora o el frigorífico; utiliza deslizadores de fieltro o cartón grueso si tienes que recolocarlos. A partir del tercer día, el adhesivo acrílico habrá alcanzado su cohesión definitiva.",
+        "Para la limpieza habitual en baños y cocinas, emplea mopa de microfibra bien escurrida y jabón neutro para suelos vinílicos. Evita productos abrasivos, acetona o limpiadores a vapor que puedan resecar los bordes de las lamas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave al comprar suelos autoadhesivos para zonas húmedas",
+    "paragraphs": [
+      "Exige siempre un espesor mínimo de 1,8 a 2 mm si vas a pegar sobre cerámica con juntas; las láminas ultrafinas de 0,8-1 mm tipo pegatina solo funcionan bien sobre superficies totalmente lisas como un cemento pulido o un tablero DM.",
+      "Verifica también la capa de uso transparente: para cocinas y baños domésticos busca al menos 0,15-0,20 mm y acabado mate texturizado con clasificación antideslizante R9 o R10, evitando superficies muy brillantes que resultan resbaladizas al salir de la ducha."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede pegar suelo vinílico autoadhesivo directamente sobre azulejos con junta?",
+      "answer": "Sí, siempre que las baldosas estén firmes y las juntas sean estrechas (1-2 mm) y poco profundas. Si tienen más de 2-3 mm de hueco, conviene alisar previamente las juntas con masilla niveladora para que no se marquen por transparencia."
+    },
+    {
+      "question": "¿Aguanta el adhesivo el agua de salir de la ducha o de fregar?",
+      "answer": "Sí, los modelos de PVC con adhesivo acrílico de calidad soportan salpicaduras y fregado con mopa húmeda, siempre que selles el perímetro y la base de los sanitarios con silicona neutra antimoho y no uses agua hirviendo ni vaporeta."
+    },
+    {
+      "question": "¿Se puede quitar en el futuro si vivo de alquiler?",
+      "answer": "Se puede retirar aplicando calor moderado con un secador de pelo o pistola de aire suave para ablandar el adhesivo y tirando despacio de cada lama. Los restos de cola sobre el gres original se limpian con disolvente cítrico o alcohol."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": 179,
+  "slug": "planchas-aislantes-xps-5mm-niveladoras",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Planchas Aislantes XPS de 5 mm para Suelos Fríos e Irregulares",
+  "metaDescription": "Cuándo elegir planchas rígidas de poliestireno extruido XPS de 5 mm para aislar del frío y absorber pequeñas imperfecciones de solera.",
+  "primaryKeyword": "planchas aislantes xps 5 mm nivelar",
+  "secondaryKeywords": [
+    "poliestireno extruido tarima flotante",
+    "aislar suelo frio planta baja",
+    "placas xps 5 mm amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre planchas aislantes xps 5 mm nivelar",
+  "amazonBrandsModels": [
+    "Arbiton Secura Extra Aquastop Smart 5 mm",
+    "Cezar XPS 5 mm",
+    "Arbiton Izo-Floor Plus 5 mm"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Planchas Poliestireno Extruido XPS 5 mm",
+    "thicknessOrSpec": "Espesor 5 mm | CS 80-90 kPa | Valor PC3 (hasta 3 mm)",
+    "useCase": "Aislamiento térmico máximo y absorción de juntas en laminado/parquet"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las planchas aislantes XPS de 5 mm son la mejor base para tarima laminada y parquet flotante en viviendas frías sin suelo radiante (plantas bajas, pisos sobre garajes o habitaciones orientadas al norte) donde además necesitas absorber juntas de baldosa o pequeños baches de hasta 2,5-3 mm. Modelos como Arbiton Secura Extra Aquastop Smart 5 mm agilizan la obra al integrar barrera de vapor y formato plegable en acordeón, mientras que Cezar XPS 5 mm destaca por su precio económico.",
+  "comparisonTable": {
+    "caption": "Comparativa de las mejores planchas XPS de 5 mm para tarima flotante",
+    "headers": [
+      "Modelo",
+      "Formato",
+      "Barrera vapor integrada",
+      "Resistencia compresión (CS)",
+      "Corrección puntual (PC)"
+    ],
+    "rows": [
+      [
+        "Arbiton Secura Extra Aquastop Smart 5 mm",
+        "Acordeón plegable 3 en 1",
+        "Sí (film metalizado + cinta)",
+        "≥ 90 kPa",
+        "PC3 (hasta 3 mm)"
+      ],
+      [
+        "Cezar XPS 5 mm",
+        "Placas sueltas (50x100 / 59x79 cm)",
+        "No (requiere film PE aparte)",
+        "≥ 60-80 kPa",
+        "PC3 (≈ 2,5 mm)"
+      ],
+      [
+        "Arbiton Izo-Floor Plus 5 mm",
+        "Placas rígidas ranuradas",
+        "No (requiere film PE aparte)",
+        "≥ 80 kPa",
+        "PC3 (hasta 2,8 mm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Más Completa 3 en 1",
+      "bestFor": "Plantas bajas, pisos sobre locales fríos y reformas rápidas sin film aparte",
+      "priceRange": "38 € – 52 € (paquete 5,5 m²)",
+      "keySpecs": [
+        "Formato plegable tipo acordeón con líneas de corte impresas cada 5 cm",
+        "Barrera de vapor SD > 75 m integrada con solapa y tira autoadhesiva",
+        "Resistencia a la compresión CS 90 kPa y aislamiento térmico R ≈ 0,18 m²K/W"
+      ],
+      "pros": [
+        "Ahorra tiempo y errores al unificar manta XPS, barrera de vapor y cinta de unión",
+        "Celdilla densa que mantiene la estabilidad de clics en tarimas de 8-12 mm",
+        "Excelente confort térmico bajo los pies desde el primer día"
+      ],
+      "cons": [
+        "Precio por m² superior al de las placas XPS básicas sin barrera de vapor",
+        "No apta para suelos vinílicos SPC ni calefacción radiante"
+      ],
+      "analysis": "La Arbiton Secura Extra Aquastop Smart de 5 mm es la referencia cuando buscas máximo aislamiento térmico y rapidez de instalación en una sola compra. Frente a las placas sueltas tradicionales que se mueven al pisar mientras colocas las lamas, este sistema viene plegado en abanico (despliegas varios metros en segundos) e incluye la lámina barrera de vapor plateada con solapa autoadhesiva incorporada. Su resistencia a la compresión de 90 kPa supera el mínimo de la norma europea para laminados domésticos, evitando el efecto esponja bajo sofás o estanterías. Además, las ranuras y cuadrículas impresas facilitan cortar con cúter alrededor de pilares y marcos sin desperdiciar material.",
+      "queryES": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "queryUS": "Arbiton Secura Extra 5mm XPS underlayment"
+    },
+    {
+      "name": "Cezar XPS 5 mm",
+      "badge": "Mejor Precio por m²",
+      "bestFor": "Presupuestos ajustados en habitaciones grandes sobre forjados secos",
+      "priceRange": "22 € – 34 € (paquete 5 - 7 m²)",
+      "keySpecs": [
+        "Placas independientes de poliestireno extruido de 5 mm",
+        "Superficie lisa o ligeramente acanalada según lote",
+        "Fácil corte con cúter estándar de hoja ancha"
+      ],
+      "pros": [
+        "Coste muy contenido por metro cuadrado para grandes superficies",
+        "Aisla eficazmente del frío ascendente de soleras de terrazo o gres",
+        "Fácil de transportar en paquetes ligeros"
+      ],
+      "cons": [
+        "No incluye barrera de vapor ni cinta adhesiva: debes comprarlas aparte",
+        "Las placas sueltas requieren encintar todas las juntas para que no se abran al montar"
+      ],
+      "analysis": "Las planchas Cezar XPS de 5 mm son la opción clásica económica cuando ya dispones de film de polietileno para la humedad (o instalas sobre un subsuelo de madera en planta alta donde no se usa barrera plástica). Al venir en placas individuales manejables, se adaptan bien a pasillos estrechos o habitaciones con muchos recovecos. Su única exigencia práctica es colocarlas siempre a matajunta (como ladrillos, en ángulo de 45° respecto a las lamas) y unir todas las placas con cinta americana o de aluminio para evitar que se monten unas encima de otras al deslizar la tarima.",
+      "queryES": "Cezar planchas XPS 5 mm tarima",
+      "queryUS": "Cezar 5mm XPS foam underlayment boards"
+    },
+    {
+      "name": "Arbiton Izo-Floor Plus 5 mm",
+      "badge": "Placas Rígidas Tradicionales",
+      "bestFor": "Instaladores que prefieren placas individuales de alta densidad sin plástico pegado",
+      "priceRange": "26 € – 38 € (paquete 5 - 6 m²)",
+      "keySpecs": [
+        "Poliestireno extruido de alta densidad (CS ≥ 80 kPa) en placas sueltas",
+        "Buena atenuación acústica de impacto (hasta 20 dB según ensayo)",
+        "Estabilidad dimensional garantizada bajo cargas estáticas"
+      ],
+      "pros": [
+        "Muy firme al pisar, ideal para parquet multicapa flotante de 14 mm",
+        "Permite decidir si poner film barrera de vapor debajo según el soporte"
+      ],
+      "cons": [
+        "Montaje algo más lento que el formato plegable Smart",
+        "Requiere cinta de unión en todas las juntas entre placas"
+      ],
+      "analysis": "Arbiton Izo-Floor Plus 5 mm ofrece la misma calidad de poliestireno extruido de alta densidad que la serie Secura pero en formato de placas tradicionales sin barrera de vapor integrada. Es una alternativa excelente si instalas sobre un subsuelo de madera o tableros OSB (donde poner plástico debajo está prohibido por riesgo de condensación) o si simplemente prefieres colocar un film de polietileno continuo independiente debajo de las placas.",
+      "queryES": "Arbiton Izo Floor Plus 5 mm XPS",
+      "queryUS": "Arbiton Izo-Floor 5mm XPS underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-compensa-elegir-xps-de-5-mm",
+      "heading": "Cuándo elegir planchas XPS de 5 mm frente a mantas finas de 2-3 mm",
+      "level": 2,
+      "paragraphs": [
+        "Las planchas de poliestireno extruido (XPS) de 5 mm no son un aislante universal para cualquier suelo, pero son imbatibles en tres escenarios concretos: viviendas en planta baja o encima de garajes sin aislar, pisos antiguos con terrazo o gres muy frío, y estancias con juntas de baldosa anchas donde una manta fina de 2 mm dejaría notar los huecos.",
+        "Su estructura de celda cerrada atrapa aire estanco en su interior, multiplicando la resistencia térmica (R ≈ 0,14-0,18 m²K/W) frente al foam básico. Al caminar descalzo en invierno sobre tarima laminada con XPS de 5 mm debajo, la sensación térmica mejora drásticamente."
+      ],
+      "bullets": [
+        "Atenuación del ruido de impacto hacia el vecino inferior de entre 19 y 21 dB.",
+        "Absorción de resaltes puntuales de hasta 2,5-3 mm sin necesidad de pasta niveladora."
+      ]
+    },
+    {
+      "id": "reglas-de-instalacion-en-diagonal-y-matajunta",
+      "heading": "Cómo colocar las placas XPS para que no coincidan con las juntas de la tarima",
+      "level": 2,
+      "paragraphs": [
+        "Si instalas placas sueltas de XPS de 5 mm (como Cezar o Izo-Floor), nunca las alinees en el mismo sentido que las lamas de tu tarima: si una junta entre placas coincide exactamente debajo de una junta de clic, ese borde perderá apoyo.",
+        "Colócalas en diagonal a 45° respecto a la dirección de la tarima o en sentido perpendicular a matajunta (desplazando cada fila media placa). Pega todas las uniones entre placas con cinta de polipropileno o aluminio sin solapar jamás una placa encima de otra."
+      ],
+      "callout": {
+        "label": "Precaución crítica",
+        "text": "Revisa la altura de las puertas de paso antes de comprar XPS de 5 mm: sumando 5 mm de base + 8 mm de laminado subes 13 mm el nivel del suelo, lo que suele exigir cepillar la parte inferior de las hojas de madera."
+      }
+    },
+    {
+      "id": "calculo-de-paquetes-y-compatibilidad",
+      "heading": "Compatibilidad con suelos y cálculo exacto de paquetes",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda la regla de oro: el XPS de 5 mm es apto para tarima laminada (8-12 mm) y parquet multicapa flotante (12-15 mm), pero está prohibido bajo suelos vinílicos SPC de clic de 4-5 mm y sobre calefacción por suelo radiante. Para calcular con precisión cuántos paquetes de 5,5 o 6 m² necesitas junto con tu tarima, apóyate en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "xps-5-mm-vs-fibra-de-madera-prensada",
+      "heading": "Planchas XPS de 5 mm frente a tableros de fibra de madera (Wood Fiber)",
+      "level": 2,
+      "paragraphs": [
+        "Una alternativa ecológica al XPS de 5 mm son las placas verdes de fibra de madera prensada (habitualmente de 4 a 5,5 mm). La fibra de madera ofrece una pisada ligeramente más pesada y natural en pisos altos con vecinos debajo, y además es transpirable sobre subsuelos de madera.",
+        "Sin embargo, en plantas bajas sobre hormigón con riesgo de humedad residual o en estancias húmedas, el XPS de 5 mm de celda cerrada gana claramente: no absorbe agua, se corta limpio con cúter sin soltar polvo de viruta y aporta mayor resistencia térmica frente al frío del forjado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar en la ficha técnica de unas planchas XPS 5 mm",
+    "paragraphs": [
+      "Exige siempre que el fabricante declare una resistencia a la compresión (valor CS) mínima de 60 kPa, y preferiblemente de 80 a 90 kPa si tienes muebles pesados o sillas con ruedas. Las placas XPS de embalaje baratas sin certificar se aplastan y provocan holguras en los clics.",
+      "Valora también si te compensa pagar algo más por un sistema 3 en 1 con barrera de vapor integrada (como Arbiton Secura Smart) frente a comprar las placas sueltas más el rollo de plástico PE y la cinta adhesiva por separado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner planchas XPS de 5 mm si tengo calefacción por suelo radiante?",
+      "answer": "No. Con 5 mm de espesor el poliestireno extruido actúa como aislante térmico y frena el paso del calor hacia la habitación, disparando el consumo de la caldera. Para suelo radiante usa bases finas de alta conductividad (1,5-2 mm de poliuretano mineral)."
+    },
+    {
+      "question": "¿Sirven para suelo vinílico SPC?",
+      "answer": "No. Los clics finos de 4-5 mm del vinilo SPC requieren bases muy delgadas y ultradensas (máximo 1,5 mm y > 400 kPa) para no partirse."
+    },
+    {
+      "question": "¿Cuántos metros cuadrados trae normalmente un paquete de XPS 5 mm?",
+      "answer": "Depende de la marca: los paquetes más habituales en Amazon cubren entre 5 m² y 6,25 m². Comprueba siempre la cobertura exacta en el título antes de hacer el pedido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": 46,
+  "slug": "como-elegir-base-aislante-tarima-segun-suelo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Cómo Elegir la Base Aislante Correcta según tu Vivienda",
+  "metaDescription": "Guía definitiva comparando espuma PE, planchas XPS, corcho y poliuretano-mineral según si buscas aislar frío, ruido de pisadas o suelo radiante.",
+  "primaryKeyword": "como elegir base aislante suelo laminado",
+  "secondaryKeywords": [
+    "foam vs xps vs corcho vs pum",
+    "grosor ideal manta tarima",
+    "tabla comparativa bases aislantes"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como elegir base aislante suelo laminado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Bases Aislantes (PE, XPS, Corcho, PUM)",
+    "thicknessOrSpec": "1,5 mm a 5 mm (CS >= 60–400 kPa)",
+    "useCase": "Acústica, térmica y soporte clic"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elegir la base aislante correcta, prioriza la resistencia a la compresión (CS en kPa) y el objetivo de tu vivienda: usa planchas XPS de 3–5 mm para aislar del frío en plantas bajas sobre gres, poliuretano-mineral (PUM) de 1,5–2 mm si tienes suelo radiante o quieres reducir el ruido de taconeo dentro de casa (RWS), corcho de alta densidad si buscas ecología y evita la espuma PE básica de 2 mm porque se aplasta en pocos años.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de materiales de base aislante según norma EN 16354",
+    "headers": [
+      "Material de la base",
+      "Espesor típico",
+      "Compresión (CS)",
+      "Aislamiento térmico (R)",
+      "Ideal para..."
+    ],
+    "rows": [
+      [
+        "Espuma PE básica (Foam)",
+        "2 – 3 mm",
+        "10 – 25 kPa (baja)",
+        "0,04 – 0,06 m²K/W",
+        "Solo reformas low-cost de corta duración"
+      ],
+      [
+        "Poliestireno Extruido (XPS)",
+        "3 – 5 mm",
+        "60 – 100 kPa",
+        "0,10 – 0,18 m²K/W",
+        "Plantas bajas frías, aislar de garajes y nivelar 2–3 mm"
+      ],
+      [
+        "Poliuretano-Mineral (PUM)",
+        "1,5 – 2 mm",
+        "200 – 400 kPa (alta)",
+        "0,01 – 0,02 m²K/W",
+        "Suelo radiante, máxima acústica interna (RWS) y SPC"
+      ],
+      [
+        "Corcho natural aglomerado",
+        "2 – 3 mm",
+        "150 – 250 kPa",
+        "0,04 – 0,06 m²K/W",
+        "Viviendas sostenibles, parquet multicapa y buen confort"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec 1000 / Acoustic PUM Base Aislante",
+      "badge": "Máximo Rendimiento Acústico",
+      "bestFor": "Suelo radiante, reducción del ruido de pisadas en la propia estancia y protección total del clic",
+      "priceRange": "38 € – 52 € (rollo 8 m²)",
+      "keySpecs": [
+        "Base pesada de poliuretano-mineral (PUM) con altísima densidad",
+        "Resistencia térmica ultrabaja (0,006 m²K/W) ideal para calefacción radiante",
+        "Resistencia a la compresión > 200 kPa que protege las pestañas del clic"
+      ],
+      "pros": [
+        "Elimina el sonido hueco a «plástico» al caminar con calzado duro",
+        "Ahorra energía en suelo radiante respecto a mantas de espuma o XPS"
+      ],
+      "cons": [
+        "No absorbe irregularidades grandes del suelo (requiere solera plana)",
+        "Precio por m² superior al de un rollo básico de espuma PE"
+      ],
+      "analysis": "La diferencia acústica y mecánica entre una espuma blanca económica de 2 mm y una base mineral pesada de poliuretano-mineral (PUM) se nota desde la primera pisada. Mientras la espuma PE se comprime bajo el peso de los muebles y deja el clic sin apoyo, la gama Multiprotec de Arbiton supera los 200 kPa de resistencia a la compresión, transmite el calor del suelo radiante prácticamente sin pérdidas y reduce drásticamente el ruido reflejado de tacones y uñas de mascotas.",
+      "queryES": "Arbiton Multiprotec 1000 base aislante",
+      "queryUS": "Arbiton Multiprotec acoustic underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "resistencia-a-la-compresion-kpa-el-dato-que-nadie-mira",
+      "heading": "Resistencia a la compresión (CS en kPa): el dato que protege tu clic",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de compradores elige la manta mirando únicamente el grosor en milímetros, pensando que «cuanto más gruesa, mejor». En realidad, el parámetro técnico que evita que las juntas de tu tarima se abran o crujan al cabo de dos años es la resistencia a la compresión (CS), medida en kilopascales (kPa) bajo la norma EN 16354.",
+        "Una espuma de polietileno básica de 2 mm suele tener apenas 10–20 kPa: con el peso de un sofá o el tráfico diario se aplasta hasta quedar como un papel y deja el sistema clic bailando en el aire. Para una vivienda habitual en laminado exige al menos 60–90 kPa; en zonas de mucho tráfico o bajo suelos vinílicos SPC exige entre 200 y 400 kPa."
+      ]
+    },
+    {
+      "id": "ruido-de-impacto-is-vs-ruido-reflejado-rws",
+      "heading": "Acústica: ruido al vecino de abajo (IS) vs ruido en tu salón (RWS)",
+      "level": 2,
+      "paragraphs": [
+        "Existen dos mediciones acústicas distintas en la ficha de una base aislante. La reducción del sonido de impacto (IS, medida en dB) indica cuánto ruido deja de escuchar el vecino del piso inferior cuando caminas. Casi todas las bases XPS y PE rondan los 18–21 dB de mejora.",
+        "Sin embargo, el confort dentro de tu propia casa depende del sonido reflejado al caminar (RWS, expresado en % de reducción). Las bases blandas de espuma o XPS de 5 mm suelen sonar más huecas («efecto tambor») dentro de la habitación, mientras que las mantas densas de poliuretano-mineral (PUM) reducen hasta un 25–30 % ese sonido hueco y dan sensación de tarima pegada."
+      ],
+      "callout": {
+        "label": "Regla para pisos con suelo radiante",
+        "text": "Si tienes calefacción por suelo radiante, nunca uses XPS de 3–5 mm ni corcho grueso: su resistencia térmica (R) frena el calor y dispara la factura. Elige siempre PUM de 1,5 mm con R inferior a 0,015 m²K/W."
+      }
+    },
+    {
+      "id": "cuando-usar-xps-corcho-o-pum-segun-tu-vivienda",
+      "heading": "Cuándo elegir XPS, cuándo PUM y cuándo corcho natural",
+      "level": 2,
+      "paragraphs": [
+        "Las planchas de poliestireno extruido (XPS) de 3 a 5 mm son la mejor elección cuando instalas laminado sobre un suelo frío (planta baja, encima de garaje comunitario o sobre terrazo sin calefacción radiante) y necesitas compensar pequeñas rugosidades de 1 a 3 mm.",
+        "El poliuretano-mineral (PUM) de 1,5 a 2 mm es el rey en pisos con calefacción radiante, en viviendas donde buscas el sonido más macizo posible o debajo de vinílicos SPC sin manta integrada. El corcho natural de 2–3 mm funciona muy bien bajo parquet flotante multicapa en viviendas ecológicas sin humedad ascendente."
+      ],
+      "bullets": [
+        "Sobre solera mineral (cemento, gres, terrazo): exige siempre barrera de vapor integrada (SD >= 75 m) o film PE previo.",
+        "No compres bases de 5 mm pensando que arreglarán baches de 5 mm.",
+        "Calcula los metros exactos de manta (idénticos a los m² netos + 5 % de recorte) en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "como-colocar-la-base-aislante-sin-errores",
+      "heading": "Errores de colocación que arruinan cualquier base aislante",
+      "level": 2,
+      "paragraphs": [
+        "Por muy buena que sea la base elegida, nunca superpongas una plancha sobre otra ni dejes huecos abiertos de varios centímetros entre tiras. Coloca las láminas a testa (tocándose borde con borde sin montarse) y sella todas las uniones con cinta adhesiva de aluminio o cinta impermeable específica para mantener continua la barrera de vapor.",
+        "Tampoco pegues ni claves la base aislante al subsuelo de forma que impida el deslizamiento natural, aunque sí puedes fijar ligeramente las juntas con cinta para que no se muevan mientras montas las primeras filas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Elección rápida en 10 segundos",
+    "paragraphs": [
+      "¿Tienes suelo radiante o quieres el mejor sonido sólido? Elige base PUM de 1,5–2 mm. ¿Es una planta baja fría sobre baldosas y pones laminado de 8 mm? Elige XPS de 3–5 mm con barrera de vapor integrada.",
+      "¿Vas a instalar vinílico SPC que ya trae manta IXPE pegada en el reverso? Entonces no compres ninguna base aislante adicional."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es mejor una base de 3 mm o de 5 mm para tarima laminada?",
+      "answer": "Depende de tu soporte: 3 mm es el estándar equilibrado para suelos planos y buena estabilidad del clic; 5 mm solo compensa si necesitas máximo aislamiento térmico frente a un suelo muy frío y sin suelo radiante."
+    },
+    {
+      "question": "¿Todas las bases aislantes traen barrera antihumedad?",
+      "answer": "No. Muchas planchas de XPS o corcho vienen desnudas; si las pones sobre hormigón o baldosas, debes colocar primero un film de polietileno de 200 micras o elegir una base con sello Aquastop / SD >= 75 m."
+    },
+    {
+      "question": "¿La espuma blanca barata que regalan con la tarima sirve?",
+      "answer": "Solo para salir del paso en habitaciones de muy poco uso. Se aplasta rápido, aísla poco del frío y hace que el laminado suene más hueco al pisar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

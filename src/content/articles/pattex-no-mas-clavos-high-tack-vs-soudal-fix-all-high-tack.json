@@ -1,0 +1,188 @@
+{
+  "id": 293,
+  "slug": "pattex-no-mas-clavos-high-tack-vs-soudal-fix-all-high-tack",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Pattex High Tack vs Soudal Fix All High Tack: Duelo de Agarre",
+  "metaDescription": "Enfrentamos los dos adhesivos de agarre inmediato más vendidos en Amazon para pegar rodapiés altos y molduras sin necesidad de puntales.",
+  "primaryKeyword": "pattex high tack vs soudal fix all high tack",
+  "secondaryKeywords": [
+    "mejor adhesivo agarre inmediato rodapies",
+    "pegar zocalos pesados sin clavos",
+    "pattex o soudal high tack"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre pattex high tack vs soudal fix all high tack",
+  "amazonBrandsModels": [
+    "Pattex No Más Clavos High Tack",
+    "Soudal Fix All High Tack"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Rodapiés DM/PVC/Madera, Mamperlanes y Molduras",
+    "thicknessOrSpec": "Polímero Flextec vs SMX (320–350 kg/10 cm²)",
+    "useCase": "Pegado vertical inmediato sin clavos ni puntales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tanto Pattex No Más Clavos High Tack como Soudal Fix All High Tack ofrecen un agarre inicial inmediato excelente para fijar rodapiés altos de DM o PVC sin clavos. Soudal Fix All High Tack destaca por su resistencia final certificada de 320 kg/10 cm², su extrema versatilidad en superficies húmedas y su menor retracción en cordones gruesos; Pattex No Más Clavos High Tack ofrece una extrusión ligeramente más suave con pistola estándar y excelente disponibilidad en formatos domésticos.",
+  "comparisonTable": {
+    "caption": "Duelo técnico: Pattex No Más Clavos High Tack vs Soudal Fix All High Tack",
+    "headers": [
+      "Parámetro",
+      "Pattex No Más Clavos High Tack",
+      "Soudal Fix All High Tack"
+    ],
+    "rows": [
+      [
+        "Tecnología química",
+        "Polímero Flextec (Henkel)",
+        "Polímero SMX híbrido (Soudal)"
+      ],
+      [
+        "Agarre inicial declarado",
+        "Hasta 350 kg/m² (inmediato)",
+        "320 kg/10 cm² resistencia final / agarre inmediato"
+      ],
+      [
+        "Capacidad de relleno en paredes irregulares",
+        "Muy buena (hasta 10 mm)",
+        "Excelente (cuerpo muy denso sin descuelgue)"
+      ],
+      [
+        "Dureza de extrusión en pistola",
+        "Media-Alta (aceptable con pistola buena)",
+        "Alta (exige pistola 18:1 o superior)"
+      ],
+      [
+        "Uso en exteriores / baños húmedos",
+        "Sí (resistente a agua y UV)",
+        "Sí (incluso sobre soportes húmedos y antimoho)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soudal Fix All High Tack (290 ml)",
+      "badge": "Ganador Obra Exigente",
+      "bestFor": "Rodapiés altos de 10–14 cm, mamperlanes de escalera y paredes con gotelé o yeso irregular",
+      "priceRange": "11 € – 15 € (cartucho)",
+      "keySpecs": [
+        "Polímero SMX libre de disolventes, isocianatos y siliconas",
+        "Resistencia a tracción final de 320 kg/10 cm² y alargamiento de rotura > 400 %",
+        "Apto para pegado sobre soportes ligeramente húmedos y pintable al agua"
+      ],
+      "pros": [
+        "Cuerpo muy tixotrópico: no se aplasta ni descuelga al presionar rodapiés pesados",
+        "Excelente adherencia en aluminio anodizado, PVC, DM lacado y azulejo de baño",
+        "Sin olor penetrante y certificado Emicode EC1 Plus (muy bajas emisiones)"
+      ],
+      "cons": [
+        "Muy duro de apretar si usas una pistola de silicona económica de ferretería",
+        "Precio por cartucho ligeramente superior en packs sueltos"
+      ],
+      "analysis": "Soudal Fix All High Tack es el adhesivo híbrido de referencia entre carpinteros de tarima cuando hay que pegar zócalos altos en paredes antiguas con desplomes. Su densidad en el momento de salir por la boquilla en V permite dejar cordones altos que rellenan huecos de 4 o 5 mm sin perder contacto con el tabique. Una vez presionado el rodapié durante 10 segundos, la pieza queda bloqueada en vertical mientras el polímero termina de curar en 24 horas con una elasticidad permanente que absorbe vibraciones del suelo.",
+      "queryES": "Soudal Fix All High Tack 290 ml",
+      "queryUS": "Soudal Fix All High Tack adhesive"
+    },
+    {
+      "name": "Pattex No Más Clavos High Tack",
+      "badge": "Más Cómodo en Mano",
+      "bestFor": "Proyectos DIY de rodapiés de 7–10 cm, molduras decorativas y perfiles de transición sobre paredes lisas",
+      "priceRange": "9 € – 13 € (cartucho)",
+      "keySpecs": [
+        "Tecnología polímero Flextec sin disolventes ni agua",
+        "Agarre inmediato de alta sujeción sin necesidad de sujetar con puntales",
+        "Resistente a temperaturas de -30 °C a +80 °C y pintable tras curado"
+      ],
+      "pros": [
+        "Se extruye con algo menos de esfuerzo en la mano que otros High Tack ultra-densos",
+        "Permite corregir la posición del rodapié durante los primeros 5 minutos sin perder fuerza",
+        "Muy fácil de encontrar en packs ahorro y grandes superficies"
+      ],
+      "cons": [
+        "En rodapiés muy arqueados de madera maciza requiere un poco más de presión inicial",
+        "La boquilla requiere corte limpio para mantener el cordón triangular"
+      ],
+      "analysis": "Pattex No Más Clavos High Tack (basado en polímero Flextec, muy superior al antiguo Pattex acrílico base agua) compite directamente de tú a tú con Soudal. Su punto fuerte en manos de un usuario doméstico es el equilibrio entre agarre inmediato y fluidez al apretar el gatillo: no te deja el antebrazo agotado tras cuatro cartuchos. En paredes lisas de pladur o yeso maestreado sujeta perfectamente rodapiés de DM blanco de 9 o 10 cm, y permite deslizar ligeramente la pieza durante los primeros minutos para ajustar el encuentro de un inglete en esquina.",
+      "queryES": "Pattex No Mas Clavos High Tack",
+      "queryUS": "Pattex No More Nails High Tack polymer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "agarre-inicial-real-en-rodapies-arqueados",
+      "heading": "Agarre inicial real: qué pasa cuando el rodapié viene ligeramente combado",
+      "level": 2,
+      "paragraphs": [
+        "En la teoría de laboratorio, cualquier adhesivo High Tack aguanta decenas de kilos en vertical. En la práctica de obra, el verdadero reto no es el peso del rodapié (apenas 1,5–2 kg por tira de 2,4 metros), sino la fuerza de resorte cuando una tira de DM o madera viene arqueada de fábrica o la pared hace panza.",
+        "Ahí Soudal Fix All High Tack muestra una pegajosidad inicial ligeramente más seca y tenaz que bloquea la curvatura con menos tiempo de presión. Pattex High Tack también sujeta bien, pero en tiras muy combadas conviene dejar un objeto pesado apoyado delante durante un par de horas."
+      ],
+      "callout": {
+        "label": "Consejo de aplicación",
+        "text": "Si un rodapié está muy arqueado, hazle un corte parcial en el reverso (sin atravesar la cara vista) o fija ese punto concreto con un par de puntas sin cabeza además del adhesivo."
+      }
+    },
+    {
+      "id": "esfuerzo-pistola-y-rendimiento-por-cartucho",
+      "heading": "Esfuerzo en la pistola y rendimiento real por cartucho de 290 ml",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto que pocos analizan antes de comprar 8 cartuchos es la fatiga física. Los polímeros MS de alta viscosidad son espesos, especialmente en invierno si la obra está fría (por debajo de 15 °C). Conviene guardar los cartuchos en una habitación templada antes de usarlos.",
+        "Pattex High Tack sale ligeramente más dócil por la boquilla. Soudal Fix All High Tack exige una pistola de calafateo con relación de empuje 18:1 o 25:1 (o pistola de batería). En rendimiento, ambos cubren entre 10 y 12 metros lineales por cartucho aplicando un cordón triangular en zigzag."
+      ]
+    },
+    {
+      "id": "adherencia-en-banos-cocinas-y-perfiles-aluminio",
+      "heading": "Comportamiento en baños, cocinas y pletinas de aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Ambos adhesivos son libres de disolventes y resisten la humedad permanente, por lo que sirven tanto para pegar zócalos de PVC hidrófugo en baños como para fijar perfiles de transición de aluminio sobre suelo radiante sin taladrar.",
+        "Soudal Fix All High Tack cuenta además con certificación específica frente a hongos y capacidad de curado incluso sobre soportes húmedos, lo que le da una ligera ventaja en terrazas cubiertas, sótanos o cuartos de baño recién alicatados."
+      ]
+    },
+    {
+      "id": "pintabilidad-y-limpieza-de-manchas",
+      "heading": "Pintabilidad y limpieza si manchas la cara del rodapié",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Pattex Flextec como Soudal SMX se pueden pintar con pinturas plásticas al agua una vez curados. Si al presionar el zócalo rebosa un poco de adhesivo blanco por la parte superior, no lo extiendas con el dedo húmedo: córtalo limpio con un cúter al día siguiente cuando haya curado o retíralo al instante con toallitas limpiadoras específicas para polímeros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto final: Pattex High Tack o Soudal Fix All High Tack",
+    "paragraphs": [
+      "Elige Soudal Fix All High Tack si buscas la máxima tenacidad en paredes difíciles, rodapiés pesados de más de 10 cm, mamperlanes de escalera o zonas húmedas, y cuentas con una pistola de silicona robusta.",
+      "Elige Pattex No Más Clavos High Tack si vas a pegar rodapiés estándar en paredes lisas de yeso o pladur y prefieres un adhesivo algo más cómodo de extruir y fácil de reajustar durante los primeros minutos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar Pattex High Tack o Soudal Fix All High Tack en paredes con pintura plástica?",
+      "answer": "Sí, pero la resistencia final depende de la adherencia de la pintura a la pared. Si la pintura está bien firme, el rodapié quedará sólido; si la pintura vieja está descascarillada o polvorienta, debes rascarla o lijarla antes de pegar."
+    },
+    {
+      "question": "¿Sirve el Pattex No Más Clavos blanco normal (el barato) en lugar del High Tack?",
+      "answer": "El Pattex clásico en base acuosa funciona en materiales porosos (madera sobre yeso), pero tarda más en secar, merma más y NO pega bien plásticos como el PVC ni aluminio por falta de porosidad. El High Tack polímero Flextec/SMX pega todo sin merma."
+    },
+    {
+      "question": "¿Cuánto tiempo tardan en curar completamente ambos adhesivos?",
+      "answer": "Aunque el agarre inicial es inmediato tras presionar 10 segundos, ambos polímeros curan por humedad ambiental a un ritmo aproximado de 2–3 mm cada 24 horas, alcanzando su resistencia máxima entre las 24 y 48 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

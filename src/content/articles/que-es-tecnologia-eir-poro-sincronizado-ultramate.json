@@ -1,0 +1,172 @@
+{
+  "id": 50,
+  "slug": "que-es-tecnologia-eir-poro-sincronizado-ultramate",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Qué es la Tecnología EIR (Poro Sincronizado) y Acabado Ultramate",
+  "metaDescription": "Cómo el relieve sincronizado calca al tacto cada veta y nudo del dibujo impreso eliminando el efecto plástico de los suelos sintéticos antiguos.",
+  "primaryKeyword": "que es poro sincronizado eir suelo laminado",
+  "secondaryKeywords": [
+    "embossed in register madera realista",
+    "acabado excimer antibrillo",
+    "tacto madera natural vinilo"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder que es poro sincronizado eir suelo laminado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado y SPC Premium",
+    "thicknessOrSpec": "Relieve EIR + Curado Excimer",
+    "useCase": "Realismo táctil y óptico"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tecnología EIR (Embossed in Register o poro sincronizado) consiste en alinear con precisión micrométrica el molde metálico de prensado con la imagen impresa de la madera, de modo que cada hendidura física coincide exactamente con las vetas y nudos visuales. Combinada con un recubrimiento ultramate curado por láser Excimer (< 5 GU de brillo), elimina el reflejo plástico y reproduce el tacto exacto del parquet natural.",
+  "comparisonTable": {
+    "caption": "Diferencia técnica entre relieve estándar, poro sincronizado EIR y acabado Excimer",
+    "headers": [
+      "Tipo de acabado superficial",
+      "Alineación textura vs dibujo",
+      "Nivel de brillo típico",
+      "Sensación al tacto",
+      "Coste relativo"
+    ],
+    "rows": [
+      [
+        "Liso o relieve genérico",
+        "Ninguna (textura aleatoria)",
+        "15 – 25 GU (satinado)",
+        "Superficie uniforme algo plástica",
+        "Económico (gama entrada)"
+      ],
+      [
+        "Relieve rústico cepillado",
+        "Parcial (veta lineal genérica)",
+        "8 – 15 GU (mate estándar)",
+        "Cierta rugosidad lineal sin seguir nudos",
+        "Medio"
+      ],
+      [
+        "EIR (Poro Sincronizado)",
+        "100 % sincronizada (+/- 0,1 mm)",
+        "5 – 10 GU (mate natural)",
+        "Cada nudo y veta tiene profundidad real",
+        "Medio-Alto"
+      ],
+      [
+        "EIR + Curado Excimer Ultramate",
+        "100 % sincronizada + micro-plegado",
+        "< 3 – 5 GU (ultramate total)",
+        "Indistinguible de roble aceitado real",
+        "Alto (gama premium)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bona Spray Mop para Suelos Laminados y Vinílicos (Acabado Mate)",
+      "badge": "Cuidado de Poro EIR",
+      "bestFor": "Limpiar relieves profundos EIR y acabados ultramates sin dejar velos ni residuos jabonosos",
+      "priceRange": "34 € – 46 €",
+      "keySpecs": [
+        "Limpiador de pH neutro formulado específicamente sin ceras ni abrillantadores",
+        "Mopa de microfibra fina que penetra en el micro-relieve EIR sin rayar",
+        "Pulverizador dosificado que evita mojar en exceso las juntas"
+      ],
+      "pros": [
+        "Mantiene intacto el aspecto ultramate (< 5 GU) sin crear capas brillantes artificiales",
+        "Seca en segundos sin dejar cercos en las hendiduras de las vetas"
+      ],
+      "cons": [
+        "Los recambios de líquido originales son más caros que un limpiador genérico",
+        "Requiere pasar antes el aspirador para retirar arena del relieve"
+      ],
+      "analysis": "Un suelo con textura EIR y recubrimiento ultramate pierde su encanto en pocos meses si se limpia con fregasuelos convencionales con jabones grasos o ceras, ya que los residuos se acumulan en el fondo del poro sincronizado creando brillos desiguales. El sistema Bona Spray Mop para laminados y vinílicos pulveriza una niebla fina de pH neutro que se evapora al instante y su mopa de microfibra extrae el polvo de cada veta sin alterar el grado de mate original.",
+      "queryES": "Bona Spray Mop laminados vinilicos",
+      "queryUS": "Bona Spray Mop hard surface floors"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-prensado-eir-en-fabrica",
+      "heading": "Cómo funciona el prensado EIR: precisión óptica en fábrica",
+      "level": 2,
+      "paragraphs": [
+        "En un laminado o vinílico convencional, la lámina decorativa impresa pasa por una prensa con una plancha metálica grabada de textura genérica. El resultado es que, a contraluz, ves un nudo redondo impreso en el papel pero el relieve físico de la prensa dibuja una línea recta que pasa por encima del nudo, delatando al instante que se trata de un material sintético.",
+        "Con la tecnología Embossed in Register (EIR), sensores ópticos leen las marcas de registro del papel decorativo (o del film vinílico) y alinean la plancha de prensado con una tolerancia inferior a una décima de milímetro. Así, donde hay un nudo visual, la prensa hunde exactamente ese contorno; donde nace una veta abierta, el relieve sigue fielmente su curvatura."
+      ]
+    },
+    {
+      "id": "que-aporta-el-curado-excimer-al-acabado-ultramate",
+      "heading": "Qué es el curado Excimer y por qué elimina los brillos plásticos",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un buen relieve EIR, los suelos vinílicos SPC y muchos laminados tradicionales conservaban un ligero brillo satinado que reflejaba las ventanas como un espejo. Para resolverlo, los fabricantes de gama alta aplican una laca protectora especial sometida a radiación ultravioleta de lámparas Excimer (172 nm) en atmósfera de nitrógeno.",
+        "Esta radiación polimeriza primero la capa microscópica más externa de la laca, provocando un micro-arrugamiento invisible al ojo humano que dispersa la luz en todas direcciones en lugar de reflejarla. El resultado es un acabado ultramate por debajo de 3 a 5 GU, sedoso al tacto y muy resistente a las micro-rayas superficiales."
+      ],
+      "callout": {
+        "label": "Cómo comprobarlo en tienda",
+        "text": "Inclina la lama de muestra a 30 grados frente a una ventana o foco de techo y pasa la yema del dedo sobre un nudo oscuro: en un verdadero EIR sentirás el borde exacto del nudo y no verás reflejo de bombilla."
+      }
+    },
+    {
+      "id": "ventajas-practicas-del-eir-mas-alla-de-la-estetica",
+      "heading": "Ventajas prácticas en el día a día: antideslizamiento y camuflaje",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del realismo visual frente al parquet natural, la textura sincronizada EIR aporta beneficios funcionales claros en viviendas habitadas. En primer lugar, mejora el agarre al caminar descalzo o con calcetines, alcanzando habitualmente clasificaciones antideslizantes R10 frente al R9 de los suelos lisos.",
+        "En segundo lugar, la combinación de micro-relieve y acabado ultramate rompe la continuidad de la luz y disimula notablemente las huellas de pisadas, el polvo diario y las pequeñas marcas superficiales de patas de sillas o uñas de mascotas."
+      ],
+      "bullets": [
+        "Exige menos repeticiones de patrón: las gamas EIR suelen tener entre 8 y 16 diseños distintos de lama.",
+        "Combínalo con microbisel 4V prensado o lacado para acentuar el efecto de tabla maciza.",
+        "Calcula las cajas de tu proyecto con su margen de selección de lamas en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento-de-poros-profundos",
+      "heading": "Cómo limpiar suelos EIR sin que se acumule suciedad en el poro",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual es si el relieve del poro sincronizado atrapa la suciedad. Aunque la profundidad de la textura EIR apenas alcanza unas décimas de milímetro (no son surcos profundos), conviene pasar el aspirador con cepillo suave para suelos duros antes de fregar para no arrastrar arenilla.",
+        "Evita siempre los jabones con ceras, aceites de pino o vinagre: dejan película en las micro-hendiduras y estropean el efecto ultramate. Usa únicamente agua con unas gotas de limpiador neutro específico para laminados/vinílicos y una mopa de microfibra bien escurrida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuándo merece la pena pagar el extra por EIR",
+    "paragraphs": [
+      "En salones principales, dormitorios luminosos y cocinas abiertas donde el suelo es protagonista, la diferencia visual y táctil de un suelo EIR ultramate frente a un relieve estándar justifica sobradamente los 4–8 €/m² adicionales.",
+      "Solo en trasteros, vestidores cerrados o pisos de alquiler económico tiene sentido ahorrar eligiendo un relieve estándar mate."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El poro sincronizado EIR existe tanto en laminado como en vinílico SPC?",
+      "answer": "Sí. Aunque nació en los suelos laminados de gama media-alta, hoy las mejores marcas de vinílico SPC clic también incorporan prensado EIR y barnices ultramates PU."
+    },
+    {
+      "question": "¿Un suelo EIR es más difícil de limpiar que uno liso?",
+      "answer": "No requiere más esfuerzo diario: basta aspirar en seco y pasar una mopa de microfibra ligeramente humedecida con limpiador neutro siguiendo la dirección de las vetas."
+    },
+    {
+      "question": "¿El relieve EIR reduce la resistencia AC4 o AC5?",
+      "answer": "No. La capa protectora de óxido de aluminio o poliuretano mantiene exactamente la misma clasificación de abrasión (AC4/AC5 o capa de uso 0,55 mm en SPC)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "id": 114,
+  "slug": "curva-arranque-suelo-radiante-antes-despues-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Protocolo de Arranque del Suelo Radiante con Tarima o Parquet",
+  "metaDescription": "Curva paso a paso de subida y bajada gradual de temperatura antes de instalar y límite estricto de 27 °C superficiales en invierno.",
+  "primaryKeyword": "protocolo encendido suelo radiante tarima",
+  "secondaryKeywords": [
+    "temperatura maxima 27 grados parquet",
+    "subida gradual 5 grados dia",
+    "evitar grietas calefaccion suelo"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder protocolo encendido suelo radiante tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Parquet, Laminado y SPC sobre Radiante",
+    "thicknessOrSpec": "Máx. 27 °C superficial · R ≤ 0,15 m²K/W",
+    "useCase": "Protocolo térmico pre y post instalación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-24",
+  "publishedAt": "2027-01-24",
+  "updatedAt": "2027-01-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de instalar tarima o parquet sobre un mortero nuevo con suelo radiante, debes ejecutar el protocolo de puesta en marcha térmica: subir la temperatura del agua de forma escalonada (5 °C por día hasta el máximo de diseño, mantenerla 3–7 días para expulsar humedad residual y bajarla gradualmente hasta los 15–18 °C). Tras instalar, no superes nunca los 27 °C en la superficie del suelo y sube como máximo 2–5 °C diarios.",
+  "comparisonTable": {
+    "caption": "Fases del protocolo térmico en suelo radiante antes y después de colocar tarima",
+    "headers": [
+      "Fase del proceso",
+      "Temperatura del agua / suelo",
+      "Duración orientativa",
+      "Objetivo técnico"
+    ],
+    "rows": [
+      [
+        "1. Curado inicial del mortero (sin encender)",
+        "Ambiente",
+        "21–28 días (cemento) / 7 días (anhidrita)",
+        "Evitar fisuras por secado prematuro"
+      ],
+      [
+        "2. Subida progresiva preinstalación",
+        "De 25 °C a 45–50 °C (+5 °C/día)",
+        "4 – 5 días",
+        "Expulsar humedad atrapada en profundidad"
+      ],
+      [
+        "3. Meseta máxima y bajada",
+        "Máx. diseño (3–7 d) y bajada a 18 °C",
+        "6 – 10 días",
+        "Estabilizar la solera antes de medir CM%"
+      ],
+      [
+        "4. Instalación y arranque posterior",
+        "15–18 °C al montar; subir +2 °C/día hasta ≤ 27 °C superficial",
+        "5 – 7 días post-obra",
+        "Evitar choque térmico en juntas y madera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec Vinyl Click / 1000 (Base Baja Resistencia Térmica)",
+      "badge": "Base Óptima para Suelo Radiante",
+      "bestFor": "Maximizar la transmisión de calor en suelos radiantes sin perder aislamiento acústico",
+      "priceRange": "32 € – 48 € (rollo 6–8 m²)",
+      "keySpecs": [
+        "Resistencia térmica ultrabaja (R ≤ 0,006 – 0,01 m²K/W)",
+        "Composición mineral PUM de alta densidad",
+        "Ahorra energía y evita sobrecalentar la caldera para alcanzar confort"
+      ],
+      "pros": [
+        "Deja pasar el calor casi sin pérdidas frente a espumas o XPS gruesos",
+        "Soporta cargas pesadas y protege el clic del SPC o laminado"
+      ],
+      "cons": [
+        "Exige solera bien nivelada por su espesor fino (1–1,5 mm)"
+      ],
+      "analysis": "De nada sirve seguir el protocolo de encendido si luego colocas debajo de la tarima una base aislante gruesa de espuma o XPS de 5 mm que bloquea el paso del calor. En suelo radiante la suma de resistencia térmica de tarima + base aislante no debe superar 0,15 m²K/W. Bases minerales de alta densidad como Arbiton Multiprotec ofrecen un valor R cercano a 0,01 m²K/W, permitiendo que la calefacción trabaje a menor temperatura de impulsión.",
+      "queryES": "Arbiton Multiprotec base suelo radiante",
+      "queryUS": "low thermal resistance underlayment radiant heat"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-obligatorio-el-encendido-previo",
+      "heading": "Por qué nunca se debe instalar sin hacer la curva de arranque previa",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se vierte un mortero de cemento o anhidrita sobre los tubos de suelo radiante, gran parte de la humedad queda retenida en los poros inferiores. Si un instalador mide la humedad superficial con un medidor rápido sin haber encendido nunca la caldera, la superficie puede parecer seca mientras el núcleo sigue húmedo.",
+        "Al encender la calefacción por primera vez después de haber puesto el parquet o laminado, esa humedad residual asciende de golpe en forma de vapor, provocando abombamientos, levantamiento de cantos e incluso la anulación inmediata de la garantía del fabricante."
+      ],
+      "bullets": [
+        "En solera de cemento sobre suelo radiante, la humedad máxima admisible (método carburo CM) es ≤ 1,8 %.",
+        "En solera de anhidrita con radiante, el límite es aún más estricto: ≤ 0,3 % CM."
+      ]
+    },
+    {
+      "id": "limite-estricto-de-27-grados-superficiales",
+      "heading": "El límite de los 27 °C superficiales y el peligro de las alfombras",
+      "level": 2,
+      "paragraphs": [
+        "Todos los fabricantes de parquet multicapa, suelo laminado y vinílico SPC fijan un techo térmico de 27 °C en la cara superficial del pavimento (la que pisan tus pies). Si el sistema supera los 29–30 °C de forma continuada, la madera se reseca abriendo grietas entre lamas y el núcleo de vinilo puede sufrir deformaciones.",
+        "Un detalle que suele pasarse por alto son las alfombras gruesas o muebles sin patas (sofás o camas tipo canapé pegados al suelo). Estos elementos actúan como una manta térmica que retiene el calor debajo, elevando la temperatura local de la tarima por encima de los 32 °C aunque el termostato marque 21 °C en la pared."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Durante los tres días previos al montaje y las 48 horas posteriores, mantén la temperatura de la solera estable entre 15 °C y 18 °C (suelo radiante al mínimo o apagado según época del año), nunca a 27 °C, para que las colas, cintas y clics trabajen sin estrés térmico."
+      }
+    },
+    {
+      "id": "subida-gradual-en-otono-y-suelo-refrescante",
+      "heading": "Cómo encender en otoño y precauciones con suelo refrescante en verano",
+      "level": 2,
+      "paragraphs": [
+        "Al llegar el primer frío de otoño, evita pasar de 16 °C a máxima potencia en un solo día. Programa una subida progresiva de 2 °C a 5 °C diarios hasta alcanzar la temperatura de confort. Del mismo modo, en primavera reduce la temperatura de forma gradual.",
+        "Si tu instalación de aerotermia incluye modo suelo refrescante en verano, extrema el control de condensación: la temperatura de impulsión del agua no debe bajar por debajo del punto de rocío (habitualmente límite mínimo de 18–20 °C) y necesitas sensores de humedad ambiente que corten el frío si hay riesgo de condensación bajo la tarima."
+      ]
+    },
+    {
+      "id": "calculo-de-resistencia-termica-total",
+      "heading": "Cómo verificar la resistencia térmica (R ≤ 0,15 m²K/W)",
+      "level": 2,
+      "paragraphs": [
+        "Suma el valor R de tu suelo (por ejemplo, 0,07 m²K/W para un laminado de 8 mm o 0,04 m²K/W para un SPC de 5 mm) más el valor R de la base aislante elegida. El total debe quedar por debajo de 0,15 m²K/W.",
+        "Si necesitas ayuda para calcular metros cuadrados de base aislante y cajas de tarima con su merma correspondiente, utiliza la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner tarima flotante sobre suelo radiante sin quitar la cerámica antigua?",
+      "answer": "Sí, aunque al añadir otra capa encima aumentará ligeramente la inercia térmica (tardará un poco más en calentar). Para compensarlo, usa una base aislante conductiva de muy baja resistencia térmica (R ≤ 0,01 m²K/W) y suelo SPC o laminado fino de 8 mm."
+    },
+    {
+      "question": "¿Es obligatorio poner barrera de vapor sobre suelo radiante?",
+      "answer": "Sí, sobre morteros minerales con suelo radiante se recomienda siempre una lámina barrera de vapor (SD ≥ 75 m, film PE de 0,2 mm) con las uniones encintadas, salvo que la propia base aislante ya la integre."
+    },
+    {
+      "question": "¿Qué pasa si no hago el protocolo de arranque antes de instalar en obra nueva?",
+      "answer": "El primer día que enciendas la calefacción en invierno, el mortero expulsará humedad atrapada hacia la parte inferior de la tarima, provocando deformaciones en forma de teja y anulando la garantía del fabricante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

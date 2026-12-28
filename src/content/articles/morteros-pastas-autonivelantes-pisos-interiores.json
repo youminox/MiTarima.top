@@ -1,0 +1,289 @@
+{
+  "id": 241,
+  "slug": "morteros-pastas-autonivelantes-pisos-interiores",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Pastas y Morteros Autonivelantes para Suelos Laminados y SPC",
+  "metaDescription": "Comparamos pastas niveladoras de secado rápido y masillas de alisado fino para borrar juntas de gres antes de colocar vinílico o tarima.",
+  "primaryKeyword": "pastas autonivelantes suelos laminados vinilicos",
+  "secondaryKeywords": [
+    "mortero autonivelante 1 a 10 mm",
+    "alisar juntas baldosas vinilo",
+    "sika weber mapei autonivelante"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre pastas autonivelantes suelos laminados vinilicos",
+  "amazonBrandsModels": [
+    "SikaLevel-300",
+    "Mapei Ultraplan Renovation",
+    "Weber.floor Fluid",
+    "Bostik Pasta Niveladora"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Preparación de soporte (Laminado / SPC / Autoadhesivo)",
+    "thicknessOrSpec": "Espesor 1 a 15 mm | Resistencia ≥ 25 MPa",
+    "useCase": "Borrado de juntas de gres y nivelación de soleras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar suelo vinílico SPC o losetas autoadhesivas sobre baldosa cerámica sin que se marquen las juntas ni cedan los clics, necesitas un mortero autonivelante de retracción compensada con resistencia mínima a compresión de 25 MPa (clase C25). Modelos como Mapei Ultraplan Renovation (con fibras para 3-40 mm) o SikaLevel-300 (1-15 mm en interior) permiten pisar en 3 horas y colocar el pavimento en 24 horas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de morteros y pastas autonivelantes para interior",
+    "headers": [
+      "Producto",
+      "Rango de espesor",
+      "Tiempo pisable",
+      "Resistencia compresión",
+      "Apto suelo radiante"
+    ],
+    "rows": [
+      [
+        "SikaLevel-300",
+        "1 – 15 mm",
+        "2 – 3 horas",
+        "30 MPa (C30)",
+        "Sí"
+      ],
+      [
+        "Mapei Ultraplan Renovation",
+        "3 – 40 mm (con fibra)",
+        "3 horas",
+        "30 MPa (C30)",
+        "Sí"
+      ],
+      [
+        "Weber.floor Fluid",
+        "1 – 10 mm",
+        "3 – 4 horas",
+        "25 MPa (C25)",
+        "Sí"
+      ],
+      [
+        "Bostik Pasta Niveladora Fina",
+        "0,5 – 5 mm",
+        "1 – 2 horas",
+        "22 MPa (C20)",
+        "Sí"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SikaLevel-300",
+      "badge": "Ganador Precisión Fina",
+      "bestFor": "Nivelado de soleras de cemento y terrazo en capas de 1 a 15 mm",
+      "priceRange": "26 € – 34 € (saco 25 kg)",
+      "keySpecs": [
+        "Espesor aplicable: 1 a 15 mm por capa",
+        "Resistencia a compresión a 28 días: > 30 MPa",
+        "Consumo teórico: 1,6 kg/m² por mm de espesor"
+      ],
+      "pros": [
+        "Fluidez excelente que cierra poros y deja un acabado espejo sin marcas de llana",
+        "Baja retracción que evita fisuras en uniones con rodapiés",
+        "Compatible con tráfico de sillas con ruedas según EN 12529"
+      ],
+      "cons": [
+        "Exige imprimación previa obligatoria sobre cerámica o solera absorbente",
+        "Tiempo abierto de trabajo de unos 20 minutos a 20 °C, requiere ritmo ágil"
+      ],
+      "analysis": "SikaLevel-300 es el estándar de referencia cuando el soporte presenta desniveles moderados de entre 2 y 12 mm y buscas una superficie completamente lisa para colocar vinilo en rollo, losetas autoadhesivas o tarima laminada AC5. Su formulación cementosa modificada con polímeros alcanza 30 MPa a compresión, superando con holgura el mínimo de 20-25 MPa que exigen los fabricantes de SPC para no hundir las lengüetas del clic. En obra destaca por su capacidad de desaireación cuando se pasa el rodillo de púas inmediatamente tras el vertido. Si vas a aplicarlo sobre gres antiguo, es imprescindible desengrasar la baldosa, aplicar puente de adherencia cuarzoso (tipo Sikafloor-01 Primer) y respetar el agua de amasado exacta (5,5 litros por saco de 25 kg) para no segregar el árido fino en la superficie.",
+      "queryES": "SikaLevel 300 mortero autonivelante 25 kg",
+      "queryUS": "SikaLevel self leveling underlayment 50 lb"
+    },
+    {
+      "name": "Mapei Ultraplan Renovation",
+      "badge": "Mejor con Fibra para Madera y Gres",
+      "bestFor": "Soportes mixtos, tarima clavada antigua y recrecidos de 3 a 40 mm",
+      "priceRange": "32 € – 42 € (saco 25 kg)",
+      "keySpecs": [
+        "Reforzado con fibras de polipropileno",
+        "Espesor de 3 a 40 mm en una sola mano",
+        "Pisable a las 3 horas y recubrible con laminado en 24-48 h"
+      ],
+      "pros": [
+        "Las fibras internas absorben micro-movimientos de tableros de madera o soleras viejas",
+        "Permite rellenar baches profundos de hasta 4 cm sin añadir grava",
+        "Muy alta resistencia mecánica (C30 / F7) para locales comerciales"
+      ],
+      "cons": [
+        "Precio por saco superior a los autonivelantes estándar sin fibra",
+        "No baja de 3 mm de espesor mínimo debido al tamaño de su árido y fibras"
+      ],
+      "analysis": "Cuando una reforma combina zonas de baldosa cerámica con parches de mortero antiguo o subsuelos ligeramente flexibles, los autonivelantes rígidos convencionales suelen fisurar al cabo de pocos meses. Mapei Ultraplan Renovation resuelve este problema incorporando fibras sintéticas dispersas en la masa que cosen internamente la capa niveladora. Puede verterse desde 3 mm hasta 40 mm de una sola vez, algo muy útil en pisos antiguos con caídas pronunciadas hacia un pasillo o galería. A las 3 horas permite el tránsito peatonal ligero para retirar las cintas perimetrales de dilatación, y con espesores de hasta 10 mm admite la colocación de suelo vinílico SPC o tarima laminada tras 24 horas de secado a 23 °C y 50 % de humedad relativa.",
+      "queryES": "Mapei Ultraplan Renovation 25 kg",
+      "queryUS": "Mapei Ultraplan self leveling fiber reinforced"
+    },
+    {
+      "name": "Weber.floor Fluid",
+      "badge": "Mejor Relación Calidad-Precio",
+      "bestFor": "Viviendas completas con desniveles de 1 a 10 mm antes de tarima flotante",
+      "priceRange": "20 € – 27 € (saco 25 kg)",
+      "keySpecs": [
+        "Espesor: 1 a 10 mm",
+        "Clase de resistencia CT-C25-F6",
+        "Consumo aproximado: 1,5 kg/m²/mm"
+      ],
+      "pros": [
+        "Coste muy competitivo para superficies grandes de 60 a 100 m²",
+        "Excelente autonivelación con mínimo repaso de llana dentada",
+        "Fácil de encontrar en distribuidores y packs multipack"
+      ],
+      "cons": [
+        "No apto para capas superiores a 10 mm sin riesgo de fisuración",
+        "Sensible al exceso de agua de amasado: si te pasas de 6 litros pierde dureza superficial"
+      ],
+      "analysis": "Weber.floor Fluid es la opción más equilibrada en coste por metro cuadrado cuando necesitas corregir una solera de cemento que cumple casi con la tolerancia de planeidad (3 mm en 2 metros) pero tiene pequeños cráteres, marcas de regla o juntas de baldosa de 4-5 mm. Con un consumo de 1,5 kg/m² por milímetro, cada saco de 25 kg cubre unos 5,5 m² a 3 mm de espesor medio. Su resistencia C25 garantiza que los muebles pesados (estanterías, sofás o islas de cocina sobre tarima) no hundan el soporte. Recuerda colocar siempre una tira de espuma perimetral de 5 mm contra las paredes antes de verter para que el paño autonivelado pueda dilatar sin empujar los tabiques.",
+      "queryES": "Weber floor fluid mortero autonivelante 25 kg",
+      "queryUS": "Weber self leveling floor compound 25kg"
+    },
+    {
+      "name": "Bostik Pasta Niveladora Fina",
+      "badge": "Mejor para Borrar Juntas de Gres",
+      "bestFor": "Alisado rápido de juntas cerámicas antes de losetas autoadhesivas",
+      "priceRange": "18 € – 25 € (cubo o saco 10-15 kg)",
+      "keySpecs": [
+        "Aplicación fina a llana lisa de 0,5 a 5 mm",
+        "Secado ultrarrápido en 60-90 minutos",
+        "Adherencia directa sobre cerámica desengrasada"
+      ],
+      "pros": [
+        "Evita tener que verter un autonivelante líquido en toda la habitación si el suelo ya está plano",
+        "Se aplica con llana metálica como un plaste de alisado",
+        "Lijable fácilmente con grano 80 si queda alguna rebaba"
+      ],
+      "cons": [
+        "No corrige desniveles ni pendientes de habitación, solo rellena juntas y texturas",
+        "Rendimiento menor si las juntas son muy anchas y profundas (rústico)"
+      ],
+      "analysis": "Si tu suelo de gres está perfectamente nivelado (menos de 2 mm de desviación bajo regla de 2 m) pero tiene juntas de 5 a 8 mm que se telegrafiarían bajo unas losetas vinílicas autoadhesivas o un SPC fino de 4 mm, no necesitas inundar el piso con mortero líquido. Una pasta de alisado fino como la de Bostik se amasa en cubo pequeño, se extiende a cero con llana metálica ancha rellenando exclusivamente las llagas de la baldosa y seca en apenas 90 minutos. Al quedar una película continua y lisa, el adhesivo acrílico de las losetas agarra de forma uniforme sin bolsas de aire en las juntas.",
+      "queryES": "Bostik pasta niveladora alisado suelos",
+      "queryUS": "Bostik feather finish floor patch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-autonivelar-y-cuando-basta-masilla",
+      "heading": "Cuándo usar mortero líquido y cuándo basta una masilla de juntas",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre verter un autonivelante fluido o aplicar una pasta de alisado a llana depende de medir el soporte con una regla metálica de 2 metros en varias direcciones. Los fabricantes de tarima laminada y suelo vinílico SPC fijan un límite máximo de desnivel de 2 a 3 mm cada 2 metros lineales. Si al apoyar la regla ves luces de 5 a 15 mm, la manta aislante no podrá absorber ese hueco: el sistema de clic quedará en voladizo y se partirá al pisar.",
+        "En cambio, cuando la regla confirma que la habitación está plana pero el pavimento existente es cerámica con juntas biseladas de más de 3 mm de ancho o 1 mm de profundidad, un SPC de 4 mm o un vinilo autoadhesivo acabará marcando la cuadrícula de las baldosas con el paso de los meses. En ese escenario concreto, una masilla fina aplicada a llana ahorra tiempo, dinero y altura de puerta."
+      ],
+      "bullets": [
+        "Desnivel > 3 mm en 2 m: obligatorio mortero autonivelante fluido de 3 a 15 mm.",
+        "Desnivel < 2 mm pero juntas de gres anchas (> 3 mm): basta pasta de alisado fino a llana (0,5-3 mm).",
+        "Pendientes pronunciadas (> 20 mm) o soportes con madera: mortero fibrorreforzado de hasta 40 mm."
+      ],
+      "callout": {
+        "label": "Regla de obra",
+        "text": "Nunca intentes corregir un bache de 8 mm poniendo doble capa de manta aislante de 5 mm. La espuma se comprime de forma desigual y provoca rotura por fatiga en las juntas del clic en menos de 6 meses."
+      }
+    },
+    {
+      "id": "calculo-sacos-consumo-real",
+      "heading": "Cómo calcular los sacos exactos sin quedarte corto a mitad del vertido",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico de bricolaje es calcular el consumo tomando el espesor mínimo del saco en lugar del espesor medio real de la habitación. Un mortero autonivelante cementoso estándar consume entre 1,5 y 1,7 kg por metro cuadrado y milímetro de espesor. Si una estancia de 20 m² tiene 2 mm en la entrada y 10 mm en la ventana, el espesor medio será de 6 mm.",
+        "Multiplicando 20 m² × 6 mm × 1,6 kg/m²/mm obtenemos 192 kg, lo que equivale a 8 sacos de 25 kg. Quedarse sin material en mitad de un paño obliga a hacer una junta fría que suele escalonar el acabado. Usa nuestra Calculadora de MiTarima.top para estimar primero los metros cuadrados netos y añade siempre un 10 % extra de mortero de margen."
+      ],
+      "table": {
+        "caption": "Consumo orientativo en sacos de 25 kg según superficie y espesor medio (1,6 kg/m²/mm)",
+        "headers": [
+          "Superficie",
+          "Espesor 3 mm",
+          "Espesor 5 mm",
+          "Espesor 8 mm",
+          "Espesor 10 mm"
+        ],
+        "rows": [
+          [
+            "15 m² (habitación)",
+            "3 sacos (72 kg)",
+            "5 sacos (120 kg)",
+            "8 sacos (192 kg)",
+            "10 sacos (240 kg)"
+          ],
+          [
+            "25 m² (salón)",
+            "5 sacos (120 kg)",
+            "8 sacos (200 kg)",
+            "13 sacos (320 kg)",
+            "16 sacos (400 kg)"
+          ],
+          [
+            "40 m² (salón + pasillo)",
+            "8 sacos (192 kg)",
+            "13 sacos (320 kg)",
+            "21 sacos (512 kg)",
+            "26 sacos (640 kg)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-imprimacion-rodillo-puas",
+      "heading": "Imprimación, banda perimetral y rodillo de púas: los tres pasos críticos",
+      "level": 2,
+      "paragraphs": [
+        "Verter autonivelante directamente sobre una solera seca sin imprimar provoca que el hormigón absorba el agua del mortero en segundos, impidiendo que fluya y dejando una superficie polvorienta y quebradiza. Sobre soportes porosos (cemento, recrecidos) se aplica una imprimación acrílica tapaporos; sobre soportes no absorbentes (gres esmaltado, terrazo pulido) es obligatorio un puente de adherencia con árido de cuarzo.",
+        "Antes de amasar el primer saco, sella todos los huecos del perímetro y bajantes con espuma expansiva o cinta de espuma perimetral de 5 mm para evitar que el mortero líquido se escape por las cámaras de los tabiques o llegue al vecino de abajo. Tras extender la mezcla con llana dentada, pasa un rodillo de púas en cruz durante los primeros 10 minutos para liberar el aire atrapado durante el batido."
+      ],
+      "bullets": [
+        "Usa mezclador eléctrico de bajas revoluciones (400-600 rpm) durante 3 minutos para no introducir burbujas en exceso.",
+        "Mide el agua con cubo graduado; medio litro de más reduce la resistencia final hasta en un 30 %.",
+        "Cierra ventanas y evita corrientes de aire o sol directo las primeras 24 horas para prevenir fisuras por secado rápido."
+      ]
+    },
+    {
+      "id": "tiempos-secado-antes-de-poner-tarima",
+      "heading": "Tiempos reales de secado y control de humedad residual",
+      "level": 2,
+      "paragraphs": [
+        "Que un autonivelante sea pisable a las 3 horas no significa que esté listo para cerrarlo con un suelo laminado o vinílico. El agua sobrante de la hidratación debe evaporarse antes de colocar la lámina de polietileno o la tarima; de lo contrario, quedará humedad atrapada que hinchará los tableros HDF o generará moho bajo el vinilo.",
+        "Como regla general en capas finas de 3 a 5 mm con ventilación suave a 20 °C, se esperan 24 horas para vinilo SPC y entre 48 y 72 horas para tarima laminada o parquet flotante. Si el recrecido alcanza los 15-20 mm, el secado puede alargarse entre 5 y 7 días, por lo que conviene verificar con un higrómetro de solera que la humedad superficial esté por debajo del 2 % CM antes de instalar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar tu pasta autonivelante",
+    "paragraphs": [
+      "Revisa siempre en la ficha técnica dos parámetros no negociables: la resistencia mínima a compresión (busca CT-C25 o C30 si vas a instalar suelos vinílicos finos o habrá sillas de oficina) y la compatibilidad con calefacción radiante si tu vivienda dispone de ella, ya que las variaciones térmicas exigen morteros elásticos modificados con polímeros.",
+      "Comprueba también el espesor mínimo y máximo admisible en una sola capa. Si tienes zonas de 1 mm y zonas de 18 mm en la misma estancia, descarta los productos limitados a 10 mm y opta por un mortero fibrorreforzado de amplio rango o realiza el relleno previo de los baches profundos con un mortero de reparación rápido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede aplicar autonivelante directamente sobre baldosas de gres sin picarlas?",
+      "answer": "Sí, siempre que las baldosas estén firmes (sin piezas huecas ni sueltas). Debes limpiarlas a fondo con desengrasante o sosa, aclarar, dejar secar y aplicar una imprimación puente de adherencia específica para soportes no porosos antes de verter el mortero."
+    },
+    {
+      "question": "¿Cuánto sube el nivel del suelo con un autonivelante estándar?",
+      "answer": "En la mayoría de reformas para alisar soleras o cubrir juntas de gres, la capa media queda entre 3 y 5 mm. Recuerda descontar ese espesor más el del nuevo pavimento (4 a 12 mm) para saber si tendrás que cepillar las puertas de paso."
+    },
+    {
+      "question": "¿Es obligatorio usar rodillo de púas después de verter el mortero?",
+      "answer": "Es muy recomendable. Aunque el mortero fluye solo, el batido mecánico introduce microburbujas de aire que al explotar dejan cráteres en la superficie. El rodillo de púas rompe esas burbujas y uniformiza la transición entre cubos sucesivos."
+    },
+    {
+      "question": "¿Cuánto tarda en secar para poder colocar suelo vinílico SPC?",
+      "answer": "En espesores de 3 a 5 mm con temperatura de 20 °C y humedad ambiente del 50 %, los autonivelantes de secado rápido como SikaLevel-300 o Mapei Ultraplan permiten colocar SPC tras 24 horas. En capas de más de 10 mm conviene esperar al menos 72 horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

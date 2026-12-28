@@ -1,0 +1,151 @@
+{
+  "id": 180,
+  "slug": "preparar-subsuelo-madera-osb-rastreles-sin-crujidos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Cómo Preparar Subsuelos de Madera u OSB para Eliminar Crujidos",
+  "metaDescription": "Atornillado previo a rastreles, lijado de cantos levantados y por qué nunca debes usar barrera de vapor plástica sobre un forjado de madera.",
+  "primaryKeyword": "preparar subsuelo madera osb antes tarima",
+  "secondaryKeywords": [
+    "quitar crujidos tableros aglomerados",
+    "atornillar suelo madera antes laminado",
+    "transpirabilidad madera soporte"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder preparar subsuelo madera osb antes tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Subsuelos de Madera, Tableros OSB y Tarima Antigua",
+    "thicknessOrSpec": "Tornillos madera cada 15-20 cm | Lijado juntas | Sin film plástico",
+    "useCase": "Eliminar crujidos y evitar pudrición antes de poner laminado o SPC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para preparar un subsuelo de madera, aglomerado o tableros OSB antes de instalar tarima flotante sin crujidos, debes fijar las tablas o tableros sueltos a los rastreles con tornillos tirafondos de rosca parcial cada 15-20 cm, lijar cualquier canto hinchado en las juntas y colocar las nuevas lamas en sentido perpendicular al entablado antiguo. Fundamental: nunca pongas plástico barrera de vapor encima de un suelo de madera, o atraparás humedad y pudrirás el forjado.",
+  "comparisonTable": {
+    "caption": "Guía de actuación según el tipo de subsuelo de madera existente",
+    "headers": [
+      "Soporte de madera",
+      "Problema más habitual",
+      "Solución previa obligatoria",
+      "¿Lleva barrera de vapor plástica?"
+    ],
+    "rows": [
+      [
+        "Tableros OSB / Aglomerado",
+        "Crujidos por clavos flojos y cantos hinchados",
+        "Atornillar a viguetas + lijar juntas",
+        "NO (usar base transpirable)"
+      ],
+      [
+        "Tarima maciza sobre rastreles",
+        "Tablas abarquilladas y huecos entre lamas",
+        "Fijar tablas + acuchillado grueso o tablero 6 mm",
+        "NO (riesgo de pudrición)"
+      ],
+      [
+        "Parquet antiguo pegado sobre cemento",
+        "Piezas huecas o despegadas",
+        "Retirar piezas sueltas + pasta niveladora",
+        "Depende del soporte inferior"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch UniversalHumid Medidor de Humedad",
+      "badge": "Control de Madera",
+      "bestFor": "Verificar que el subsuelo de OSB o tarima antigua esté por debajo del 12 % de humedad",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Medición por pines específicos para grupos de maderas blandas y duras",
+        "Pantalla retroiluminada con indicador LED tipo semáforo (verde/amarillo/rojo)",
+        "Autotest de calibración integrado en la tapa protectora"
+      ],
+      "pros": [
+        "Detecta humedades ocultas en tableros OSB antes de taparlos con el nuevo suelo",
+        "Muy sencillo de usar en segundos por toda la estancia"
+      ],
+      "cons": [
+        "No mide humedad en soleras de hormigón (solo madera)"
+      ],
+      "analysis": "Antes de encerrar un subsuelo de madera vieja o tableros OSB debajo de un laminado o vinilo nuevo, es imprescindible comprobar con pines como los del Bosch UniversalHumid que la madera no supera el 10-12 % de humedad. Si detectas una zona por encima del 15-18 % cerca de un baño o terraza, hay una filtración activa que pudriría los rastreles si la tapas.",
+      "queryES": "Bosch UniversalHumid medidor humedad madera",
+      "queryUS": "Bosch UniversalHumid wood moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cruje-el-suelo-de-madera-y-como-quitarlo",
+      "heading": "Localizar y anular los crujidos atornillando a los rastreles",
+      "level": 2,
+      "paragraphs": [
+        "El crujido característico de un suelo antiguo de tableros OSB o tarima sobre rastreles casi nunca viene de las tablas nuevas que vas a poner encima, sino del roce de los clavos viejos lisos contra la madera del subsuelo cuando pisas.",
+        "Antes de extender ninguna base aislante, camina lentamente por toda la habitación marcando con tiza cada punto donde suene un crujido o notes flexión. Localiza la línea de los rastreles o viguetas (siguiendo las cabezas de los clavos antiguos) y mete tornillos tirafondos para madera de 5 x 50 o 5 x 60 mm de rosca parcial cada 15-20 cm. La parte lisa del cuello del tornillo aprieta el tablero contra el rastrel eliminando el movimiento."
+      ],
+      "bullets": [
+        "Avellana o embute ligeramente las cabezas de los tornillos para que queden 1 mm por debajo de la superficie.",
+        "Si el crujido ocurre entre dos tableros que rozan entre sí en el aire, introduce una fina cuña de madera encolada o inyecta cola poliuretano expansiva en la junta."
+      ]
+    },
+    {
+      "id": "lijado-de-juntas-y-planimetria",
+      "heading": "Lijar cantos levantados y comprobar la planimetría del entablado",
+      "level": 2,
+      "paragraphs": [
+        "En tableros OSB o aglomerados que sufrieron algo de humedad durante la obra, las juntas machihembradas suelen hincharse 1 o 2 mm formando un pequeño lomo. Pasa una lijadora de banda con grano 40-60 por todas las uniones hasta dejarlas perfectamente a paño.",
+        "Comprueba después con la regla de 2 metros: si el entablado antiguo está muy abarquillado (curvado en forma de teja) o tiene separaciones de más de 5 mm entre tablas, lo más seguro es atornillar encima tableros finos de contrachapado o MDF rígido de 6 mm en sentido cruzado antes de poner el laminado o el vinilo SPC."
+      ]
+    },
+    {
+      "id": "prohibido-usar-barrera-de-vapor-plastica-sobre-madera",
+      "heading": "Por qué nunca debes poner film plástico ni base Aquastop sobre madera",
+      "level": 2,
+      "paragraphs": [
+        "Este es el error más grave y costoso al instalar sobre forjados de madera: aplicar la misma regla del hormigón y extender un film de polietileno o una manta 3 en 1 con lámina plástica impermeable encima del OSB o parquet antiguo.",
+        "La madera es un material vivo que respira y regula su humedad por ambas caras. Si colocas una barrera de vapor plástica encima, encierras la humedad natural del forjado entre el plástico y la cámara inferior, provocando condensaciones, moho negro y pudrición estructural de las viguetas. Utiliza siempre bases transpirables sin film impermeable, como rollos de corcho natural de 2 mm o placas de fibra de madera (Wood Fiber)."
+      ],
+      "callout": {
+        "label": "Excepción importante",
+        "text": "Si vas a instalar suelo vinílico SPC (que es plástico impermeable en sí mismo) sobre un subsuelo de madera en planta baja sobre cámara sanitaria ventilada, asegúrate de que la cámara inferior esté perfectamente ventilada y la humedad de la madera sea inferior al 12 %."
+      }
+    },
+    {
+      "id": "sentido-de-colocacion-y-calculo-de-material",
+      "heading": "Sentido de colocación perpendicular y cálculo de material",
+      "level": 2,
+      "paragraphs": [
+        "Siempre que instales tarima laminada o parquet sobre un entablado antiguo de madera, coloca las nuevas lamas en sentido perpendicular (a 90°) respecto a las tablas existentes. De este modo repartes la carga entre múltiples tablas antiguas y evitas que las juntas nuevas coincidan sobre ranuras viejas. Calcula tus cajas exactas con un 8-10 % de merma en la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo echar mortero autonivelante normal directamente sobre tableros de madera OSB?",
+      "answer": "No con un autonivelante rígido estándar porque la madera flexa y rompería la capa de mortero en pocos días. Si necesitas nivelar en húmedo sobre madera, debes usar una imprimación epoxi o puente de unión específico y morteros autonivelantes flexibles reforzados con fibras."
+    },
+    {
+      "question": "¿Qué base aislante es la mejor encima de un suelo de madera o OSB?",
+      "answer": "Para tarima laminada, las planchas de fibra de madera prensada o los rollos de corcho natural de 2-3 mm son ideales porque amortiguan el sonido a tambor típico de los forjados de madera y dejan transpirar el soporte."
+    },
+    {
+      "question": "¿Puedo atornillar sobre tablas viejas si no sé dónde pasan exactamente los rastreles?",
+      "answer": "Fíjate en los clavos antiguos existentes: marcan la línea exacta de cada rastrel. También puedes usar un detector de vigas/metales sencillo antes de taladrar o atornillar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

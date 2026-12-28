@@ -1,0 +1,154 @@
+{
+  "id": 238,
+  "slug": "como-instalar-parquet-multicapa-encolado-solera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cómo Instalar Parquet Multicapa Encolado a la Solera",
+  "metaDescription": "Elección de llana dentada (B11/B15), consumo real en g/m² de adhesivo de silano y por qué el encolado mejora acústica y suelo radiante.",
+  "primaryKeyword": "como pegar parquet multicapa a solera",
+  "secondaryKeywords": [
+    "llana dentada b11 adhesivo silano",
+    "ventajas parquet pegado vs flotante",
+    "limpiar restos cola fresca"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como pegar parquet multicapa a solera con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Parquet Multicapa de Madera Natural",
+    "thicknessOrSpec": "Adhesivo Silano (MS) + Llana B11/B15 (900-1.200 g/m²)",
+    "useCase": "Máximo confort acústico y eficiencia sobre suelo radiante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar parquet multicapa encolado a la solera, comprueba primero que la humedad residual sea inferior al 2,0 % CM (1,8 % con suelo radiante) y que el soporte sea plano y firme. Extiende adhesivo monocomponente de silano (MS) con llana dentada B11 o B15 (consumo real de 900 a 1.200 g/m²), asienta las lamas dejando 10 mm de junta perimetral y limpia cualquier resto de cola fresca al momento con toallitas específicas para silano.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos de encolado de parquet multicapa con adhesivo de silano",
+    "headers": [
+      "Formato de parquet multicapa",
+      "Llana dentada recomendada",
+      "Consumo aproximado de adhesivo",
+      "Tiempo abierto habitual"
+    ],
+    "rows": [
+      [
+        "Lama estándar (ancho <= 140 mm, espesor 10-14 mm)",
+        "B11 (TKB)",
+        "900 – 1.050 g/m²",
+        "30 – 45 minutos"
+      ],
+      [
+        "Lama ancha XXL (ancho >= 180 mm, espesor 14-20 mm)",
+        "B15 / B17 (TKB)",
+        "1.100 – 1.350 g/m²",
+        "30 – 45 minutos"
+      ],
+      [
+        "Instalación en espiga o chevron",
+        "B11 o B15 según tamaño de tablilla",
+        "1.000 – 1.200 g/m²",
+        "30 – 40 minutos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000",
+      "badge": "Ajuste sin Marcas",
+      "bestFor": "Cerrar juntas machihembradas y tirar de las últimas lamas junto a la pared sin dañar el canto",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Taco de golpeo ergonómico para asentar lamas encoladas sin machacar la lengüeta",
+        "Tirador metálico con base de fieltro para ajustar la fila final contra el tabique",
+        "30 cuñas separadoras para mantener los 10-12 mm de dilatación perimetral"
+      ],
+      "pros": [
+        "Evita que el mazo directo astille el barniz de fábrica de las lamas de madera",
+        "Las cuñas mantienen el paño inmovilizado mientras fragua el adhesivo de silano"
+      ],
+      "cons": [
+        "La llana dentada y los cubos de adhesivo silano deben adquirirse aparte"
+      ],
+      "analysis": "Aunque el kit Wolfcraft 6931000 suele asociarse a tarimas flotantes, resulta igual de útil al encolar parquet multicapa machihembrado o clic sobre adhesivo de silano. Las cuñas perimetrales son imprescindibles para que las primeras hileras no se desplacen al golpear y asentar las siguientes sobre la cola fresca, mientras que el taco de golpeo y la barra tiradora permiten cerrar con firmeza cada junta sin marcar la capa noble barnizada.",
+      "queryES": "Wolfcraft 6931000 kit instalacion tarima",
+      "queryUS": "Wolfcraft laminate wood flooring installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-encolar-vs-flotante",
+      "heading": "Por qué el parquet encolado supera al flotante en acústica y suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "El mismo parquet multicapa de 14 mm puede instalarse habitualmente flotante sobre manta o pegado directamente a la solera. Aunque el encolado es más caro en mano de obra y material, ofrece tres ventajas técnicas claras:",
+        "Primero, desaparece por completo el sonido hueco de pisada al eliminar la cámara de aire y espuma debajo de la madera; el suelo suena sólido y silencioso como un parquet antiguo. Segundo, sobre calefacción por suelo radiante mejora drásticamente la transferencia térmica al suprimir la capa aislante de aire. Tercero, permite instalar grandes superficies continuas y diseños en espiga sin cortar con perfiles de dilatación en cada puerta."
+      ]
+    },
+    {
+      "id": "preparacion-solera-humedad",
+      "heading": "Requisitos críticos de la solera antes de abrir el primer cubo",
+      "level": 2,
+      "paragraphs": [
+        "En una instalación encolada el adhesivo transmite directamente los esfuerzos de la madera al mortero. Si la solera está disgregada, polvorienta o húmeda, el parquet arrancará la capa superficial del cemento al primer cambio estacional.",
+        "Comprueba la resistencia al rayado con un punzón metálico, aspira a fondo y mide la humedad residual (máximo 2,0 % CM en cemento sin radiante o 1,8 % CM con radiante; 0,5 % CM en anhidrita). Si hay restos de pintura o poca cohesión superficial, aplica una imprimación consolidante compatible con silanos."
+      ],
+      "callout": {
+        "label": "No uses cola blanca en la solera",
+        "text": "La cola blanca (PVAc) solo se usa puntualmente en el machihembrado de instalaciones flotantes, nunca para pegar madera al cemento porque aporta agua que hincha la madera. Usa siempre adhesivo elástico de silano (MS) o poliuretano 2K sin agua ni disolventes."
+      }
+    },
+    {
+      "id": "eleccion-llana-y-tendido",
+      "heading": "Elección de llana B11/B15 y técnica de tendido sin manchar la cara vista",
+      "level": 2,
+      "paragraphs": [
+        "La llana dentada B11 es el estándar para lamas de ancho medio, mientras que en tablas anchas de 180 a 240 mm conviene subir a dentado B15 para garantizar al menos un 80-90 % de contacto húmedo en el reverso de la lama y compensar micro-ondulaciones.",
+        "Extiende únicamente la cantidad de adhesivo que puedas cubrir en 20-25 minutos (unas 2 o 3 filas), sujetando la llana en ángulo de 60° respecto al suelo. Coloca la lama sobre los surcos sin deslizarla arrastrando mucha cola hacia la junta y asienta golpeando suavemente con maza de goma blanca."
+      ],
+      "bullets": [
+        "Coloca peso (como cajas cerradas de parquet) sobre las primeras y últimas filas durante las primeras 4 horas si hay ligera curvatura.",
+        "Respeta siempre 10 a 12 mm de junta de dilatación en todo el perímetro contra paredes y pilares.",
+        "Calcula los metros netos más un 7-10 % de merma (12 % en espiga) en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "limpiar-silano-fresco",
+      "heading": "Cómo limpiar restos de adhesivo de silano sin estropear el barniz",
+      "level": 2,
+      "paragraphs": [
+        "La mayor ventaja práctica del silano moderno frente al poliuretano bicomponente antiguo es que si te manchas una lama barnizada de fábrica, se limpia con mucha facilidad mientras está fresco. Eso sí, si dejas que cure durante 24 horas, se convierte en un elastómero muy adherido.",
+        "Ten siempre a mano toallitas limpiadoras específicas para adhesivos MS/poliuretano (o un paño con el limpiador recomendado por el fabricante de la cola) y retira cualquier rebaba que asome por las juntas al instante."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede pegar parquet multicapa encima de baldosas de gres o terrazo?",
+      "answer": "Sí, siempre que las baldosas estén firmemente adheridas sin sonar huecas, bien desengrasadas y sin ceras. En gres esmaltado muy brillante conviene lijar superficialmente con disco de diamante o aplicar un puente de adherencia específico para cerámica antes de extender el silano."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar para pisar el parquet recién encolado?",
+      "answer": "Con adhesivos de silano estándar se puede transitar con cuidado a las 12-24 horas y colocar muebles pesados o acuchillar a partir de las 48-72 horas según temperatura y humedad ambiente."
+    },
+    {
+      "question": "¿Es obligatorio poner cinta o correas tensoras al encolar?",
+      "answer": "En lamas con sistema clic o machihembrado bien calibrado con cuñas perimetrales no suele hacer falta, pero en tablas anchas muy largas o piezas con ligera tensión natural las cinchas tensoras mantienen las juntas cerradas hasta que el adhesivo reticula."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

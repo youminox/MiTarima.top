@@ -1,0 +1,213 @@
+{
+  "id": 169,
+  "slug": "cezar-rodapie-pvc-pasacables-blanco",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Cezar Rodapié PVC Pasacables: Análisis con Labios Flexibles",
+  "metaDescription": "Revisión de los rodapiés Cezar con tapa central extraíble para pasar cables de red/TV y bordes blandos que se adaptan a suelos con ligero desnivel.",
+  "primaryKeyword": "cezar rodapie pvc pasacables opiniones",
+  "secondaryKeywords": [
+    "zocalo cezar bordes flexibles",
+    "rodapie pvc blanco 55 mm 70 mm",
+    "ocultar cables salon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre cezar rodapie pvc pasacables opiniones",
+  "amazonBrandsModels": [
+    "Cezar Rodapié PVC Blanco",
+    "Primo Zócalo Flexible",
+    "Döllken PVC"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Rodapié Técnico PVC con Canaleta",
+    "thicknessOrSpec": "Alturas 55 - 70 mm | Labios flexibles | 100 % impermeable",
+    "useCase": "Ocultar cables de TV/red y rematar suelos en paredes irregulares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rodapié Cezar de PVC pasacables blanco es una solución práctica y económica para rematar suelos laminados o vinílicos SPC cuando necesitas ocultar cables de fibra, antena o altavoces sin hacer rozas en la pared. Sus labios superiores e inferiores de goma blanda sellan pequeñas irregularidades del suelo y tabique, y su instalación con tornillos tras la tapa central permite desmontarlo en segundos si añades un cable nuevo, aunque su acabado plástico es menos elegante que un zócalo de DM lacado.",
+  "comparisonTable": {
+    "caption": "Cezar Rodapié PVC Pasacables frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Canal pasacables",
+      "Adaptación a desniveles",
+      "Fijación habitual"
+    ],
+    "rows": [
+      [
+        "Cezar Rodapié PVC Blanco",
+        "PVC rígido + labios blandos",
+        "Sí (tapa central extraíble)",
+        "Alta (gomas superior e inferior)",
+        "Tornillos ocultos / Adhesivo MS"
+      ],
+      [
+        "Primo Zócalo Flexible",
+        "PVC flexible integral",
+        "No (perfil continuo)",
+        "Muy alta (incluso columnas curvas)",
+        "Autoadhesivo o cola montaje"
+      ],
+      [
+        "Döllken PVC",
+        "Núcleo HDF/polímero revestido",
+        "Según serie (sin tapa frontal)",
+        "Media-alta (labio inferior)",
+        "Adhesivo térmico o polímero MS"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cezar Rodapié PVC Blanco",
+      "badge": "Más Práctico con Cables",
+      "bestFor": "Salones, despachos y habitaciones con paredes irregulares y cableado visto",
+      "priceRange": "24 € – 38 € (pack 4 a 6 tiras de 2,2-2,5 m)",
+      "keySpecs": [
+        "Disponibilidad habitual en alturas de 55 mm y 70 mm (proyección 22-24 mm)",
+        "Bordes flexibles superior e inferior que absorben ondulaciones de yeso y suelo",
+        "Tapa central desmontable con doble cámara interna para separar cables"
+      ],
+      "pros": [
+        "100 % impermeable: no se hincha jamás al fregar el suelo o en baños",
+        "Permite atornillar a la pared por el canal oculto y tapar cabezas con la banda frontal",
+        "Accesorios de esquina interior, exterior, empalme y tapas finales a juego"
+      ],
+      "cons": [
+        "Estética algo más técnica/plástica que un rodapié macizo de MDF blanco",
+        "Los accesorios de plástico en esquinas pueden soltarse si no se fijan con una gota de cola"
+      ],
+      "analysis": "El rodapié Cezar PVC Pasacables resuelve de una sola vez dos problemas muy comunes en pisos antiguos: el cableado suelto por el suelo del salón y las paredes de yeso que hacen ondas de varios milímetros. Su diseño inteligente divide el perfil en una base trasera rígida (que se atornilla o pega a la pared) y una tapa frontal central que encaja a presión. Dentro quedan dos canales separados donde caben perfectamente un cable de red Ethernet, un cable de antena coaxial y el cable de alimentación de una barra de sonido. Además, sus dos labios flexibles de goma suave en los extremos superior e inferior se aplastan suavemente contra el tabique y la tarima, evitando rendijas feas y frenando la entrada de polvo o agua de fregado. Su resistencia total a la humedad lo hace también válido para cocinas y baños con suelo SPC.",
+      "queryES": "Cezar rodapie PVC blanco pasacables",
+      "queryUS": "Cezar PVC baseboard cable channel white"
+    },
+    {
+      "name": "Primo Zócalo Flexible",
+      "badge": "Para Paredes Curvas",
+      "bestFor": "Baños, pilares redondeados y remates rápidos sin accesorios de inglete",
+      "priceRange": "18 € – 28 € (rollo 5 m)",
+      "keySpecs": [
+        "Perfil de PVC blando enrollable con labio inferior integrado",
+        "Instalación rápida en tramos continuos sin empalmes",
+        "Resistente al agua y productos de limpieza domésticos"
+      ],
+      "pros": [
+        "Se adapta a esquinas curvas y columnas donde un rodapié rígido no dobla",
+        "No requiere ingletadora ni sierra eléctrica; se corta con tijeras de podar o cúter"
+      ],
+      "cons": [
+        "No dispone de canaleta interior para ocultar cables gruesos",
+        "Aspecto claramente funcional más propio de baños, cocinas o locales"
+      ],
+      "analysis": "Si tu prioridad no es pasar cables sino rematar de forma estanca una cocina, un aseo o una pared ligeramente curva sin usar sierra ingletadora, el zócalo flexible Primo es una alternativa muy práctica. Al venir en rollo continuo, reduces las juntas verticales al mínimo y puedes cortarlo con unas buenas tijeras. No obstante, frente al Cezar Pasacables, pierde capacidad de ocultación de cables y ofrece un perfil más bajo y sencillo.",
+      "queryES": "Primo zocalo flexible PVC blanco",
+      "queryUS": "flexible vinyl baseboard trim white roll"
+    },
+    {
+      "name": "Döllken PVC",
+      "badge": "Acabado Más Arquitectónico",
+      "bestFor": "Quienes buscan estética de zócalo liso sin accesorios plásticos en esquinas",
+      "priceRange": "42 € – 60 € (packs según altura)",
+      "keySpecs": [
+        "Polímero técnico de alta resistencia a impactos de aspiradora",
+        "Labio blando inferior integrado para sellar contra el pavimento",
+        "Posibilidad de ingletar con cizalla especial o ingletadora para esquinas limpias"
+      ],
+      "pros": [
+        "Apariencia visual más cercana a un rodapié minimalista de madera lacada",
+        "Gran resistencia a golpes de sillas o robots aspiradores"
+      ],
+      "cons": [
+        "No tiene tapa frontal extraíble para cableado accesible en cualquier momento",
+        "Precio por metro lineal superior al del sistema Cezar"
+      ],
+      "analysis": "La gama Döllken de PVC/polímero está pensada para quien busca un rodapié blanco limpio, minimalista e impermeable pero no necesita abrirlo frecuentemente para meter cables. Su principal ventaja estética frente al Cezar es que permite hacer ingletes limpios a 45° en las esquinas sin depender de piezas plásticas accesorias que interrumpen la línea visual. A cambio, cuesta más y no te da la comodidad de la tapa registrable para cableado.",
+      "queryES": "Dollken rodapie PVC blanco suelo",
+      "queryUS": "Doellken PVC skirting board white"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-canal-pasacables-y-que-cabe",
+      "heading": "Capacidad real del canal pasacables y ventajas de sus labios flexibles",
+      "level": 2,
+      "paragraphs": [
+        "El canal interno de los rodapiés Cezar (especialmente en las series de 55 mm y 70 mm) ofrece dos compartimentos tras la tapa frontal. En la práctica permite alojar hasta dos cables coaxiales o Ethernet Cat6 y un cable fino de altavoz o fibra óptica sin que la tapa quede abombada.",
+        "Por su parte, los labios flexibles de goma suave en el borde superior e inferior cumplen una doble función: absorben pequeñas depresiones del pavimento (hasta 2-3 mm) sin tener que rellenar con masilla, y crean una barrera física para que el agua de la fregona no se cuele hacia la junta de dilatación de la tarima."
+      ],
+      "bullets": [
+        "Proyección de 22 a 24 mm desde la pared: suficiente para tapar juntas de dilatación amplias de hasta 15 mm.",
+        "Resistente a golpes de fregona, humedad de baño y arañazos leves."
+      ]
+    },
+    {
+      "id": "fijacion-atornillada-vs-adhesivo-polimero-ms",
+      "heading": "Mejor forma de instalarlo: tornillos en el canal o adhesivo polímero MS",
+      "level": 2,
+      "paragraphs": [
+        "Aunque puedes pegarlo con un buen adhesivo de montaje polímero MS (como Pattex SP101 o Sikaflex), el gran punto fuerte del Cezar Pasacables es poder atornillarlo directamente a la pared a través del canal central. Al retirar la tapa frontal, perforas con broca de 5 o 6 mm cada 40-50 cm, metes taco y tornillo avellanado, y al volver a encajar la tapa los tornillos desaparecen por completo.",
+        "Este sistema atornillado garantiza que el rodapié quede pegado a paredes con gotelé o yeso ondulado sin esperar tiempos de secado ni apuntalar con pesos, y te permite desmontar una tira entera en el futuro si necesitas pintar o cambiar un cable."
+      ],
+      "callout": {
+        "label": "Consejo de montaje",
+        "text": "En las piezas accesorias de esquina interior, esquina exterior y unión recta, aplica una microgota de adhesivo instantáneo o cola blanca por la cara oculta para que el robot aspirador no las desplace al golpear."
+      }
+    },
+    {
+      "id": "altura-55-mm-vs-70-mm-y-calculo-de-metros",
+      "heading": "Elegir entre 55 mm o 70 mm y calcular los metros lineales sin fallos",
+      "level": 2,
+      "paragraphs": [
+        "La altura de 55 mm es el estándar discreto para pisos de techos bajos (2,40-2,50 m) o cuando sustituyes un zócalo antiguo de cerámica estrecha. La versión de 70 mm aporta mayor presencia visual en salones modernos y tapa mejor marcas de pintura antigua en la parte baja de la pared.",
+        "Para calcular cuántas tiras necesitas, suma el perímetro de la habitación, resta el ancho de los vanos de puertas y añade un 10 % extra para cortes y esquinas. Puedes obtener esa cifra automáticamente junto con los metros de suelo usando la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "cezar-pvc-vs-rodapie-dm-lacado-blanco",
+      "heading": "Rodapié Cezar PVC frente a DM lacado: cuándo compensa cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Si priorizas la estética arquitectónica de un salón señorial sin cables vistos y con paredes bien maestreadas, un rodapié macizo de DM hidrofugado lacado en blanco de 90 mm sigue siendo imbatible al tacto y a la vista. Sus ingletes quedan continuos sin piezas plásticas intermedias.",
+        "En cambio, el Cezar de PVC gana por practicidad en despachos, salones con televisión y routers, cocinas, baños y viviendas con paredes onduladas donde un zócalo rígido de DM dejaría rendijas visibles que habría que rellenar con bastante masilla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar al comprar rodapiés Cezar en Amazon",
+    "paragraphs": [
+      "Fíjate bien en la longitud de cada tira (habitualmente 2,20 m o 2,50 m según el vendedor) y verifica si el pack incluye los accesorios de esquina interior, exterior, uniones y tapones finales izquierda/derecha. Comprar los accesorios por separado suele encarecer el envío.",
+      "Si vas a cortar las tiras tú mismo, utiliza una caja de ingletes manual con sierra de dientes finos para metal o PVC: los dientes gruesos de madera pueden astillar los labios blandos de goma en el corte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede pintar el rodapié Cezar de PVC blanco si quiero cambiar el color de la pared?",
+      "answer": "El PVC no está pensado para pintarse directamente con pintura plástica normal porque no agarra bien sobre la superficie lisa. Si quieres pintarlo, tendrías que lijar muy suave y aplicar primero una imprimación todoterreno específica para PVC."
+    },
+    {
+      "question": "¿Caben cables de enchufe gruesos (230V) dentro de la canaleta?",
+      "answer": "Caben cables planos o mangueras estándar de lámpara/TV (hasta 7-8 mm de diámetro), pero no clavijas ni regletas. Por normativa eléctrica básica, evita mezclar cables eléctricos dañados y pasa los de señal por el compartimento separado."
+    },
+    {
+      "question": "¿Es mejor pegarlo con silicona o atornillarlo?",
+      "answer": "Atornillarlo por el canal central con taco de 5 mm es más rápido, limpio y firme sobre paredes con ligero desnivel. Si tienes tuberías ocultas a ras de suelo o paredes de pladur sin montantes cerca, usa adhesivo de montaje polímero MS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

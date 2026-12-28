@@ -1,0 +1,243 @@
+{
+  "id": 121,
+  "slug": "soudal-masilla-acrilica-parquet",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Soudal Masilla Acrílica para Parquet: Sellado en Tonos Madera",
+  "metaDescription": "Análisis del sellador elástico libre de silicona Soudal Parketkit disponible en roble, haya, nogal y blanco para rematar encuentros sin perfil.",
+  "primaryKeyword": "soudal masilla parquet opiniones",
+  "secondaryKeywords": [
+    "sellador color madera roble nogal",
+    "tapar juntas dilatacion parquet",
+    "masilla sin silicona pintable"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre soudal masilla parquet opiniones",
+  "amazonBrandsModels": [
+    "Soudal Masilla Parquet",
+    "Bostik Sellador Parquet",
+    "Quilosa Sintex Parquet"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Parquet, Laminado y Rodapiés de madera",
+    "thicknessOrSpec": "Cartucho 300 ml · Base acrílica sin silicona",
+    "useCase": "Sellado de juntas perimetrales y encuentros sin perfil"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1360,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Soudal Masilla para Parquet (Parketkit) es el sellador acrílico de referencia para rematar encuentros entre tarima, marcos de puertas, tubos de radiador y rodapiés sin necesidad de colocar perfiles metálicos antiestéticos. Al estar formulado sin siliconas ni disolventes, admite barniz y pintura tras el curado y ofrece elasticidad suficiente para absorber micro-movimientos estacionales de la madera sin agrietarse ni manchar los cantos del tablero.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de masillas acrílicas para parquet y tarima",
+    "headers": [
+      "Modelo",
+      "Base química",
+      "Movimiento admisible",
+      "Formato y volumen",
+      "¿Pintable / barnizable?",
+      "Gama de tonos madera"
+    ],
+    "rows": [
+      [
+        "Soudal Masilla Parquet (Parketkit)",
+        "Dispersión acrílica plasto-elástica",
+        "Hasta 15 %",
+        "Cartucho 300 ml",
+        "Sí, tras curado completo",
+        "Roble, Haya, Nogal, Pino, Cerezo, Wengué, Blanco"
+      ],
+      [
+        "Bostik Sellador Parquet",
+        "Acrílica plasto-elástica sin silicona",
+        "Hasta 12,5 %",
+        "Cartucho 310 ml",
+        "Sí, con barnices al agua",
+        "Roble claro, Roble medio, Haya, Nogal"
+      ],
+      [
+        "Quilosa Sintex Parquet",
+        "Resina acrílica en dispersión",
+        "Hasta 10 %",
+        "Cartucho 300 ml / tubo 150 ml",
+        "Sí, pintura y barniz",
+        "Sapelly, Pino, Roble, Nogal, Cerezo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soudal Masilla Parquet (Parketkit) 300 ml",
+      "badge": "Estándar de instalador",
+      "bestFor": "Encuentros con marcos de puerta, escaleras, zócalos y tubos de calefacción",
+      "priceRange": "7 € – 12 €",
+      "keySpecs": [
+        "Base acrílica libre de silicona y disolventes",
+        "Capacidad de movimiento hasta el 15 %",
+        "Tiempo de formación de piel: ~20 minutos (23 °C / 50 % HR)"
+      ],
+      "pros": [
+        "Carta de colores muy fiel a los barnices actuales de roble, haya y nogal",
+        "No mancha la madera por migración de plastificantes",
+        "Se limpia fácilmente con agua antes de curar y no desprende olor fuerte"
+      ],
+      "cons": [
+        "No apta para inmersión continua ni zonas exteriores expuestas a lluvia",
+        "En juntas de más de 10 mm sufre ligera retracción y exige segunda pasada"
+      ],
+      "analysis": "En obra diaria, Soudal Masilla Parquet destaca porque su viscosidad permite extruir cordones finos de 3 a 6 mm sin descolgarse en zócalos verticales ni dejar cercos grasos en las tablas de roble natural o laminado biselado. A diferencia de las siliconas acéticas o neutras, que repelen cualquier barniz posterior y dejan brillos artificiales difíciles de disimular, esta dispersión acrílica seca con un acabado satinado-mate muy similar al poro de la madera tratada. Su capacidad de movimiento del 15 % es más que suficiente para absorber la dilatación habitual en pasos de puerta estrechos, remates contra platos de ducha ya sellados con silicona sanitaria o encuentros con pilares metálicos. Conviene recordar que su curado funciona por evaporación de agua: en ambientes húmedos o fríos por debajo de 10 °C necesita entre 24 y 48 horas antes de pisar o lijar ligeramente, y nunca debe aplicarse para rellenar juntas estructurales de dilatación de 10–12 mm en salones grandes donde el suelo flotante necesita deslizar libremente.",
+      "queryES": "soudal masilla parquet 300 ml",
+      "queryUS": "soudal parquet acrylic sealant wood floor"
+    },
+    {
+      "name": "Bostik Sellador Parquet Acrílico 310 ml",
+      "badge": "Alternativa profesional",
+      "bestFor": "Parquet multicapa barnizado al agua y remates en rodapié macizo",
+      "priceRange": "8 € – 13 €",
+      "keySpecs": [
+        "Cartucho de 310 ml con boquilla cónica",
+        "Resistencia térmica de -20 °C a +75 °C",
+        "Compatible con barnices poliuretano al agua"
+      ],
+      "pros": [
+        "Muy buena adherencia sobre hormigón, mortero y madera sin imprimación",
+        "Retracción muy controlada en juntas medianas de 5–8 mm",
+        "Textura cremosa que facilita el alisado con espátula húmeda"
+      ],
+      "cons": [
+        "Gama cromática algo más corta en tonos grises o robles blanqueados",
+        "Precio por cartucho ligeramente superior en compras sueltas"
+      ],
+      "analysis": "Bostik Sellador Parquet es el competidor más directo cuando se busca un sellado elástico compatible con sistemas de barnizado al agua. Su formulación plasto-elástica mantiene una buena cohesión tras el secado y resiste bien los ciclos térmicos cerca de radiadores o ventanales soleados. Al igual que el producto de Soudal, prescinde por completo de siliconas, evitando problemas de cráteres si el instalador decide aplicar una última mano de barniz sobre el parquet acuchillado. Es una opción muy sólida si el tono de tu tarima encaja con su gama clásica de roble, haya o nogal y prefieres un cordón con algo más de cuerpo para juntas de 6 a 8 mm.",
+      "queryES": "bostik sellador parquet madera",
+      "queryUS": "bostik wood floor gap filler acrylic"
+    },
+    {
+      "name": "Quilosa Sintex Parquet 300 ml",
+      "badge": "Mejor disponibilidad local",
+      "bestFor": "Pequeñas reparaciones, grietas entre lamas antiguas y rodapiés clásicos",
+      "priceRange": "6 € – 10 €",
+      "keySpecs": [
+        "Resina acrílica sin silicona en formato cartucho o tubo",
+        "Rango de movimiento del 10 %",
+        "Secado al tacto en 15–25 minutos"
+      ],
+      "pros": [
+        "Fácil de encontrar en múltiples tonos rojizos como sapelly o cerezo",
+        "Disponible también en tubo de 150 ml para retoques puntuales sin pistola",
+        "Precio muy ajustado para reformas pequeñas"
+      ],
+      "cons": [
+        "Menor elasticidad (10 %) frente al 15 % de Soudal en juntas sometidas a movimiento",
+        "Acabado algo más rígido al cabo de varios inviernos con calefacción fuerte"
+      ],
+      "analysis": "Quilosa Sintex Parquet resulta muy práctico en viviendas con parquets tradicionales de sapelly, cerezo o pino melis donde cuesta encontrar el tono exacto en marcas centroeuropeas. Su aplicación en tubo pequeño sin pistola también ahorra herramientas si solo necesitas sellar un par de encuentros alrededor de los tubos de un radiador. No obstante, su límite de movimiento del 10 % hace que en juntas expuestas a mayor dilatación estacional —como encuentros largos contra carpintería metálica— tienda a fisurar antes que Soudal Parketkit.",
+      "queryES": "quilosa sintex parquet masilla",
+      "queryUS": "wood floor acrylic caulk oak walnut"
+    }
+  ],
+  "sections": [
+    {
+      "id": "composicion-quimica-y-elasticidad",
+      "heading": "Por qué una masilla acrílica sin silicona marca la diferencia en parquet",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al rematar una tarima o un parquet es utilizar silicona sanitaria o polímero MS transparente alrededor de marcos y rodapiés. Aunque estos materiales ofrecen gran elasticidad, las siliconas liberan aceites que penetran en el poro de la madera y generan manchas oscuras irreversibles, además de impedir que cualquier barniz o lasur futuro agarre en esa zona.",
+        "Soudal Masilla Parquet emplea una dispersión acrílica base agua libre de siliconas y disolventes orgánicos. Al curar, forma una junta plasto-elástica capaz de absorber hasta un 15 % de variación dimensional respecto a su anchura inicial. Esto permite acompañar la contracción invernal de las tablas cuando funciona la calefacción sin despegarse de la pared ni arrancar la capa decorativa del laminado."
+      ],
+      "bullets": [
+        "Adherencia directa sin imprimación sobre madera barnizada, HDF, PVC, aluminio anodizado y yeso pintado.",
+        "Rango de temperatura de servicio de -20 °C a +80 °C tras el curado completo.",
+        "Limpieza inmediata de restos frescos con un paño húmedo antes de que forme piel en 20 minutos."
+      ],
+      "callout": {
+        "label": "Regla de oro en juntas",
+        "text": "Nunca rellenes con masilla toda la junta perimetral de dilatación de una tarima flotante. La masilla solo se usa en puntos concretos donde no cabe rodapié o perfil (tubos de radiador, pilares curvos, marcos de puertas recortados al límite)."
+      }
+    },
+    {
+      "id": "eleccion-de-color-y-acabado",
+      "heading": "Carta de tonos madera: cómo acertar entre roble, haya, nogal y blanco",
+      "level": 2,
+      "paragraphs": [
+        "El éxito visual de un sellado no depende solo de la adherencia, sino de que el cordón pase inadvertido a la vista. Soudal comercializa Parketkit en tonos calibrados como Roble, Roble Claro, Haya, Nogal, Cerezo, Pino, Wengué y Blanco. Conviene tener en cuenta que la masilla acrílica siempre oscurece ligeramente (entre medio y un tono) al perder el agua durante el secado.",
+        "Cuando tu suelo tiene un veteado muy marcado —algo habitual en robles rústicos con nudos o laminados sincronizados— es preferible elegir el tono ligeramente más oscuro antes que uno demasiado claro. Un cordón claro resalta como una línea artificial, mientras que un tono medio-oscuro imita la sombra natural del bisel o de la junta entre piezas."
+      ],
+      "bullets": [
+        "Para suelos grises o robles nórdicos muy lavados, el tono Blanco o Roble Claro suele integrarse mejor si se remata contra un zócalo lacado.",
+        "En parquets antiguos de elondo o jatoba, el tono Cerezo ofrece mejor continuidad que el Nogal.",
+        "Si vas a pintar el rodapié después, aplica la masilla blanca y espera al menos 24 horas antes de pasar la brocha para evitar microfisuras en la pintura."
+      ]
+    },
+    {
+      "id": "tecnica-de-aplicacion-sin-manchar",
+      "heading": "Aplicación limpia paso a paso en encuentros críticos",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener un cordón limpio y sin rebabas sobre suelos texturizados o con poro abierto, el secreto es delimitar los bordes con cinta de carrocero de baja adherencia antes de disparar la pistola. Corta la boquilla del cartucho en un ángulo de 45 grados ajustado al ancho exacto de la junta (normalmente entre 4 y 6 mm) y mantén una presión constante mientras avanzas.",
+        "En juntas profundas de más de 8 mm, introduce primero un cordón de fondo de junta de polietileno espumado de celda cerrada. Esto evita el llamado efecto de adhesión en tres caras, reduce el consumo de masilla a la mitad y garantiza que el sellador trabaje solo en tracción lateral entre la madera y el elemento vertical."
+      ],
+      "bullets": [
+        "Aspira por completo el serrín y el polvo de la ranura antes de aplicar; el polvo actúa como desmoldeante.",
+        "Alisa el cordón con una espátula de goma humedecida en agua jabonosa neutra dentro de los primeros 10 minutos.",
+        "Retira la cinta de carrocero inmediatamente después de alisar, tirando en ángulo de 45 grados antes de que se forme la piel superficial."
+      ]
+    },
+    {
+      "id": "limites-de-uso-y-errores-comunes",
+      "heading": "Dónde NO debes usar Soudal Masilla Parquet",
+      "level": 2,
+      "paragraphs": [
+        "A pesar de su versatilidad, este sellador acrílico tiene limitaciones claras que conviene respetar para no comprometer la garantía del pavimento. No es un producto impermeable diseñado para inmersión permanente ni para sellar perímetros completos de cuartos de baño con suelos vinílicos SPC expuestos a charcos diarios.",
+        "En zonas húmedas como baños o cocinas, o en el encuentro exterior con ventanales que sufren condensación abundante, es más seguro emplear un polímero MS elástico o una silicona neutra específica tras proteger el canto del tablero con cinta impermeable. Tampoco debe emplearse para pegar rodapiés a la pared: su resistencia mecánica a tracción no sustituye a un adhesivo de montaje."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Cuándo elegir Soudal Masilla Parquet y cuándo buscar otra solución",
+      "level": 2,
+      "paragraphs": [
+        "Si estás instalando o restaurando parquet multicapa, tarima maciza o suelo laminado en dormitorios, pasillos y salones, Soudal Parketkit resuelve con limpieza los remates donde el rodapié no llega o donde poner un perfil de aluminio rompería la estética de la madera.",
+        "Por el contrario, si necesitas pegar el zócalo al tabique, rellenar golpes profundos en mitad de una lama (donde hace falta cera dura fundida) o sellar juntas en zonas de ducha y terrazas exteriores, deberás optar por adhesivos MS, kits de cera térmica o selladores híbridos resistentes a la intemperie."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios clave antes de comprar masilla para parquet",
+    "paragraphs": [
+      "Antes de añadir cartuchos al carrito, mide la longitud total de juntas visibles que vas a sellar. Un cartucho estándar de 300 ml rinde aproximadamente entre 10 y 12 metros lineales para una junta de 5 × 5 mm. Si solo necesitas rematar dos embellecedores de radiador y un marco de puerta, un único cartucho será suficiente y podrás conservar el resto cerrando bien la boquilla.",
+      "Verifica siempre que el envase especifique claramente 'sin silicona' y 'pintable/barnizable'. Si además planeas instalar rodapiés nuevos en la misma reforma, recuerda calcular los metros lineales reales descontando huecos de puerta y sumando un 10 % de merma para ingletes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tarda en secar Soudal Masilla Parquet antes de poder fregar o pisar?",
+      "answer": "Forma piel superficial en unos 20 minutos, pero el curado completo avanza a un ritmo aproximado de 1 a 2 mm cada 24 horas según la temperatura y la humedad ambiental. En juntas estándar de 5 mm conviene esperar 24 horas antes de pasar la mopa húmeda o aplicar barniz."
+    },
+    {
+      "question": "¿Se puede usar para tapar grietas entre tablas de parquet que se han separado?",
+      "answer": "Sí funciona bien en grietas puntuales de parquet encolado antiguo que ya no se mueve en exceso, siempre que la ranura esté limpia de cera y polvo. En tarima flotante no se recomienda unir tablas entre sí con masilla porque bloquearía la dilatación conjunta."
+    },
+    {
+      "question": "¿Puedo barnizar encima si estoy acuchillando el suelo?",
+      "answer": "Sí. Al no contener siliconas ni aceites minerales, es compatible con barnices al agua y de poliuretano una vez que ha curado por completo. Haz una pequeña prueba en una esquina poco visible para comprobar cómo absorbe el tono del barniz elegido."
+    },
+    {
+      "question": "¿Sirve para pegar el rodapié a la pared?",
+      "answer": "No. Su función es el sellado estético y elástico de juntas finas, no la fijación estructural. Para pegar rodapiés o zócalos necesitas un adhesivo de montaje de agarre inmediato o polímero MS."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

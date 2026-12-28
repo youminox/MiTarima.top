@@ -1,0 +1,189 @@
+{
+  "id": 122,
+  "slug": "protocolo-urgencia-inundacion-suelo-laminado-parquet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Protocolo de Urgencia si se Inunda tu Tarima o Parquet (24–48 h)",
+  "metaDescription": "Qué hacer en las primeras horas tras una fuga de lavadora o radiador: retirada de zócalos, deshumidificador y cómo saber si hay agua bajo la manta.",
+  "primaryKeyword": "se inundo suelo laminado que hacer urgencia",
+  "secondaryKeywords": [
+    "fuga lavadora radiador tarima",
+    "secar solera primeras 24 horas",
+    "cuando salvar o cambiar tablas"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder se inundo suelo laminado que hacer urgencia con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Pro Breeze Deshumidificador 20L/día"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Suelo laminado HDF, Parquet multicapa y SPC",
+    "thicknessOrSpec": "Ventana crítica: 0 a 48 horas",
+    "useCase": "Rescate tras fuga de agua y secado de solera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-28",
+  "publishedAt": "2027-01-28",
+  "updatedAt": "2027-01-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si se ha inundado tu suelo laminado o parquet, las primeras 4 horas deciden si podrás salvar las lamas o tendrás que levantar toda la estancia. Corta la fuga, retira el agua superficial con toallas o aspirador de líquidos, desmonta de inmediato los rodapiés del perímetro afectado para ventilar la junta de dilatación y levanta las primeras filas de lamas si el agua ha penetrado bajo la manta aislante. Nunca apliques calor directo con estufas.",
+  "comparisonTable": {
+    "caption": "Capacidad de recuperación según tipo de pavimento y tiempo de exposición al agua",
+    "headers": [
+      "Tipo de suelo",
+      "Exposición < 2 horas",
+      "Exposición 6–24 horas",
+      "Exposición > 48 horas",
+      "Acción prioritaria"
+    ],
+    "rows": [
+      [
+        "Laminado HDF estándar (sin sellado hidrófugo)",
+        "Recuperable si se seca la junta antes del hinchamiento",
+        "Hinchamiento irreversible en cantos del clic",
+        "Sustitución total de la zona afectada",
+        "Desmontar filas afectadas y secar solera"
+      ],
+      [
+        "Laminado hidrófugo (24–72 h resistencia superficial)",
+        "Totalmente salvable secando superficie y perímetro",
+        "Riesgo si el agua entra por debajo de la manta",
+        "Posible deformación si la solera queda encharcada",
+        "Levantar rodapié y comprobar humedad inferior"
+      ],
+      [
+        "Parquet multicapa / macizo",
+        "Tendencia a abarquillarse; recuperable con secado lento",
+        "Abarquillamiento marcado; esperar 3–4 semanas antes de acuchillar",
+        "Despegado de cola o pudrición si no se ventila",
+        "Deshumidificador continuo y ventilación cruzada"
+      ],
+      [
+        "Vinílico SPC rígido",
+        "100 % salvable (núcleo mineral impermeable)",
+        "100 % salvable, pero la manta inferior retiene agua",
+        "Riesgo de moho y mal olor bajo el suelo",
+        "Desmontar en clic, secar manta y volver a montar"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pro Breeze Deshumidificador 20L/día con Sensor Digital",
+      "badge": "Equipo clave de rescate",
+      "bestFor": "Extraer humedad atrapada en soleras y madera tras una fuga doméstica",
+      "priceRange": "155 € – 195 €",
+      "keySpecs": [
+        "Extracción de hasta 20 litros cada 24 horas (30 °C / 80 % HR)",
+        "Depósito de 5,5 litros con opción de desagüe continuo por manguera",
+        "Higrostato integrado ajustable entre 30 % y 80 % HR"
+      ],
+      "pros": [
+        "Evita el choque térmico que agrieta la madera al usar calefactores",
+        "Permite drenaje continuo para trabajar 48 horas seguidas sin vaciar cubo",
+        "Reduce la humedad relativa de la estancia por debajo del 45 % rápidamente"
+      ],
+      "cons": [
+        "Consumo eléctrico continuo (~380 W) durante los días de secado",
+        "No sustituye el levantado físico si hay agua estancada bajo film plástico"
+      ],
+      "analysis": "Tras una fuga de lavadora, lavavajillas o radiador, el mayor enemigo no es el charco visible sino la humedad residual que queda encapsulada entre la solera de cemento y la barrera de vapor. Un deshumidificador de compresor de al menos 20 litros/día permite forzar la evaporación sin elevar bruscamente la temperatura de la habitación. Si aplicaras radiadores portátiles o cañones de aire caliente, secarías la cara superior de la madera mientras la inferior sigue empapada, provocando un abarquillamiento severo en forma de teja. Con el drenaje continuo conectado y la estancia cerrada, estabiliza el ambiente para minimizar el daño estructural.",
+      "queryES": "pro breeze deshumidificador 20l",
+      "queryUS": "pro breeze 20l dehumidifier continuous drain"
+    }
+  ],
+  "sections": [
+    {
+      "id": "primeras-4-horas-retirar-agua-y-zocalos",
+      "heading": "Primeras 4 horas: cortar la fuga y liberar el perímetro",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto detectes agua sobre la tarima, corta la llave de paso y desconecta los electrodomésticos cercanos por seguridad eléctrica. Retira inmediatamente alfombras, cajas y muebles con patas de madera que puedan teñir el pavimento. Absorbe el agua visible con toallas secas o un aspirador de sólidos y líquidos, prestando especial atención a las juntas perimetrales junto a las paredes.",
+        "El paso que marca la diferencia entre salvar o perder un suelo instalado hace pocos años es retirar cuanto antes los rodapiés de la pared donde se produjo la fuga. El agua busca siempre la salida más rápida y se cuela por la junta de dilatación de 8–10 mm hacia debajo de la manta aislante. Mientras el zócalo siga pegado o clavado, actúa como una tapa que impide la ventilación."
+      ],
+      "bullets": [
+        "Usa una espátula ancha para despegar el rodapié sin astillar el tablero de la pared.",
+        "Introduce tiras de papel absorbente en la junta perimetral para comprobar si sale húmedo por debajo.",
+        "Si el agua alcanzó la manta foam o el film de polietileno, el secado pasivo nunca será suficiente."
+      ]
+    },
+    {
+      "id": "como-saber-si-hay-agua-bajo-manta",
+      "heading": "Cómo comprobar si el agua ha calado debajo de la manta aislante",
+      "level": 2,
+      "paragraphs": [
+        "Muchos propietarios secan la superficie y creen que el problema ha terminado, pero dos semanas después aparecen manchas negras, olor a humedad y juntas levantadas en el centro del salón. Esto ocurre porque el film plástico antihumedad (barrera de vapor de 0,2 mm) retiene el agua atrapada entre el soporte y la manta aislante sin posibilidad de evaporarse.",
+        "Para comprobarlo sin destrozar toda la habitación, presiona con fuerza con el talón cerca de las juntas de la zona afectada: si notas un ligero crujido húmedo o ves salir microburbujas de agua por la unión entre lamas, hay líquido estancado debajo. En ese caso, debes desmontar ordenadamente las filas desde la pared más cercana hasta superar al menos 50 cm la línea seca."
+      ],
+      "callout": {
+        "label": "Dato técnico de humedad",
+        "text": "Una solera de mortero cementoso debe bajar por debajo del 2,0 % CM (o < 75 % HR en prueba superficial) antes de volver a montar lamas. En madera maciza o multicapa, no reinstales hasta que las tablas estabilicen entre el 7 % y el 11 % de humedad."
+      }
+    },
+    {
+      "id": "secado-controlado-24-48-horas",
+      "heading": "Secado controlado entre las 24 y 48 horas: qué hacer y qué evitar",
+      "level": 2,
+      "paragraphs": [
+        "Una vez retiradas las lamas mojadas y la manta empapada (las mantas de espuma XPS o polietileno raramente se secan bien y es más higiénico sustituirlas), limpia la solera con una solución suave antifúngica si la fuga procedía de aguas grises o bajantes. Coloca ventiladores oscilantes a ras de suelo apuntando hacia las paredes y un deshumidificador en el centro de la estancia con puertas y ventanas cerradas.",
+        "Evita a toda costa acelerar el proceso con calefacción por suelo radiante al máximo o estufas de aire caliente. Un incremento rápido de temperatura por encima de 28 °C en una tabla saturada de agua contrae la cara vista mucho más rápido que el núcleo, generando grietas longitudinales y deformaciones permanentes en el machihembrado o sistema clic."
+      ],
+      "bullets": [
+        "Apila las lamas desmontadas que no estén hinchadas en horizontal, separadas por listones de madera para que circule el aire por ambas caras.",
+        "Numera por detrás con lápiz cada tabla desmontada para respetar el orden exacto del clic al reinstalar.",
+        "Si necesitas reponer una zona parcial, usa la calculadora de superficie de MiTarima.top añadiendo un 10 % de merma para encajes."
+      ]
+    },
+    {
+      "id": "cuando-salvar-o-cambiar-tablas",
+      "heading": "Criterio práctico: cuándo salvar las tablas y cuándo sustituir",
+      "level": 2,
+      "paragraphs": [
+        "En suelos laminados con núcleo HDF, si los bordes de las lamas muestran un abultamiento visible al tacto (efecto pico o canto levantado), el tablero ya ha sufrido rotura irreversible de sus fibras vegetales y nunca volverá a su grosor original de 8 o 10 mm aunque se seque durante un mes. Esas piezas deben descartarse y sustituirse por cajas de repuesto.",
+        "En parquet de madera maciza o multicapa, en cambio, la madera suele abarquillarse temporalmente (bordes más altos que el centro). No acuchilles ni lijes el parquet durante las primeras semanas: si lo lijas estando húmedo, al secarse por completo quedará cóncavo en el centro (efecto coronamiento inverso). Espera entre 3 y 6 semanas a que la humedad se estabilice por completo antes de valorar si requiere lijado."
+      ]
+    },
+    {
+      "id": "documentacion-para-el-seguro-del-hogar",
+      "heading": "Pruebas que exige el seguro del hogar tras una inundación",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tirar las lamas dañadas o la manta aislante empapada, documenta todo el proceso con fotografías nítidas donde se aprecie el origen de la fuga, la altura del agua, las juntas abombadas y el estado de la solera descubierta. Conserva al menos dos o tres lamas dañadas como muestra física para la visita del perito.",
+        "Si el modelo de tu tarima está descatalogado y no existen cajas compatibles del mismo sistema clic, la póliza suele contemplar la sustitución completa de la estancia afectada para mantener la continuidad estética, especialmente si no hay perfiles de corte en las puertas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Material básico para tener preparado tras el secado",
+    "paragraphs": [
+      "Una vez confirmes con higrómetro que la solera está seca y limpia de esporas de moho, deberás reponer la barrera de vapor y la manta aislante en toda la superficie levantada, sellando las uniones con cinta de aluminio antihumedad.",
+      "Si el daño afectó solo a un dormitorio o pasillo y conservas cajas sobrantes de la instalación original, recuerda aclimatar las piezas nuevas o rescatadas al menos 48 horas en la misma estancia antes de volver a encajarlas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se quita el hinchamiento de una tarima laminada cuando se seca?",
+      "answer": "No. Cuando el tablero HDF absorbe agua y se hincha en los cantos, las resinas que compactaban las fibras se rompen de forma permanente. Al secarse puede bajar ligeramente, pero el escalón en la junta permanecerá y terminará pelándose con el roce."
+    },
+    {
+      "question": "¿Puedo encender la calefacción o el suelo radiante para secar antes?",
+      "answer": "No es recomendable subir la calefacción bruscamente. El calor directo provoca un secado desigual entre la cara superior y la inferior, retorciendo las tablas. Es mucho más seguro usar deshumidificador y ventilación forzada en frío."
+    },
+    {
+      "question": "¿Qué hago si solo se mojó una esquina y es un suelo SPC?",
+      "answer": "El núcleo mineral del SPC no se hincha con el agua, pero si el líquido se coló por la junta de dilatación hacia la manta inferior o la base integrada de IXPE, debes levantar esas filas para secar el soporte y evitar olor a humedad o moho bajo el suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

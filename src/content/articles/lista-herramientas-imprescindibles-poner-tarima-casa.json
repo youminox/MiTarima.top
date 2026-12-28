@@ -1,0 +1,155 @@
+{
+  "id": 292,
+  "slug": "lista-herramientas-imprescindibles-poner-tarima-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Checklist de Herramientas Imprescindibles para Poner Tarima",
+  "metaDescription": "Lista práctica ordenada por fase de obra: qué herramientas básicas necesitas obligatoriamente y cuáles te ahorran horas enteras de trabajo.",
+  "primaryKeyword": "herramientas necesarias instalar tarima flotante",
+  "secondaryKeywords": [
+    "checklist bricolaje suelo laminado",
+    "que herramientas alquilar o comprar",
+    "equipo basico instalador"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder herramientas necesarias instalar tarima flotante con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Wolfcraft Kit Instalación Tarima 6931000"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado HDF, Vinílico SPC y Parquet Clic",
+    "thicknessOrSpec": "Checklist 4 Fases / Básicas vs Aceleradores Pro",
+    "useCase": "Planificar el montaje DIY sin viajes de urgencia a la ferretería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-23",
+  "publishedAt": "2027-04-23",
+  "updatedAt": "2027-04-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar tarima flotante en casa necesitas un equipo obligatorio mínimo compuesto por metro, lápiz, escuadra, kit de montaje (cuñas, taco de golpeo y tiralamas), mazo de goma blanca, cúter de 18 mm para la base aislante y una herramienta de corte (guillotina o sierra de calar con hoja invertida). Para ahorrar horas en marcos de puerta y rodapiés, conviene añadir una multiherramienta oscilante y unas buenas rodilleras de gel.",
+  "comparisonTable": {
+    "caption": "Checklist maestro de herramientas ordenadas por fase de instalación",
+    "headers": [
+      "Fase de obra",
+      "Herramienta obligatoria (Sin ella no avanzas)",
+      "Acelerador recomendado (Ahorra horas y dolor)"
+    ],
+    "rows": [
+      [
+        "1. Preparación y solera",
+        "Regla recta de 2 m, escoba, aspirador, cúter 18 mm",
+        "Nivel láser 360° y medidor de humedad solera"
+      ],
+      [
+        "2. Corte de lamas",
+        "Sierra de calar + hojas T101BR (laminado) o T101AIF (SPC)",
+        "Guillotina manual (Wolfcraft VLC) sin polvo ni ruido"
+      ],
+      [
+        "3. Montaje y jambas",
+        "Kit cuñas + taco + tiralamas, mazo goma, serrucho costilla",
+        "Multiherramienta oscilante + rodilleras gel + medidor contornos"
+      ],
+      [
+        "4. Rodapiés y remates",
+        "Caja de ingletes + serrucho fino, pistola silicona + High Tack",
+        "Ingletadora eléctrica telescópica (cortes 45° perfectos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft Kit de Instalación 6931000 (Taco + Tiralamas + 30 Cuñas)",
+      "badge": "Imprescindible Fase 3",
+      "bestFor": "Cualquier instalación de tarima laminada, SPC o parquet flotante en vivienda",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "30 cuñas dentadas apilables para ajustar juntas de 8–12 mm",
+        "Taco de golpeo mecanizado que protege el clic macho-hembra",
+        "Palanca tiralamas de acero con base de fieltro anti-arañazos"
+      ],
+      "pros": [
+        "Evita destrozar los bordes de las lamas al golpear con el mazo",
+        "Permite cerrar la última fila pegada a la pared donde no cabe el martillo"
+      ],
+      "cons": [
+        "Requiere un mazo de goma blanca aparte para golpear el taco"
+      ],
+      "analysis": "Intentar montar una tarima flotante usando recortes de madera como taco improvisado o destornilladores para hacer palanca en la última fila acaba casi siempre en labios del clic aplastados y juntas abiertas. Este kit básico de Wolfcraft resuelve los tres puntos críticos de la fase de montaje por menos de lo que cuesta una sola caja de tarima.",
+      "queryES": "Wolfcraft 6931000 kit instalacion tarima",
+      "queryUS": "Wolfcraft flooring installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fase-1-preparacion-base-aislante",
+      "heading": "Fase 1: Preparación del soporte y corte de la base aislante",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la primera caja de tarima necesitas comprobar que el suelo base está plano y limpio. Una regla de aluminio de albañil de 2 metros (o un nivel largo) te permite detectar de inmediato bultos de yeso o depresiones superiores a 3 mm que debas picar o nivelar.",
+        "Para extender la barrera de vapor y la base aislante basta con un cúter robusto de 18 mm con hojas de repuesto, una cinta métrica de 5 metros y cinta adhesiva ancha (de aluminio o americana) para sellar las uniones sin que se muevan."
+      ]
+    },
+    {
+      "id": "fase-2-corte-lamas-caladora-vs-guillotina",
+      "heading": "Fase 2: Corte de lamas (sierra de calar vs guillotina manual)",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a comprar una sola máquina eléctrica para cortar, la más versátil es la sierra de calar porque hace tanto cortes rectos transversales como cortes longitudinales en la última fila y cajeados curvos alrededor de tuberías. Eso sí, compra obligatoriamente hojas de diente invertido (tipo Bosch T101BR para laminado o T101AIF para SPC) para no astillar la cara decorativa.",
+        "Si instalas en un piso habitado donde no quieres llenar los armarios de polvo fino de serrín ni molestar a los vecinos, añadir una guillotina manual (como las Wolfcraft LC 600 o VLC 800) te permite hacer el 80 % de los cortes transversales en 2 segundos y en absoluto silencio."
+      ],
+      "callout": {
+        "label": "Seguridad básica",
+        "text": "Usa siempre gafas de protección y mascarilla FFP2 cuando cortes tablero HDF o vinílico SPC con sierras eléctricas: el polvo fino de melamina y resinas es muy irritante."
+      }
+    },
+    {
+      "id": "fase-3-montaje-jambas-rodilleras",
+      "heading": "Fase 3: Encaje del clic, rebaje de jambas y cuidado físico",
+      "level": 2,
+      "paragraphs": [
+        "Para ensamblar las filas necesitas el kit de taco de golpeo, cuñas y tiralamas, junto con un mazo de goma blanca (el mazo negro puede dejar manchas de caucho difíciles de quitar en laminados claros). Añade una escuadra de carpintero de 30 cm para trazar cortes rectos en segundos.",
+        "En las puertas, rebajar las jambas con un serrucho manual de costilla lleva 10 minutos por lado y cansa la muñeca; una multiherramienta oscilante lo resuelve en 30 segundos por marco con un corte limpio y rasante. Y no subestimes unas rodilleras de gel: tras cuatro horas de rodillas sobre hormigón, tus rótulas lo agradecerán toda la semana."
+      ]
+    },
+    {
+      "id": "fase-4-rodapies-perfiles-consumibles",
+      "heading": "Fase 4: Rodapiés, pletinas de transición y consumibles olvidados",
+      "level": 2,
+      "paragraphs": [
+        "Cuando termines el suelo toca rematar el perímetro. Si tus rodapiés son altos (8–12 cm), una caja de ingletes manual suele quedar justa y tiende a desviar el serrucho; si puedes pedir prestada o alquilar una ingletadora eléctrica, las esquinas quedarán cerradas al milímetro.",
+        "Necesitarás también una pistola de silicona reforzada para extruir adhesivo de montaje High Tack sin doblar el gatillo, cinta de carrocero para sujetar algún perfil rebelde y masilla acrílica del color de tu rodapié para sellar pequeñas grietas contra la pared. Antes de comprar, verifica tus metros exactos de suelo y rodapié en la Calculadora de MiTarima.top."
+      ],
+      "bullets": [
+        "No olvides un lápiz de carpintero (o portaminas 2 mm) y un flexómetro con freno.",
+        "Ten a mano un cepillo suave y bolsas de basura resistentes para retirar recortes al instante."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo cortar el suelo vinílico SPC solo con un cúter sin usar sierra?",
+      "answer": "En cortes rectos transversales sí: marcas profundamente la cara superior con un cúter robusto y una escuadra metálica y partes la lama haciendo palanca en el borde de una mesa. Sin embargo, para cortes en L, cajeados de puertas o tiras estrechas de última fila necesitarás una sierra de calar."
+    },
+    {
+      "question": "¿Qué herramientas merece la pena alquilar en lugar de comprar para un solo piso?",
+      "answer": "Si no haces bricolaje habitualmente, tiene mucho sentido alquilar por un fin de semana una ingletadora telescópica para los rodapiés y una multiherramienta oscilante para los marcos de puerta, comprando solo las hojas nuevas y el kit básico de cuñas y mazo."
+    },
+    {
+      "question": "¿Hace falta un taladro percutor para poner tarima flotante?",
+      "answer": "No para la tarima en sí. Solo lo necesitarás si vas a instalar pletinas de transición atornilladas con tacos en pasos de puerta (aunque también puedes pegarlas con polímero MS High Tack si tienes suelo radiante)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

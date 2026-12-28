@@ -1,0 +1,175 @@
+{
+  "id": 128,
+  "slug": "grosor-tarima-flotante-7mm-8mm-10mm-12mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Grosor de Tarima Flotante: 7 mm vs 8 mm vs 10 mm vs 12 mm",
+  "metaDescription": "Cómo afecta realmente el espesor del tablero HDF al sonido de pisada, la firmeza del sistema clic, la altura de las puertas y el presupuesto.",
+  "primaryKeyword": "grosor tarima flotante 8mm vs 10mm vs 12mm",
+  "secondaryKeywords": [
+    "que espesor suelo laminado elegir",
+    "acustica tarima gruesa vs fina",
+    "resistencia clic 8 mm 12 mm"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder grosor tarima flotante 8mm vs 10mm vs 12mm con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Wolfcraft VLC 800 Guillotina para Tarima hasta 11 mm"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Suelo laminado HDF (7 a 12 mm)",
+    "thicknessOrSpec": "Estándar doméstico 8 mm · Gama alta 10–12 mm",
+    "useCase": "Selección de espesor según tránsito y puertas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El grosor de una tarima laminada no mide su resistencia superficial al rayado (eso lo marca la clase AC4/AC5), sino la robustez del tablero HDF y del sistema clic. Para viviendas habituales, 8 mm es el estándar equilibrado; 10 y 12 mm aportan pisada más maciza, mejor acústica y mayor estabilidad en salones grandes o lamas anchas, aunque obligan casi siempre a cepillar las puertas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica según el grosor del tablero HDF en suelo laminado",
+    "headers": [
+      "Espesor total",
+      "Firmeza del sistema clic",
+      "Sensación acústica",
+      "¿Requiere cepillar puertas?",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "7 mm",
+        "Media-baja (más sensible a irregularidades)",
+        "Sonido más hueco sin base densa",
+        "Rara vez (suma ~9 mm con manta)",
+        "Pisos de alquiler o habitaciones de poco uso"
+      ],
+      [
+        "8 mm",
+        "Equilibrada (estándar del mercado)",
+        "Buena con manta de alta densidad (>1,5 kg/m²)",
+        "A veces (suma ~10–11 mm con manta)",
+        "90 % de reformas en viviendas particulares"
+      ],
+      [
+        "10 mm",
+        "Alta (mayor superficie de encaje)",
+        "Sonido grave más cercano a madera maciza",
+        "Casi siempre (suma ~12–13 mm con manta)",
+        "Salones amplios, lamas anchas y familias activas"
+      ],
+      [
+        "12 mm",
+        "Máxima rigidez estructural",
+        "Excelente amortiguación de impacto y eco",
+        "Sí, prácticamente en todas las puertas",
+        "Lamas XXL, locales comerciales o suelos muy exigentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft VLC 800 Guillotina para Tarima y Vinilo",
+      "badge": "Herramienta según espesor",
+      "bestFor": "Cortar limpiamente sin polvo tarimas laminadas de hasta 11 mm",
+      "priceRange": "125 € – 155 €",
+      "keySpecs": [
+        "Capacidad de corte hasta 11 mm de espesor y 465 mm de ancho",
+        "Corte silencioso sin electricidad ni serrín en suspensión",
+        "Topes angulares para cortes rectos y a 90°"
+      ],
+      "pros": [
+        "Corta tarimas de 7, 8 y 10 mm en un segundo sin ensuciar la casa",
+        "Cuchilla dentada de larga duración sin necesidad de afilado",
+        "Ahorra horas frente a la sierra de calar en cortes transversales"
+      ],
+      "cons": [
+        "No admite tableros de 12 mm (para 12 mm exige sierra de calar o ingletadora)",
+        "No sirve para cortes longitudinales completos a lo largo de la lama"
+      ],
+      "analysis": "El grosor de la tarima que elijas condiciona directamente las herramientas de corte que podrás utilizar. Una guillotina manual profesional como la Wolfcraft VLC 800 corta sin polvo y con total limpieza cualquier laminado de 7, 8 o 10 mm (su límite oficial es de 11 mm), permitiéndote trabajar dentro del salón habitado sin llenar los muebles de serrín. Si finalmente te decides por una tarima extragruesa de 12 mm, ten en cuenta que superarás la apertura de la mayoría de guillotinas manuales y necesitarás una sierra ingletadora o caladora con aspiración.",
+      "queryES": "wolfcraft vlc 800 guillotina",
+      "queryUS": "wolfcraft vlc 800 laminate cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mito-grosor-vs-resistencia-ac",
+      "heading": "El error más común: confundir grosor (mm) con dureza superficial (AC4/AC5)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores asumen que una tarima de 12 mm se raya menos que una de 8 mm. En realidad, la resistencia a la abrasión superficial (EN 13329) depende del overlay de melamina superior y de las partículas de corindón, no del espesor del tablero inferior.",
+        "Puedes encontrar un laminado de 8 mm con clasificación AC5 / Clase 33 sumamente resistente a tacones y mascotas, y un laminado de 12 mm con clasificación AC4. Lo que sí aumenta al pasar de 8 a 10 o 12 mm es la masa del tablero HDF, la profundidad del mecanizado clic y la estabilidad dimensional ante cargas pesadas."
+      ]
+    },
+    {
+      "id": "acustica-y-pisada-manta-vs-tablero",
+      "heading": "Cómo influye el grosor en el sonido hueco y la sensación al pisar",
+      "level": 2,
+      "paragraphs": [
+        "Las tarimas finas de 7 mm tienden a sonar más agudas y a flexar ligeramente si la solera presenta pequeñas ondas de 2–3 mm. Al subir a 10 o 12 mm, el mayor peso propio de cada tabla asienta mejor sobre la manta aislante y reduce la frecuencia de resonancia, generando una pisada más sorda y agradable.",
+        "No obstante, la acústica no depende solo del espesor de la lama: una tarima de 8 mm instalada sobre una base aislante de alta densidad (como caucho, corcho o poliuretano mineral > 1,5 kg/m²) suena mucho más sólida que una tarima de 12 mm colocada sobre espuma blanca barata de 2 mm."
+      ],
+      "callout": {
+        "label": "Ojo con el suelo radiante",
+        "text": "Si tienes calefacción por suelo radiante, el grosor juega en contra de la transmisión térmica: un laminado de 8 mm ofrece menor resistencia térmica (m²K/W) y calienta la estancia más rápido y con menos consumo que uno de 12 mm."
+      }
+    },
+    {
+      "id": "impacto-en-puertas-y-altura-libre",
+      "heading": "El peaje de las puertas: cuántos milímetros subes el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Antes de enamorarte de una lama de 12 mm, mide la holgura real que tienes debajo de las hojas de las puertas interiores y de la puerta blindada de entrada. A los milímetros de la tarima debes sumar siempre el grosor de la manta aislante (habitualmente 2 o 3 mm).",
+        "Con tarima de 8 mm + manta de 2 mm subes 10 mm el nivel del suelo. Con tarima de 12 mm + manta de 3 mm subes 15 mm, lo que obliga en casi el 100 % de los casos a descolgar y cepillar todas las puertas de la casa e incluso a reajustar la puerta de entrada si abre hacia dentro."
+      ],
+      "bullets": [
+        "7–8 mm: ideal cuando quieres evitar o minimizar el rebaje de puertas.",
+        "10 mm: equilibrio óptimo si ya asumes cepillar puertas y buscas mayor firmeza en el clic.",
+        "12 mm: imprescindible si las lamas tienen ancho XXL (> 24 cm) o largo superior a 1,80 m para evitar alabeos."
+      ]
+    },
+    {
+      "id": "calculo-coste-y-recomendacion",
+      "heading": "Diferencia de presupuesto y recomendación práctica por estancia",
+      "level": 2,
+      "paragraphs": [
+        "El salto de 8 mm a 10–12 mm suele incrementar el precio del material entre 4 € y 9 € por metro cuadrado, a lo que se suma el coste de cepillar marcos y puertas si contratas carpintero. En una vivienda de 80 m², esa diferencia supone entre 400 € y 800 € adicionales.",
+        "Para calcular exactamente cuántas cajas necesitas según el formato elegido (las cajas de 12 mm suelen traer menos metros cuadrados por paquete por límite de peso), introduce las medidas de tus habitaciones en la calculadora de MiTarima.top añadiendo un 8–10 % de merma."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para acertar con el grosor",
+    "paragraphs": [
+      "Elige 8 mm si buscas la mejor relación calidad-precio, tienes suelo radiante o quieres conservar la altura actual de puertas y electrodomésticos encastrados sin obras extras.",
+      "Da el salto a 10 o 12 mm si vas a instalar en un salón amplio con muebles muy pesados, si eliges lamas de formato ancho/largo o si priorizas una pisada más silenciosa y robusta por encima del coste."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Una tarima de 7 mm es demasiado fina para un salón?",
+      "answer": "En un salón con mucho tránsito diario, sillas de comedor y sofás pesados, 7 mm trabaja más al límite en las uniones del clic. Es preferible partir de 8 mm con densidad HDF superior a 850 kg/m³."
+    },
+    {
+      "question": "¿Puedo unir una tarima de 8 mm con una de 10 mm en el pasillo sin perfil?",
+      "answer": "No sin crear un tropiezo de 2 mm. Si conectas estancias con distintos espesores necesitarás un perfil de transición reductor para salvar el desnivel con seguridad."
+    },
+    {
+      "question": "¿Por qué los suelos vinílicos SPC miden solo 4 o 5 mm y no se rompen?",
+      "answer": "Porque su núcleo es un compuesto mineral de piedra caliza y PVC de altísima densidad (~2.000 kg/m³), mucho más rígido que la fibra de madera HDF. No necesitan 10 mm de espesor para ser estables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

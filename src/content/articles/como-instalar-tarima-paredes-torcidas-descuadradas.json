@@ -1,0 +1,164 @@
+{
+  "id": 126,
+  "slug": "como-instalar-tarima-paredes-torcidas-descuadradas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cómo Instalar Tarima en Habitaciones con Paredes Torcidas",
+  "metaDescription": "Truco del separador con lápiz para trasladar el perfil real de una pared descuadrada a la primera fila y mantener toda la estancia a escuadra.",
+  "primaryKeyword": "como poner tarima en paredes torcidas",
+  "secondaryKeywords": [
+    "copiar curva pared primera fila",
+    "falsa escuadra suelo laminado",
+    "ajustar lamas pared irregular"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como poner tarima en paredes torcidas con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Wolfcraft 6949000 Falsa Escuadra y Copiador de Contornos"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado, Vinílico SPC y Parquet flotante",
+    "thicknessOrSpec": "Trazado paralelo con taco separador + sierra calar",
+    "useCase": "Alineación de primera fila en muros irregulares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando las paredes están torcidas o descuadradas, nunca debes pegar la primera fila de tarima directamente contra el muro de arranque. En su lugar, monta las dos primeras filas perfectamente rectas en el centro o paralelas a una línea de referencia láser, deslízalas hacia la pared hasta que el punto más saliente toque las cuñas de 10 mm y copia la curvatura exacta del tabique sobre las lamas con un taco separador y lápiz antes de cortarlas.",
+  "comparisonTable": {
+    "caption": "Diagnóstico de desviación de pared y solución técnica recomendada",
+    "headers": [
+      "Desviación detectada en la pared",
+      "¿Se nota a simple vista?",
+      "Solución en la primera fila",
+      "Herramienta ideal"
+    ],
+    "rows": [
+      [
+        "Menor de 5 mm en todo el largo",
+        "No, la tapa el rodapié de 12–15 mm",
+        "Absorber la diferencia con la junta de dilatación (8–12 mm)",
+        "Cuñas espaciadoras estándar"
+      ],
+      [
+        "Entre 6 y 15 mm (panza o barriga)",
+        "Sí, deja junta insuficiente o huecos sin rodapié",
+        "Copiar contorno paralelo con taco + lápiz y recortar",
+        "Sierra de calar con hoja limpia + taco separador"
+      ],
+      [
+        "Descuadre angular > 20 mm (falsa escuadra)",
+        "Muy visible en juntas longitudinales respecto al pasillo",
+        "Arrancar con línea maestra láser paralela al eje principal",
+        "Tiralíneas o nivel láser + falsa escuadra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6949000 Copiador de Contornos y Medidor de Ángulos",
+      "badge": "Aliado contra descuadres",
+      "bestFor": "Trasladar ángulos imposibles de paredes torcidas, pilares y marcos a la tarima",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Palanca de bloqueo firme para mantener el perfil copiado",
+        "Pines finos de alta precisión para molduras y jambas",
+        "Cuerpo ligero de plástico ABS resistente a caídas"
+      ],
+      "pros": [
+        "Evita errores de cálculo al medir esquinas fuera de 90°",
+        "Ahorra desperdicio de lamas en remates complejos",
+        "Útil tanto para el suelo como para cortar rodapiés"
+      ],
+      "cons": [
+        "Su ancho máximo de 130 mm exige moverlo por tramos en paredes largas",
+        "Para panzas largas de muro es más rápido el truco del taco con lápiz"
+      ],
+      "analysis": "En viviendas antiguas con tabiques de ladrillo hueco o pilares inclinados, confiar en la escuadra de 90 grados garantiza cortes fallidos y juntas abiertas. Un copiador de contornos con bloqueo como el Wolfcraft 6949000 permite calcar al milímetro cualquier saliente irregular de marco o esquina falsa y transferirlo directamente a la lama antes de pasar la caladora. Combinado con el trazado paralelo para tramos largos de pared, reduce drásticamente el número de piezas echadas a perder.",
+      "queryES": "wolfcraft copiador contornos 6949000",
+      "queryUS": "wolfcraft contour gauge lock flooring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-seguir-pared-de-arranque",
+      "heading": "Por qué copiar la pared torcida arruina toda la habitación",
+      "level": 2,
+      "paragraphs": [
+        "En reformas de pisos antiguos es raro encontrar dos paredes paralelas a 90 grados exactos. Si colocas las cuñas de 10 mm siguiendo la curvatura de una pared con una desviación de 2 cm, las primeras dos filas parecerán encajar bien, pero habrás trasladado esa curva a toda la habitación.",
+        "Al llegar a la pared opuesta o al pasillo, las juntas largas de las lamas formarán un ángulo oblicuo muy evidente frente a los muebles, alfombras y umbrales de puerta, además de forzar los encajes clic laterales en cada unión."
+      ]
+    },
+    {
+      "id": "truco-del-separador-y-lapiz",
+      "heading": "El método del taco separador y lápiz paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para empezar recto en una habitación descuadrada, ensambla en seco las dos o tres primeras filas completas separadas unos 20 cm de la pared de arranque. Alinea ese bloque rígido de lamas tomando como referencia el eje visual principal de la estancia (normalmente la pared más larga o el pasillo de entrada) usando un tiralíneas o un nivel láser.",
+        "Desliza todo el conjunto recto hacia la pared hasta que el punto más saliente del muro quede a exactamente 10 mm de las lamas. Ahora toma un taco de madera o un retal estrecho cuya anchura iguale la separación máxima que ha quedado en el extremo más abierto más 10 mm de junta. Apoya un lápiz contra el borde del taco y desliza el taco pegado a la pared de punta a punta: el lápiz dibujará exactamente la silueta torcida del tabique sobre la primera fila."
+      ],
+      "bullets": [
+        "Numera por detrás cada lama de la primera fila antes de soltarlas para cortar.",
+        "Corta por la línea de lápiz con sierra de calar utilizando hoja de diente fino invertido (corte hacia abajo) para no astillar la melamina.",
+        "Al volver a encajar la fila recortada, toda la estancia mantendrá una junta constante de 10 mm siguiendo la curva real de la pared."
+      ],
+      "callout": {
+        "label": "Cálculo previo de anchura",
+        "text": "Antes de cortar la primera fila, comprueba con la calculadora de MiTarima.top qué ancho te quedará en la última fila de la pared opuesta. Si sale menor de 5 cm, recorta 4 o 5 cm extra en la primera fila para equilibrar ambos lados."
+      }
+    },
+    {
+      "id": "como-resolver-falsa-escuadra-extrema",
+      "heading": "Qué hacer cuando el descuadre supera el ancho de una lama",
+      "level": 2,
+      "paragraphs": [
+        "Si la desviación angular entre dos paredes supera los 4 o 5 cm a lo largo de 4 metros —algo frecuente en casas rurales o fincas antiguas—, no podrás absorber todo el descuadre en una sola fila estándar de 19 cm sin quedarte sin pestaña clic en un extremo.",
+        "En ese caso, parte con la primera fila ligeramente más ancha recortando en cuña progresiva y reparte visualmente la diferencia: si el descuadre es de 3 cm, quita 1,5 cm progresivos en la primera fila y los otros 1,5 cm en la última fila opuesta. Así evitas que las lamas terminen convertidas en triángulos afilados."
+      ]
+    },
+    {
+      "id": "ajustes-con-rodapie-y-junta-dilatacion",
+      "heading": "Cómo disimular pequeñas ondas con el rodapié",
+      "level": 2,
+      "paragraphs": [
+        "Un rodapié estándar de 12 a 15 mm de grosor es capaz de ocultar variaciones de hasta 5–6 mm sin esfuerzo. Sin embargo, cuando una pared hace barriga hacia dentro en el centro, el rodapié rígido de MDF no se doblará para seguir la curva y dejará una rendija vertical visible desde arriba.",
+        "En paredes con panzas pronunciadas, utiliza rodapiés de PVC espumado o madera blanda ligeramente flexible, y fija con adhesivo de montaje de agarre inmediato aplicando presión con puntales temporales hasta que cure. El hueco superior restante entre pared y zócalo se sella limpiamente con masilla acrílica pintable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas imprescindibles para paredes irregulares",
+    "paragraphs": [
+      "Además del kit básico de instalación con cuñas y taco de golpeo, en habitaciones descuadradas resulta casi obligatorio contar con una sierra de calar con ajuste de velocidad (para cortes curvos y longitudinales largos) y una falsa escuadra digital o mecánica.",
+      "Añade siempre un 10–12 % de material de reserva en tu pedido si la vivienda tiene muchas paredes en ángulo falso, pilares salientes o chaflanes, ya que los cortes oblicuos generan más retales inservibles."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo empezar por la pared más recta aunque esté frente a la puerta?",
+      "answer": "Sí, de hecho es una práctica habitual entre instaladores profesionales. Siempre que asegures el encaje correcto de las filas en retroceso o trabajes hacia la salida sin pisar zonas recién encoladas, empezar desde la pared visualmente dominante facilita todo el trazado."
+    },
+    {
+      "question": "¿Qué pasa si dejo menos de 8 mm de junta en el punto donde sobresale la pared?",
+      "answer": "Si la lama toca directamente el ladrillo o el yeso en un punto saliente, en verano la dilatación chocará contra ese punto y levantará la fila entera. Recorta siempre ese tramo para garantizar al menos 8 mm libres."
+    },
+    {
+      "question": "¿Sirve este método del taco con lápiz para suelo vinílico SPC?",
+      "answer": "Exactamente igual. La diferencia es que en SPC de 4–5 mm puedes marcar con el lápiz y realizar el corte longitudinal recto o suavemente curvo con un cúter de hoja trapezoidal pasando varias veces por una regla metálica, o con sierra de calar de diente fino para metal/plástico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

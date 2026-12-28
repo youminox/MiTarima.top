@@ -1,0 +1,159 @@
+{
+  "id": 148,
+  "slug": "corregir-baches-resaltes-puntuales-sin-autonivelar-todo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Cómo Corregir Baches y Resaltes Puntuales sin Autonivelar Todo",
+  "metaDescription": "Trucos de obra para lijar pequeños resaltes con copa de diamante y nivelar depresiones localizadas con pasta tixotrópica ahorrando presupuesto.",
+  "primaryKeyword": "rellenar baches pequenos solera antes tarima",
+  "secondaryKeywords": [
+    "rebajar resalte hormigon disco diamante",
+    "pasta reparacion localizada suelo",
+    "nivelacion parcial economica"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder rellenar baches pequenos solera antes tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Soleras de hormigón, terrazo y baldosa antigua",
+    "thicknessOrSpec": "Tolerancia <= 2–3 mm en 2 m · Reparación localizada",
+    "useCase": "Ahorro frente al vertido integral de mortero autonivelante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-10",
+  "publishedAt": "2027-02-10",
+  "updatedAt": "2027-02-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tu solera es firme pero tiene dos o tres baches localizados o un resalte de mortero junto a un tabique derribado, no necesitas verter autonivelante en toda la vivienda. Rebaja las crestas sobresalientes con una amoladora y plato de desbaste de diamante (con aspiración), y rellena las depresiones de 3 a 15 mm usando mortero de reparación tixotrópico de fraguado rápido extendido con llana larga hasta dejar la tolerancia por debajo de 2 mm en regla de 2 metros.",
+  "comparisonTable": {
+    "caption": "Cuándo basta una reparación puntual frente a un autonivelado completo",
+    "headers": [
+      "Estado del soporte",
+      "Desnivel en regla de 2 m",
+      "Solución recomendada",
+      "Coste aproximado material"
+    ],
+    "rows": [
+      [
+        "Plano con juntas de gres de 2–3 mm",
+        "<= 2 mm",
+        "Ninguna (laminado) o pasta alisadora fina (SPC/autoadhesivo)",
+        "1,5 € – 3 € / m²"
+      ],
+      [
+        "1 a 4 baches o roza de albañil",
+        "3 – 12 mm puntuales",
+        "Mortero de reparación tixotrópico localizado",
+        "15 € – 35 € saco (cubre baches)"
+      ],
+      [
+        "Cejas o resaltes de tabique tirado",
+        "+3 – 10 mm hacia arriba",
+        "Desbaste con disco copa de diamante en radial",
+        "18 € – 30 € el disco"
+      ],
+      [
+        "Ondulación generalizada en toda la sala",
+        "> 5 mm continuos",
+        "Autonivelante integral previo con imprimación",
+        "10 € – 18 € / m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Disco de Copa de Diamante Concrete 125 mm + Caperuza Aspiración",
+      "badge": "Desbaste rápido sin polvo",
+      "bestFor": "Rebajar resaltes de hormigón, restos de cemento cola y cejas de baldosa",
+      "priceRange": "24 € – 38 € (disco)",
+      "keySpecs": [
+        "Diámetro estándar de 125 mm compatible con cualquier amoladora radial",
+        "Doble hilera de segmentos diamantados para desbaste rápido sin embozarse",
+        "Orificios de ventilación para trabajar conectado a aspirador de obra"
+      ],
+      "pros": [
+        "Come hasta 5 mm de hormigón duro o cemento cola en pocos minutos",
+        "Evita tener que recrecer toda la habitación por culpa de una sola joroba"
+      ],
+      "cons": [
+        "Genera muchísimo polvo fino si no acoplas una caperuza con aspirador"
+      ],
+      "analysis": "Muchas veces una habitación entera parece desnivelada cuando en realidad solo tiene un cordón de mortero elevado donde antes había un tabique o una baldosa levantada 4 mm. En lugar de gastar 400 € en sacos de autonivelante para subir toda la estancia hasta esa cresta, un plato de copa de diamante como el Bosch Concrete de 125 mm montado en una radial rebaja la zona problemática a ras en diez minutos.",
+      "queryES": "disco copa diamante 125mm hormigon bosch",
+      "queryUS": "diamond cup wheel 5 inch concrete grinding"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-diagnosticar-regla-2-metros",
+      "heading": "Diagnóstico con regla de 2 metros antes de decidir",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar sacos de mortero, barre y aspira la habitación y apoya una regla de aluminio de albañil de 2 metros (o un perfil recto largo) en varias direcciones: paralelo a las paredes y en diagonal. Donde quepa una moneda de 2 euros o un lápiz debajo de la regla, márcalo con tiza o cinta de pintor en el suelo.",
+        "La tolerancia máxima que admiten los fabricantes de tarima laminada es de 3 mm cada 2 metros lineales; en suelos vinílicos SPC de clic esa tolerancia baja a 2 mm cada 2 metros. Si el 90 % de la estancia cumple y solo tienes tres círculos marcados con tiza, la reparación puntual es la opción más inteligente."
+      ],
+      "bullets": [
+        "Baches cóncavos (hacia abajo): se rellenan con mortero de reparación rápida o masilla de nivelación.",
+        "Resaltes convexos (hacia arriba): se rebajan con copa de diamante o escarpa.",
+        "Baldosas huecas o sueltas: se arrancan, se limpia la base y se rellena el hueco con mortero."
+      ],
+      "callout": {
+        "label": "Ahorro real",
+        "text": "Rebajar un resalte de 6 mm en 1 m² con disco de diamante cuesta menos de 30 € y te ahorra verter 10 o 12 sacos de autonivelante en toda la planta."
+      }
+    },
+    {
+      "id": "rellenar-baches-mortero-tixotropico",
+      "heading": "Cómo rellenar depresiones puntuales con mortero tixotrópico",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente es intentar rellenar un bache aislado con cemento cola de alicatar normal o con yeso. El cemento cola encoge al secar y el yeso se pulveriza con la humedad y el peso de las pisadas. Necesitas un mortero de reparación o pasta niveladora tixotrópica (como Ardex A 45, Mapei Planipatch o Weberfloor) que permita llegar a 'espesor cero' en los bordes sin desgranarse.",
+        "Aspira el polvo del bache, aplica una mano de imprimación acrílica con brocha y deja secar según fabricante. Amasa la cantidad justa de pasta con agua limpia hasta lograr una textura cremosa sin grumos, rellena la depresión y pasa la regla metálica apoyada sobre los bordes sanos del suelo alrededor para enrasar exactamente a nivel."
+      ]
+    },
+    {
+      "id": "rebajar-resaltes-copa-diamante",
+      "heading": "Rebajar cejas de cemento y baldosas con copa de diamante sin llenar la casa de polvo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando desbastas hormigón con una amoladora a 11.000 rpm sin aspiración, en treinta segundos no ves ni la pared de enfrente y el polvo de sílice invade armarios y dormitorios. Si trabajas en una vivienda habitada, acopla siempre una caperuza guardapolvo con cepillo perimetral conectada a un aspirador con filtro HEPA o bolsa.",
+        "Apoya el plato de diamante casi plano sobre el resalte haciendo movimientos circulares suaves sin clavar el borde, porque podrías excavar un surco más hondo que el nivel general. Ve comprobando con la regla de 2 metros cada 20 segundos hasta que la luz deje de verse."
+      ]
+    },
+    {
+      "id": "cuando-si-autonivelar-completo",
+      "heading": "El límite claro: cuándo es obligatorio autonivelar toda la estancia",
+      "level": 2,
+      "paragraphs": [
+        "La reparación localizada tiene límites claros. Si al pasar la regla detectas pendientes continuas de más de 10 mm en dos metros, o si el suelo parece una sucesión de olas cada medio metro (típico en soleras antiguas mal maestreadas o tras levantar un parquet pegado con alquitrán), parchear te llevará más tiempo que nivelar.",
+        "En esos casos, imprime toda la superficie y vierte mortero autonivelante de 3 a 10 mm de espesor. Aprovecha también la Calculadora de MiTarima.top para calcular la superficie neta exacta de la estancia antes de pedir los sacos de nivelación y las cajas de tarima."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo nivelar pequeños baches poniendo trozos de cartón o doble base aislante debajo?",
+      "answer": "Es un parche desaconsejado. El cartón absorbe humedad y se aplasta, y poner doble manta crea un escalón blando que hace ruido al pisar y acaba rompiendo las lengüetas del machihembrado."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar para poner tarima tras rellenar un bache?",
+      "answer": "Los morteros de reparación rápida de fraguado acelerado permiten pisar y colocar suelo laminado o vinílico en apenas 2 a 4 horas para espesores de hasta 10 mm, aunque siempre conviene verificar con un medidor de humedad."
+    },
+    {
+      "question": "¿Sirve el cemento cola flexible C2 para rellenar un bache de 5 mm?",
+      "answer": "Solo en emergencias muy pequeñas y si no va sobre soporte de madera, pero tarda mucho más en secar que una pasta reparadora específica y es difícil afinar sus bordes a espesor cero sin que salten."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": 282,
+  "slug": "patron-trabado-juntas-tarima-distancia-minima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Patrón de Trabado de Juntas: Distancia Mínima entre Filas",
+  "metaDescription": "Por qué las juntas de testa deben separarse al menos 30–40 cm entre filas contiguas y cómo evitar el antiestético efecto escalera o H.",
+  "primaryKeyword": "distancia minima juntas entre filas tarima",
+  "secondaryKeywords": [
+    "trabado irregular vs matajunta 50",
+    "evitar patron escalera suelo laminado",
+    "solape minimo 30 cm"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder distancia minima juntas entre filas tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Wolfcraft Kit Instalación Tarima 6931000"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado HDF, Vinílico SPC y Parquet Clic",
+    "thicknessOrSpec": "Solape mínimo >= 30–40 cm / Pieza inicial >= 30 cm",
+    "useCase": "Estabilidad mecánica del clic y estética natural sin patrón escalera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La distancia mínima obligatoria entre juntas de testa de dos filas contiguas de tarima es de 30 cm en lamas estándar (120–138 cm) y de 40 a 50 cm en lamas largas (más de 180 cm), aunque siempre debe verificarse la ficha del fabricante. Además, ninguna pieza inicial o final de fila debe medir menos de 25–30 cm, evitando tanto el debilitamiento mecánico del clic como el antiestético efecto escalera.",
+  "comparisonTable": {
+    "caption": "Distancias mínimas de solape y reglas de trabado según tipo de pavimento",
+    "headers": [
+      "Tipo de suelo",
+      "Longitud típica de lama",
+      "Distancia mínima entre juntas",
+      "Pieza mínima inicio/fin de fila",
+      "Patrón recomendado"
+    ],
+    "rows": [
+      [
+        "Laminado estándar (8–10 mm)",
+        "1200 – 1380 mm",
+        "30 cm (300 mm)",
+        "30 cm",
+        "Trabado irregular aleatorio o 1/3"
+      ],
+      [
+        "Laminado formato XL / XXL",
+        "1800 – 2200 mm",
+        "40 – 50 cm",
+        "35 – 40 cm",
+        "Trabado irregular (variación > 40 cm)"
+      ],
+      [
+        "Vinílico SPC rígido (4–6 mm)",
+        "1200 – 1500 mm",
+        "30 cm (mínimo absoluto 20 cm en lamas cortas)",
+        "25 – 30 cm",
+        "Trabado irregular o matajunta 1/3"
+      ],
+      [
+        "Parquet multicapa clic",
+        "1800 – 2400 mm",
+        "45 – 50 cm",
+        "40 cm",
+        "Irregular natural (sin repetición)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft Kit de Instalación de Suelos 6931000",
+      "badge": "Kit Esencial",
+      "bestFor": "Mantener juntas de dilatación exactas y cerrar juntas de testa sin dañar el machihembrado",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Incluye 30 cuñas espaciadoras universales dentadas",
+        "Taco de golpeo ergonómico para proteger el perfil clic",
+        "Palanca tiralamas metálica con fieltro protector para remates finales"
+      ],
+      "pros": [
+        "Las cuñas dentadas permiten ajustar la holgura perimetral con precisión milimétrica",
+        "Evita astillar las testas al golpear con el mazo para cerrar juntas"
+      ],
+      "cons": [
+        "El pack de 30 cuñas puede quedarse corto en salones grandes de más de 35 m²"
+      ],
+      "analysis": "Para respetar un buen trabado de juntas es imprescindible que cada testa cierre herméticamente sin abrir la fila anterior. El kit Wolfcraft 6931000 reúne las tres piezas críticas: cuñas dentadas que no resbalan contra el rodapié, un taco de golpeo mecanizado que apoya sobre el labio correcto sin aplastar el bisel y un tiralamas de acero sólido para apretar la última pieza contra la pared. Es la inversión mínima para trabajar limpio y sin roturas de clic.",
+      "queryES": "Wolfcraft 6931000 kit instalacion tarima",
+      "queryUS": "Wolfcraft laminate flooring installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-distancia-minima-mecanica-estetica",
+      "heading": "Por qué las juntas cercanas rompen el clic y debilitan el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Una tarima flotante funciona como una losa continua articulada: cada lama sujeta a sus vecinas mediante el perfil macho-hembra longitudinal y transversal. Si dos juntas transversales (de testa) quedan separadas por apenas 10 o 15 cm en filas contiguas, se crea una línea de fractura estructural en esa zona.",
+        "Al pisar o colocar la pata de un sofá sobre ese punto, la presión flexiona ambas juntas a la vez y provoca microdesniveles, crujidos y eventuales aperturas del clic. Respetar un solape mínimo de 30 cm distribuye la carga sobre el cuerpo sólido de la lama adyacente."
+      ],
+      "bullets": [
+        "Regla general: distancia mínima entre testas contiguas = 30 cm (o 2 veces el ancho de la lama).",
+        "Nunca alinees juntas en filas alternas formando un patrón en H en suelos laminados económicos.",
+        "Descarta recortes sobrantes menores de 25–30 cm para iniciar la fila siguiente."
+      ],
+      "callout": {
+        "label": "Garantía del fabricante",
+        "text": "Marcas como Quick-Step, Egger o Pergo anulan la garantía estructural del clic si detectan solapes inferiores a 30 cm o piezas de arranque menores de 25 cm."
+      }
+    },
+    {
+      "id": "trabado-irregular-vs-matajunta-50-vs-tercios",
+      "heading": "Trabado irregular, a tercios o a matajunta 50 %: cuál elegir",
+      "level": 2,
+      "paragraphs": [
+        "Existen tres formas principales de distribuir las juntas de testa. El trabado irregular (o a corte perdido) consiste en iniciar la siguiente fila con el sobrante cortado de la fila anterior, siempre que mida más de 30 cm y no coincida a menos de 30 cm con la junta anterior. Es el método que imita mejor la madera natural y reduce la merma de material al 5–7 %.",
+        "El patrón a tercios (1/3) divide la lama en tres partes iguales, desplazando cada fila un tercio respecto a la anterior y repitiendo el dibujo cada tres filas. Ofrece un ritmo geométrico muy ordenado y seguro mecánicamente, aunque eleva el desperdicio al 8–10 %. Por último, el trabado a matajunta del 50 % (estilo ladrillo) alinea las juntas de la fila 1 con la 3 y la 2 con la 4; en lamas estrechas puede crear un efecto visual artificial tipo H y muchos fabricantes de SPC rígido lo desaconsejan por rigidez."
+      ]
+    },
+    {
+      "id": "como-evitar-efecto-escalera-patron-repetitivo",
+      "heading": "Cómo evitar el temido efecto escalera al usar los sobrantes",
+      "level": 2,
+      "paragraphs": [
+        "El efecto escalera aparece cuando instalas una habitación rectangular y vas arrancando cada fila nueva con el retal exacto de la fila previa sin variar la longitud. Como el ancho de la habitación es constante, cada junta se desplaza la misma distancia fija respecto a la anterior, dibujando una diagonal perfecta que cruza todo el salón.",
+        "Para romper esa diagonal involuntaria, basta con cortar deliberadamente una de cada cuatro piezas de arranque unos 20 o 30 cm más corta, o alternar arranques con piezas enteras, medias y de dos tercios de forma no secuencial. Antes de cerrar la quinta fila, da dos pasos atrás y observa el suelo completo desde la puerta."
+      ],
+      "bullets": [
+        "Abre 3 o 4 cajas simultáneamente para mezclar vetas y variar los puntos de arranque.",
+        "Si el sobrante de una fila te deja a menos de 30 cm de la junta anterior, recórtalo 15 cm extra o guárdalo para rematar otra estancia.",
+        "Planifica tu compra y calcula la merma real según el patrón elegido con la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "piezas-cortas-primera-ultima-fila-paredes",
+      "heading": "El problema de las piezas cortas al inicio y al final de la fila",
+      "level": 2,
+      "paragraphs": [
+        "Cuando llegas al extremo opuesto de la pared y necesitas una pieza de apenas 12 cm para completar la fila, el riesgo de que esa punta se mueva, gire o se levante con el tiempo es muy alto porque apenas tiene superficie longitudinal de encaje.",
+        "La solución técnica consiste en medir la longitud total de la habitación antes de colocar la primera fila y dividirla entre el largo de la lama. Si el resto es inferior a 30 cm, acorta la primera lama de esa fila (por ejemplo, empezando con una lama de 80 cm en vez de una entera de 138 cm) para que la última pieza quede igualmente larga y estable."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-juntas-pasillos-puertas",
+      "heading": "Juntas en pasillos estrechos y pasos de puerta",
+      "level": 2,
+      "paragraphs": [
+        "En pasillos de 90 a 110 cm de ancho donde las lamas se colocan longitudinalmente en la dirección de la marcha, es frecuente que quepan apenas cuatro o cinco filas. Si colocas juntas de testa alineadas en el centro del paso, la zona de mayor tránsito sufrirá flexiones continuas.",
+        "Procura que las juntas caigan alternadas cerca de los extremos y evita que una junta de testa quede justo debajo del marco de una puerta o bajo una pletina de transición, donde las tensiones por cambio de temperatura entre estancias son más acusadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la distancia mínima entre juntas en suelo vinílico SPC?",
+      "answer": "En la mayoría de suelos vinílicos SPC de 120 a 150 cm de largo se exige un solape mínimo de 30 cm entre juntas de filas adyacentes. En formatos cortos tipo baldosa o espiga, el mínimo suele situarse entre 15 y 20 cm según indique la ficha técnica del fabricante."
+    },
+    {
+      "question": "¿Puedo poner las juntas a la mitad exacta de la lama (50 %)?",
+      "answer": "Técnicamente es válido en muchos laminados siempre que la lama mida más de 80 cm (así el solape supera los 40 cm), pero estéticamente genera un efecto cuadriculado o en H poco natural en imitaciones de madera. Además, algunos fabricantes de vinílico SPC prohíben el patrón 50/50 para evitar tensiones lineales."
+    },
+    {
+      "question": "¿Qué hago si al terminar una fila me sobra un trozo de 18 cm?",
+      "answer": "No lo utilices para empezar la fila siguiente porque es demasiado corto y debilitará el clic. Guárdalo para usar como taco de golpeo auxiliar o para rematar huecos estrechos junto a armarios o detrás de puertas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "id": 174,
+  "slug": "como-forrar-escaleras-tarima-laminado-spc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cómo Forrar Escaleras con Tarima Laminada o Vinílico SPC",
+  "metaDescription": "Paso a paso para revestir huellas y tabicas con adhesivo polímero MS, remates de mamperlán seguros y cálculo exacto de material por peldaño.",
+  "primaryKeyword": "como forrar escaleras con tarima flotante",
+  "secondaryKeywords": [
+    "mamperlanes peldanos suelo laminado",
+    "pegar lamas escalera obra",
+    "cantonera antideslizante escalera"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como forrar escaleras con tarima flotante con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Revestimiento de Escaleras (Laminado / SPC)",
+    "thicknessOrSpec": "Encolado total MS | Mamperlán aluminio/PVC | Sin manta",
+    "useCase": "Integrar peldaños con el mismo suelo del pasillo de forma segura"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para forrar escaleras con tarima laminada o vinílico SPC de forma segura, nunca las instales flotantes ni pongas manta aislante debajo: debes pegar cada huella y tabica directamente al peldaño limpio con adhesivo elástico de polímero MS (o cola de poliuretano) y rematar el borde frontal con un mamperlán de aluminio atornillado o perfil específico a juego. Calcula aproximadamente 0,5 m² de suelo por cada peldaño estándar de 90 cm de ancho.",
+  "comparisonTable": {
+    "caption": "Sistemas de remate frontal (mamperlán) para escaleras revestidas con tarima",
+    "headers": [
+      "Tipo de mamperlán",
+      "Seguridad antideslizante",
+      "Resistencia a golpes",
+      "Estética",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Aluminio anodizado con goma/estrías",
+        "Muy alta (R10/R11)",
+        "Máxima (protege el canto)",
+        "Moderna / técnica",
+        "Escaleras de uso diario intenso y niños"
+      ],
+      [
+        "Perfil original del fabricante (a juego)",
+        "Media (superficie lisa/textura)",
+        "Alta (núcleo aluminio revestido)",
+        "Continua e integrada",
+        "Viviendas donde prima la estética uniforme"
+      ],
+      [
+        "Lama plegada en L (ingletada en obra)",
+        "Media-baja en arista",
+        "Media (vulnerable a golpes)",
+        "Minimalista sin metal",
+        "Solo en SPC/madera con fresado profesional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pattex SP101 Polímero MS (Cartucho 280 ml)",
+      "badge": "Adhesivo Recomendado",
+      "bestFor": "Pegar huellas, tabicas y mamperlanes en escaleras sin descuelgues",
+      "priceRange": "9 € – 14 € (cartucho)",
+      "keySpecs": [
+        "Adhesivo elástico de polímero MS con alto agarre inicial (tixotrópico)",
+        "Adhiere sobre hormigón, gres antiguo, terrazo y madera sin disolventes",
+        "Absorbe micro-vibraciones de pisadas sin cristalizar ni crujir"
+      ],
+      "pros": [
+        "No hincha el tablero HDF del laminado porque no contiene agua",
+        "Permite corregir la posición de la tabica unos minutos antes del curado"
+      ],
+      "cons": [
+        "Necesitarás aproximadamente 1 cartucho por cada 2-3 peldaños completos"
+      ],
+      "analysis": "En escaleras, el pegamento es un elemento de seguridad estructural: si una huella se despega al bajar rápido, el riesgo de caída es grave. Pattex SP101 de polímero MS ofrece una adherencia inicial inmediata muy alta para que las tabicas verticales no se deslicen hacia abajo y conserva elasticidad permanente frente a las dilataciones térmicas de la tarima.",
+      "queryES": "Pattex SP101 adhesivo polimero MS",
+      "queryUS": "MS polymer construction adhesive heavy duty"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-oro-encolado-total-y-sin-manta",
+      "heading": "Por qué los peldaños siempre van pegados y jamás llevan manta aislante",
+      "level": 2,
+      "paragraphs": [
+        "En una habitación normal la tarima trabaja flotante sobre una base aislante para absorber dilataciones. En una escalera ocurre lo contrario: cada peldaño mide apenas 25-30 cm de fondo por 90-100 cm de ancho, por lo que su dilatación es mínima, pero el esfuerzo de cizalladura al frenar el pie al bajar es enorme.",
+        "Si dejaras las lamas flotantes sobre espuma, el peldaño cedería al pisar el borde y terminaría resbalando hacia delante. Por eso debes eliminar cualquier resto de pintura vieja o cera del escalón original, prescindir por completo de la manta aislante y encolar toda la superficie con cordones en zigzag de polímero MS."
+      ],
+      "bullets": [
+        "Si el peldaño original tiene un «bocel» o nariz redondeada que sobresale, recórtalo o rellena la tabica inferior para lograr un ángulo recto de 90°.",
+        "Asegúrate de que todas las huellas queden perfectamente horizontales y sin huecos de aire bajo el adhesivo."
+      ]
+    },
+    {
+      "id": "orden-de-montaje-de-abajo-arriba",
+      "heading": "Orden correcto de instalación: siempre de abajo hacia arriba",
+      "level": 2,
+      "paragraphs": [
+        "Trabaja siempre empezando desde el primer peldaño inferior hasta el descansillo superior. En cada escalón, coloca primero la tabica (la parte vertical), apoyándola sobre la huella inferior o dejando 2 mm de holgura oculta, y después pega la huella horizontal superior de modo que tape el canto superior de la tabica.",
+        "Si instalas un mamperlán de aluminio en L que se atornilla por arriba, atornilla primero la base del perfil al borde del escalón, encaja la lama de la huella dentro de la ranura y cierra o encaja el perfil superior antideslizante."
+      ],
+      "callout": {
+        "label": "Seguridad normativa en obra",
+        "text": "Respeta siempre la altura constante de contrahuella en todos los peldaños: una variación de más de 5 mm en el primer o último escalón respecto al resto provoca tropiezos frecuentes."
+      }
+    },
+    {
+      "id": "diferencias-entre-forrar-con-laminado-o-spc",
+      "heading": "Particularidades al forrar escaleras con laminado vs vinílico SPC",
+      "level": 2,
+      "paragraphs": [
+        "Si forras con tarima laminada HDF (8-12 mm), vigila especialmente el sellado de los encuentros con la pared lateral (zanca) con un cordón fino de silicona o acrílico para que el agua de fregado no hinche los cantos cortados.",
+        "Si utilizas vinílico SPC con base IXPE integrada de fábrica, asegúrate de que el fabricante autoriza pegar directamente sobre la espuma IXPE o si recomienda retirarla en escaleras; muchos instaladores prefieren SPC sin base pegada (4-5 mm macizo) en peldaños porque ofrece un agarre mecánico directo del adhesivo contra el núcleo mineral rígido."
+      ]
+    },
+    {
+      "id": "como-calcular-material-y-mamperlanes",
+      "heading": "Cómo calcular cuántas cajas de tarima necesitas para una escalera",
+      "level": 2,
+      "paragraphs": [
+        "Cada peldaño estándar (huella de 28 cm + tabica de 18 cm, con 90 cm de ancho) consume alrededor de 0,42 m² teóricos, que con los recortes de ancho de lama suben a unos 0,50 - 0,55 m² reales por escalón. Para una escalera típica de 15 peldaños necesitarás unos 8 m² de suelo (unas 4 cajas estándar), además de 15 tiras de mamperlán de 1 metro y unos 6-7 cartuchos de adhesivo polímero MS. Puedes combinar este cálculo con el resto de tus habitaciones usando la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio poner mamperlán en el borde de cada escalón?",
+      "answer": "Sí, tanto en laminado como en SPC. El canto cortado de una lama no tiene capa protectora antideslizante y se astillaría en pocos días por los golpes de los zapatos; el mamperlán protege la arista y evita resbalones."
+    },
+    {
+      "question": "¿Puedo pisar la escalera recién pegada?",
+      "answer": "Espera al menos 12 a 24 horas antes de someter los peldaños a tráfico intenso para que el polímero MS cure en profundidad, o trabaja saltando un peldaño si es imprescindible subir."
+    },
+    {
+      "question": "¿Qué hago en los peldaños triangulares de una escalera compensada (en abanico)?",
+      "answer": "En escalones triangulares o curvos necesitarás hacer una plantilla previa en cartón rígido para cada peldaño, trasladar la forma exacta a las lamas unidas por el clic y rematar el borde frontal con un mamperlán largo de 1,35 a 2 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

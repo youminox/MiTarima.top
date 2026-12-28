@@ -1,0 +1,169 @@
+{
+  "id": 242,
+  "slug": "errores-frecuentes-instalar-manta-aislante-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "6 Errores Frecuentes al Colocar la Base Aislante bajo Tarima",
+  "metaDescription": "Fallos habituales (solapar bordes, olvidar la cinta antihumedad o usar espuma de 2 mm barata) que arruinan un suelo de calidad en un año.",
+  "primaryKeyword": "errores instalar base aislante suelo laminado",
+  "secondaryKeywords": [
+    "montar planchas una encima otra",
+    "olvidar sellar uniones",
+    "dejar huecos bajo muebles"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder errores instalar base aislante suelo laminado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Base aislante (Underlayment)",
+    "thicknessOrSpec": "Compresión ≥ 60 kPa (laminado) / ≥ 200 kPa (SPC)",
+    "useCase": "Control acústico, térmico y barrera de vapor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-29",
+  "publishedAt": "2027-03-29",
+  "updatedAt": "2027-03-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los fallos más destructivos al colocar la base aislante bajo tarima son solapar las planchas entre sí, usar espuma blanca de 2 mm de baja densidad (< 30 kPa), olvidar sellar las juntas con cinta metalizada antihumedad y subir la barrera de vapor sin cortar el sobrante tras el rodapié. Estos errores provocan chasquidos, rotura de machihembrados y condensación bajo el suelo en menos de 12 meses.",
+  "comparisonTable": {
+    "caption": "Impacto de los errores más comunes en la instalación de bases aislantes",
+    "headers": [
+      "Error habitual en obra",
+      "Consecuencia técnica real",
+      "Solución correcta",
+      "Plazo hasta el fallo"
+    ],
+    "rows": [
+      [
+        "Solapar bordes de planchas",
+        "Escalón de 3-5 mm que parte el clic",
+        "Unir a testa sin montar",
+        "2 – 6 meses"
+      ],
+      [
+        "Espuma blanca 2 mm (< 30 kPa)",
+        "Aplastamiento total y ruido hueco",
+        "XPS/PU alta densidad (≥ 60 kPa)",
+        "6 – 12 meses"
+      ],
+      [
+        "Juntas sin cinta de aluminio",
+        "Paso de humedad ascendente",
+        "Cinta metalizada 50 mm",
+        "3 – 9 meses"
+      ],
+      [
+        "Doble manta para ganar altura",
+        "Efecto trampolín en lengüetas",
+        "Usar una sola base gruesa o recrecer",
+        "1 – 4 meses"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Recomendación Profesional",
+      "bestFor": "Tarima laminada AC4/AC5 y parquet flotante sobre solera fría",
+      "priceRange": "32 € – 42 € (pack 5 m²)",
+      "keySpecs": [
+        "Resistencia a compresión: 90 kPa (CS3)",
+        "Aislamiento acústico de impacto: 22 dB",
+        "Barrera de vapor integrada SD > 75 m con solapa adhesiva"
+      ],
+      "pros": [
+        "Formato acordeón que se despliega plano sin enrollarse hacia arriba",
+        "Solapa autoadhesiva integrada para sellar juntas en segundos",
+        "Nivela pequeñas irregularidades puntuales de hasta 4 mm"
+      ],
+      "cons": [
+        "No válida para suelo radiante (resistencia térmica R = 0,18 m²K/W)",
+        "Demasiado blanda y gruesa para vinilo SPC fino de 4 mm"
+      ],
+      "analysis": "La Arbiton Secura Extra Aquastop Smart de 5 mm evita de raíz tres de los seis errores más habituales en obra: incluye su propia barrera de vapor certificada con cinta autoadhesiva incorporada, tiene una resistencia a compresión de 90 kPa que impide el hundimiento bajo muebles pesados y viene plegada en acordeón para que no tengas que luchar contra rollos curvados. Es la base más segura para viviendas sin calefacción radiante donde buscas máximo confort térmico y silencio al caminar.",
+      "queryES": "Arbiton Secura Extra Aquastop Smart 5mm",
+      "queryUS": "Arbiton Secura 5mm underlayment laminate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-1-solapar-planchas-o-dejar-huecos",
+      "heading": "1. Solapar los bordes de las planchas o dejar huecos abiertos",
+      "level": 2,
+      "paragraphs": [
+        "Al extender rollos o planchas de XPS de 3 a 5 mm, cualquier montado de una lámina sobre otra crea un escalón inmediato del doble de grosor. Cuando las lamas de tarima pasan por encima de ese escalón, la junta del clic queda sometida a un esfuerzo cortante constante cada vez que alguien pisa.",
+        "El error contrario —dejar separaciones de 1 o 2 centímetros entre piezas de base por ahorrar recortes— deja la tabla flotando en el aire. Las piezas deben colocarse siempre a testa, tocándose borde con borde sin montarse, y fijadas con cinta adhesiva para que no se abran durante el montaje."
+      ],
+      "bullets": [
+        "Une las planchas a hueso (borde contra borde) y fíjalas al instante con cinta de aluminio.",
+        "En pasillos estrechos, aprovecha recortes grandes (> 30 cm) en lugar de hacer mosaicos con tiras minúsculas."
+      ]
+    },
+    {
+      "id": "error-2-espuma-barata-baja-densidad",
+      "heading": "2. Elegir espuma de polietileno de 2 mm de baja densidad",
+      "level": 2,
+      "paragraphs": [
+        "Muchos packs promocionales regalan un rollo de espuma blanca de 2 mm (FOIL) cuya resistencia a la compresión apenas ronda los 15 a 25 kPa. Bajo el peso de un sofá, una cama o el paso diario en la cocina, esa espuma se aplasta en pocos meses quedando reducida a menos de 0,5 mm.",
+        "El resultado es un suelo que empieza a crujir al pisar, con juntas ligeramente abiertas y un sonido seco y hueco muy molesto. Para tarima laminada exige siempre bases con CS ≥ 60 kPa; para vinilo SPC clic, la normativa MMFA sube el mínimo a 200-400 kPa con espesor máximo de 1,5 mm."
+      ]
+    },
+    {
+      "id": "error-3-olvidar-sellar-barrera-vapor",
+      "heading": "3. No sellar las uniones contra la humedad ascendente",
+      "level": 2,
+      "paragraphs": [
+        "Incluso en un piso en tercera planta sobre hormigón antiguo, la humedad residual de la solera o del fregado puede ascender por las rendijas entre tiras de aislante si no existe una barrera de vapor continua (valor SD ≥ 75 m según EN 12086).",
+        "Colocar plástico o manta aluminizada sin encintar las juntas deja un puente abierto justo debajo de las uniones de las lamas. Sube la lámina 2 cm por la pared en todo el perímetro, sella todas las uniones con cinta metalizada de 50 mm y recorta el sobrante con cúter solo después de colocar el rodapié."
+      ]
+    },
+    {
+      "id": "error-4-doble-capa-manta",
+      "heading": "4. Poner doble capa de manta para ganar altura o disimular baches",
+      "level": 2,
+      "paragraphs": [
+        "Cuando falta nivelación frente a un pasillo de mármol o se quiere igualar un escalón de 8 mm, es tentador colocar dos mantas de 5 mm una encima de otra. Hacerlo genera un efecto colchón excesivo: la deflexión vertical supera el límite elástico del tablero HDF (que tolera máximo 0,5 mm de flexión en la junta) y las lengüetas se parten.",
+        "Si necesitas ganar altura o corregir desniveles superiores a 3 mm en 2 metros, utiliza pasta autonivelante o tableros rígidos de fibra de madera/OSB atornillados, nunca doble base blanda."
+      ]
+    },
+    {
+      "id": "error-5-y-6-orientacion-y-suelo-radiante",
+      "heading": "5 y 6. Misma dirección que la tarima e ignorar el suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "Extender la manta en la misma dirección longitudinal que las lamas hace que muchas juntas de la base coincidan exactamente debajo de las juntas largas de la tarima. Colocar la base de forma perpendicular (90°) respecto a la dirección de las tablas reparte mejor las cargas y evita que una unión coincida con otra.",
+        "Por último, instalar una manta gruesa de XPS o corcho sobre calefacción por suelo radiante bloquea el paso del calor. La resistencia térmica combinada (suelo + base) nunca debe superar los 0,15 m²K/W. En suelo radiante usa bases minerales de alta densidad (tipo PUM de 1,5-2 mm con R ≤ 0,01 m²K/W) y calcula exactamente los metros cuadrados necesarios en la Calculadora de MiTarima.top añadiendo un 5 % de merma para cortes."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Sobre suelo radiante, una base XPS de 5 mm (R ≈ 0,18 m²K/W) ya supera por sí sola el límite térmico de 0,15 m²K/W antes incluso de poner la tarima encima, disparando el consumo de la caldera hasta un 25 %."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner tarima laminada sin base aislante si el suelo ya tiene manta integrada?",
+      "answer": "Si la tarima o el suelo SPC ya trae una base IXPE o EVA pegada de fábrica en el reverso, no debes añadir otra manta acolchada debajo salvo una lámina fina de polietileno de 0,2 mm como barrera de vapor sobre soleras minerales."
+    },
+    {
+      "question": "¿Hacia qué lado va la cara brillante o aluminizada de la base?",
+      "answer": "Depende del fabricante, aunque en la mayoría de bases con film metalizado (como Arbiton o Quick-Step) la cara aluminizada o impresa va hacia arriba para reflejar el calor y facilitar el encintado de juntas, salvo indicación contraria en el envase."
+    },
+    {
+      "question": "¿Qué cinta debo usar para unir las tiras de manta aislante?",
+      "answer": "Utiliza cinta adhesiva metalizada o cinta específica antihumedad de al menos 48-50 mm de ancho. Evita la cinta de carrocero de papel o el celo doméstico, ya que se despegan con los cambios de temperatura y dejan pasar el vapor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

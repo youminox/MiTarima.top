@@ -1,0 +1,178 @@
+{
+  "id": 186,
+  "slug": "limpiar-suelo-vinilico-spc-texturizado-suciedad-veta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cómo Limpiar Suelos Vinílicos SPC Texturizados sin Suciedad Gris",
+  "metaDescription": "Cómo sacar la suciedad atrapada en el micro-relieve EIR de cocinas y pasillos usando limpiadores alcalinos suaves y cepillo de nailon blando.",
+  "primaryKeyword": "limpiar suelo vinilico spc textura veta",
+  "secondaryKeywords": [
+    "quitar suciedad gris poro sincronizado",
+    "desengrasar suelo vinilo cocina",
+    "cepillo cerdas suaves spc"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder limpiar suelo vinilico spc textura veta con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Bona Limpiador Suelos Duros y Vinilo"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Suelo Vinílico SPC / LVT Texturizado (EIR)",
+    "thicknessOrSpec": "Capa de uso PU / Micro-relieve sincronizado",
+    "useCase": "Eliminación de suciedad gris incrustada en cocinas, entradas y pasillos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La película gris que aparece en los suelos vinílicos SPC con textura de veta sincronizada (EIR) se debe a residuos de jabones con ceras mezclados con grasa y polvo fino atrapados en los micro-valles del relieve. Para eliminarla sin dañar la capa de uso de poliuretano, aplica un limpiador alcalino suave (pH 8,5–9,5) sin abrillantadores, frota siguiendo la dirección de la veta con un cepillo de nailon blando o mopa de microfibra rugosa y aclara con agua limpia.",
+  "comparisonTable": {
+    "caption": "Qué producto usar según el tipo de suciedad en suelos vinílicos SPC texturizados",
+    "headers": [
+      "Estado del suelo SPC",
+      "Limpiador recomendado (pH)",
+      "Útil de limpieza",
+      "Frecuencia"
+    ],
+    "rows": [
+      [
+        "Polvo diario y pisadas ligeras",
+        "Limpiador neutro (pH 7,0 – 7,5)",
+        "Mopa de microfibra plana",
+        "2 – 3 veces por semana"
+      ],
+      [
+        "Veta gris oscura por restos de jabón",
+        "Desengrasante alcalino suave (pH 8,5 – 9,5)",
+        "Cepillo nailon suave (cerdas < 0,3 mm)",
+        "Limpieza de choque puntual"
+      ],
+      [
+        "Grasa de cocina junto a placa/freidora",
+        "Limpiador específico PU / Vinilo sin cera",
+        "Paño microfibra + agua tibia (35 °C)",
+        "Semanal en zona de cocción"
+      ],
+      [
+        "Restos de obra / yeso tras reforma",
+        "Agua tibia + neutro (nunca ácidos fuertes)",
+        "Aspirador HEPA + cepillo parquet",
+        "Única tras finalizar obra"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bona Limpiador de Suelos Duros, Vinilo y Cerámica (Spray o Garrafa 4L)",
+      "badge": "Sin Residuos Jabonosos",
+      "bestFor": "Mantenimiento habitual y recuperación de suelos vinílicos SPC sin dejar velos opacos ni ceras",
+      "priceRange": "14 € – 29 €",
+      "keySpecs": [
+        "Fórmula de secado rápido con pH neutro libre de ceras, aceites y siliconas",
+        "Certificación GREENGUARD Gold de bajas emisiones en interiores",
+        "Compatible con mopas pulverizadoras y aclarado mínimo"
+      ],
+      "pros": [
+        "No añade capas pegajosas que atraigan el polvo dentro del relieve EIR",
+        "Seguro para la capa superior de poliuretano del SPC y para mascotas"
+      ],
+      "cons": [
+        "Para grasa muy antigua acumulada requiere una primera pasada previa con cepillo suave"
+      ],
+      "analysis": "Gran parte del problema de la suciedad gris en el SPC nace del uso de friegasuelos convencionales de supermercado cargados de tensioactivos espesos y agentes abrillantadores. Esos restos se depositan en el fondo del relieve y actúan como imán para el hollín y el polvo. Cambiar a un limpiador técnico libre de ceras como Bona Suelos Duros detiene esa acumulación desde el primer día y devuelve el aspecto mate original a la lama.",
+      "queryES": "Bona limpiador suelos duros vinilo",
+      "queryUS": "Bona Hard Surface Floor Cleaner vinyl"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-ensucia-veta-eir",
+      "heading": "Por qué se vuelve gris la veta del SPC si lo friegas todas las semanas",
+      "level": 2,
+      "paragraphs": [
+        "Los suelos SPC actuales imitan la madera mediante grabado sincronizado (EIR, Embossed in Register), creando micro-surcos de entre 0,15 y 0,40 mm de profundidad justo encima de cada veta impresa. Aunque estéticamente aportan un realismo excelente, una fregona de hilos tradicional pasa por encima de las crestas sin tocar el fondo del valle.",
+        "Cuando además se utiliza un friegasuelos con jabón concentrado, bioalcohol perfumado o ceras autobrillantes, la mezcla de agua sucia y detergente se queda estancada dentro del micro-relieve. Al evaporarse el agua, el residuo pegajoso atrapa polvo fino y grasa ambiental hasta teñir toda la veta de un tono grisáceo apagado."
+      ],
+      "bullets": [
+        "Exceso de dosis: echar un tapón entero en medio cubo deja película pegajosa.",
+        "Fregona sucia: reparte el barro fino de la cocina hacia el pasillo.",
+        "Lejía o amoníaco puro: resecan y matizan de forma desigual la capa de poliuretano (PU)."
+      ]
+    },
+    {
+      "id": "protocolo-limpieza-profunda-paso-a-paso",
+      "heading": "Protocolo en 4 pasos para sacar la suciedad incrustada del relieve",
+      "level": 2,
+      "paragraphs": [
+        "Para recuperar el color original de un SPC con veta gris no hace falta alquilar máquinas industriales ni usar disolventes agresivos. Basta combinar humectación controlada, acción mecánica en el sentido de la veta y retirada inmediata del agua sucia.",
+        "Trabaja siempre por paños pequeños de unos 4 a 6 m² para que la solución limpiadora no vuelva a secarse dentro del poro antes de recogerla."
+      ],
+      "bullets": [
+        "1. Aspirado con cepillo de cerdas blandas (sin rodillo duro) para sacar la arena suelta.",
+        "2. Pulveriza limpiador alcalino suave (pH 8,5–9,5) diluido en agua tibia a 35–40 °C y deja actuar 3 minutos.",
+        "3. Cepilla longitudinalmente siguiendo la veta con un cepillo de nailon blando o estropajo blanco no abrasivo.",
+        "4. Recoge la espuma sucia con mopa de microfibra limpia y pasa una segunda mopa solo con agua limpia para aclarar."
+      ],
+      "callout": {
+        "label": "Precaución con el vapor",
+        "text": "Evita las vaporetas domésticas sobre suelos SPC flotantes. El vapor a más de 100 °C puede reblandecer el adhesivo de las capas superiores o dilatar las juntas clic provocando levantamientos."
+      }
+    },
+    {
+      "id": "productos-prohibidos-en-spc",
+      "heading": "Productos que debes desterrar de tu armario si tienes suelo vinílico",
+      "level": 2,
+      "paragraphs": [
+        "El SPC es impermeable en su núcleo mineral, pero su cara estética depende de una lámina transparente de PVC y un barniz de poliuretano curado por UV. Los productos químicos inadecuados no hinchan la lama, pero destruyen ese acabado protector y aceleran el desgaste.",
+        "Descarta por completo aceites para parquet de madera, ceras líquidas, jabón negro en pasta, limpiadores con acetona, aguarrás y estropajos verdes o de acero. En los modelos de color roble claro o blanco nórdico, el uso continuado de ceras acaba amarilleando los surcos de forma irreversible."
+      ]
+    },
+    {
+      "id": "prevencion-en-cocina-y-entrada",
+      "heading": "Cómo evitar que la suciedad vuelva a incrustarse en cocinas y pasillos",
+      "level": 2,
+      "paragraphs": [
+        "La prevención es más rápida que cualquier limpieza de choque. Coloca un felpudo de fibra de coco o polipropileno en la entrada para frenar la sílice del calzado y usa alfombrillas lavables finas delante del fregadero y de la zona de cocción.",
+        "Si vas a instalar SPC nuevo en una reforma y te preocupa el mantenimiento futuro, prioriza diseños con micro-relieve suave frente a relieves muy profundos de estilo rústico aserrado, especialmente en cocinas abiertas sin campana de alta extracción."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué utensilios tener en casa para mantener tu SPC impecable",
+    "paragraphs": [
+      "La combinación más efectiva para el día a día es un aspirador con cabezal de parquet, una mopa plana con recambios de microfibra lavables a 60 °C y un limpiador neutro específico sin ceras ni aceites.",
+      "Guarda aparte un cepillo manual de mango largo con cerdas suaves de nailon para repasar cada dos o tres meses la zona delante de los fogones o el pasillo de entrada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el vinagre blanco de limpieza para quitar lo gris del suelo vinílico?",
+      "answer": "Diluido muy suave (un chorro en 5 litros) ayuda a cortar algo de cal, pero usado con frecuencia o concentrado puede apagar el brillo del recubrimiento de poliuretano. Es más seguro usar un limpiador neutro o alcalino suave específico para vinilo."
+    },
+    {
+      "question": "¿Se puede usar un robot fregasuelos en suelo SPC texturizado?",
+      "answer": "Sí para mantenimiento diario ligero usando solo agua o líquido compatible sin ceras, pero la presión de la mopa del robot no sustituye al cepillado longitudinal cuando hay grasa acumulada en la veta."
+    },
+    {
+      "question": "¿Cómo quitar manchas de goma negra de zapatillas o ruedas?",
+      "answer": "Frota suavemente con una goma de borrar blanca limpia o un paño de microfibra humedecido con un poco de alcohol isopropílico y aclara enseguida con agua limpia."
+    },
+    {
+      "question": "¿Por qué quedan huellas de pisadas justo después de fregar?",
+      "answer": "Casi siempre ocurre por exceso de producto limpiador o por restos de abrillantadores anteriores. Haz dos pasadas solo con agua tibia y mopa bien escurrida para retirar el residuo jabonoso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

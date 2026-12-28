@@ -1,0 +1,172 @@
+{
+  "id": 196,
+  "slug": "tiempo-secado-solera-cemento-nueva-antes-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Tiempos Reales de Secado de una Solera de Cemento Nueva",
+  "metaDescription": "Cálculo práctico según espesor (4–6 cm), ventilación y estación del año para no atrapar litros de humedad bajo tu parquet o suelo laminado.",
+  "primaryKeyword": "tiempo secado solera cemento antes tarima",
+  "secondaryKeywords": [
+    "cuantas semanas secar contrapiso nuevo",
+    "regla 1 semana por centimetro",
+    "riesgo cubrir cemento humedo"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder tiempo secado solera cemento antes tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Klein Tools ET140 Medidor Humedad Sin Pines"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Soleras y Contrapisos de Cemento / Mortero",
+    "thicknessOrSpec": "Límite < 2,0 % CM (< 1,8 % con suelo radiante)",
+    "useCase": "Control de curado antes de instalar parquet, laminado o vinílico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una solera tradicional de mortero de cemento necesita como regla general 1 semana por cada centímetro de espesor hasta los 4 cm, y 2 semanas adicionales por cada centímetro extra por encima de 4 cm (una solera de 5 cm tarda unas 6 semanas en verano y hasta 8–10 semanas en invierno húmedo). Antes de colocar tarima o parquet, la humedad residual debe bajar de 2,0 % CM (1,8 % CM si lleva suelo radiante).",
+  "comparisonTable": {
+    "caption": "Tiempos orientativos de secado de solera de cemento según espesor y época del año",
+    "headers": [
+      "Espesor de solera",
+      "Verano seco y ventilado",
+      "Otoño / Invierno húmedo",
+      "Humedad máxima admisible (CM)"
+    ],
+    "rows": [
+      [
+        "4 cm (espesor mínimo estándar)",
+        "4 semanas (28 días)",
+        "6 – 7 semanas",
+        "< 2,0 % CM (1,8 % radiante)"
+      ],
+      [
+        "5 cm (habitual con tubos radiantes)",
+        "6 semanas (42 días)",
+        "8 – 10 semanas",
+        "< 2,0 % CM (1,8 % radiante)"
+      ],
+      [
+        "6 cm (recrecido grueso)",
+        "8 semanas (56 días)",
+        "10 – 12 semanas",
+        "< 2,0 % CM (1,8 % radiante)"
+      ],
+      [
+        "Pasta autonivelante (3–5 mm sobre seca)",
+        "24 – 48 horas",
+        "48 – 72 horas",
+        "Según ficha fabricante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klein Tools ET140 Medidor de Humedad Sin Agujas",
+      "badge": "Control Previo en Obra",
+      "bestFor": "Monitorizar la evolución del secado de una solera semana a semana sin hacer agujeros",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Modo específico de mampostería/hormigón con lectura no destructiva hasta 19 mm",
+        "Permite comparar la zona central del cuarto frente a rincones fríos y paredes",
+        "Pantalla retroiluminada con función Hold para anotar lecturas semanales"
+      ],
+      "pros": [
+        "Te avisa de un vistazo cuando la solera sigue bajando humedad cada semana",
+        "Sirve después para revisar la madera del parquet o detectar fugas"
+      ],
+      "cons": [
+        "No sustituye al ensayo oficial de carburo (CM) para certificar obras grandes"
+      ],
+      "analysis": "El mayor peligro en una obra nueva o reforma integral es fiarse del color gris claro superficial del cemento: la cara superior parece seca a los cinco días mientras el núcleo inferior sigue reteniendo decenas de litros de agua. Usar un medidor inductivo como el Klein Tools ET140 en modo mampostería te permite comprobar cada semana si la tendencia sigue bajando hasta estabilizarse.",
+      "queryES": "Klein Tools ET140 medidor humedad",
+      "queryUS": "Klein Tools ET140 pinless moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-practica-semanas-por-centimetro",
+      "heading": "Por qué no es lineal: la regla de 1 semana/cm hasta 4 cm y 2 semanas/cm después",
+      "level": 2,
+      "paragraphs": [
+        "El agua de amasado de un mortero de cemento no se evapora al mismo ritmo en todo su grosor. Los primeros 2 centímetros pierden humedad con rapidez hacia el ambiente, pero el agua atrapada a 5 o 6 centímetros de profundidad tarda mucho más en migrar hacia la superficie por capilaridad.",
+        "Por eso los manuales técnicos aplican la regla progresiva: 1 semana por centímetro para los primeros 4 cm, y 2 semanas por cada centímetro adicional. Así, una solera de 6 cm requiere al menos 8 semanas en condiciones ideales (20 °C y 50 % de humedad relativa). Si hace frío o llueve durante semanas, el plazo puede alargarse un 40 % más."
+      ],
+      "bullets": [
+        "4 cm = 1 + 1 + 1 + 1 = 4 semanas mínimas.",
+        "5 cm = 4 + 2 = 6 semanas mínimas.",
+        "6 cm = 4 + 2 + 2 = 8 semanas mínimas."
+      ]
+    },
+    {
+      "id": "que-pasa-si-cubres-solera-humeda",
+      "heading": "Qué ocurre si instalas tarima o vinílico sobre una solera aún húmeda",
+      "level": 2,
+      "paragraphs": [
+        "Un metro cuadrado de mortero de 5 cm de espesor contiene varios litros de agua libre durante sus primeras semanas. Si colocas encima un suelo laminado o parquet antes de tiempo, esa humedad empujará hacia arriba: en pocas semanas las juntas se levantarán en forma de teja y aparecerá moho negro debajo de la base aislante.",
+        "Incluso con un suelo vinílico SPC impermeable (que no se hincha), encerrar una solera húmeda provoca condensación constante bajo el pavimento, olor a humedad estancada y levantamiento de los adhesivos de los perfiles o losetas pegadas."
+      ],
+      "callout": {
+        "label": "Prueba rápida del plástico (orientativa)",
+        "text": "Pega un cuadrado de film transparente de 50 x 50 cm sobre el cemento sellando los 4 bordes con cinta americana durante 24–48 horas. Si al levantarlo ves gotitas de condensación o el cemento más oscuro debajo, la solera todavía está demasiado húmeda."
+      }
+    },
+    {
+      "id": "como-acelerar-secado-sin-agrietar",
+      "heading": "Cómo acelerar el secado de forma segura sin provocar fisuras",
+      "level": 2,
+      "paragraphs": [
+        "Durante los primeros 7 días tras verter el mortero conviene evitar corrientes de aire fuertes y sol directo para que el cemento fragüe sin agrietarse por retracción plástica. A partir de la segunda semana, ventila de forma cruzada varias veces al día o coloca deshumidificadores eléctricos con ventanas cerradas.",
+        "Si la solera incorpora calefacción por suelo radiante de agua, no la enciendas de golpe al máximo. Sigue siempre el protocolo de puesta en marcha progresiva a partir del día 21: empieza a 25 °C durante tres días, sube gradualmente hasta la temperatura máxima de trabajo y vuelve a enfriar antes de medir la humedad final."
+      ]
+    },
+    {
+      "id": "morteros-rapidos-y-planificacion-obra",
+      "heading": "Alternativas de secado rápido y planificación de materiales",
+      "level": 2,
+      "paragraphs": [
+        "Cuando los plazos de reforma no permiten esperar mes y medio, existen morteros de fraguado y secado rápido (como los basados en cementos especiales tipo Mapei Topcem o Ardex) que alcanzan menos del 2 % de humedad en 4 a 7 días incluso con 5 cm de espesor.",
+        "Mientras termina el curado de la solera, puedes ir calculando los metros exactos de tarima, barrera de vapor de 0,20 mm y rodapiés con la Calculadora de MiTarima.top para tener el material en obra justo a tiempo para aclimatarlo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de dar luz verde a la instalación del suelo",
+    "paragraphs": [
+      "Nunca fijes la fecha de montaje del parquet o laminado por calendario fijo sin comprobar antes la humedad real. En invierno o pisos poco ventilados, una solera de 5 cm puede necesitar 9 o 10 semanas en lugar de 6.",
+      "Combina el seguimiento semanal con un medidor sin agujas, la prueba del plástico sellado en varios puntos y, en obras con parquet pegado o garantías exigentes, un ensayo de carburo (CM) por debajo del 2,0 %."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La barrera de vapor de polietileno permite poner tarima sobre cemento recién hecho?",
+      "answer": "No. La lámina barrera de vapor de 0,20 mm protege contra la humedad residual normal de una solera ya curada (< 2,0 % CM), pero no puede contener la presión de vapor de una solera verde recién vertida."
+    },
+    {
+      "question": "¿Cuánto tarda en secar una pasta autonivelante de 3 mm?",
+      "answer": "Si se aplica sobre una solera vieja ya seca, suele poder pisarse a las 3–4 horas y permite cubrirse con tarima flotante o vinílico en 24 a 72 horas según el espesor y la ventilación."
+    },
+    {
+      "question": "¿Por qué la solera de anhidrita (yeso) exige menos humedad que la de cemento?",
+      "answer": "Porque el sulfato cálcico de la anhidrita pierde resistencia si se rehumedece. Por eso su límite máximo antes de cubrir con tarima es mucho más estricto: < 0,5 % CM (o < 0,3 % CM con suelo radiante)."
+    },
+    {
+      "question": "¿Puedo encender estufas de gas para secar la solera más rápido?",
+      "answer": "Es contraproducente. Las estufas de gas o queroseno liberan mucho vapor de agua al quemar combustible y aumentan la humedad ambiental de la habitación, retrasando el secado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

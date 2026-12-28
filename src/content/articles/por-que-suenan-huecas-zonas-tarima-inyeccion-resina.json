@@ -1,0 +1,156 @@
+{
+  "id": 266,
+  "slug": "por-que-suenan-huecas-zonas-tarima-inyeccion-resina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Zonas que Rebotan o Suenan Huecas en Tarima: Soluciones Reales",
+  "metaDescription": "Cuándo funciona la inyección puntual de resina elástica frente a cuándo es imprescindible desmontar desde la pared cercana y nivelar la solera.",
+  "primaryKeyword": "tarima suena hueca rebota al pisar solucion",
+  "secondaryKeywords": [
+    "rellenar hueco bajo tarima sin levantar",
+    "jeringa resina autonivelante",
+    "cuando levantar y nivelar"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder tarima suena hueca rebota al pisar solucion con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Fix-A-Floor Adhesivo Inyección Reparación"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Parquet Pegado, Tarima Flotante y Laminado",
+    "thicknessOrSpec": "Huecos locales < 4 mm vs Desniveles > 5 mm / Falta de junta",
+    "useCase": "Diagnóstico de sonido a hueco, efecto trampolín e inyección de resina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Que una tarima suene hueca o ceda al pisar se debe a dos causas distintas: una bolsa de aire puntual bajo parquet pegado o un desnivel de la solera bajo tarima flotante. La inyección de resina elástica con jeringa funciona de forma excelente en parquet encolado con huecos aislados, pero en tarima flotante puede bloquear la dilatación si se aplica en exceso, obligando a desmontar desde la pared cercana si el rebote supera los 4 mm.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según tipo de suelo y magnitud del hundimiento",
+    "headers": [
+      "Tipo de pavimento",
+      "Síntoma al pisar",
+      "Causa más frecuente",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "Parquet macizo / multicapa encolado",
+        "Sonido a tambor sin movimiento grande",
+        "Falta de cola o despegue puntual de la solera",
+        "Inyección de resina adhesiva elástica por microtaladro"
+      ],
+      [
+        "Tarima flotante / laminado (rebote < 3 mm)",
+        "Ligera flexión en una zona de 30–50 cm",
+        "Pequeña hondonada local en el mortero base",
+        "Desmontar hasta la zona y calzar o aplicar pasta niveladora"
+      ],
+      [
+        "Tarima flotante (abombamiento hacia arriba)",
+        "El suelo sube y rebota como un puente",
+        "Falta de junta de dilatación perimetral (topa en pared)",
+        "Recortar 10 mm en el perímetro bajo el rodapié"
+      ],
+      [
+        "Suelo vinílico SPC clic (crujido y flexión)",
+        "Chasquido en juntas al caminar",
+        "Desnivel > 2 mm en 1 m que fuerza las pestañas",
+        "Levantar lamas, nivelar con autonivelante y reponer piezas dañadas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fix-A-Floor Adhesivo de Reparación por Inyección (Kit Jeringa)",
+      "badge": "Estándar para Huecos en Parquet",
+      "bestFor": "Rellenar bolsas de aire bajo parquet pegado o baldosas huecas sin levantar toda la estancia",
+      "priceRange": "24 € – 38 € (bote + boquilla)",
+      "keySpecs": [
+        "Resina acrílica elastomérica sin olor ni disolventes",
+        "Boquilla dosificadora fina para taladros de 2–3 mm",
+        "Secado en 24 horas con peso encima"
+      ],
+      "pros": [
+        "Elimina el sonido a hueco y los crujidos en parquet encolado en minutos",
+        "Se limpia con paño húmedo antes de secar"
+      ],
+      "cons": [
+        "No debe usarse de forma masiva bajo tarima flotante porque ancla el suelo y bloquea su dilatación"
+      ],
+      "analysis": "Fix-A-Floor es el recurso técnico más limpio cuando una o varias tablillas de parquet encolado han perdido adherencia con la solera y suenan a tambor al pisar. El procedimiento consiste en perforar un microtaladro de 2,5 mm en la unión discreta entre dos piezas o en un nudo oscuro, inyectar el adhesivo hasta que el hueco quede relleno sin presión excesiva y colocar unos 15–20 kg de peso durante 24 horas. Después, el orificio se disimula con cera blanda del mismo tono de la madera. En parquet pegado sobre mortero, el resultado es definitivo.",
+      "queryES": "Fix-A-Floor adhesivo reparacion suelo hueco",
+      "queryUS": "Fix-A-Floor extra strength bonding adhesive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-encolado-vs-flotante",
+      "heading": "Por qué no es lo mismo un parquet pegado que una tarima flotante",
+      "level": 2,
+      "paragraphs": [
+        "El error más común ante un suelo que suena hueco es aplicar el mismo remedio sin saber cómo está instalado. En un parquet tradicional encolado a la solera, cada tabla debe estar pegada al mortero; si una zona suena hueca, significa que ahí falta adhesivo y la inyección de resina devuelve el contacto original.",
+        "En cambio, una tarima flotante (laminado HDF, multicapa flotante o vinílico SPC) descansa libremente sobre una manta aislante para poder expandirse y contraerse con la humedad y la temperatura. Si inyectas cola debajo de una tarima flotante para quitar un hueco, la estarás pegando al suelo en ese punto y provocarás que se abra por las juntas cercanas al dilatar."
+      ]
+    },
+    {
+      "id": "efecto-trampolin-por-falta-dilatacion",
+      "heading": "Cuando el suelo rebota porque está haciendo puente contra la pared",
+      "level": 2,
+      "paragraphs": [
+        "Antes de taladrar nada o comprar resinas, retira el rodapié más cercano a la zona que rebota. En más de la mitad de los casos de tarima flotante abombada, el problema no es un agujero en la solera, sino que una lama está tocando el tabique, un marco de puerta o el tubo de un radiador.",
+        "Al quedarse sin margen de dilatación (que debe ser de 8 a 12 mm en todo el perímetro), el suelo se arquea hacia arriba buscando espacio. Basta con pasar una multiherramienta oscilante por el borde para devolverle esos 10 mm de holgura y el suelo volverá a bajar por su propio peso en 24–48 horas."
+      ],
+      "callout": {
+        "label": "Prueba rápida de diagnóstico",
+        "text": "Si al presionar la zona que rebota notas que el suelo cede hacia abajo pero vuelve a subir como un muelle y está duro al tacto, casi seguro es un problema de dilatación bloqueada, no de hondonada en la solera."
+      }
+    },
+    {
+      "id": "cuando-funciona-inyeccion-resina",
+      "heading": "Protocolo exacto para inyectar resina sin dañar la madera",
+      "level": 2,
+      "paragraphs": [
+        "Si confirmas que se trata de parquet pegado o de una anomalía muy localizada menor de 3 mm en una esquina inaccesible, marca el perímetro del hueco golpeando suavemente con los nudillos hasta localizar dónde cambia el sonido de macizo a hueco.",
+        "Perfora uno o dos orificios de 2,5 mm en la junta entre lamas, aspira el polvo del taladro, inyecta la resina despacio dejando un segundo agujero de escape para que salga el aire atrapado, limpia el rebose con un trapo húmedo y coloca garrafas de agua o sacos de peso encima durante 24 horas."
+      ]
+    },
+    {
+      "id": "cuando-toca-desmontar-y-nivelar",
+      "heading": "Cuándo es obligatorio desmontar y aplicar autonivelante",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes un suelo laminado o vinílico SPC flotante y la hondonada supera los 3–4 mm bajo una regla de 2 metros, ninguna espuma gruesa ni inyección resolverá el problema de raíz. Las pestañas del sistema clic sufren flexión en cada pisada hasta que se parten por fatiga.",
+        "En ese escenario, lo más sensato es numerar y desmontar las filas desde la pared más próxima, rellenar la depresión del mortero con pasta niveladora rápida o autonivelante, dejar secar y volver a montar las mismas lamas. Si necesitas calcular cuántas piezas nuevas de repuesto pedir por si alguna pestaña sufre al desmontar, puedes usar la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar espuma de poliuretano expansiva debajo de la tarima?",
+      "answer": "Jamás. La espuma expansiva crece sin control al curar y levantará la tarima formando un bulto mucho peor que el hueco original, además de pudrirse o deshacerse con el peso de las pisadas."
+    },
+    {
+      "question": "¿Cómo disimulo los microtaladros de 2,5 mm tras inyectar resina en parquet?",
+      "answer": "Una vez limpia y seca la zona, rellena los orificios con cera blanda de reparación del mismo tono que la madera o masilla acrílica para parquet, y pasa un paño seco para igualar el brillo."
+    },
+    {
+      "question": "¿Un suelo laminado nuevo recién puesto puede sonar algo hueco al caminar?",
+      "answer": "Cierto sonido acústico superficial es normal en tarimas flotantes instaladas sobre bases de espuma PE fina de mala densidad. Para reducir ese ruido de tambor en futuras instalaciones, conviene usar bases densas de poliuretano mineral (PUM) o fibra de madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

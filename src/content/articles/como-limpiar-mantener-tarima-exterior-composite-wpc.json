@@ -1,0 +1,169 @@
+{
+  "id": 134,
+  "slug": "como-limpiar-mantener-tarima-exterior-composite-wpc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Cómo Limpiar Tarima Exterior WPC (Grasa, Cal y Moho)",
+  "metaDescription": "Presión máxima segura con hidrolimpiadora (<= 100 bar a 30 cm en abanico), jabón neutro y protocolo inmediato frente a manchas de aceite.",
+  "primaryKeyword": "como limpiar tarima exterior composite wpc",
+  "secondaryKeywords": [
+    "quitar grasa barbacoa wpc",
+    "usar hidrolimpiadora distancia segura",
+    "eliminar moho verde terraza"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como limpiar tarima exterior composite wpc con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Kärcher K3 Power Control o Limpiador Específico WPC"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tarima exterior composite WPC y baldosas clic",
+    "thicknessOrSpec": "Hidrolimpiadora <= 100 bar · Boquilla abanico 30 cm",
+    "useCase": "Limpieza estacional sin dañar la fibra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mantenimiento de una tarima exterior de composite (WPC) no requiere aceites ni barnices, pero sí una limpieza periódica suave. Para suciedad general basta agua con jabón neutro y cepillo de cerdas blandas en el sentido de la veta. Si usas hidrolimpiadora, mantén la presión por debajo de 100 bar, utiliza siempre boquilla en abanico (nunca lanza rotativa) a al menos 30 cm de distancia y actúa de inmediato sobre manchas de grasa de barbacoa.",
+  "comparisonTable": {
+    "caption": "Protocolo de limpieza según el tipo de mancha en tarima composite WPC",
+    "headers": [
+      "Tipo de mancha o suciedad",
+      "Producto recomendado",
+      "Herramienta",
+      "Qué evitar siempre"
+    ],
+    "rows": [
+      [
+        "Polvo, polen y barro seco",
+        "Agua + jabón neutro suave",
+        "Cepillo de barrendero blando o hidrolimpiadora <= 100 bar",
+        "Lanza rotativa turbo a menos de 20 cm"
+      ],
+      [
+        "Grasa de barbacoa o aceite solar",
+        "Agua caliente + desengrasante suave / quitamanchas WPC",
+        "Papel absorbente inmediato + cepillo nylon suave",
+        "Dejar pasar días bajo el sol o usar disolventes fuertes"
+      ],
+      [
+        "Verdín o moho en zonas de sombra",
+        "Limpiador antimoho oxigenado sin cloro o vinagre muy diluido",
+        "Cepillo de cerdas duras de nylon (no metálico)",
+        "Lejía pura concentrada (decolora el polímero)"
+      ],
+      [
+        "Marcas de cal o agua dura",
+        "Limpiador ácido suave específico WPC o agua + vinagre 10 %",
+        "Fregona de microfibra o esponja no abrasiva",
+        "Estropajos metálicos o lijar WPC encapsulado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HG Limpiador Intensivo para Tarimas de Composite WPC (1 L)",
+      "badge": "Limpiador específico seguro",
+      "bestFor": "Eliminar verdín, suciedad incrustada y restos orgánicos sin decolorar el composite",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Fórmula concentrada libre de disolventes y cloro agresivo",
+        "Rendimiento aproximado de 25 a 50 m² por litro",
+        "Apto para composite WPC tradicional y encapsulado (co-extruido)"
+      ],
+      "pros": [
+        "Desincrusta moho verde y marcas de lluvia sin blanquear el tono original",
+        "Seguro para las plantas y el césped circundante si se aclara bien",
+        "Fácil aplicación con regadera o pulverizador tras cepillado"
+      ],
+      "cons": [
+        "En manchas antiguas de aceite quemado puede requerir dos aplicaciones",
+        "Hay que aclarar con abundante agua limpia para no dejar cercos"
+      ],
+      "analysis": "A diferencia de la madera natural de teca o ipe, el composite WPC mezcla fibras de madera con polímeros plásticos (PE o PP), por lo que reacciona mal a los aceites nutritivos y a los decapantes fuertes para madera. Un limpiador específico como el HG para WPC disuelve la película orgánica de polen, verdín y grasa ligera que se acumula en las ranuras antideslizantes sin atacar la resina protectora de las lamas. Aplicado dos veces al año (primavera y otoño) con un cepillo de cerdas sintéticas, mantiene el color uniforme sin esfuerzo.",
+      "queryES": "limpiador tarima exterior composite wpc",
+      "queryUS": "composite deck cleaner wpc mold stain remover"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-habitual-y-uso-hidrolimpiadora",
+      "heading": "Cómo usar la hidrolimpiadora sin despellejar la superficie del WPC",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno que destroza tarimas exteriores de composite en su segundo verano es acercar la boquilla rotativa (boquilla turbo) de una hidrolimpiadora de 130 o 160 bar a diez centímetros de la tabla. Ese chorro concentrado levanta las microfibras superficiales, deja surcos blanquecinos irreversibles y abre el poro para que absorba más suciedad en el futuro.",
+        "Si utilizas hidrolimpiadora, regula la presión a un máximo de 80–100 bar, coloca la boquilla de abanico plano y mantén una distancia constante de 30 cm avanzando siempre en el sentido longitudinal de las tablas o ranuras."
+      ],
+      "bullets": [
+        "Barre primero hojas, tierra y piedrecitas entre las juntas de dilatación de las lamas para asegurar el drenaje.",
+        "Lava la terraza en días nublados o a primera hora de la mañana; si el sol calienta la lama a 50 °C, el jabón se seca al instante y deja manchas."
+      ],
+      "callout": {
+        "label": "Diferencia clave en WPC",
+        "text": "El WPC encapsulado (co-extruido con funda polimérica 360°) repele mucho mejor el aceite y el vino que el WPC tradicional de primera generación, que es más poroso. Nunca lijes un WPC encapsulado porque destruirías su escudo protector."
+      }
+    },
+    {
+      "id": "protocolo-urgente-grasa-barbacoa",
+      "heading": "Protocolo inmediato contra manchas de grasa y barbacoa",
+      "level": 2,
+      "paragraphs": [
+        "En terrazas con zona de comedor o barbacoa, el aceite de cocina y la grasa de carne son las manchas más rebeldes en composite no encapsulado. En cuanto caiga una gota, absorbe el exceso con papel de cocina sin frotar ni extender la mancha.",
+        "Aplica inmediatamente agua tibia (no hirviendo) con unas gotas de lavavajillas antigrasa neutro, frota suavemente en círculos pequeños con un cepillo de nailon blando y aclara con abundante agua. Si la mancha ya lleva días seca y penetró en las fibras vegetales del composite tradicional, aplica un quitamanchas enzimático o específico para WPC siguiendo los tiempos de espera del envase."
+      ]
+    },
+    {
+      "id": "eliminar-moho-verde-y-cal",
+      "heading": "Cómo quitar el verdín de zonas húmedas y cercos blancos de cal",
+      "level": 2,
+      "paragraphs": [
+        "En terrazas orientadas al norte o bajo pérgolas frondosas, la humedad retenida en los ranurados favorece la aparición de musgo y moho verde. No uses cepillos de púas metálicas ni lejía pura: el metal raya el plástico y el hipoclorito sódico decolora el pigmento marrón o gris antracita.",
+        "Aplica un limpiador antimoho específico para composite o una solución de agua con percarbonato de sodio, deja actuar 15 minutos sin que se seque al sol, cepilla a lo largo de la veta y aclara bien. Para manchas blancas de cal por riego automático o agua muy dura, una pasada rápida con agua tibia y un 10 % de vinagre blanco disuelve el depósito mineral sin dañar el polímero."
+      ]
+    },
+    {
+      "id": "mantenimiento-estacional-y-drenaje",
+      "heading": "Revisión anual de juntas, rastreles y ventilación inferior",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la limpieza visual de las tablas, dedica quince minutos cada otoño a limpiar con una espátula estrecha o chorro suave las rendijas de 4–6 mm entre lamas donde se acumulan hojas y semillas.",
+        "Si las juntas quedan taponadas, el agua de lluvia no evacua hacia la pendiente del forjado, se estanca alrededor de los clips de fijación y acelera la aparición de moho bajo la tarima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué utensilios tener a mano para cuidar tu terraza WPC",
+    "paragraphs": [
+      "Un cepillo de cerdas sintéticas de dureza media-blanda con mango largo y una garrafa de limpiador neutro concentrado cubren el 95 % del mantenimiento anual sin gastar en aceites ni lasures.",
+      "Si estás planificando ampliar tu terraza o cambiar baldosas clic deterioradas, calcula exactamente los metros cuadrados y la merma en la calculadora de MiTarima.top."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hay que aplicar aceite de teca o protector solar a una tarima WPC?",
+      "answer": "No. A diferencia de la madera tropical natural, el composite WPC no absorbe el aceite de teca; aplicarlo solo crea una película pegajosa que atrapa polvo y favorece manchas negras."
+    },
+    {
+      "question": "¿Se puede lijar una mancha profunda o quemadura de cigarro en tarima WPC?",
+      "answer": "Solo en WPC macizo tradicional de primera generación con lija muy fina en el sentido de la veta (y sabiendo que esa zona quedará ligeramente más clara hasta que el sol la iguale). En WPC encapsulado está totalmente prohibido lijar."
+    },
+    {
+      "question": "¿Por qué aparecen cercos marrones después de llover en tarimas nuevas?",
+      "answer": "Es el lavado natural de taninos de las fibras de madera mezcladas en el composite nuevo durante los primeros meses. Desaparecen progresivamente tras un par de limpiezas con agua y limpiador neutro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": 45,
+  "slug": "instalar-tarima-vinilico-encima-baldosas-gres-terrazo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Instalar Tarima o Vinílico Encima de Baldosas y Terrazo",
+  "metaDescription": "Qué requisitos técnicos debe cumplir el pavimento cerámico antiguo para colocar encima laminado o SPC sin obras ni escombros.",
+  "primaryKeyword": "instalar tarima encima baldosas terrazo",
+  "secondaryKeywords": [
+    "poner suelo laminado sin quitar piso antiguo",
+    "juntas gres debajo spc",
+    "subida altura puertas"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder instalar tarima encima baldosas terrazo con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Sobre Gres, Cerámica y Terrazo",
+    "thicknessOrSpec": "Juntas <= 4 mm / Desnivel <= 2 mm",
+    "useCase": "Reforma rápida sin escombros"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes instalar tarima laminada o vinílico SPC directamente encima de baldosas de gres o terrazo sin picar el suelo antiguo, siempre que las piezas estén firmes y sin sonido hueco, la planimetría no supere los 2–3 mm en 2 metros, las juntas cerámicas midan menos de 4 mm de ancho (o se emplastezcan antes en el caso de SPC) y coloques barrera de vapor bajo el laminado.",
+  "comparisonTable": {
+    "caption": "Requisitos técnicos para instalar sobre gres o terrazo según el nuevo pavimento",
+    "headers": [
+      "Nuevo suelo a instalar",
+      "Subida total de cota",
+      "Junta cerámica máx. sin relleno",
+      "¿Requiere film antihumedad?",
+      "Ajuste habitual en puertas"
+    ],
+    "rows": [
+      [
+        "Laminado HDF 8 mm + base 3 mm",
+        "11 mm",
+        "<= 5 mm ancho / <= 2 mm profundo",
+        "Sí (200 micras en planta baja)",
+        "Casi siempre cepillar 5–8 mm"
+      ],
+      [
+        "Vinílico SPC 5 mm (IXPE integrado)",
+        "5 mm",
+        "<= 4 mm ancho / <= 1,5 mm profundo",
+        "No obligatorio (sí en humedad alta)",
+        "A menudo basta ajustar pernios"
+      ],
+      [
+        "Vinílico autoadhesivo 2 mm",
+        "2 mm",
+        "0 mm (obligatorio alisar juntas)",
+        "No (pero soporte seco)",
+        "Normalmente no roza"
+      ],
+      [
+        "Parquet multicapa 14 mm + base",
+        "16 – 17 mm",
+        "<= 5 mm ancho",
+        "Sí (200 micras obligatorio)",
+        "Cepillar puertas y puerta entrada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm Base XPS",
+      "badge": "Ideal sobre Baldosas Frías",
+      "bestFor": "Aislar térmicamente y absorber pequeñas irregularidades de gres o terrazo bajo tarima laminada",
+      "priceRange": "28 € – 38 € (paquete 5,5 m²)",
+      "keySpecs": [
+        "Espesor de 5 mm en poliestireno extruido (XPS) con barrera de vapor integrada",
+        "Compensa irregularidades puntuales del pavimento cerámico de hasta 3 mm",
+        "Resistencia a la compresión CS de 90 kPa y atenuación acústica de 22 dB"
+      ],
+      "pros": [
+        "Aporta gran aislamiento térmico sobre suelos fríos de terrazo o gres en plantas bajas",
+        "Formato acordeón con solape autoadhesivo que acelera la colocación"
+      ],
+      "cons": [
+        "NO apta para suelos vinílicos SPC ni para calefacción por suelo radiante",
+        "Suma 5 mm adicionales a la altura total frente a puertas"
+      ],
+      "analysis": "Colocar tarima laminada sobre un suelo frío de gres o terrazo sin una buena base aislante transmite la frialdad de la piedra y amplifica el ruido de las juntas cerámicas debajo. La manta Arbiton Secura Extra Aquastop Smart de 5 mm reúne en una sola lámina la barrera antihumedad certificada, un aislamiento térmico elevado para cortar el frío del subsuelo y la capacidad de absorber micro-resaltes de hasta 3 mm entre baldosas antiguas, siempre que la uses exclusivamente bajo laminado HDF y nunca bajo vinílico SPC.",
+      "queryES": "Arbiton Secura Extra Aquastop 5mm",
+      "queryUS": "Arbiton Secura XPS underlayment 5mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "inspeccion-previa-del-gres-o-terrazo-piezas-sueltas",
+      "heading": "Inspección obligatoria: baldosas huecas, cejas y humedad ascendente",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidirte a tapar un suelo cerámico o de terrazo, camina por toda la vivienda golpeando suavemente las piezas con el mango de un destornillador o una maza de goma. Si escuchas un sonido hueco o notas que alguna baldosa bascula al pisar en una esquina, debes retirarla, sanear la base y fijarla de nuevo con cemento cola o rellenar el hueco con mortero rápido.",
+        "Comprueba también las llamadas «cejas» (bordes de una baldosa que sobresalen 2 o 3 mm por encima de la vecina) y revisa la presencia de eflorescencias salinas blancas en las juntas, que delatan humedad por capilaridad en plantas bajas. Si hay humedad activa en el terrazo, instala primero un film de polietileno de 0,2 mm o elige vinílico SPC 100 % impermeable en lugar de laminado."
+      ]
+    },
+    {
+      "id": "el-problema-de-las-juntas-profundas-bajo-vinilico-spc",
+      "heading": "El problema de las juntas anchas en gres rústico bajo suelos SPC",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente consiste en colocar lamas vinílicas SPC de 4 o 5 mm directamente sobre un gres rústico con juntas de 6 a 10 mm de ancho y 3 mm de profundidad. Aunque el SPC es rígido, con el paso de los meses y el calor ambiental el material puede marcar ligeramente las líneas de la cuadrícula cerámica (efecto telegrafiado) o sufrir rotura del clic si una unión coincide justo sobre una junta hundida.",
+        "Si tus baldosas tienen juntas anchas o biseles profundos y vas a instalar vinílico SPC o autoadhesivo, emplastece previamente las juntas con una pasta niveladora fina o aplica una capa de 2–3 mm de mortero autonivelante tras imprimar el gres."
+      ],
+      "callout": {
+        "label": "Atención en pisos con suelo radiante",
+        "text": "Si tienes calefacción por suelo radiante debajo del terrazo o gres, nunca pongas una base XPS gruesa de 5 mm encima; usa una base de poliuretano-mineral (PUM) de 1,5 mm con baja resistencia térmica."
+      }
+    },
+    {
+      "id": "subida-de-altura-puertas-de-paso-y-puerta-blindada",
+      "heading": "Subida de altura: cómo calcular si rozarán las puertas y la entrada",
+      "level": 2,
+      "paragraphs": [
+        "Poner un suelo encima de otro eleva la cota del pavimento entre 5 mm (SPC con manta integrada) y 13 mm (laminado de 8 mm con base de 5 mm). El punto más crítico no son las puertas interiores de madera —que se pueden cepillar por abajo en diez minutos—, sino la puerta blindada o acorazada de entrada a la vivienda, cuya hoja metálica no se puede serrar.",
+        "Mide con precisión el hueco libre actual entre el terrazo y el canto inferior de la puerta de entrada (y de las balconeras hacia la terraza). Si solo tienes 7 mm libres, un vinílico SPC de 4,5–5 mm entrará sin problemas, mientras que un laminado de 8 mm más base de 3 mm (11 mm) chocará al abrir."
+      ],
+      "bullets": [
+        "Comprueba también la altura bajo electrodomésticos integrados (lavavajillas, lavadora bajo encimera).",
+        "Revisa si las puertas de armarios empotrados correderos llevan guía inferior atornillada al gres.",
+        "Verifica las cajas necesarias con su 7–10 % de merma en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "que-hacer-con-el-rodapie-ceramico-antiguo",
+      "heading": "Qué hacer con el rodapié cerámico antiguo antes de instalar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos pisos antiguos con terrazo o gres llevan rodapié cerámico empotrado a ras de la pared o pegado por fuera. Si dejas el rodapié antiguo puesto y arrimas un junquillo de madera contra él, el remate suele verse tosco y reduce la sensación de reforma limpia.",
+        "Siempre que sea posible, retira el rodapié cerámico con cincel plano, rellena los pequeños desconchones del yeso con aguaplast si es necesario y coloca un rodapié nuevo de MDF hidrófugo o PVC de 15 mm de grosor que cubra holgadamente la junta de dilatación."
+      ]
+    },
+    {
+      "id": "ventajas-de-mantener-el-terrazo-como-base-estructural",
+      "heading": "Ventajas reales de no picar el terrazo o gres antiguo",
+      "level": 2,
+      "paragraphs": [
+        "Mantener el pavimento cerámico antiguo en buen estado como subbase ahorra entre 15 y 25 €/m² en demolición, sacos de escombro, contenedores y recrecido nuevo, además de evitar una semana de polvo y ruido en la comunidad de vecinos.",
+        "Además, un terrazo pulido bien adherido ofrece una superficie extremadamente sólida, estable y libre de vibraciones, convirtiéndose en el mejor soporte posible para lograr una pisada firme y silenciosa en tu nueva tarima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Decisión rápida: ¿laminado o SPC sobre tus baldosas?",
+    "paragraphs": [
+      "Elige vinílico SPC de 5 mm si tienes poca altura libre bajo la puerta de entrada (menos de 10 mm), si quieres continuar el mismo suelo por cocina y baños o si las baldosas están en una planta baja húmeda.",
+      "Elige laminado AC4–AC5 de 8 mm con base aislante de 3 a 5 mm si tienes margen de altura en puertas, buscas mayor calidez bajo los pies y las juntas de tu gres actual son finas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es necesario lijar o picar el brillo del terrazo antes de poner tarima flotante?",
+      "answer": "No. Al ser una instalación flotante (no pegada), el brillo del terrazo no molesta; solo necesitas que esté limpio, seco y plano dentro de la tolerancia de 2–3 mm en 2 metros."
+    },
+    {
+      "question": "¿Puedo quitar el suelo antiguo solo en la puerta de entrada para que no roce?",
+      "answer": "Es una solución habitual cuando la puerta acorazada tiene poco hueco: se instala un felpudo encastrado o zona de cortesía cerámica a ras en el recibidor y se remata con perfil de desnivel."
+    },
+    {
+      "question": "¿Tengo que poner barrera de vapor encima de baldosas en un cuarto piso?",
+      "answer": "En pisos altos secos no suele haber humedad ascendente, pero colocar un film de polietileno o usar una base con barrera integrada cuesta muy poco y protege la garantía del fabricante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 297,
+  "slug": "bosch-gop-18v-28-vs-dewalt-dcs355n",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "herramientas-corte-tarima",
+  "title": "Bosch GOP 18V-28 vs DeWalt DCS355N: Duelo para Jambas",
+  "metaDescription": "Comparativa cara a cara entre Bosch GOP 18V-28 y DeWalt DCS355N: vibración, velocidad de corte en marcos de puerta, anclaje de hojas y batería.",
+  "primaryKeyword": "bosch gop 18v-28 vs dewalt dcs355n",
+  "secondaryKeywords": [
+    "mejor multiherramienta oscilante bateria",
+    "cortar marcos puerta tarima",
+    "starlock vs quick change dewalt"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre bosch gop 18v-28 vs dewalt dcs355n",
+  "amazonBrandsModels": [
+    "Bosch GOP 18V-28",
+    "DeWalt DCS355N"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Marcos de Puerta (Roble/Pino/DM), Rodapiés y Cajeados",
+    "thicknessOrSpec": "18V Brushless / StarlockPlus vs Quick-Change Universal",
+    "useCase": "Rebaje limpio y rasante de jambas en instalaciones de tarima"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Ambas multiherramientas brushless de 18V son máquinas profesionales excelentes para rebajar marcos de puerta al poner tarima. La Bosch GOP 18V-28 gana en menor vibración en la mano, transmisión de potencia gracias al anclaje rígido StarlockPlus y control por dial de velocidad fija; la DeWalt DCS355N destaca por su gatillo de velocidad variable progresivo, mejor precio del cuerpo suelto y compatibilidad con hojas universales económicas sin adaptadores.",
+  "comparisonTable": {
+    "caption": "Duelo profesional 18V Brushless: Bosch GOP 18V-28 vs DeWalt DCS355N",
+    "headers": [
+      "Especificación",
+      "Bosch Professional GOP 18V-28",
+      "DeWalt XR DCS355N"
+    ],
+    "rows": [
+      [
+        "Anclaje de hojas",
+        "StarlockPlus (Snap-In magnético)",
+        "Quick-Change sin llave (universal con adaptador)"
+      ],
+      [
+        "Ángulo de oscilación",
+        "2,8° (1,4° izquierda / derecha)",
+        "3,2° (1,6° izquierda / derecha)"
+      ],
+      [
+        "Oscilaciones por minuto",
+        "8.000 – 20.000 opm (dial de 6 niveles)",
+        "0 – 20.000 opm (gatillo variable Dual-Grip)"
+      ],
+      [
+        "Vibración y confort en jamba",
+        "Muy baja vibración (cuerpo estrecho)",
+        "Media (mayor ángulo = corte agresivo pero más vibración)"
+      ],
+      [
+        "Compatibilidad con hojas baratas",
+        "Solo Starlock / StarlockPlus",
+        "Acepta hojas universales y DeWalt/Stanley"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional GOP 18V-28 (18V Brushless)",
+      "badge": "Menor Vibración y Precisión",
+      "bestFor": "Instaladores que valoran precisión quirúrgica en marcos lacados, baja vibración y ya usan baterías Bosch 18V",
+      "priceRange": "145 € – 190 € (solo cuerpo)",
+      "keySpecs": [
+        "Motor Brushless 18V con interfaz 3D StarlockPlus de transmisión sin holguras",
+        "Ángulo de oscilación de 2,8° a 8.000–20.000 opm con dial selector",
+        "Cambio de hoja en 3 segundos por clic magnético Snap-In y LED frontal"
+      ],
+      "pros": [
+        "La hoja no baila nada en el anclaje: arranque limpio sin rayar el tapajuntas",
+        "Empuñadura ergonómica fina con vibración muy contenida en cortes largos",
+        "El botón interruptor deslizable permite cambiar de mano cómodamente"
+      ],
+      "cons": [
+        "No admite hojas universales baratas de ferretería (solo Starlock / StarlockPlus)",
+        "Precio del cuerpo suelto y de los consumibles ligeramente superior a DeWalt"
+      ],
+      "analysis": "Al rebajar un marco de puerta blanco recién lacado usando una lama de tarima y su base aislante como guía, necesitas que la hoja entre recta sin dar latigazos laterales. Ahí es donde el anclaje StarlockPlus de la Bosch GOP 18V-28 brilla frente a cualquier sistema plano tradicional: su encaje tridimensional en estrella elimina cualquier micro-holgura entre el eje y la sierra. Sumado a un ángulo de 2,8° muy controlado y un cuerpo bien equilibrado, corta jambas de roble o DM con una suavidad que reduce muchísimo el hormigueo en la muñeca al final del día.",
+      "queryES": "Bosch GOP 18V-28 solo cuerpo",
+      "queryUS": "Bosch GOP18V-28N StarlockPlus oscillating tool"
+    },
+    {
+      "name": "DeWalt DCS355N XR 18V Brushless",
+      "badge": "Mejor Gatillo y Consumibles",
+      "bestFor": "Reformistas y usuarios con baterías DeWalt 18V que buscan rapidez de corte y hojas económicas universales",
+      "priceRange": "115 € – 155 € (solo cuerpo)",
+      "keySpecs": [
+        "Motor sin escobillas DeWalt XR 18V con 0–20.000 opm",
+        "Gatillo Dual-Grip de velocidad variable progresiva según presión del dedo",
+        "Sistema de cambio rápido sin llave compatible con hojas universales"
+      ],
+      "pros": [
+        "El gatillo progresivo permite empezar muy lento para marcar el corte y acelerar al entrar",
+        "Admite packs de hojas bimetálicas universales muy baratas (ahorro enorme si tocas clavos)",
+        "Ángulo de 3,2° muy rápido devorando madera maciza y clavos ocultos"
+      ],
+      "cons": [
+        "Requiere mantener apretado el gatillo durante todo el corte (no tiene bloqueo continuo en algunas versiones/usos)",
+        "Ligeramente más ruidosa y con algo más de vibración que la Bosch StarlockPlus"
+      ],
+      "analysis": "La DeWalt DCS355N es una bestia de obra querida por instaladores y carpinteros por dos razones muy prácticas: su gatillo Dual-Grip y la libertad de consumibles. Cuando estás tumbado en el suelo frente a una jamba con un clavo escondido, poder modular la velocidad con la presión del dedo desde cero hasta 20.000 opm da muchísimo control para iniciar la ranura sin que la hoja resbale. Además, al rebajar marcos antiguos es casi inevitable morder algún clavo de acero o grapa del tapajuntas: en la DeWalt puedes montar hojas universales económicas de packs de 10 o 20 unidades sin dejarte un dineral en recambios propietarios.",
+      "queryES": "DeWalt DCS355N XR 18V multiherramienta",
+      "queryUS": "DeWalt DCS355B 20V MAX XR oscillating multi-tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "anclaje-starlockplus-vs-quick-change-hojas",
+      "heading": "StarlockPlus (Bosch) vs Quick-Change (DeWalt): el coste oculto de las hojas",
+      "level": 2,
+      "paragraphs": [
+        "Si rebajas 10 marcos de puerta en un piso antiguo, es muy probable que encuentres puntas de acero o grapas clavadas justo a 1 cm del suelo. Un solo choque con un clavo duro puede mellar los dientes de una hoja bimetálica.",
+        "Con la Bosch GOP 18V-28 estás obligado a comprar hojas Starlock o StarlockPlus (sujeción increíble sin juego, pero cada hoja cuesta entre 7 y 14 €). La DeWalt DCS355N acepta tanto sus hojas rápidas abiertas como prácticamente cualquier hoja universal económica del mercado gracias a su adaptador incluido, abaratando mucho el mantenimiento en obras sucias."
+      ],
+      "callout": {
+        "label": "Truco para jambas",
+        "text": "Apoya siempre un trozo sobrante de tu tarima + la base aislante sobre el suelo y desliza la hoja plana encima: así cortarás exactamente a la altura justa sin pasarte ni quedarte corto."
+      }
+    },
+    {
+      "id": "gatillo-variable-vs-interruptor-deslizante",
+      "heading": "Gatillo progresivo frente a interruptor fijo de dial",
+      "level": 2,
+      "paragraphs": [
+        "El control de velocidad marca cómo te sientes manejando la máquina a ras de suelo en posturas incómodas. La DeWalt DCS355N usa un gatillo largo tipo taladro (Dual-Grip): aprietas suave para iniciar el corte en el barniz sin patinar y aprietas a fondo para atravesar el pino o el roble.",
+        "La Bosch GOP 18V-28 lleva un interruptor deslizante de encendido/apagado arriba y una ruleta atrás (1–6). Una vez encendida, puedes cambiar de agarre o sujetarla desde atrás sin tener que mantener un gatillo pulsado, algo muy cómodo si estás estirado detrás de una puerta o en un rincón estrecho."
+      ]
+    },
+    {
+      "id": "velocidad-de-corte-y-vibracion-en-maderas-duras",
+      "heading": "Velocidad de corte y vibración en marcos de roble macizo",
+      "level": 2,
+      "paragraphs": [
+        "El ángulo de oscilación de 3,2° de la DeWalt mueve los dientes ligeramente más lejos en cada vaivén, lo que se traduce en un avance algo más agresivo en madera maciza gruesa, a costa de un poco más de vibración en la carcasa.",
+        "La Bosch con 2,8° y su interfaz 3D StarlockPlus transmite la energía con menos pérdida elástica y resulta más silenciosa y dócil en la mano, especialmente al hacer cajeados finos en rodapiés o perfiles de aluminio."
+      ]
+    },
+    {
+      "id": "ecosistema-baterias-18v-decision-practica",
+      "heading": "El factor decisivo: tus baterías de 18V actuales",
+      "level": 2,
+      "paragraphs": [
+        "En herramientas a batería de gama profesional, el cuerpo suelto ronda los 120–180 €, pero sumar cargador y dos baterías de 4,0 Ah o 5,0 Ah duplica el presupuesto. Si ya tienes un taladro Bosch Professional 18V (GSR/GSB) en casa, la GOP 18V-28 es compra obligada. Si tu taller ya funciona con DeWalt 18V/20V XR, la DCS355N es la elección lógica."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: Bosch GOP 18V-28 o DeWalt DCS355N",
+    "paragraphs": [
+      "Elige Bosch GOP 18V-28 si priorizas la mínima vibración, precisión en acabados delicados, interruptor fijo sin cansar el dedo y ya tienes baterías Bosch Azul 18V.",
+      "Elige DeWalt DCS355N si prefieres el control intuitivo del gatillo variable, quieres ahorrar comprando hojas universales económicas y ya trabajas con baterías DeWalt XR 18V."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta batería consume cortar los marcos de puerta de un piso completo?",
+      "answer": "Muy poca. Con una sola batería de 2,0 Ah o 4,0 Ah de cualquiera de las dos marcas puedes rebajar fácilmente las 12–16 jambas de una vivienda estándar de 3 habitaciones y baño."
+    },
+    {
+      "question": "¿La DeWalt DCS355N trae adaptador para hojas universales?",
+      "answer": "Sí, en la caja suele incluir la arandela adaptadora universal para montar hojas cerradas de otras marcas, además de permitir enganchar directamente hojas de ranura abierta sin herramientas."
+    },
+    {
+      "question": "¿Qué hoja conviene comprar para no quemar la madera del marco al cortar?",
+      "answer": "Usa una hoja bimetálica (BiM) o de carburo de 32 mm o 45 mm de ancho con dientes alternados (Japanese Tooth para madera limpia si sabes que no hay clavos, o BiM si puede haber puntas)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

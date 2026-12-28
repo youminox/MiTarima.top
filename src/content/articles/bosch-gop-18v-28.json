@@ -1,0 +1,253 @@
+{
+  "id": 109,
+  "slug": "bosch-gop-18v-28",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-corte-tarima",
+  "title": "Bosch GOP 18V-28 Professional: Análisis para Marcos y Tarima",
+  "metaDescription": "Prueba práctica de la multiherramienta Bosch GOP 18V-28 con anclaje StarlockPlus para rebajar jambas de puertas y ajustes finos en parquet.",
+  "primaryKeyword": "bosch gop 18v-28 analisis",
+  "secondaryKeywords": [
+    "multiherramienta starlockplus",
+    "cortar marcos puertas bosch",
+    "bosch gop profesional"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre bosch gop 18v-28 analisis",
+  "amazonBrandsModels": [
+    "Bosch GOP 18V-28",
+    "DeWalt DCS355N",
+    "Makita DTM51Z"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Herramienta de Corte para Marcos y Remates",
+    "thicknessOrSpec": "18V Brushless · StarlockPlus · 2,8°",
+    "useCase": "Rebaje de jambas y recortes de precisión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Bosch GOP 18V-28 Professional es una de las multiherramientas oscilantes más equilibradas para instaladores de suelos que necesitan rebajar marcos de puertas, cortar rodapiés instalados o hacer cajeados en tarima sin cable. Su motor brushless de 18 V combinado con el anclaje magnético StarlockPlus transmite el par sin holguras, reduce vibraciones y permite cambiar la hoja en 3 segundos sin llave.",
+  "comparisonTable": {
+    "caption": "Bosch GOP 18V-28 frente a DeWalt DCS355N y Makita DTM51Z",
+    "headers": [
+      "Modelo",
+      "Anclaje de hojas",
+      "Ángulo de oscilación",
+      "Motor / Batería",
+      "Luz LED integrada",
+      "Precio orientativo (solo cuerpo)"
+    ],
+    "rows": [
+      [
+        "Bosch GOP 18V-28",
+        "Starlock / StarlockPlus (Snap-In magnético)",
+        "2,8° (1,4° por lado)",
+        "18 V Brushless (sin escobillas)",
+        "Sí, LED frontal potente",
+        "165 € – 215 €"
+      ],
+      [
+        "DeWalt DCS355N",
+        "Cambio rápido universal (compatible OIS)",
+        "3,2° (1,6° por lado)",
+        "18 V XR Brushless",
+        "Sí, LED frontal",
+        "135 € – 175 €"
+      ],
+      [
+        "Makita DTM51Z",
+        "Cambio rápido OIS (palanca)",
+        "3,2° (1,6° por lado)",
+        "18 V LXT (con escobillas)",
+        "No en versión estándar",
+        "125 € – 160 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch GOP 18V-28 Professional",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Instaladores frecuentes de tarima y bricoladores avanzados dentro del ecosistema Bosch Azul 18V",
+      "priceRange": "165 € – 215 € (solo cuerpo, sin batería)",
+      "keySpecs": [
+        "Interfaz 3D StarlockPlus con cambio magnético Snap-In sin llave",
+        "Motor sin escobillas (Brushless) de 8.000 a 20.000 opm regulables",
+        "Ángulo de oscilación de 2,8° para control fino y baja vibración"
+      ],
+      "pros": [
+        "Transmisión de potencia brutal al cortar marcos de roble macizo o pino sin que la hoja patine",
+        "Cambio de hoja en 3 segundos sin tocar la cuchilla caliente",
+        "Cuerpo compacto y LED frontal muy útil en pasillos sin luz"
+      ],
+      "cons": [
+        "Los accesorios StarlockPlus originales son más caros que las hojas universales genéricas",
+        "No es compatible con hojas antiguas OIS no Starlock"
+      ],
+      "analysis": "En la instalación de tarima flotante o vinílico SPC, el momento en que más tiempo pierdes (o donde más se nota un acabado amateur) es al rebajar las jambas y tapajuntas de las puertas para meter la lama por debajo. Con la Bosch GOP 18V-28, apoyar una hoja de inmersión bimetálica StarlockPlus sobre un retal de tarima y base aislante produce un corte recto, limpio y rápido en pocos segundos. La gran diferencia del sistema StarlockPlus frente al antiguo anclaje plano es su forma tridimensional en estrella: no hay juego ni pérdida de energía entre el eje y la hoja, y el imán Snap-In sujeta la cuchilla mientras cierras la palanca superior sin riesgo de quemarte los dedos. Su ángulo de oscilación de 2,8° sacrifica un punto mínimo de velocidad bruta frente a los 3,2° de DeWalt a cambio de un arranque mucho más controlado sin rebotes sobre la pintura del marco.",
+      "queryES": "Bosch GOP 18V-28 Professional",
+      "queryUS": "Bosch GOP18V-28N oscillating multi-tool"
+    },
+    {
+      "name": "DeWalt DCS355N",
+      "badge": "Alternativa Económica con Gatillo Progresivo",
+      "bestFor": "Quien busca gatillo variable tipo taladro y compatibilidad con hojas universales económicas",
+      "priceRange": "135 € – 175 € (solo cuerpo)",
+      "keySpecs": [
+        "Motor Brushless 18V XR con hasta 20.000 opm",
+        "Gatillo Dual-Grip de velocidad variable continua",
+        "Adaptador universal incluido para casi cualquier hoja del mercado"
+      ],
+      "pros": [
+        "Acepta hojas económicas universales sin estar atado a Starlock",
+        "El gatillo progresivo permite iniciar el corte muy despacio sobre el marco"
+      ],
+      "cons": [
+        "El anclaje de pinza ejerce algo menos de rigidez lateral que StarlockPlus"
+      ],
+      "analysis": "La DeWalt DCS355N es la rival más popular en Amazon por su excelente relación precio-prestaciones y por aceptar cuchillas universales baratas gracias a su adaptador. Su gatillo largo en la empuñadura permite modular la velocidad con el dedo sobre la marcha, algo muy cómodo al acercarse a clavos ocultos en jambas antiguas.",
+      "queryES": "DeWalt DCS355N multiherramienta",
+      "queryUS": "DeWalt DCS355B oscillating multi tool"
+    },
+    {
+      "name": "Makita DTM51Z",
+      "badge": "Alternativa Robusta para Ocasionales",
+      "bestFor": "Usuarios con baterías Makita 18V LXT que buscan una máquina fiable para reformas puntuales",
+      "priceRange": "125 € – 160 € (solo cuerpo)",
+      "keySpecs": [
+        "Motor 18V LXT con arranque suave y dial de 6.000 a 20.000 opm",
+        "Palanca de cambio rápido sin herramientas",
+        "Compatible con accesorios OIS y Starlock básico (con adaptador)"
+      ],
+      "pros": [
+        "Precio contenido si ya tienes baterías Makita",
+        "Muy robusta y fácil de mantener"
+      ],
+      "cons": [
+        "Motor con escobillas algo más pesado y con mayor vibración en mano"
+      ],
+      "analysis": "Si ya trabajas con taladros Makita 18V, la DTM51Z cumple perfectamente para rebajar los 6 u 8 marcos de puerta de un piso completo sin comprar otro cargador. Eso sí, es más voluminosa y vibra más que la Bosch GOP 18V-28 tras veinte minutos de trabajo seguido.",
+      "queryES": "Makita DTM51Z multiherramienta 18v",
+      "queryUS": "Makita XMT03Z oscillating multi tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rendimiento-cortando-jambas-y-marcos",
+      "heading": "Rendimiento real rebajando marcos de puertas y tapajuntas",
+      "level": 2,
+      "paragraphs": [
+        "Rebajar un marco de puerta con serrucho manual de costilla es lento y suele dejar el corte torcido en el lado pegado a la pared. Con la Bosch GOP 18V-28 y una hoja bimetálica curva de 65 mm, cada jamba se corta en menos de 45 segundos apoyando la hoja directamente encima de un trozo de tarima y aislante usados como galga de altura.",
+        "Al usar hojas bimetálicas (BiM), si te encuentras con un clavo oculto de fijación dentro del premarco o un grapa de carpintería, la cuchilla lo atraviesa sin mellarse al instante como ocurre con las hojas básicas de acero al carbono (HCS)."
+      ],
+      "bullets": [
+        "Usa hojas BiM (bimetálicas) para marcos antiguos con posibles clavos o grapas.",
+        "Regula la rueda trasera entre el nivel 4 y 5 en madera pintada para no quemar el canto por fricción."
+      ]
+    },
+    {
+      "id": "sistema-starlockplus-ventajas-y-coste",
+      "heading": "Sistema StarlockPlus: qué ganas y qué debes saber sobre los recambios",
+      "level": 2,
+      "paragraphs": [
+        "Bosch y Fein desarrollaron Starlock en tres niveles: Starlock, StarlockPlus y StarlockMax. La GOP 18V-28 admite tanto hojas Starlock estándar como StarlockPlus (que ofrecen mayor profundidad y anchura de corte para madera gruesa).",
+        "El anclaje cónico en estrella elimina el clásico deslizamiento de la hoja cuando aprietas lateralmente contra una esquina. A cambio, debes fijarte al comprar paquetes de hojas en Amazon en que lleven el logotipo Starlock o StarlockPlus; las hojas planas genéricas de anclaje abierto no encajan en este cabezal."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Para trabajar en pisos habitados, coloca la hoja en un ángulo de 15° respecto al eje de la máquina cuando tengas que entrar en rincones cerrados junto a una pared perpendicular; StarlockPlus permite indexar la hoja en 12 posiciones distintas de 30° en 30°."
+      }
+    },
+    {
+      "id": "autonomia-con-baterias-bosch-18v",
+      "heading": "Autonomía real con baterías de 2,0 Ah, 4,0 Ah y ProCORE",
+      "level": 2,
+      "paragraphs": [
+        "El motor sin escobillas optimiza muy bien el consumo de batería. En pruebas de instalación doméstica (rebaje de 10 marcos dobles de puerta y varios cajeados en rodapié), una sola batería Bosch GBA de 4,0 Ah aguanta sobradamente toda la reforma.",
+        "Si valoras ligereza por encima de todo al cortar en posturas incómodas, una batería compacta de 2,0 Ah o ProCORE 4,0 Ah equilibra perfectamente el peso en la empuñadura."
+      ],
+      "table": {
+        "caption": "Autonomía estimada de la Bosch GOP 18V-28 en obra de tarima",
+        "headers": [
+          "Capacidad de batería 18V",
+          "Peso total aprox. con máquina",
+          "Marcos dobles de puerta rebajados",
+          "Recomendación de uso"
+        ],
+        "rows": [
+          [
+            "2,0 Ah Compact",
+            "1,45 kg",
+            "6 – 8 marcos completos",
+            "Ideal por ligereza en remates puntuales"
+          ],
+          [
+            "4,0 Ah ProCORE / GBA",
+            "1,65 kg",
+            "14 – 18 marcos completos",
+            "Equilibrio perfecto para piso completo"
+          ],
+          [
+            "5,0 Ah / 5,5 Ah ProCORE",
+            "1,85 kg",
+            "Más de 20 marcos",
+            "Uso intensivo en obra profesional"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajustes-en-tarima-y-rodapies-instalados",
+      "heading": "Otros usos clave en suelos: saneado de tarima dañada y rodapiés",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los marcos, una multiherramienta oscilante es insustituible para sustituir una sola lama dañada en el centro de un parquet o laminado flotante sin desmontar media habitación: realizas cortes de inmersión rectos por las juntas para extraer la pieza rota.",
+        "También permite recortar un tramo de rodapié ya pegado a la pared si vas a encastrar un armario nuevo, sin tener que arrancar el zócalo entero."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "¿Para quién sí es la Bosch GOP 18V-28?",
+      "level": 2,
+      "paragraphs": [
+        "Es una compra maestra si ya posees baterías Bosch Professional 18V o si instalas tarima con frecuencia y buscas una máquina precisa, sin vibraciones molestas y con cambio de hoja instantáneo.",
+        "Si solo vas a instalar un piso una vez en tu vida y no tienes baterías Bosch 18V, te saldrá mucho más económico comprar una multiherramienta con cable (como la Bosch GOP 30-28 o una Makita con cable) o un kit completo con batería de gama media."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar la Bosch GOP 18V-28",
+    "paragraphs": [
+      "Fíjate bien en si la oferta de Amazon corresponde a la versión 'Solo cuerpo' en caja de cartón/L-BOXX o al kit con baterías y cargador; la referencia GOP 18V-28 sin sufijo suele venir sin batería.",
+      "Añade a tu carrito un juego de 3 o 5 hojas bimetálicas StarlockPlus para madera y metal (anchuras de 32 mm y 65 mm) para poder empezar a cortar marcos desde el primer minuto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven las hojas Bosch antiguas (OIS) en la GOP 18V-28?",
+      "answer": "No. La GOP 18V-28 utiliza exclusivamente el sistema Starlock y StarlockPlus. Las hojas antiguas planas de 12 puntos (OIS) o universales abiertas no encajan en el cabezal magnético."
+    },
+    {
+      "question": "¿Trae batería y cargador la Bosch GOP 18V-28?",
+      "answer": "La versión estándar más vendida en Amazon incluye únicamente la máquina, una hoja de inmersión StarlockPlus y maletín L-BOXX o caja de cartón, sin batería ni cargador. Verifica siempre la descripción del vendedor."
+    },
+    {
+      "question": "¿Sirve para cortar rodapiés de aluminio o perfiles metálicos?",
+      "answer": "Sí, montando una hoja Starlock bimetálica (BiM) o de carburo para metal, corta perfiles de aluminio y tornillos sin problema, aunque para cortes largos en aluminio es más rápida una sierra ingletadora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

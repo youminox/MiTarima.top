@@ -1,0 +1,248 @@
+{
+  "id": 145,
+  "slug": "dewalt-dw088cg-nivel-laser",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "DeWalt DW088CG: Análisis del Nivel Láser Verde Profesional",
+  "metaDescription": "Prueba de resistencia y precisión del nivel láser en cruz verde DeWalt DW088CG con soporte magnético para obra y carpintería de suelos.",
+  "primaryKeyword": "dewalt dw088cg analisis",
+  "secondaryKeywords": [
+    "nivel laser cruz verde dewalt",
+    "dw088k vs dw088cg",
+    "nivel laser obra suelos"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre dewalt dw088cg analisis",
+  "amazonBrandsModels": [
+    "DeWalt DW088CG",
+    "Stanley FatMax FCL-G",
+    "Bosch UniversalLevel 360"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Comprobación de soleras, rastreles y rodapiés",
+    "thicknessOrSpec": "Diodo verde · ±3 mm / 10 m · Protección IP54",
+    "useCase": "Trazado de líneas de nivel y escuadras en reformas de suelo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El DeWalt DW088CG es un nivel láser de cruz verde pensado para soportar golpes reales en obra mientras compruebas la planimetría de una solera, nivelas rastreles de tarima exterior o alineas rodapiés y perfiles. Su diodo verde ofrece hasta cuatro veces más visibilidad que el láser rojo DW088K en estancias luminosas, con precisión de ±3 mm a 10 metros y carcasa IP54 sobremoldeada. Frente al Bosch UniversalLevel 360, sacrifica la línea horizontal de 360° a cambio de mayor robustez y soporte magnético integrado.",
+  "comparisonTable": {
+    "caption": "DeWalt DW088CG frente a sus rivales directos de nivelación en Amazon",
+    "headers": [
+      "Modelo",
+      "Color del haz",
+      "Proyección",
+      "Precisión",
+      "Alcance sin receptor",
+      "Alimentación y protección"
+    ],
+    "rows": [
+      [
+        "DeWalt DW088CG",
+        "Verde (alta visibilidad)",
+        "Cruz (1 horizontal + 1 vertical)",
+        "±3 mm a 10 m",
+        "20 m (50 m con detector)",
+        "3 pilas AA · IP54"
+      ],
+      [
+        "Stanley FatMax FCL-G",
+        "Verde",
+        "Cruz (1 horizontal + 1 vertical)",
+        "±4 mm a 10 m",
+        "15 – 20 m",
+        "4 pilas AA · IP54"
+      ],
+      [
+        "Bosch UniversalLevel 360",
+        "Verde",
+        "Horizontal 360° + 1 vertical",
+        "±4 mm a 10 m",
+        "24 m diámetro",
+        "4 pilas AA · Uso doméstico"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "DeWalt DW088CG-XJ Nivel Láser en Cruz Verde",
+      "badge": "Más robusto en obra",
+      "bestFor": "Instaladores que buscan un láser duro para replanteo de suelos, rastreles y rodapiés",
+      "priceRange": "155 € – 195 €",
+      "keySpecs": [
+        "Haz láser verde de alta visibilidad con alcance de 20 metros en interior (50 m con receptor)",
+        "Autonivelación automática hasta ±4° con bloqueo de péndulo para transporte",
+        "Soporte pivotante magnético integrado y rosca de 1/4\" para trípode"
+      ],
+      "pros": [
+        "Carcasa engomada certificada contra polvo, salpicaduras (IP54) y caídas de hasta 1 metro",
+        "El haz verde se distingue con claridad incluso junto a ventanales sin persianas",
+        "Base magnética muy potente que se fija directo a esquineros metálicos o marcos"
+      ],
+      "cons": [
+        "No proyecta un plano horizontal de 360°, obliga a girar el cabezal en habitaciones amplias",
+        "Funciona con pilas AA alcalinas en lugar de batería recargable de litio incluida"
+      ],
+      "analysis": "En la colocación de suelos flotantes, tarimas sobre rastreles y revestimientos con desniveles, un nivel láser ahorra errores costosos antes de abrir la primera caja de lamas. El DeWalt DW088CG hereda la arquitectura clásica del mítico DW088K rojo pero sustituye el diodo por uno verde de clase 2 mucho más nítido bajo luz natural. Al apoyar un metro o una regla graduada en diferentes puntos del salón, la línea horizontal verde proyectada a baja altura permite detectar en segundos baches de 4 o 5 mm que exigen pasta autonivelante. Su soporte magnético trasero se engancha con firmeza en perfiles de pladur, radiadores o marcos metálicos, y los botones independientes para encender la línea horizontal, la vertical o ambas en cruz prolongan la vida de las pilas AA durante varias jornadas de trabajo.",
+      "queryES": "dewalt dw088cg nivel laser verde",
+      "queryUS": "dewalt dw088cg green cross line laser"
+    },
+    {
+      "name": "Bosch UniversalLevel 360",
+      "badge": "Mejor cobertura 360°",
+      "bestFor": "Comprobar la nivelación completa de las cuatro paredes de una sala sin mover el trípode",
+      "priceRange": "140 € – 175 €",
+      "keySpecs": [
+        "Línea horizontal continua de 360° + línea vertical de 120°",
+        "Diodo verde con precisión de ±0,4 mm/m (±4 mm a 10 m)",
+        "Incluye modo inclinación y rosca estándar de 1/4\""
+      ],
+      "pros": [
+        "Proyecta el nivel alrededor de toda la habitación en una sola pasada",
+        "Muy cómodo para comprobar alturas de rodapiés y marcos de puerta en pasillos"
+      ],
+      "cons": [
+        "Construcción plástica menos protegida contra golpes que la serie amarilla de DeWalt",
+        "Precisión ligeramente inferior (±4 mm frente a ±3 mm a 10 m)"
+      ],
+      "analysis": "Si tu prioridad es medir la caída del suelo en las cuatro esquinas de un salón o marcar la altura uniforme de un zócalo alto alrededor de toda la estancia sin girar el láser, el Bosch UniversalLevel 360 resulta más rápido que un láser de cruz frontal. Sin embargo, en obra dura con polvo de mortero y traslados diarios en furgoneta, su carcasa verde doméstica aguanta peor los golpes que el chasis sobremoldeado del DeWalt DW088CG.",
+      "queryES": "bosch universallevel 360",
+      "queryUS": "bosch 360 green line laser level"
+    },
+    {
+      "name": "Stanley FatMax FCL-G",
+      "badge": "Alternativa económica robusta",
+      "bestFor": "Presupuestos ajustados que quieren láser verde y carcasa resistente",
+      "priceRange": "115 € – 145 €",
+      "keySpecs": [
+        "Láser en cruz verde con alcance de 15 a 20 metros",
+        "Protección IP54 contra polvo y salpicaduras",
+        "Péndulo con bloqueo de transporte"
+      ],
+      "pros": [
+        "Buen equilibrio entre precio y resistencia en reformas puntuales",
+        "Fácil de manejar con dos botones intuitivos"
+      ],
+      "cons": [
+        "Menor nitidez del haz a partir de 12 metros frente al DeWalt DW088CG",
+        "Soporte magnético más básico en su paquete estándar"
+      ],
+      "analysis": "El Stanley FatMax FCL-G comparte filosofía resistente con DeWalt (pertenecen al mismo grupo industrial), ofreciendo una alternativa más barata para bricolaje exigente. Cumple bien en habitaciones de hasta 25 m², aunque su precisión de ±4 mm a 10 m y el menor alcance efectivo con detector lo sitúan un peldaño por debajo del DW088CG.",
+      "queryES": "stanley fatmax fcl-g laser verde",
+      "queryUS": "stanley fatmax green cross line laser"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dw088cg-vs-dw088k-verde-vs-rojo",
+      "heading": "DeWalt DW088CG vs DW088K: por qué el diodo verde marca la diferencia",
+      "level": 2,
+      "paragraphs": [
+        "Durante años el DeWalt DW088K de haz rojo fue el estándar en cajas de herramientas de carpinteros. El DW088CG conserva exactamente la misma carcasa compacta, pero cambia al espectro verde de 515 nm, al que el ojo humano es hasta cuatro veces más sensible.",
+        "Cuando instalas suelo en un salón con ventanales amplios orientados al sur o en una terraza con tarima exterior de madera o composite, un láser rojo se vuelve casi invisible a partir de los 4 metros. Con el DW088CG puedes leer la línea con nitidez a 12 o 15 metros sin bajar las persianas ni usar gafas rojas."
+      ],
+      "bullets": [
+        "Modo pulso continuo integrado para trabajar con el detector DeWalt DE0892G hasta 50 metros en terrazas.",
+        "Bloqueo automático del péndulo al apagar el selector lateral, protegiendo el mecanismo en el maletín.",
+        "Indicador de batería baja mediante parpadeo para evitar lecturas erróneas al final de la carga."
+      ],
+      "callout": {
+        "label": "Uso en suelos",
+        "text": "Para comprobar baches de una solera sin trípode, coloca el DW088CG sobre una tabla plana en el suelo y mide con una escuadra metálica la distancia desde el suelo hasta el haz en cuadrícula de 1x1 m."
+      }
+    },
+    {
+      "id": "aplicaciones-practicas-tarima-rastreles",
+      "heading": "Tres usos clave del DW088CG antes y durante el montaje de suelos",
+      "level": 2,
+      "paragraphs": [
+        "El primer uso es el mapa rápido de planimetría antes de verter pasta niveladora o colocar base aislante. En una vivienda antigua, detectar a tiempo un desnivel de 12 mm hacia un pasillo evita que los clics del suelo SPC partan al mes de uso.",
+        "El segundo uso es la nivelación de rastreles en tarimas de exterior o suelos técnicos sobre plots regulables: proyectando el plano horizontal a 10 cm sobre el forjado puedes calzar cada rastrel con exactitud milimétrica. El tercer uso consiste en usar la línea vertical sobre el suelo para alinear la primera fila de lamas en habitaciones con paredes muy descuadradas."
+      ]
+    },
+    {
+      "id": "precision-calibracion-alcance",
+      "heading": "Precisión de ±3 mm a 10 metros y autonomía real con pilas AA",
+      "level": 2,
+      "paragraphs": [
+        "Una tolerancia de ±3 mm cada 10 metros equivale a ±0,3 mm por metro lineal, una cifra más que sobrada para la normativa de planimetría de pavimentos flotantes (que exige menos de 2–3 mm en regla de 2 metros). Si el suelo supera esa desviación en cuatro metros, el DW088CG te lo mostrará sin ambigüedades.",
+        "Al usar un diodo verde de mayor potencia, el consumo eléctrico supera al de los láseres rojos clásicos. Con tres pilas alcalinas AA de buena marca ofrece entre 12 y 16 horas de uso continuo con ambas líneas encendidas, por lo que conviene llevar un juego de pilas recargables NiMH o alcalinas de repuesto en el maletín TSTAK."
+      ],
+      "table": {
+        "caption": "Especificaciones técnicas verificadas del DeWalt DW088CG",
+        "headers": [
+          "Parámetro",
+          "Valor técnico",
+          "Impacto en instalación de suelos"
+        ],
+        "rows": [
+          [
+            "Precisión de nivelación",
+            "±3 mm a 10 m",
+            "Detecta desniveles críticos de solera con margen sobrado"
+          ],
+          [
+            "Rango de autonivelación",
+            "±4°",
+            "Parpadea si el soporte está demasiado inclinado para avisar"
+          ],
+          [
+            "Grado de protección",
+            "IP54",
+            "Resiste polvo de cemento autonivelante y lluvia ligera en deck"
+          ],
+          [
+            "Rosca de montaje",
+            "1/4\" estándar",
+            "Compatible con cualquier trípode fotográfico o pértiga telescópica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limites-del-modelo",
+      "heading": "Limitaciones honestas: cuándo necesitas un láser 360°",
+      "level": 2,
+      "paragraphs": [
+        "El ángulo de apertura del haz horizontal del DW088CG ronda los 120°–130°, lo que significa que cubre una pared completa y parte de las adyacentes desde una esquina, pero no proyecta hacia atrás. Para comprobar la caída de una habitación completa tendrás que girar el láser sobre el trípode manteniendo la misma altura de eje.",
+        "Si tu trabajo principal consiste en levantar falsos techos o replantear pisos diáfanos de 150 m² cada semana, un láser de 3x360° como el DeWalt DCE089D1G o el Bosch GLL 3-80 CG te ahorrará giros. Para el resto de reformas de suelos y carpintería, el DW088CG es más compacto, ligero y económico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de elegir tu DeWalt DW088CG",
+    "paragraphs": [
+      "Comprueba en la ficha del vendedor de Amazon que el paquete incluye el maletín rígido TSTAK (habitual en la versión DW088CG-XJ), la tarjeta objetivo verde y el soporte de pinza para pared, ya que los golpes sueltos en una caja de herramientas terminan descalibrando cualquier péndulo.",
+      "Si vas a usarlo en terrazas exteriores a pleno sol para nivelar tarima de madera o composite, añade a la cesta una tarjeta reflectante verde o directamente el receptor digital DE0892G, porque ningún láser portátil sin detector es visible a mediodía bajo luz solar directa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El DeWalt DW088CG sirve para comprobar la escuadra de 90° en el suelo?",
+      "answer": "Al ser un láser de cruz frontal (una línea horizontal y una vertical), no proyecta dos líneas a 90° sobre el plano del suelo. Para trazar escuadras en el pavimento necesitas un láser de 3x360° o alinear su línea vertical con una escuadra de carpintero."
+    },
+    {
+      "question": "¿Se puede fijar el haz inclinado para escaleras?",
+      "answer": "El DW088CG no tiene un botón independiente de bloqueo manual con diodo encendido: al cerrar el interruptor lateral apaga el láser y bloquea el péndulo, por lo que está pensado únicamente para líneas niveladas a plomo y nivel."
+    },
+    {
+      "question": "¿Qué pilas usa y se pueden poner recargables?",
+      "answer": "Funciona con 3 pilas tipo AA. Admite perfectamente pilas recargables NiMH de alta capacidad (2400–2500 mAh), aunque su intensidad de brillo máxima se logra con pilas alcalinas nuevas de 1,5 V."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

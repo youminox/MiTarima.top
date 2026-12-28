@@ -1,0 +1,260 @@
+{
+  "id": 103,
+  "slug": "spax-d-tornillos-inox-tarima-exterior",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tarima-exterior-deck",
+  "title": "SPAX-D Acero Inoxidable A2: Tornillos de Tarima Exterior",
+  "metaDescription": "Por qué la doble rosca de fijación y cabeza cilíndrica de los tornillos SPAX-D evitan crujidos, grietas y manchas de óxido en decks de madera.",
+  "primaryKeyword": "spax-d tornillos acero inoxidable tarima",
+  "secondaryKeywords": [
+    "tornillos deck madera a2 a4",
+    "spax cabeza cilindrica doble rosca",
+    "fijar tarima madera exterior"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre spax-d tornillos acero inoxidable tarima",
+  "amazonBrandsModels": [
+    "SPAX-D Inox A2 5x50",
+    "SPAX-D Inox A4",
+    "Camo Tornillos Ocultos"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tarima Exterior Madera y Rastreles",
+    "thicknessOrSpec": "5×50 mm · Inox A2 / A4 · T-STAR plus",
+    "useCase": "Fijación vista profesional de decks"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los tornillos SPAX-D de acero inoxidable A2 (5×50 mm o 5×60 mm) son el estándar de referencia para atornillar tarimas exteriores de pino tratado, alerce o maderas tropicales sin provocar grietas ni crujidos. Su rosca de fijación doble bloquea la tabla al rastrel reduciendo el movimiento estacional, mientras que la cabeza cilíndrica pequeña penetra limpia sin astillar la fibra. En primera línea de costa o bordes de piscina salina debes elegir su variante Inox A4.",
+  "comparisonTable": {
+    "caption": "SPAX-D Inox A2 frente a SPAX-D A4 y fijación oculta Camo",
+    "headers": [
+      "Sistema / Modelo",
+      "Aleación",
+      "Tipo de fijación",
+      "¿Requiere pretaladro?",
+      "Entorno ideal",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "SPAX-D Inox A2 (5×50 mm)",
+        "Acero inoxidable A2 (AISI 304)",
+        "Vista superior con cabeza cilíndrica",
+        "Solo en maderas tropicales muy duras",
+        "Jardines y terrazas interiores",
+        "28 € – 42 € (200 uds)"
+      ],
+      [
+        "SPAX-D Inox A4 (5×50 mm)",
+        "Acero inoxidable A4 (AISI 316)",
+        "Vista superior con cabeza cilíndrica",
+        "Solo en maderas tropicales muy duras",
+        "Piscinas salinas, cloro y zonas costeras",
+        "38 € – 55 € (200 uds)"
+      ],
+      [
+        "Camo Tornillos Ocultos (48 mm)",
+        "Acero inox 316 / ProTech",
+        "Lateral en ángulo de 45° con guía Marksman",
+        "No (punta autoperforante)",
+        "Decks sin cabezas de tornillo a la vista",
+        "45 € – 65 € (350 uds)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SPAX-D Inox A2 5×50 mm",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Atornillado visto en tarimas exteriores de pino cuperizado, alerce, termotratada o ipé (con pretaladro)",
+      "priceRange": "28 € – 42 € (caja 200 uds)",
+      "keySpecs": [
+        "Doble rosca: rosca principal en rastrel + rosca de fijación bajo cabeza",
+        "Cabeza cilíndrica compacta con huella T-STAR plus T25",
+        "Punta CUT con perfil ondulado que reduce la fuerza de atornillado"
+      ],
+      "pros": [
+        "La doble rosca elimina los chirridos y evita que la cabeza sobresalga con los ciclos de humedad",
+        "Acabado de cabeza limpia casi enrasada que no acumula agua",
+        "La punta T-STAR plus evita que la punta del destornillador resbale y marque la madera"
+      ],
+      "cons": [
+        "El acero A2 no es apto junto a piscinas de sal o cloro ni a menos de 5 km del mar",
+        "En maderas tropicales densas (ipé, cumarú, teca) sigue siendo obligatorio pretaladrar"
+      ],
+      "analysis": "A diferencia de un tirafondo convencional de ferretería, el SPAX-D está diseñado específicamente para trabajar a la intemperie sometido a dilataciones térmicas extremas. Su secreto técnico reside en la rosca superior de fijación situada justo debajo de la cabeza cilíndrica: mientras la rosca inferior agarra firmemente en el rastrel, la segunda rosca bloquea la tabla de tarima en su posición exacta. Esto evita que la madera, al hincharse con la lluvia y contraerse con el sol, empuje el tornillo hacia arriba provocando cabezas salidas peligrosas para caminar descalzo. Además, la geometría de la cabeza cilíndrica penetra cortando la fibra en lugar de aplastarla como una cabeza avellanada ancha, dejando un acabado discreto y limpio.",
+      "queryES": "SPAX-D acero inoxidable A2 5x50 tarima",
+      "queryUS": "SPAX decking screws stainless steel T-STAR"
+    },
+    {
+      "name": "SPAX-D Inox A4",
+      "badge": "Imprescindible en Piscinas y Costa",
+      "bestFor": "Tarimas alrededor de piscinas de cloración salina, spas y viviendas frente al mar",
+      "priceRange": "38 € – 55 € (caja 200 uds)",
+      "keySpecs": [
+        "Aleación inoxidable A4 (AISI 316) con molibdeno anticorrosión",
+        "Misma arquitectura de doble rosca y cabeza cilíndrica",
+        "Resiste ambientes ricos en cloruros y maderas con alto tanino"
+      ],
+      "pros": [
+        "Cero manchas negras por reacción química con taninos de roble o garapa",
+        "Máxima resistencia frente a salitre marino y vapores de cloro"
+      ],
+      "cons": [
+        "Precio aproximadamente un 30 % superior al A2",
+        "Material más dúctil: exige regular bien el par de apriete del atornillador"
+      ],
+      "analysis": "Si tu tarima rodea una piscina o está situada en zona costera, ahorrar en la aleación del tornillo es un error grave. El acero A2 puede sufrir picaduras por corrosión galvánica o química con el cloro y los taninos ácidos de maderas exóticas. La versión SPAX-D Inox A4 incorpora molibdeno en su composición para blindar la fijación durante décadas sin manchar la madera.",
+      "queryES": "SPAX-D acero inoxidable A4 tarima",
+      "queryUS": "SPAX 316 stainless deck screws"
+    },
+    {
+      "name": "Camo Tornillos Ocultos ProTech / Inox",
+      "badge": "Alternativa Fijación Invisible",
+      "bestFor": "Quien no quiere ver ninguna cabeza de tornillo en la superficie de la tarima",
+      "priceRange": "45 € – 65 € (350 uds)",
+      "keySpecs": [
+        "Entrada lateral a 45° a través del canto de la lama",
+        "Requiere plantilla guía Camo Marksman Pro",
+        "Punta rastrillo que evita rajar el canto de la madera"
+      ],
+      "pros": [
+        "Superficie 100 % libre de tornillos a la vista",
+        "La plantilla fija automáticamente la separación de dilatación entre lamas"
+      ],
+      "cons": [
+        "Sustituir una lama central dañada es más lento que con fijación vista",
+        "No compatible con lamas ranuradas de WPC estrecho sin macizo lateral"
+      ],
+      "analysis": "El sistema Camo resuelve el principal dilema estético de los SPAX-D: la visibilidad de las filas de tornillos. Al introducir el tornillo en diagonal por el lateral de la tabla, el deck luce completamente limpio. Eso sí, en maderas muy nerviosas que tienden a alabeo, la fijación superior directa con doble rosca de SPAX-D ofrece mayor poder de sujeción mecánica.",
+      "queryES": "Camo tornillos ocultos tarima exterior",
+      "queryUS": "Camo hidden deck fasteners stainless"
+    }
+  ],
+  "sections": [
+    {
+      "id": "arquitectura-doble-rosca-y-cabeza-cilindrica",
+      "heading": "Cómo funciona la doble rosca y la cabeza cilíndrica SPAX-D",
+      "level": 2,
+      "paragraphs": [
+        "En una tarima exterior de madera maciza, el movimiento de hinchazón y merma entre el invierno húmedo y el verano seco es constante. Un tornillo de rosca parcial normal solo sujeta la tabla por presión de su cabeza avellanada; cuando la madera se contrae, queda un hueco bajo la cabeza que genera crujidos al caminar.",
+        "El SPAX-D resuelve este problema con una segunda rosca superior situada inmediatamente debajo de la cabeza cilíndrica. Al quedar roscada dentro de la propia tabla de tarima, ambas maderas (tabla y rastrel) quedan solidarizadas mecánicamente. La cabeza cilíndrica, mucho más estrecha que una cabeza cónica estándar, se hunde limpiamente sin levantar astillas en los bordes del orificio."
+      ],
+      "bullets": [
+        "Huella T-STAR plus T25: transmisión de par sin juego axial ni desgaste de la punta.",
+        "Punta CUT: reduce el efecto cuña y permite atornillar cerca de los extremos sin abrir la madera.",
+        "Dimensiones habituales: 5×50 mm para lamas de 19–22 mm y 5×60 mm para lamas de 24–28 mm."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Para calcular la longitud correcta del tornillo, multiplica el espesor de tu tabla de tarima por 2,2 o 2,5. Por ejemplo, para lamas de 21 mm usa 5×50 mm; para lamas gruesas de 28 mm pasa a 5×60 mm para garantizar un agarre mínimo de 30 mm en el rastrel."
+      }
+    },
+    {
+      "id": "diferencia-real-entre-inox-a2-y-a4",
+      "heading": "Acero Inoxidable A2 frente a A4: cuándo elegir cada uno",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente al comprar tornillería exterior es confundir acero inoxidable genérico (A2) con acero marino resistente a ácidos y cloruros (A4). Aunque ambos resisten perfectamente la lluvia dulce y la intemperie urbana o de montaña, el acero A2 no tolera ambientes salinos ni maderas con alta concentración de ácido tánico.",
+        "Si construyes una pérgola o terraza en Madrid, Zaragoza o cualquier zona interior con pino tratado o alerce, el SPAX-D A2 ofrece la mejor relación coste-prestaciones. En cambio, en terrazas costeras, entornos de piscinas de sal o maderas como roble y garapa, el Inox A4 evita la corrosión prematura y las antiestéticas aureolas oscuras alrededor de cada cabeza."
+      ],
+      "table": {
+        "caption": "Guía rápida de elección entre SPAX-D A2 y A4 según proyecto",
+        "headers": [
+          "Escenario de obra",
+          "Aleación recomendada",
+          "¿Pretaladro obligatorio?",
+          "Consumo medio por m²"
+        ],
+        "rows": [
+          [
+            "Pino tratado / Alerce en jardín interior",
+            "Inox A2",
+            "Recomendado en testas (extremos)",
+            "32 – 36 tornillos / m²"
+          ],
+          [
+            "Maderas tropicales (Ipé, Cumarú, Teca)",
+            "Inox A4 (o A2 en interior)",
+            "Sí, obligatorio con avellanador",
+            "34 – 38 tornillos / m²"
+          ],
+          [
+            "Borde de piscina o vivienda en costa",
+            "Inox A4 obligatorio",
+            "Según dureza de la madera",
+            "34 – 38 tornillos / m²"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "montaje-correcto-y-pretaladro-en-maderas-duras",
+      "heading": "Técnica de atornillado y regla del pretaladro en maderas densas",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la publicidad destaque que la punta CUT permite atornillar sin taladro previo en coníferas blandas como el pino o el abeto, esa regla no aplica a las maderas tropicales de alta densidad (más de 800 kg/m³). Intentar meter un tornillo inoxidable de 5 mm a golpe de atornillador de impacto en ipé o cumarú sin agujero piloto acaba partiendo el cuello del tornillo por torsión.",
+        "En maderas duras utiliza siempre una broca con avellanador integrado (por ejemplo, broca de 4 mm con tope de profundidad) antes de insertar el SPAX-D a velocidad media y con el embrague del taladro ajustado. Además, coloca dos tornillos por cada cruce con el rastrel, manteniendo una distancia mínima de 15–20 mm respecto al borde de la tabla."
+      ]
+    },
+    {
+      "id": "calculo-de-tornillos-por-metro-cuadrado",
+      "heading": "Cuántos tornillos necesitas según el ancho de lama y rastrel",
+      "level": 2,
+      "paragraphs": [
+        "El consumo de tornillos depende directamente del ancho de la lama de tarima y de la separación entre rastreles (habitualmente cada 40 cm entre ejes para maderas estándar o 35 cm para formatos finos). Para una lama de 14,5 cm de ancho con rastreles cada 40 cm necesitarás unos 34 a 36 tornillos por metro cuadrado.",
+        "En una terraza de 20 m², esto supone aproximadamente 700 a 750 tornillos, por lo que conviene adquirir cubos o cajas grandes de 500 o 1.000 unidades que reducen notablemente el coste unitario e incluyen varias puntas originales SPAX T-STAR plus T25."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "¿Cuándo elegir SPAX-D frente a grapas ocultas?",
+      "level": 2,
+      "paragraphs": [
+        "El tornillo visto SPAX-D es imbatible cuando priorizas la máxima firmeza estructural, la facilidad para sustituir una tabla dañada en el futuro desenroscando dos tornillos, o cuando trabajas con tablas de madera maciza sin ranura lateral. Su aspecto alineado con cordel de tiza resulta elegante y artesanal.",
+        "Si por el contrario instalas tarima tecnológica WPC con perfil ranurado en los cantos, las grapas de acero inoxidable o polímero técnico son el sistema previsto por el fabricante, quedando los SPAX-D reservados únicamente para fijar los remates perimetrales o rastreles."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de pedir tus cajas de SPAX-D",
+    "paragraphs": [
+      "Mide el espesor real de tus lamas de tarima y asegúrate de no quedarte corto de longitud: 5×50 mm es el estándar para tablas de 20–22 mm, pero sube a 5×60 mm si tu tarima alcanza los 25–28 mm. El acero inoxidable tiene menor resistencia a la torsión que el acero al carbono, así que no uses el modo percutor ni atornilladores de impacto al máximo par.",
+      "Verifica siempre el entorno químico de tu terraza. Si hay piscina salina o vives cerca del mar, selecciona sin dudar la etiqueta A4; la diferencia de precio en una terraza media ronda los 30 euros y te ahorrará manchas de óxido permanentes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos tornillos SPAX-D necesito por metro cuadrado de tarima?",
+      "answer": "Con lamas estándar de 14–14,5 cm de ancho y rastreles separados a 40 cm entre ejes, el consumo real es de unos 34 a 36 tornillos por metro cuadrado (dos tornillos por cada punto de apoyo). Añade un 5 % extra por seguridad."
+    },
+    {
+      "question": "¿Puedo usar SPAX-D A2 en tarima de roble o maderas tropicales?",
+      "answer": "En maderas ricas en taninos como el roble, el castaño o la garapa, los fabricantes recomiendan usar directamente acero inoxidable A4 porque los ácidos naturales de la madera pueden reaccionar con el A2 en presencia de humedad y provocar manchas oscuras."
+    },
+    {
+      "question": "¿Qué punta de destornillador usan los SPAX-D de 5 mm?",
+      "answer": "Utilizan la huella propietaria SPAX T-STAR plus T25, aunque son compatibles de emergencia con puntas Torx T25 estándar. Para aprovechar el encaje sin holguras y evitar que la punta salte, usa las puntas originales T-STAR plus que suelen venir en la caja."
+    },
+    {
+      "question": "¿Sirven estos tornillos para fijar los rastreles de aluminio al suelo?",
+      "answer": "No. Los SPAX-D son tornillos para madera sobre madera. Para anclar rastreles de aluminio o madera a una solera de hormigón necesitas tacos de golpe o tornillos específicos para hormigón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

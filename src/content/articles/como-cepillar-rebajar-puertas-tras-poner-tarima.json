@@ -1,0 +1,180 @@
+{
+  "id": 96,
+  "slug": "como-cepillar-rebajar-puertas-tras-poner-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Cómo Cepillar y Rebajar Puertas tras Instalar Tarima Nueva",
+  "metaDescription": "Cuánto espacio libre dejar bajo la hoja (4 a 6 mm), cómo descolgar puertas sin dañar bisagras y cómo cortar el canto inferior sin astillar el chapado.",
+  "primaryKeyword": "como cepillar puerta tras instalar tarima",
+  "secondaryKeywords": [
+    "cuanto recortar hoja puerta madera",
+    "puerta roza suelo laminado nuevo",
+    "rebajar puerta blindada"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como cepillar puerta tras instalar tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Puertas madera, huecas y macizas",
+    "thicknessOrSpec": "Holgura final 4–6 mm · Cinta carrocero",
+    "useCase": "Rebaje limpio sin astillar chapa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tras instalar tarima sobre un suelo antiguo, debes rebajar la hoja de la puerta dejando entre 4 y 6 mm de holgura libre respecto al pavimento nuevo (8–10 mm en baños para ventilación). Si hay que quitar menos de 3 mm, usa cepillo eléctrico; si supera los 4–5 mm, corta con sierra circular con guía protegiendo la chapa con cinta de carrocero y marcando antes la línea con cúter para no astillar el barniz.",
+  "comparisonTable": {
+    "caption": "Método recomendado para rebajar puertas según los milímetros a eliminar y tipo de hoja",
+    "headers": [
+      "Milímetros a rebajar",
+      "Herramienta óptima",
+      "Límite en puertas huecas (cartón nido)",
+      "Holgura final bajo hoja"
+    ],
+    "rows": [
+      [
+        "1 – 3 mm",
+        "Cepillo eléctrico o lija de banda",
+        "Sin problema (el listón inferior suele medir 25–30 mm)",
+        "4 – 6 mm sobre tarima"
+      ],
+      [
+        "4 – 15 mm",
+        "Sierra circular con carril guía o sierra de inmersión",
+        "Máximo 15–18 mm antes de llegar al hueco interno",
+        "4 – 6 mm (8–10 mm en baños)"
+      ],
+      [
+        "Más de 20 mm",
+        "Sierra circular + reponer listón inferior macizo",
+        "Obligatorio encolar nuevo peinazo de pino si queda hueco",
+        "4 – 6 mm"
+      ],
+      [
+        "Puerta acorazada / blindada",
+        "Ajuste de pernios en altura o técnico especializado",
+        "No cepillar chapa metálica inferior; revisar holgura superior",
+        "3 – 5 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch GHO 26-82 D Professional",
+      "badge": "Cepillo Recomendado",
+      "bestFor": "Rebajar con precisión puertas de madera maciza o chapadas entre 1 y 4 mm sin astillar",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Motor de 710 W con ancho de cepillado de 82 mm (cubre toda la hoja de una pasada)",
+        "Ajuste de profundidad de 0 a 2,6 mm por pasada con base de aluminio estable",
+        "Expulsión de viruta seleccionable a izquierda o derecha"
+      ],
+      "pros": [
+        "Permite comer décimas de milímetro con control absoluto hasta clavar la holgura",
+        "No requiere calcular el grosor de disco ni deja dientes marcados"
+      ],
+      "cons": [
+        "Si hay que quitar 12 mm de golpe resulta más lento que una sierra circular",
+        "Hay que tener cuidado al salir por el extremo para no redondear la esquina"
+      ],
+      "analysis": "Cuando al colocar una tarima flotante de 8 mm más 2 mm de base ves que la puerta roza apenas un par de milímetros al abrir hacia el pasillo, sacar la sierra circular es arriesgado e innecesario. Un cepillo eléctrico de 82 mm como el Bosch GHO 26-82 D cubre de sobra el grosor estándar de cualquier puerta interior (35–40 mm) en una sola pasada, rebajando 1 mm cada vez con un acabado liso listo para barnizar o sellar.",
+      "queryES": "Bosch GHO 26-82 D cepillo electrico",
+      "queryUS": "Bosch electric planer 82mm"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuanta-holgura-dejar-y-como-medir-exacto",
+      "heading": "Cuánto espacio dejar bajo la puerta y cómo medir sin volver a descolgarla",
+      "level": 2,
+      "paragraphs": [
+        "La medida estándar de holgura entre el canto inferior de la puerta y la tarima terminada es de 4 a 6 mm en dormitorios y salones, y de 8 a 10 mm en cuartos de baño o aseos para permitir la circulación de aire de extracción. Nunca dejes la puerta a menos de 3 mm: un ligero cambio estacional de humedad o una mínima dilatación del suelo en verano haría que volviera a rozar.",
+        "Para calcular exactamente cuánto cortar, no te fíes de medir solo en el marco. Presenta una lama suelta de tu tarima junto con un recorte de la base aislante justo debajo de la hoja en todo su recorrido de apertura (a 45° y a 90°), porque los suelos antiguos suelen subir hacia el centro de la habitación. Apoya un lápiz plano encima de esa muestra (o usa un taco calibrado de 5 mm encima) para trazar una línea exacta directamente sobre la puerta antes de descolgarla."
+      ],
+      "bullets": [
+        "Laminado 8 mm + base 3 mm = 11 mm de subida total respecto al suelo antiguo.",
+        "Vinílico SPC 5 mm con base integrada = solo 5 mm de subida (a menudo basta con arandelas en bisagras sin cepillar).",
+        "Comprueba siempre todo el arco de giro de la puerta antes de marcar la línea definitiva."
+      ]
+    },
+    {
+      "id": "truco-arandelas-en-bisagras-antes-de-cortar",
+      "heading": "Truco rápido: cuándo basta con poner arandelas en las bisagras",
+      "level": 2,
+      "paragraphs": [
+        "Antes de coger herramientas de corte, abre la puerta y mira cuánto espacio libre queda arriba entre el canto superior de la hoja y el galce del marco. En muchas viviendas antiguas las puertas tienen 5 o 6 mm de holgura arriba.",
+        "Si has puesto un suelo fino (como un vinílico SPC de 4–5 mm) y solo roza 1 o 2 mm, descuelga la puerta e introduce una arandela fina de latón o acero (de 1,5–2 mm) en el eje de cada pernio o bisagra de pala desmontable. Levantarás la puerta entera al instante en cinco minutos sin serrar ni cepillar nada."
+      ]
+    },
+    {
+      "id": "descolgar-cortar-sin-astillar-chapa",
+      "heading": "Cómo cortar o cepillar el canto inferior sin astillar el lacado ni la chapa",
+      "level": 2,
+      "paragraphs": [
+        "Para descolgar una puerta estándar con pernios, ábrela a 90°, coloca una cuña de madera debajo para que no tire de las bisagras y levántala en vertical (si lleva bisagras de libro atornilladas, desatornilla primero la bisagra inferior y al final la superior). Apóyala en plano sobre dos caballetes acolchados para no marcar la cara vista.",
+        "El mayor riesgo al rebajar puertas lacadas en blanco o chapadas en roble es que los dientes de la sierra astillen la chapa al salir. Para evitarlo al 100 %, pega cinta de carrocero ancha rodeando la línea de corte por ambas caras y marca la línea con un cúter afilado y regla metálica cortando previamente la película de barniz o chapa superficial. Si usas sierra circular, ajusta una regla guía con sargentos y coloca la cara buena de la puerta hacia abajo (los dientes suben cortando hacia arriba, astillando solo la cara superior, aunque el corte previo con cúter protege ambas). Si usas cepillo eléctrico, trabaja siempre de los extremos hacia el centro en los últimos centímetros para no arrancar una astilla en la esquina trasera."
+      ],
+      "callout": {
+        "label": "Precaución con puertas huecas",
+        "text": "Las puertas interiores económicas llevan un bastidor perimetral de pino de solo 25–30 mm y cartón nido de abeja en el centro. Si cortas más de 20 mm puedes dejar el cartón al aire; en ese caso extrae 2 cm de cartón y encola un listón macizo nuevo."
+      }
+    },
+    {
+      "id": "puertas-blindadas-y-sellar-canto-inferior",
+      "heading": "Puertas blindadas o acorazadas y sellado final del canto",
+      "level": 2,
+      "paragraphs": [
+        "Las puertas blindadas de entrada suelen llevar un refuerzo metálico perimetral o chapa interna y pesan entre 45 y 70 kg. Jamás metas un cepillo eléctrico sin comprobar antes que no hay chapa de acero o tornillos en el canto inferior. Muchas blindadas modernas permiten regular la altura unos milímetros girando el tornillo Allen inferior de los pernios; si no es suficiente, es preferible contar con un carpintero especializado.",
+        "Una vez rebajada cualquier puerta de madera o MDF, pasa una lija fina (grano 180) haciendo un pequeño bisel de 1 mm en los cantos recién cortados y aplica una mano de tapaporos, barniz o pintura blanca en la base desnuda. Así evitas que la madera absorba humedad cada vez que pases la fregona húmeda cerca de la puerta."
+      ]
+    },
+    {
+      "id": "planificacion-altura-antes-de-comprar-suelo",
+      "heading": "Calcula la altura de subida antes de elegir el grosor de tu tarima",
+      "level": 2,
+      "paragraphs": [
+        "Si estás a tiempo de elegir pavimento y tienes puertas blindadas o correderas empotradas muy difíciles de rebajar, ten en cuenta el espesor total del paquete (lama + base). Un laminado de 12 mm + 3 mm de aislante sube 15 mm, mientras que un SPC de 5 mm con base integrada sube apenas 5 mm.",
+        "Además de planificar la altura de puertas, usa la Calculadora de MiTarima.top para calcular exactamente tus cajas de suelo, rollos de base y metros de rodapié antes de empezar la reforma."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido de herramientas para rebajar puertas en casa",
+    "paragraphs": [
+      "Para rebajes de 1 a 3 mm, un cepillo eléctrico de 82 mm ofrece el control más limpio. Para rebajes de 5 a 15 mm, una sierra circular con disco de 40–48 dientes para madera fina y un listón guía sujeto con dos sargentos garantiza un corte perfectamente recto.",
+      "No olvides comprobar la altura de los marcos de madera antes de instalar el suelo: recuerda que las jambas se cortan a ras de tarima con sierra oscilante para que las lamas entren por debajo, mientras que la hoja se rebaja aparte."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo rebajar la puerta sin descolgarla?",
+      "answer": "No es recomendable. Cortar o cepillar una puerta colgada es incómodo, impreciso y peligroso para el suelo nuevo. Descolgar una puerta estándar entre dos personas lleva menos de dos minutos."
+    },
+    {
+      "question": "¿Cuánto cuesta que un carpintero rebaje las puertas tras poner tarima?",
+      "answer": "En España suele costar entre 20 € y 35 € por puerta de paso estándar si se hace en lote de varias puertas en la misma vivienda, y algo más si se trata de una puerta blindada."
+    },
+    {
+      "question": "¿Qué hago si la puerta roza solo en una esquina cuando está abierta a 90°?",
+      "answer": "Eso indica que el suelo antiguo tiene una ligera pendiente hacia esa esquina. Rebaja únicamente los milímetros necesarios en todo el canto inferior para mantener un aspecto recto (nunca cortes la puerta en diagonal salvo casos extremos), o ajusta ligeramente las bisagras."
+    },
+    {
+      "question": "¿Cómo corto el marco de la puerta para meter la tarima debajo?",
+      "answer": "Apoya un trozo de lama + base aislante contra la jamba y usa una multiherramienta oscilante o serrucho de costilla apoyado plano encima para cortar solo la madera del marco y deslizar la tarima por debajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

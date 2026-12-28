@@ -1,0 +1,229 @@
+{
+  "id": 125,
+  "slug": "bosch-pmf-250-ces",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-corte-tarima",
+  "title": "Bosch PMF 250 CES: Análisis de la Multiherramienta Bricolaje",
+  "metaDescription": "Evaluamos la Bosch PMF 250 CES con cable y cambio AutoClic para cortar marcos de puertas, rodapiés y encajes en reformas domésticas de suelo.",
+  "primaryKeyword": "bosch pmf 250 ces opiniones",
+  "secondaryKeywords": [
+    "multiherramienta bosch verde",
+    "autoclic starlock",
+    "cortar jambas bricolaje"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre bosch pmf 250 ces opiniones",
+  "amazonBrandsModels": [
+    "Bosch PMF 250 CES",
+    "Bosch GOP 18V-28",
+    "Einhell Varrito"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Marcos de puerta, Rodapiés y Tarima laminada",
+    "thicknessOrSpec": "250 W · Cambio AutoClic Starlock · Cable",
+    "useCase": "Rebaje de jambas y cortes de inmersión domésticos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Bosch PMF 250 CES es la multiherramienta oscilante con cable más equilibrada para instalar tarima flotante o suelo SPC en casa. Su sistema AutoClic permite cambiar hojas Starlock en 3 segundos sin llaves, y sus 250 W con electrónica constante bastan para rebajar marcos y tapajuntas de madera sin perder revoluciones. Para uso profesional diario en maderas macizas muy duras o metal, la Bosch GOP 18V-28 ofrece mayor par.",
+  "comparisonTable": {
+    "caption": "Bosch PMF 250 CES frente a alternativas a batería en Amazon",
+    "headers": [
+      "Modelo",
+      "Alimentación",
+      "Potencia / Voltaje",
+      "Sistema de anclaje",
+      "Ángulo de oscilación",
+      "Perfil de usuario"
+    ],
+    "rows": [
+      [
+        "Bosch PMF 250 CES",
+        "Cable 230 V",
+        "250 W (Electrónica constante)",
+        "Starlock AutoClic (sin llave)",
+        "2,8° (1,4° izq/der)",
+        "Bricolaje avanzado y reforma integral propia"
+      ],
+      [
+        "Bosch GOP 18V-28",
+        "Batería 18 V ProCORE",
+        "Motor Brushless 18 V",
+        "StarlockPlus Snap-In",
+        "2,8°",
+        "Instalador profesional diario"
+      ],
+      [
+        "Einhell Varrito 18V",
+        "Batería 18 V Power X-Change",
+        "Motor 18 V",
+        "Cierre rápido magnético 12 posiciones",
+        "3,2°",
+        "Usuario con baterías Einhell y trabajos puntuales"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch PMF 250 CES Multiherramienta 250 W",
+      "badge": "Ganadora bricolaje avanzado",
+      "bestFor": "Cortar marcos de puertas a ras y realizar cajeados en reformas domésticas",
+      "priceRange": "115 € – 145 €",
+      "keySpecs": [
+        "Motor de 250 W con regulación electrónica de 15.000 a 20.000 opm",
+        "Anclaje Starlock AutoClic sin herramientas en 3 segundos",
+        "Incluye tope de profundidad de 4 niveles y empuñadura antivibración"
+      ],
+      "pros": [
+        "Cambio de hoja rapidísimo y sin tornillos calientes que quemar al tocar",
+        "Potencia constante al presionar sobre marcos de pino o DM lacado",
+        "Al ir con cable, nunca te quedas sin batería a mitad de la sexta puerta"
+      ],
+      "cons": [
+        "El cable limita algo la comodidad en pasillos sin enchufe cercano",
+        "Vibración superior frente a modelos profesionales con desacoplamiento completo"
+      ],
+      "analysis": "Cuando instalas suelo laminado o vinílico en toda una vivienda, cortar las jambas de las puertas para deslizar las lamas por debajo es la tarea donde una multiherramienta oscilante marca la diferencia entre un acabado de feria y un trabajo de revista. La Bosch PMF 250 CES resuelve exactamente esa necesidad sin obligarte a invertir en plataformas de baterías caras. Su motor de 250 W incorpora electrónica constante, lo que significa que mantiene la velocidad de oscilación entre 15.000 y 20.000 opm incluso cuando aprietas la hoja contra un marco macizo de roble o encuentras un clavo oculto en el premarco. El anclaje AutoClic es compatible con hojas Starlock estándar, encajando con un simple clic y soltándose mediante la palanca superior sin llaves Allen. Además, el tope de profundidad regulable en cuatro alturas resulta muy útil cuando necesitas cortar rodapiés ya colocados sin morder el cableado oculto detrás.",
+      "queryES": "bosch pmf 250 ces",
+      "queryUS": "bosch oscillating multi tool starlock corded"
+    },
+    {
+      "name": "Bosch Professional GOP 18V-28 Brushless",
+      "badge": "Estándar profesional",
+      "bestFor": "Instaladores autónomos que rebajan decenas de marcos cada semana",
+      "priceRange": "185 € – 240 € (sin batería)",
+      "keySpecs": [
+        "Motor sin escobillas (Brushless) 18 V",
+        "Anclaje StarlockPlus con mayor transmisión de par",
+        "Luz LED integrada de alta visibilidad en el cabezal"
+      ],
+      "pros": [
+        "Admite hojas StarlockPlus de corte profundo para marcos gruesos",
+        "Libertad total sin cable en pisos en obra sin luz definitiva",
+        "Menor calentamiento en cortes prolongados de metal o madera dura"
+      ],
+      "cons": [
+        "Precio elevado si debes sumar cargador y dos baterías de 18 V",
+        "Excesiva para quien solo va a poner suelo en una o dos viviendas"
+      ],
+      "analysis": "La Bosch GOP 18V-28 juega en la liga profesional. Su interfaz StarlockPlus transmite mucha más fuerza a la hoja que el Starlock básico, reduciendo notablemente el tiempo necesario para cortar marcos antiguos de maderas tropicales o perfiles metálicos de aluminio. Incorpora luz LED frontal, un detalle muy agradecido cuando trabajas en pasillos interiores sin ventanas. Si ya trabajas con baterías Bosch Professional de 18 V o te dedicas a montar tarimas a diario, es la inversión lógica; para una reforma doméstica puntual, el sobrecoste frente a la PMF 250 CES no se justifica.",
+      "queryES": "bosch gop 18v 28",
+      "queryUS": "bosch gop18v-28 starlockplus"
+    },
+    {
+      "name": "Einhell Varrito Multiherramienta 18V",
+      "badge": "Opción económica sin cable",
+      "bestFor": "Usuarios que ya poseen baterías Einhell Power X-Change",
+      "priceRange": "55 € – 75 € (solo cuerpo)",
+      "keySpecs": [
+        "Alimentación 18 V Power X-Change con desacople de vibraciones",
+        "Velocidad regulable de 11.000 a 20.000 opm",
+        "Fijación magnética rápida en 12 posiciones"
+      ],
+      "pros": [
+        "Muy económica si ya tienes cargador y batería Einhell en casa",
+        "Ángulo de oscilación de 3,2° que acelera el corte en madera blanda",
+        "No depende de hojas Starlock propietarias"
+      ],
+      "cons": [
+        "Menor rigidez en el acople rápido bajo presión lateral fuerte",
+        "Autonomía limitada con baterías pequeñas de 2,0 Ah"
+      ],
+      "analysis": "La Einhell Varrito es una alternativa práctica si buscas liberarte del cable con un presupuesto ajustado y ya utilizas otras herramientas Power X-Change. Sus 3,2° de oscilación muerden bien los tapajuntas de DM y pino, aunque el cambio de herramienta es algo más lento que el AutoClic de Bosch y genera más vibración en la mano cuando se topa con maderas duras o clavos.",
+      "queryES": "einhell varrito multiherramienta",
+      "queryUS": "einhell varrito oscillating tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "corte-jambas-tarima-paso-a-paso",
+      "heading": "Cómo cortar marcos de puertas a ras con la Bosch PMF 250 CES",
+      "level": 2,
+      "paragraphs": [
+        "Para que la tarima o el suelo vinílico entre limpiamente bajo los tapajuntas sin dejar huecos rellenos de silicona, necesitas apoyar un retal sobrante del propio suelo junto con un trozo de manta aislante directamente sobre el soporte firme. Ese conjunto actúa como galga exacta de altura.",
+        "Apoya la hoja plana de la Bosch PMF 250 CES encima del retal y desliza la máquina horizontalmente mordiendo el marco de madera poco a poco. El ángulo de oscilación de 2,8° permite un control milimétrico sin que la sierra pegue tirones ni astille la laca blanca del tapajuntas."
+      ],
+      "bullets": [
+        "Coloca la velocidad en el nivel 5 o 6 sobre madera para lograr un corte limpio sin quemar el borde.",
+        "Usa una hoja bimetálica (BIM) de 32 mm o 65 mm: si encuentras un clavo oculto en el premarco, no perderás los dientes al instante.",
+        "Limpia el serrín de la base del marco con el aspirador antes de introducir la lama definitiva."
+      ],
+      "callout": {
+        "label": "Tip de precisión",
+        "text": "Pega una tira de cinta de carrocero en el borde del tapajuntas justo por encima de la línea de corte; evitarás que el patín de la hoja roce y marque la pintura blanca del marco."
+      }
+    },
+    {
+      "id": "sistema-autoclic-starlock",
+      "heading": "Ventajas reales del anclaje AutoClic y hojas Starlock en obra",
+      "level": 2,
+      "paragraphs": [
+        "En una reforma completa de suelo sueles alternar entre hojas anchas para rebajar marcos, hojas estrechas de inmersión para cajeados en rodapiés y platos triangulares de lija para ajustar algún canto rebelde. Con las multiherramientas antiguas de tornillo Allen, cambiar de accesorio suponía buscar la llave y esperar a que el metal dejara de quemar.",
+        "El sistema AutoClic de la PMF 250 CES elimina ese freno: levantas la palanca superior y la hoja cae sola; colocas la nueva hoja Starlock sobre la mesa, presionas la máquina encima y queda bloqueada en cualquier ángulo de 30° en apenas 3 segundos. Además, la geometría tridimensional del encaje Starlock evita holguras y vibraciones parásitas."
+      ]
+    },
+    {
+      "id": "potencia-250w-vs-bateria",
+      "heading": "250 W con cable frente a modelos de 18 V: qué rinde mejor",
+      "level": 2,
+      "paragraphs": [
+        "Existe la falsa creencia de que 250 W es poca potencia frente a una sierra de calar de 600 W. En herramientas oscilantes el movimiento es de apenas milímetros a alta frecuencia, por lo que 250 W con electrónica constante entregan par suficiente para cortar 6 o 7 puertas seguidas sin fatigarse.",
+        "La ventaja del cable en la Bosch PMF 250 CES es la ligereza (solo 1,2 kg frente a 1,6–1,8 kg de un modelo con batería de 4,0 Ah) y la ausencia de caídas de tensión cuando llevas diez minutos seguidos rebajando marcos antiguos de madera maciza."
+      ]
+    },
+    {
+      "id": "accesorios-incluidos-y-que-falta",
+      "heading": "Qué incluye el maletín y qué hoja extra conviene comprar",
+      "level": 2,
+      "paragraphs": [
+        "El kit estándar de la Bosch PMF 250 CES suele incluir una hoja de inmersión BIM para madera y metal, una hoja segmentada semicircular para madera, un plato delta con varias lijas, el tope de profundidad de 4 posiciones y la empuñadura auxiliar lateral.",
+        "Aunque la hoja de inmersión incluida sirve para empezar, si vas a instalar suelo en toda la casa conviene añadir un pack de 2 o 3 hojas bimetálicas anchas (65 mm) tipo AII 65 BSPB o compatibles Starlock. Te permitirán avanzar el doble de rápido en tapajuntas anchos y realizar cortes rectos más estables."
+      ]
+    },
+    {
+      "id": "veredicto-para-reformas-domesticas",
+      "heading": "Veredicto: para quién es la Bosch PMF 250 CES",
+      "level": 2,
+      "paragraphs": [
+        "La Bosch PMF 250 CES es la recomendación más sensata para el propietario que quiere instalar su propio suelo laminado, SPC o parquet flotante con acabado profesional sin gastar más de 250 euros en máquina y baterías.",
+        "Solo deberías descartarla si trabajas en viviendas sin suministro eléctrico aún dado de alta o si eres instalador profesional y necesitas hojas StarlockPlus de corte extraprofundo para trabajos diarios de carpintería pesada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar una multiherramienta para tarima",
+    "paragraphs": [
+      "Fíjate siempre en tres detalles: que el anclaje sea sin herramientas (AutoClic o cierre rápido), que incluya control de velocidad regulable para no quemar el DM de los rodapiés, y que admita hojas bimetálicas (BIM) capaces de resistir clavos ocultos en los marcos.",
+      "Si vas a cortar muchas jambas seguidas, utiliza protección auditiva: todas las herramientas oscilantes superan fácilmente los 85–90 dB en pasillos cerrados."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Bosch PMF 250 CES para cortar tarima laminada o SPC?",
+      "answer": "Sirve para cajeados puntuales alrededor de tubos de radiador, esquinas de pilares o recortes donde no entra la caladora, pero no es una máquina pensada para realizar todos los cortes transversales de una habitación. Para cortar las lamas en serie es mucho más rápida una guillotina o una sierra de calar."
+    },
+    {
+      "question": "¿Acepta hojas de otras marcas que no sean Bosch?",
+      "answer": "Sí, siempre que sean compatibles con el estándar Starlock (como Fein, Makita o marcas compatibles Starlock). Las hojas antiguas de aro plano universal sin relieve Starlock no encajan en el sistema AutoClic."
+    },
+    {
+      "question": "¿Se calienta mucho al cortar varios marcos seguidos?",
+      "answer": "El cabezal metálico delantero se templará tras 10–15 minutos de uso continuo, algo completamente normal en todas las multiherramientas oscilantes. Su electrónica protege el motor contra sobrecargas, aunque conviene dejar que la hoja corte sin forzarla en exceso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

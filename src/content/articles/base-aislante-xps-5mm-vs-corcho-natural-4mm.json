@@ -1,0 +1,193 @@
+{
+  "id": 259,
+  "slug": "base-aislante-xps-5mm-vs-corcho-natural-4mm",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Base Aislante XPS 5 mm vs Corcho Natural 4 mm: Comparativa",
+  "metaDescription": "Analizamos compresión, ruido de pisadas, nivelación de baches, humedad y precio entre las planchas de XPS y los rollos de corcho natural.",
+  "primaryKeyword": "base aislante xps vs corcho natural",
+  "secondaryKeywords": [
+    "xps o corcho para tarima",
+    "comparativa acustica corcho xps",
+    "aislante parquet flotante"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre base aislante xps vs corcho natural",
+  "amazonBrandsModels": [
+    "Arbiton Secura Extra Aquastop Smart 5 mm",
+    "Rollo Corcho Natural 4 mm"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Comparativa de bases aislantes para tarima y parquet",
+    "thicknessOrSpec": "XPS 5 mm (90 kPa) vs Corcho Natural 4 mm (~200 kg/m³)",
+    "useCase": "Aislamiento térmico, nivelación y confort acústico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las planchas de XPS de 5 mm (como Arbiton Secura Extra Aquastop Smart) vencen en aislamiento térmico frente a soleras frías, absorción de pequeños baches del soporte (hasta 4 mm) y facilidad de instalación gracias a su barrera de vapor integrada. El rollo de corcho natural de 4 mm gana en sostenibilidad, resistencia a la compresión a largo plazo y amortiguación natural de vibraciones graves, pero exige comprar plástico antihumedad aparte.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Planchas XPS 5 mm vs Rollo de Corcho Natural 4 mm",
+    "headers": [
+      "Parámetro técnico",
+      "XPS 5 mm (Arbiton Secura Extra)",
+      "Corcho Natural 4 mm (Rollo)"
+    ],
+    "rows": [
+      [
+        "Aislamiento térmico (R)",
+        "~0,18 m²K/W (excelente contra frío)",
+        "~0,08 – 0,10 m²K/W (cálido)"
+      ],
+      [
+        "Aislamiento impacto (ΔLw)",
+        "22 dB",
+        "18 – 20 dB (tonos más graves)"
+      ],
+      [
+        "Nivelación de baches puntuales",
+        "Hasta 4 mm",
+        "Hasta 1,5 – 2 mm"
+      ],
+      [
+        "Barrera de vapor integrada",
+        "Sí (SD > 75 m + cinta)",
+        "No (requiere polietileno 0,2 mm debajo)"
+      ],
+      [
+        "Apto suelo radiante",
+        "No (bloquea demasiado el calor)",
+        "Limitado (mejor corcho 2 mm)"
+      ],
+      [
+        "Resistencia compresión",
+        "90 kPa (CS3)",
+        "> 200 kPa (recuperación elástica natural)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Ganador Confort Térmico y Rapidez",
+      "bestFor": "Plantas bajas, pisos sobre garajes fríos y suelos con pequeñas irregularidades",
+      "priceRange": "32 € – 42 € (pack 5 m²)",
+      "keySpecs": [
+        "Poliestireno extruido (XPS) de 5 mm en formato acordeón",
+        "Barrera de vapor integrada Aquastop con solapa autoadhesiva",
+        "Nivelación de irregularidades puntuales de hasta 4 mm"
+      ],
+      "pros": [
+        "Sistema 3 en 1: aislante térmico, acústico y barrera antihumedad en un solo paso",
+        "Se despliega plano al instante sin pelear con rollos que se enrollan solos",
+        "Aporta una sensación térmica muy cálida en invierno sobre hormigón frío"
+      ],
+      "cons": [
+        "Prohibido sobre calefacción por suelo radiante por su alta resistencia térmica",
+        "No compatible con suelos vinílicos SPC finos de 4 mm"
+      ],
+      "analysis": "Arbiton Secura Extra Aquastop Smart de 5 mm representa la evolución moderna del XPS en planchas. Frente a las antiguas placas sueltas que obligaban a ir pegando un plástico negro debajo y cinta de aluminio en decenas de juntas, este formato inteligente viene plegado en acordeón con el film antihumedad termosellado y una tira autoadhesiva lateral. En viviendas sobre locales comerciales, garajes sin aislar o plantas bajas, sus 5 mm de poliestireno extruido frenan el frío ascendente de forma espectacular y absorben rebabas o granos de mortero de hasta 4 mm sin marcar el suelo laminado.",
+      "queryES": "Arbiton Secura Extra Aquastop Smart 5mm",
+      "queryUS": "Arbiton Secura 5mm XPS underlayment"
+    },
+    {
+      "name": "Rollo Corcho Natural 4 mm",
+      "badge": "Ganador Ecológico y Durabilidad",
+      "bestFor": "Parquet multicapa de madera natural, dormitorios ecológicos y soleras planas",
+      "priceRange": "38 € – 55 € (rollo 10 m²)",
+      "keySpecs": [
+        "100 % gránulo de corcho natural aglomerado (~200-220 kg/m³)",
+        "Excelente estabilidad dimensional sin fluencia bajo muebles pesados",
+        "Material transpirable, antiestático e hipoalergénico sin VOCs"
+      ],
+      "pros": [
+        "No se aplasta ni pierde espesor después de 15 años bajo un armario o cama",
+        "Sonido de pisada natural y apagado, muy apreciado bajo parquet de madera",
+        "Material 100 % natural y reciclable"
+      ],
+      "cons": [
+        "Exige colocar una lámina de polietileno de 0,2 mm debajo como barrera de vapor",
+        "El rollo tiende a curvarse en los extremos y se desgrana si se dobla en ángulo agudo"
+      ],
+      "analysis": "El rollo de corcho natural de 4 mm sigue siendo el favorito de muchos carpinteros tradicionales para instalar debajo de parquet flotante de madera natural (3 capas) y tarimas laminadas de gama alta en viviendas con solera bien nivelada. Su estructura celular llena de microcámaras de aire ofrece una recuperación elástica casi infinita: aunque tengas una librería pesada durante una década, el corcho no colapsa como las espumas baratas. Eso sí, al ser un material orgánico y permeable al vapor, nunca debe apoyarse directamente sobre hormigón o terrazo sin extender primero un film de polietileno de 0,2 mm (200 micras) debajo para evitar que absorba humedad.",
+      "queryES": "rollo corcho natural 4mm aislante tarima",
+      "queryUS": "natural cork underlayment roll 4mm flooring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aislamiento-termico-vs-acustico",
+      "heading": "Aislamiento térmico y acústico: dónde destaca cada uno",
+      "level": 2,
+      "paragraphs": [
+        "Si tu prioridad es cortar el frío que sube desde un suelo de terrazo o desde un garaje inferior, el XPS de 5 mm tiene prácticamente el doble de capacidad aislante térmica (R ≈ 0,18 m²K/W) que el corcho de 4 mm (R ≈ 0,09 m²K/W). En invierno esa diferencia se nota claramente al caminar descalzo.",
+        "En el apartado acústico ocurre un matiz interesante: sobre el papel, el XPS marca 22 dB de reducción de impacto frente a los 18-20 dB del corcho, pero el corcho absorbe mejor las frecuencias graves y ofrece una sensación menos sintética bajo parquet de madera maciza o multicapa."
+      ]
+    },
+    {
+      "id": "nivelacion-y-compresion-largo-plazo",
+      "heading": "Nivelación de baches y resistencia a la compresión bajo muebles",
+      "level": 2,
+      "paragraphs": [
+        "El XPS de 5 mm es más compresible (90 kPa): precisamente por eso puede absorber pequeñas irregularidades del soporte de hasta 3-4 mm sin transmitirlas a la tabla. El corcho natural de 4 mm es mucho más rígido a compresión (> 200 kPa), lo que protege mejor las juntas de clic bajo muebles muy pesados, pero apenas perdona baches o juntas profundas del suelo original."
+      ]
+    },
+    {
+      "id": "instalacion-humedad-y-coste-real",
+      "heading": "Instalación real y coste oculto de la barrera de vapor",
+      "level": 2,
+      "paragraphs": [
+        "Al comparar precios en Amazon, mucha gente olvida sumar el coste del plástico antihumedad (polietileno SD ≥ 75 m) y la cinta adhesiva cuando elige corcho natural, mientras que el Arbiton Secura Extra 5 mm ya lo trae todo integrado en el mismo paquete. Además, el formato acordeón del XPS se instala en la mitad de tiempo sin tener que poner pesos en las puntas del rollo de corcho para que no se levante.",
+        "Calcula siempre los metros cuadrados netos añadiendo un 5 % de margen de corte en la Calculadora de MiTarima.top antes de pedir cualquiera de las dos bases."
+      ],
+      "callout": {
+        "label": "Regla para suelo radiante",
+        "text": "Ninguna de estas dos bases (XPS 5 mm ni corcho 4 mm) es recomendable sobre calefacción por suelo radiante: su grosor frena el paso del calor. En suelo radiante usa bases minerales PUM de 1,5 mm o corcho máximo de 2 mm."
+      }
+    },
+    {
+      "id": "corte-y-sellado-en-obra",
+      "heading": "Facilidad de corte, polvo y sellado de uniones en obra",
+      "level": 2,
+      "paragraphs": [
+        "Al cortar planchas de XPS de 5 mm con un cúter afilado, el corte es limpio, recto y sin apenas residuos, y cada panel encaja a testa con el siguiente con mínima pérdida por recortes. El corcho natural en rollo también se corta bien con cuchilla nueva, pero al doblarlo en esquinas o alrededor de marcos de puerta puede desgranarse si la hoja pierde filo.",
+        "En ambos materiales es fundamental sellar todas las uniones entre tiras o planchas con cinta metalizada de 50 mm (o usando la solapa adhesiva integrada en el caso del Arbiton Secura Extra) para impedir que la humedad ascendente de la solera atraviese las juntas y alcance la cara inferior de la tarima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto rápido: XPS 5 mm o Corcho 4 mm",
+    "paragraphs": [
+      "Elige Arbiton Secura Extra Aquastop Smart 5 mm si instalas tarima laminada en una planta baja fría, sobre un suelo con pequeñas irregularidades o si quieres una instalación rápida con barrera de vapor ya incluida.",
+      "Elige Rollo de Corcho Natural 4 mm si vas a poner parquet flotante de madera natural, priorizas materiales ecológicos libres de plásticos y tu solera está perfectamente nivelada (acordándote de poner film de polietileno debajo)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner corcho natural de 4 mm debajo de suelo vinílico SPC?",
+      "answer": "En general no se recomienda bajo SPC fino de 4-5 mm, porque 4 mm de corcho pueden permitir demasiada flexión en el clic rígido del SPC. Para vinilo SPC usa bases específicas de 1 a 1,5 mm y ≥ 200-400 kPa."
+    },
+    {
+      "question": "¿El corcho natural se pudre si hay algo de humedad en la solera?",
+      "answer": "Si lo pones directamente sobre una solera húmeda sin film de polietileno debajo, el corcho absorberá humedad y puede desarrollar olor a moho. Con una lámina antihumedad SD ≥ 75 m debajo queda totalmente protegido."
+    },
+    {
+      "question": "¿Cuánto peso aguanta el XPS de 5 mm sin aplastarse?",
+      "answer": "El XPS de calidad como Arbiton Secura Extra soporta 90 kPa (equivalente a unas 9 toneladas por metro cuadrado), más que suficiente para cualquier mobiliario doméstico estándar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

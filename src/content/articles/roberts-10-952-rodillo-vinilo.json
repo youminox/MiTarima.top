@@ -1,0 +1,246 @@
+{
+  "id": 143,
+  "slug": "roberts-10-952-rodillo-vinilo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "kits-instalacion-montaje",
+  "title": "Roberts 10-952: Rodillo Extensible de Presión para Vinilo",
+  "metaDescription": "Evaluamos el rodillo telescópico Roberts 10-952 para fijar losetas vinílicas autoadhesivas y alfombras PVC sin burbujas ni esquinas levantadas.",
+  "primaryKeyword": "roberts 10-952 rodillo suelo vinilico",
+  "secondaryKeywords": [
+    "rodillo presion losetas adhesivas",
+    "compactar piso vinilico",
+    "roberts extendable floor roller"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre roberts 10-952 rodillo suelo vinilico",
+  "amazonBrandsModels": [
+    "Roberts 10-952",
+    "Wolfcraft Rodillo Presión",
+    "Beno J. Gundlach Roller"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Losetas vinílicas autoadhesivas, LVT encolado y rollos PVC",
+    "thicknessOrSpec": "Mango extensible 43–69 cm · 3 rodillos segmentados",
+    "useCase": "Compactación uniforme y eliminación de bolsas de aire"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Roberts 10-952 es el rodillo manual de presión más eficaz para fijar losetas vinílicas autoadhesivas, LVT encolado y rollos de PVC en reformas domésticas o habitaciones pequeñas. Su cabezal de tres rodillos independientes se adapta a ligeras irregularidades del soporte y su mango telescópico hasta 69 cm permite cargar el peso del cuerpo sin castigar la espalda. Frente al rodillo compacto Wolfcraft, ejerce mucha más presión uniforme; frente a los rodillos pesados de 45 kg, resulta manejable y económico.",
+  "comparisonTable": {
+    "caption": "Roberts 10-952 frente a alternativas de compactación para suelos vinílicos en Amazon",
+    "headers": [
+      "Modelo",
+      "Ancho de rodillo",
+      "Longitud del mango",
+      "Tipo de rodillos",
+      "Peso aproximado",
+      "Uso óptimo"
+    ],
+    "rows": [
+      [
+        "Roberts 10-952 Extendable",
+        "19 cm (7,5 pulgadas)",
+        "Extensible de 43 a 69 cm",
+        "3 rodillos segmentados independientes",
+        "1,1 kg",
+        "Losetas adhesivas, LVT encolado y juntas"
+      ],
+      [
+        "Wolfcraft Rodillo de Presión",
+        "5 – 15 cm según versión",
+        "Fijo corto (mano)",
+        "Rodillo único de goma/silicona",
+        "0,45 kg",
+        "Cantos, cintas y pequeñas reparaciones"
+      ],
+      [
+        "Beno J. Gundlach Floor Roller",
+        "19 – 23 cm",
+        "Extensible profesional",
+        "3 rodillos de goma dura",
+        "1,5 kg",
+        "Instaladores intensivos de LVT y linóleo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roberts 10-952 Extendable Floor Roller",
+      "badge": "Estándar calidad-precio",
+      "bestFor": "Compactar losetas vinílicas autoadhesivas y eliminar burbujas en toda la estancia",
+      "priceRange": "32 € – 48 €",
+      "keySpecs": [
+        "Cabezal de 3 rodillos segmentados independientes que evitan puentes sobre microdesniveles",
+        "Mango telescópico de acero bloqueable entre 43 cm y 69 cm",
+        "Empuñadura acolchada antideslizante diseñada para aplicar presión con ambas manos"
+      ],
+      "pros": [
+        "Los tres rodillos independientes reparten la fuerza incluso si la solera no es perfecta",
+        "La extensión de 69 cm permite trabajar de rodillas o agachado aplicando todo el peso del torso",
+        "Goma no marcante que no deja cercos negros ni raya losetas claras"
+      ],
+      "cons": [
+        "No sustituye a un rodillo profesional de 45 kg en grandes superficies comerciales",
+        "La tuerca de bloqueo telescópico requiere apretarse firme para que no ceda al empujar"
+      ],
+      "analysis": "En los suelos vinílicos autoadhesivos tipo Gerflor Senso o en losetas LVT instaladas con cola acrílica, el fallo número uno de las reformas caseras es presionar las piezas solo con las manos o con un trapo. La presión manual es irregular y deja microbolsas de aire en los bordes que provocan que las esquinas se levanten a las pocas semanas de fregar o pasar una silla. El Roberts 10-952 soluciona este problema con un diseño sencillo pero muy efectivo: divide el rodillo de 19 cm en tres secciones independientes montadas sobre un eje robusto. Si una zona del suelo tiene un leve desnivel de medio milímetro, cada segmento sigue tocando el vinilo con firmeza. Al extender su mango hasta los 69 cm puedes apoyar el peso de tus hombros sobre la empuñadura secundaria, multiplicando la fuerza de contacto sobre el adhesivo sensible a la presión sin destrozarte las muñecas.",
+      "queryES": "roberts 10-952 rodillo vinilo",
+      "queryUS": "roberts 10-952 extendable floor roller"
+    },
+    {
+      "name": "Wolfcraft Rodillo de Presión Manual",
+      "badge": "Para bordes y remates",
+      "bestFor": "Presionar esquinas puntuales, perfiles adhesivos y cintas de unión",
+      "priceRange": "14 € – 22 €",
+      "keySpecs": [
+        "Rodillo compacto de goma semirrígida",
+        "Mango corto ergonómico de una mano",
+        "Tamaño reducido ideal para cajones de herramientas"
+      ],
+      "pros": [
+        "Muy preciso para rematar zócalos de vinilo, juntas y rincones estrechos",
+        "Económico y fácil de encontrar en Amazon España"
+      ],
+      "cons": [
+        "Cansado e impreciso para compactar una habitación entera de 20 m²",
+        "Al ser un rodillo rígido de una sola pieza, apoya peor en juntas entre losetas"
+      ],
+      "analysis": "El rodillo manual de Wolfcraft es una herramienta auxiliar excelente para repasar bordes junto al rodapié o fijar perfiles de transición autoadhesivos, pero se queda corto como herramienta principal para un suelo completo. Sin mango extensible, terminas aplicando toda la fuerza con un solo brazo y tardas el triple en compactar cada metro cuadrado.",
+      "queryES": "wolfcraft rodillo presion",
+      "queryUS": "wolfcraft pressure roller seam"
+    },
+    {
+      "name": "Beno J. Gundlach Extendable Roller",
+      "badge": "Gama profesional EE. UU.",
+      "bestFor": "Montadores de LVT y PVC que buscan chasis de acero sobredimensionado",
+      "priceRange": "55 € – 80 €",
+      "keySpecs": [
+        "Eje de acero reforzado y rodillos de elastómero de alta densidad",
+        "Mango telescópico de bloqueo rápido",
+        "Diseño equilibrado para presión en bordes"
+      ],
+      "pros": [
+        "Construcción muy duradera pensada para uso diario en obra",
+        "Excelente agarre de los rodillos sin patinar sobre vinilo satinado"
+      ],
+      "cons": [
+        "Disponibilidad irregular y precio superior en Europa frente al Roberts 10-952"
+      ],
+      "analysis": "Gundlach fabrica herramientas de referencia para instaladores profesionales de pavimentos flexibles. Su rodillo extensible ofrece un tacto ligeramente más sólido que el Roberts, pero en Amazon España suele tener un precio notablemente más alto por costes de importación, haciendo del Roberts 10-952 la compra más equilibrada.",
+      "queryES": "rodillo suelo vinilico extensible 3 rodillos",
+      "queryUS": "gundlach extendable floor roller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-rodillo-segmentado",
+      "heading": "Por qué un rodillo de 3 segmentos supera al rodillo único rígido",
+      "level": 2,
+      "paragraphs": [
+        "Cuando aplicas presión sobre una loseta vinílica de 2 mm de espesor, cualquier pequeño grano de polvo o ligera ondulación en la pasta niveladora actúa como un punto de apoyo. Un rodillo de goma ancho de una sola pieza apoya sobre la cresta y deja en el aire los milímetros adyacentes, justo donde suelen coincidir las uniones entre losetas.",
+        "El cabezal dividido en tres cilindros independientes del Roberts 10-952 absorbe esas variaciones milimétricas. Cada segmento bascula ligeramente sobre el eje, garantizando que el adhesivo acrílico de la loseta entre en contacto íntimo con la imprimación del soporte en toda la superficie."
+      ],
+      "bullets": [
+        "Diámetro compacto que concentra mayor presión por centímetro cuadrado que un rodillo ancho.",
+        "Material de goma no marcante seguro sobre vinilos blancos, grises o imitación mármol.",
+        "Diseño de perfil abierto en los extremos para acercarse a menos de 1 cm de la pared."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Pasa el rodillo primero en el sentido longitudinal de la lama y repite una segunda pasada en perpendicular (en cruz) insistiendo sobre todas las juntas a tope."
+      }
+    },
+    {
+      "id": "como-usar-roberts-10-952",
+      "heading": "Técnica correcta de rodillado en losetas autoadhesivas y LVT encolado",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de adhesivos para losetas vinílicas son sensibles a la presión (PSA): su fuerza de agarre final depende directamente de la carga mecánica inicial que ejerzas durante los primeros minutos tras colocar la pieza. Extiende el mango del Roberts 10-952 a unos 55–65 cm, coloca una mano en la empuñadura trasera y la otra en la zona central del mástil.",
+        "Avanza desde el centro de cada loseta hacia los bordes exteriores para expulsar cualquier bolsa de aire atrapada en lugar de encerrarla en medio. En las zonas de juntas entre piezas, pasa el rodillo con presión firme durante 3 o 4 segundos para nivelar el encuentro y sellar el perímetro."
+      ]
+    },
+    {
+      "id": "limites-frente-rodillo-45kg",
+      "heading": "Roberts 10-952 vs rodillo de suelo de 45 kg: cuándo basta cada uno",
+      "level": 2,
+      "paragraphs": [
+        "En instalaciones comerciales de más de 80 m² con rollos de PVC homogéneo o LVT pegado con cola húmeda, los fabricantes exigen pasar un rodillo lastrado de 45 kg (100 lb) en toda la planta. Alquilar esa máquina para un baño de 6 m² o una cocina de 12 m² resulta poco práctico y caro.",
+        "Para superficies domésticas de hasta 30–40 m² con losetas autoadhesivas o rollos vinílicos ligeros, el Roberts 10-952 combinado con el peso de tu propio cuerpo ofrece una compactación sobrada, especialmente si trabajas por tramos mientras colocas cada fila."
+      ],
+      "table": {
+        "caption": "Guía rápida de compactación según tipo de pavimento vinílico",
+        "headers": [
+          "Tipo de suelo vinílico",
+          "Necesidad de rodillo",
+          "Momento óptimo de pasada",
+          "Suficiente con Roberts 10-952"
+        ],
+        "rows": [
+          [
+            "Losetas autoadhesivas (1,5 – 2,5 mm)",
+            "Imprescindible",
+            "Inmediatamente tras colocar cada fila",
+            "Sí (hasta 40 m² con comodidad)"
+          ],
+          [
+            "LVT encolado (Glue-Down 2,5 mm)",
+            "Obligatorio",
+            "A los 15 – 30 min según tiempo abierto de cola",
+            "Sí en habitaciones; >50 m² mejor 45 kg"
+          ],
+          [
+            "Vinilo SPC clic rígido (4 – 6 mm)",
+            "No necesario",
+            "Sistema flotante sin adhesivo",
+            "No aplica (usa maza de goma blanca)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "durabilidad-mantenimiento",
+      "heading": "Mantenimiento de los rodillos y limpieza de restos de cola",
+      "level": 2,
+      "paragraphs": [
+        "Si trabajas con cola acrílica en bote y rebosa un poco entre dos losetas, limpia el exceso con un paño húmedo antes de pasar el Roberts 10-952. Si los rodillos recogen adhesivo y se secan, transferirán grumos a la superficie limpia de las siguientes lamas.",
+        "Al terminar la jornada, pasa una toallita o paño con agua templada y jabón neutro por los tres cilindros de goma y seca el mecanismo telescópico de acero para evitar oxidación si lo guardas en un garaje húmedo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar al comprar el Roberts 10-952 en Amazon",
+    "paragraphs": [
+      "Asegúrate de elegir el modelo 10-952 (cabezal de 7,5 pulgadas con tres rodillos y mango extensible de 17 a 27 pulgadas), ya que Roberts comercializa también rodillos pequeños de mano de 7,5 cm pensados únicamente para costuras de moqueta.",
+      "Si vas a instalar losetas autoadhesivas sobre terrazo o gres con juntas, recuerda que ningún rodillo compensa una junta de baldosa hundida: aplica antes una capa fina de pasta alisadora o imprimación niveladora para evitar que el dibujo de la junta se calque con el paso de los meses."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el Roberts 10-952 para suelos vinílicos SPC de clic?",
+      "answer": "No es necesario para SPC de clic porque ese suelo flota sobre una base y se cierra con maza de goma blanca. El Roberts 10-952 está pensado exclusivamente para suelos pegados o autoadhesivos."
+    },
+    {
+      "question": "¿Puede dañar la capa de desgaste transparente del vinilo?",
+      "answer": "No, siempre que mantengas los tres rodillos libres de arena, gravilla o restos secos de cola. Su goma está formulada para rodar sin dejar marcas ni brillos."
+    },
+    {
+      "question": "¿Es mejor pasar el rodillo antes o después de pisar el suelo?",
+      "answer": "Pásalo inmediatamente después de colocar cada fila de losetas, antes de apoyar las rodillas encima para la fila siguiente, asegurando una adhesión uniforme desde el primer minuto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": 41,
+  "slug": "como-calcular-primera-ultima-fila-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cómo Replantear la Primera y Última Fila sin Tiras Estrechas",
+  "metaDescription": "Cálculo exacto antes de colocar la primera tabla para evitar terminar junto a la pared opuesta con un recorte inestable inferior a 5 cm.",
+  "primaryKeyword": "como calcular primera y ultima fila tarima",
+  "secondaryKeywords": [
+    "evitar tira estrecha menos 5 cm",
+    "replanteo ancho habitacion laminado",
+    "reparto simetrico lamas"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como calcular primera y ultima fila tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado, SPC y Multicapa",
+    "thicknessOrSpec": "Mínimo >= 5 cm por fila",
+    "useCase": "Replanteo de precisión"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar terminar con una tira estrecha e inestable menor de 5 cm junto a la pared opuesta, mide el ancho de la habitación, réstale 20 mm (dos juntas de dilatación de 10 mm) y divídelo entre el ancho útil de la lama. Si el resto es inferior a 50 mm, suma el ancho de una lama completa a ese resto y divídelo entre dos para obtener la anchura equilibrada de la primera y última fila.",
+  "comparisonTable": {
+    "caption": "Ejemplos reales de replanteo con lama estándar de 192 mm y junta de 10 mm por lado",
+    "headers": [
+      "Ancho real habitación",
+      "Ancho neto (-20 mm)",
+      "División directa (lamas de 192 mm)",
+      "¿Requiere ajuste?",
+      "Solución simétrica (1.ª y última fila)"
+    ],
+    "rows": [
+      [
+        "3.200 mm (3,20 m)",
+        "3.180 mm",
+        "16 filas + 108 mm",
+        "No (>= 50 mm)",
+        "1.ª fila entera (192 mm) y última de 108 mm"
+      ],
+      [
+        "3.100 mm (3,10 m)",
+        "3.080 mm",
+        "16 filas + 8 mm",
+        "Sí (< 50 mm)",
+        "Cortar 1.ª y última a (192 + 8) / 2 = 100 mm"
+      ],
+      [
+        "4.060 mm (4,06 m)",
+        "4.040 mm",
+        "21 filas + 8 mm",
+        "Sí (< 50 mm)",
+        "Cortar 1.ª y última a (192 + 8) / 2 = 100 mm"
+      ],
+      [
+        "2.550 mm (2,55 m)",
+        "2.530 mm",
+        "13 filas + 34 mm",
+        "Sí (< 50 mm)",
+        "Cortar 1.ª y última a (192 + 34) / 2 = 113 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6945000 Falsa Escuadra y Plantilla de Contornos",
+      "badge": "Replanteo de Paredes",
+      "bestFor": "Copiar paredes torcidas y ángulos irregulares al cortar la primera y última fila de tarima",
+      "priceRange": "16 € – 24 €",
+      "keySpecs": [
+        "Permite medir ángulos reales de pared entre 30° y 180°",
+        "Deslizadores integrados para trasladar curvas o desplomes a la lama",
+        "Cuerpo ligero de polímero rígido apto para lápiz de carpintero"
+      ],
+      "pros": [
+        "Evita errores al cortar la primera fila en edificios antiguos con tabiques torcidos",
+        "Sirve también para trasladar ángulos en rodapiés y remates"
+      ],
+      "cons": [
+        "No sustituye al tiralíneas (bota de trazar) en estancias muy largas",
+        "Requiere apretar bien la palomilla de bloqueo antes de marcar"
+      ],
+      "analysis": "En reformas de pisos antiguos casi ninguna pared está perfectamente a escuadra, y un desplome de 15 mm de punta a punta puede dejar una fila final por debajo del límite mínimo de 5 cm en una esquina. La falsa escuadra de replanteo Wolfcraft facilita trasladar con exactitud la desviación real de la pared de arranque sobre la primera fila cortada, asegurando que la junta de dilatación se mantenga constante entre 8 y 10 mm a lo largo de todo el muro.",
+      "queryES": "Wolfcraft falsa escuadra laminado",
+      "queryUS": "Wolfcraft bevel gauge flooring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-una-tira-menor-5-cm-es-un-problema-grave",
+      "heading": "Por qué una tira final menor de 5 cm arruina la estabilidad del suelo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando terminas una habitación con un listón longitudinal de apenas 2 o 3 cm de ancho, la pieza carece de masa y rigidez suficiente para soportar el sistema clic bajo tensión. Al pisar cerca de la pared o al expandir el suelo en verano, esa tira estrecha tiende a desencajarse, levantarse hacia arriba o partir el labio de la ranura.",
+        "Además, trabajar con la palanca tiralamas sobre un recorte de 25 mm es sumamente incómodo porque el rodapié estándar de 15 mm de grosor apenas deja margen de apoyo. Por norma de fabricante, tanto la primera como la última fila deben medir como mínimo 50 mm (5 cm) de ancho, aunque lo ideal estéticamente es situarse por encima de los 80–100 mm."
+      ]
+    },
+    {
+      "id": "formula-exacta-paso-a-paso-para-replantear-el-ancho",
+      "heading": "La fórmula exacta paso a paso antes de cortar la primera tabla",
+      "level": 2,
+      "paragraphs": [
+        "Toma un flexómetro y mide el ancho total de la estancia en tres puntos distintos: junto a la pared izquierda, en el centro y junto a la pared derecha, ya que los tabiques rara vez son paralelos. Quédate con la medida más desfavorable y réstale 20 mm (10 mm de junta de dilatación en cada pared en laminado, o 12 mm totales en SPC).",
+        "Divide ese ancho neto entre la anchura real de tu lama (por ejemplo, 192 mm, 240 mm o 150 mm). Si el resto de la división es igual o superior a 50 mm, puedes empezar con lamas enteras sin cortar a lo largo. Si el resto es menor de 50 mm —por ejemplo 24 mm—, súmale una lama completa (192 + 24 = 216 mm) y divídelo entre dos: cortarás la primera fila a 108 mm y la última quedará también a 108 mm."
+      ],
+      "callout": {
+        "label": "Truco visual en pasillos",
+        "text": "En pasillos estrechos de menos de 1 metro donde caben 4 o 5 lamas, el reparto simétrico (primera y última fila del mismo ancho) ofrece un acabado visual muy superior a empezar con tabla entera y terminar con un cuarto de lama."
+      }
+    },
+    {
+      "id": "como-corregir-paredes-descuadradas-en-la-primera-fila",
+      "heading": "Cómo trazar y cortar la primera fila si la pared está torcida",
+      "level": 2,
+      "paragraphs": [
+        "Si al medir los extremos de la habitación detectas una diferencia superior a 10 mm entre el principio y el final, no sigas la forma curva de la pared con la primera fila, o todas las filas siguientes irán torcidas respecto a los muebles y pasos de puerta.",
+        "Tira una línea recta con tiralíneas (bota de trazar) paralela al eje principal de la habitación o del pasillo. Coloca las primeras tablas siguiendo esa línea maestra y traslada con un compás o taco separador el contorno irregular de la pared sobre el borde de la primera fila para cortarla a la forma exacta manteniendo siempre los 8–10 mm de dilatación."
+      ]
+    },
+    {
+      "id": "replanteo-en-largo-evitar-recortes-cortos-en-testas",
+      "heading": "No olvides el replanteo longitudinal: evita piezas cortas de menos de 30 cm",
+      "level": 2,
+      "paragraphs": [
+        "El mismo problema de inestabilidad ocurre en el sentido largo de la habitación si la última pieza de una fila queda en 8 o 12 cm. Antes de empezar, divide también la longitud neta de la estancia entre el largo de la lama (habitualmente 1.285 mm o 1.380 mm) para saber qué pieza final obtendrás.",
+        "Si el cálculo arroja una pieza final menor de 30 cm, acorta la primera lama de esa fila entre 30 y 40 cm para desplazar todas las uniones y asegurar que el último recorte mida al menos 35–40 cm. Recuerda añadir siempre entre un 7 % y un 10 % de desperdicio al calcular tus paquetes en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-marcar-la-primera-fila",
+      "heading": "Qué lado de la lama cortar y errores habituales al empezar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando necesites estrechar la primera fila longitudinalmente, corta siempre el lado que mira hacia la pared —es decir, el lado del macho o lengüeta—, dejando intacta la ranura hembra hacia el interior de la habitación para que la segunda fila encaje sin problemas.",
+        "Si colocas una tarima con bisel en V en los cuatro lados (4V), ten en cuenta que el lado recortado junto a la pared perderá el biselado de fábrica, pero quedará oculto bajo el rodapié de 15 mm de espesor."
+      ],
+      "bullets": [
+        "Mide siempre el ancho útil de la lama, descontando el saliente del macho.",
+        "Retira la lengüeta del borde contra la pared incluso si no estrechas la fila.",
+        "Verifica el paso por las puertas contiguas antes de fijar la línea de arranque.",
+        "Nunca uses recortes menores de 5 cm de ancho ni de 30 cm de largo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de hacer el primer corte",
+    "paragraphs": [
+      "Anota en un papel las medidas de ancho y largo de la habitación en sus dos extremos y realiza la división antes de abrir más de dos cajas.",
+      "Si el piso es continuo entre salón y pasillo, calcula el replanteo tomando como referencia las paredes maestras del pasillo para evitar tiras estrechas en la zona más visible de la casa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la anchura mínima permitida para la última fila de tarima?",
+      "answer": "La regla técnica de todos los fabricantes fija un mínimo absoluto de 5 cm (50 mm), aunque por estética y facilidad de montaje conviene replantear para que quede entre 8 y 12 cm."
+    },
+    {
+      "question": "¿Qué hago si tengo que cortar la primera fila en un suelo con bisel en V?",
+      "answer": "Corta siempre el borde que va pegado a la pared (lado del macho). El rodapié cubrirá los primeros 15 mm y no se notará que falta el bisel en ese canto."
+    },
+    {
+      "question": "¿Se aplica la misma regla de 5 cm en suelos vinílicos SPC?",
+      "answer": "Sí, incluso es más crítica en SPC de 4 a 5 mm porque una tira de 2 o 3 cm tiene muy poca superficie de apoyo y el clic rígido del vinílico se fractura con facilidad si queda estrecho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

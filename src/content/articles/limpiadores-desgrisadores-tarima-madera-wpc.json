@@ -1,0 +1,244 @@
+{
+  "id": 215,
+  "slug": "limpiadores-desgrisadores-tarima-madera-wpc",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tarima-exterior-deck",
+  "title": "Limpiadores y Desgrisadores para Tarima de Madera y WPC",
+  "metaDescription": "Productos específicos para devolver el color original a maderas agrisadas por el sol (ácido oxálico seguro) y eliminar moho en decks WPC.",
+  "primaryKeyword": "desgrisador limpiador tarima madera exterior",
+  "secondaryKeywords": [
+    "recuperar madera agrisada sol",
+    "limpiar manchas moho wpc",
+    "xylazel net-trol owatrol"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre desgrisador limpiador tarima madera exterior",
+  "amazonBrandsModels": [
+    "Owatrol Net-Trol Desgrisador",
+    "Bona Deep Clean Decking",
+    "HG Limpiador Composite WPC"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Limpiadores y Desgrisadores de Tarima Exterior",
+    "thicknessOrSpec": "Base ácido oxálico (madera) / Tensioactivos (WPC)",
+    "useCase": "Recuperar color original de madera gris y quitar verdín o grasa en decks"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para devolver el tono cálido original a una tarima de madera exterior agrisada por los rayos UV sin astillar la fibra con hidrolimpiadoras agresivas, utiliza un desgrisador específico a base de ácido oxálico como Owatrol Net-Trol antes de aplicar aceite de teca. Si tu deck es de composite WPC, no uses desgrisadores de madera ni ácidos: aplica un limpiador alcalino o enzimático específico como HG Limpiador WPC para eliminar moho, polen y manchas de grasa.",
+  "comparisonTable": {
+    "caption": "Comparativa de desgrisadores y limpiadores para tarimas exteriores en Amazon",
+    "headers": [
+      "Producto",
+      "Superficie compatible",
+      "Principio activo",
+      "Rendimiento aprox.",
+      "Función principal"
+    ],
+    "rows": [
+      [
+        "Owatrol Net-Trol 1 L / 2,5 L",
+        "Madera exterior (teca, ipé, pino, acacia)",
+        "Ácido oxálico biodegradable",
+        "5 – 10 m²/litro",
+        "Desgrisar y neutralizar madera sin lijar"
+      ],
+      [
+        "Xylazel Limpiador Madera Exterior",
+        "Maderas macizas y muebles jardín",
+        "Ácido orgánico suave",
+        "6 – 8 m²/litro",
+        "Quitar tono grisáceo y manchas de óxido/taninos"
+      ],
+      [
+        "Bona Deep Clean Decking / Wood",
+        "Tarima exterior madera y WPC (diluido)",
+        "Limpiador concentrado pH controlado",
+        "20 – 40 m²/litro",
+        "Limpieza profunda antes de aceitar"
+      ],
+      [
+        "HG Limpiador para Composite WPC",
+        "Exclusivo composite WPC / resinas",
+        "Tensioactivos sin disolventes",
+        "25 – 35 m²/litro",
+        "Eliminar verdín, suciedad y manchas en WPC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Owatrol Net-Trol Desgrisador y Limpiador de Madera Exterior",
+      "badge": "Líder Profesional Madera",
+      "bestFor": "Tarimas de ipé, teca, acacia y pino tratado agrisadas por el sol y la lluvia",
+      "priceRange": "22 € – 38 €",
+      "keySpecs": [
+        "Gel líquido biodegradable a base de ácido oxálico sin cloro",
+        "Actúa en 15 minutos y se aclara con cepillo y manguera",
+        "Rendimiento de 5 a 10 m² por litro según suciedad"
+      ],
+      "pros": [
+        "Devuelve el color vivo de la madera en minutos sin necesidad de lijadora",
+        "No quema ni blanquea la fibra como hace la lejía",
+        "Deja el poro limpio y neutralizado listo para aplicar aceite protector"
+      ],
+      "cons": [
+        "No sirve para suelos de composite WPC ni plásticos",
+        "Exige proteger plantas cercanas y herrajes metálicos durante el aclarado"
+      ],
+      "analysis": "Cuando una tarima de madera natural pasa un invierno al aire libre sin mantenimiento, la radiación solar degrada la lignina superficial y la vuelve de color gris plata. Mucha gente intenta recuperar el color pasando la Kärcher a máxima presión o lijando toda la terraza, lo que levanta astillas y abre grietas. Owatrol Net-Trol es el estándar profesional porque disuelve químicamente esa fina capa muerta grisácea en 15 minutos: solo tienes que mojar la madera, aplicar con brocha, frotar con un cepillo de cerdas duras de nailon en sentido de la veta y aclarar con agua.",
+      "queryES": "owatrol net trol desgrisador madera",
+      "queryUS": "owatrol net trol wood cleaner brightener"
+    },
+    {
+      "name": "Xylazel Limpiador Desgrisador Madera Exterior",
+      "badge": "Alternativa Accesible",
+      "bestFor": "Terrazas pequeñas, balcones con losetas de acacia y mobiliario de jardín",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Fórmula líquida lista al uso para maderas agrisadas",
+        "Elimina restos de musgo superficial y manchas de taninos",
+        "Envase de 750 ml / 2,5 L"
+      ],
+      "pros": [
+        "Muy fácil de aplicar con brocha ancha o pulverizador de jardín",
+        "Abre el poro para mejorar la absorción del aceite de teca posterior",
+        "Precio contenido para balcones de 8–15 m²"
+      ],
+      "cons": [
+        "En maderas muy ennegrecidas puede requerir una segunda aplicación",
+        "Olor ácido ligero durante la aplicación"
+      ],
+      "analysis": "Si tienes un balcón o terraza pequeña con baldosas clic de acacia o tarima de pino tratado que ha perdido su tono dorado tras el verano, el desgrisador de Xylazel ofrece resultados muy similares a los productos profesionales con un formato cómodo y fácil de encontrar. Tras aclarar y dejar secar 48 horas al sol, la madera queda lista para recibir el aceite nutritivo.",
+      "queryES": "xylazel limpiador madera exterior desgrisador",
+      "queryUS": "exterior wood brightener oxalic acid deck cleaner"
+    },
+    {
+      "name": "HG Limpiador Potente para Composite WPC 1 L",
+      "badge": "Mejor para Composite WPC",
+      "bestFor": "Decks de composite WPC (madera-plástico) con manchas de verdín, barbacoa o polvo incrustado",
+      "priceRange": "12 € – 18 €",
+      "keySpecs": [
+        "Concentrado específico para WPC sin ácidos ni lejía agresiva",
+        "Rinde hasta 30–35 m² por botella diluido",
+        "Elimina depósitos verdes, hollín y grasa superficial"
+      ],
+      "pros": [
+        "No decolora los pigmentos del composite ni ataca la resina de polietileno",
+        "Muy eficaz en las ranuras estriadas donde se acumula moho invernal",
+        "Seguro para entornos de piscina y jardín aclarando con agua"
+      ],
+      "cons": [
+        "Las manchas profundas de aceite de barbacoa antiguas pueden requerir cepillado intenso",
+        "No cambia el color de un WPC envejecido por el sol (no es un tinte)"
+      ],
+      "analysis": "Muchos propietarios de tarima composite WPC cometen el error de aplicar desgrisadores de madera o lejía concentrada cuando aparecen manchas de humedad o verdín en zonas sombrías. Los ácidos fuertes pueden dejar cercos blanquecinos en el plástico del WPC. El limpiador específico de HG trabaja mediante tensioactivos diseñados para penetrar en la textura rugosa del composite sin alterar su color ni resecarlo.",
+      "queryES": "hg limpiador composite wpc",
+      "queryUS": "composite deck cleaner wpc mold remover"
+    },
+    {
+      "name": "Bona Deep Clean Solution / Limpiador Profundo Deck",
+      "badge": "Limpieza Pre-Aceitado",
+      "bestFor": "Limpieza general anual de decks poco agrisados antes de dar una mano de mantenimiento",
+      "priceRange": "20 € – 29 €",
+      "keySpecs": [
+        "Concentrado de limpieza profunda para madera exterior",
+        "No deja residuos jabonosos que impidan el agarre de aceites",
+        "Compatible con cepilladoras mecánicas o cepillo manual"
+      ],
+      "pros": [
+        "Elimina suciedad incrustada sin necesidad de usar ácidos si la madera no está gris",
+        "Formula respetuosa con el entorno del jardín",
+        "Muy alto rendimiento por botella"
+      ],
+      "cons": [
+        "No recupera el color de madera ya muy oxidada y gris (para eso hace falta Net-Trol)",
+        "Requiere aclarado abundante"
+      ],
+      "analysis": "Si mantienes tu tarima de madera cada año antes de que llegue a ponerse gris plata, no necesitas un desgrisador ácido cada primavera: un limpiador profundo neutro-alcalino suave como Bona Deep Clean retira el polen, la grasa ambiental y los restos de contaminación para que el aceite anual penetre uniformemente.",
+      "queryES": "bona limpiador profundo madera exterior",
+      "queryUS": "bona decking deep clean solution"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-madera-se-pone-gris-y-wpc-moho",
+      "heading": "Por qué se agrisa la madera natural y qué ensucia realmente al WPC",
+      "level": 2,
+      "paragraphs": [
+        "En la madera exterior (teca, ipé, cumarú, pino o acacia), el color grisáceo no es suciedad ni podredumbre: es una capa superficial de apenas 0,1–0,3 mm de lignina fotodegradada por los rayos ultravioleta del sol y lavada por la lluvia. Por eso basta un desgrisador con ácido oxálico para disolver esa capa muerta y sacar a la luz la veta sana.",
+        "En cambio, una tarima de composite WPC no tiene lignina expuesta de la misma forma; lo que la afea en invierno es el crecimiento de algas microscópicas (verdín) en zonas húmedas, el polvo incrustado en las estrías y las manchas de grasa de comida o crema solar."
+      ]
+    },
+    {
+      "id": "peligro-hidrolimpiadora-karcher-alta-presion",
+      "heading": "El error de usar la hidrolimpiadora a máxima presión sobre el deck",
+      "level": 2,
+      "paragraphs": [
+        "Acercar la boquilla rotativa de una hidrolimpiadora de 130–160 bares a menos de 15 cm de la tarima parece la vía más rápida para dejarla limpia, pero destruye la superficie: en madera natural arranca las fibras blandas de primavera dejando la tabla astillada y rugosa; en WPC hueco puede pelar la capa protectora exterior y abrir poros que luego se mancharán el doble.",
+        "Deja que el producto químico (desgrisador o limpiador WPC) haga el trabajo durante 15–20 minutos, frota con un cepillo de nailon duro y aclara con la manguera normal de jardín o con la hidrolimpiadora en modo abanico suave a más de 40 cm de distancia."
+      ],
+      "callout": {
+        "label": "Seguridad en la aplicación",
+        "text": "Usa siempre gafas de protección y guantes resistentes a químicos al aplicar desgrisadores de ácido oxálico, y riega previamente las plantas y el césped colindantes para diluir cualquier salpicadura."
+      }
+    },
+    {
+      "id": "protocolo-desgrisado-y-aceitado-madera",
+      "heading": "Protocolo paso a paso: limpiar, neutralizar y nutrir en un fin de semana",
+      "level": 2,
+      "paragraphs": [
+        "Elige un día nublado o trabaja a primera hora de la mañana para que el sol directo no seque el desgrisador antes de los 15 minutos de actuación. Humedece la tarima con agua limpia, extiende el desgrisador uniformemente por tramos de 4–5 m², cepilla siguiendo siempre la dirección de la veta y aclara abundantemente.",
+        "El paso que más gente se salta es el tiempo de secado posterior: espera al menos 48 horas de tiempo seco (humedad de la madera por debajo del 15–18 %) antes de aplicar el aceite de teca o lasur protector."
+      ],
+      "bullets": [
+        "Trabaja por zonas pequeñas para controlar que el producto no se seque al sol.",
+        "Nunca apliques aceite sobre madera húmeda: se pelará o creará manchas negras de humedad atrapada."
+      ]
+    },
+    {
+      "id": "frecuencia-mantenimiento-exterior",
+      "heading": "Cada cuánto limpiar una tarima exterior según exposición solar",
+      "level": 2,
+      "paragraphs": [
+        "En terrazas muy expuestas al sol del sur o junto a piscinas con cloro, conviene realizar una limpieza profunda y mano de aceite en primavera y un repaso ligero al final del verano. En decks de WPC encapsulado (capped composite), basta con un lavado anual con limpiador específico y cepillo suave para mantenerlo impecable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el producto correcto según tu tipo de tarima exterior",
+    "paragraphs": [
+      "Identifica primero el material de tu terraza: si es madera maciza natural (teca, ipé, pino, acacia) y está grisácea, compra un desgrisador con ácido oxálico (Owatrol Net-Trol o Xylazel) y acompaña la compra con un aceite protector para sellarla después. Si tu terraza es de composite WPC (mezcla de fibra y polímero), evita los desgrisadores ácidos y elige un limpiador específico para WPC como el de HG.",
+      "Calcula los litros necesarios midiendo los m² de tu terraza: como regla general, los desgrisadores rinden entre 6 y 8 m² por litro en maderas muy castigadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar lejía diluida para quitar el verdín de mi tarima de madera?",
+      "answer": "No es recomendable. La lejía (hipoclorito sódico) mata el moho pero decolora y reseca las fibras de la madera dejándola blanquecina y quebradiza, además de corroer tornillos si no son de acero inoxidable A4. Un desgrisador específico limpia y respeta la fibra."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda en secar la tarima después de desgrisar para poder aceitar?",
+      "answer": "En primavera o verano con buen tiempo, entre 24 y 48 horas completas sin lluvia ni riego automático. Si tienes medidor de humedad, verifica que esté por debajo del 15–18 %."
+    },
+    {
+      "question": "¿El desgrisador quita manchas negras de óxido de macetas metálicas?",
+      "answer": "Sí, el ácido oxálico contenido en productos como Owatrol Net-Trol reacciona precisamente con los taninos y el óxido de hierro, eliminando esos cercos negros que dejan las macetas o patas de hierro sobre la madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

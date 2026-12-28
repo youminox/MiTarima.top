@@ -1,0 +1,193 @@
+{
+  "id": 298,
+  "slug": "osmo-polyx-oil-vs-rubio-monocoat-2c",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Osmo Polyx-Oil vs Rubio Monocoat 2C: Mejor Aceite Parquet",
+  "metaDescription": "Comparativa profesional entre los dos aceites naturales líderes: facilidad de aplicación DIY, consumo por litro, tacto y resistencia a manchas.",
+  "primaryKeyword": "osmo polyx-oil vs rubio monocoat 2c",
+  "secondaryKeywords": [
+    "aceite cera doble capa vs monocapa",
+    "mejor aceite natural parquet roble",
+    "osmo o rubio monocoat"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre osmo polyx-oil vs rubio monocoat 2c",
+  "amazonBrandsModels": [
+    "Osmo Polyx-Oil 3062",
+    "Rubio Monocoat Oil Plus 2C"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Parquet Macizo, Multicapa y Tarima de Roble",
+    "thicknessOrSpec": "Aceite-Cera 2 Manos (Osmo) vs Enlace Molecular 1 Mano (Rubio 2C)",
+    "useCase": "Protección mate natural de suelos de madera tras acuchillado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-26",
+  "publishedAt": "2027-04-26",
+  "updatedAt": "2027-04-26",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Osmo Polyx-Oil (2 capas de aceite-cera) es más fácil de aplicar para bricolaje con rodillo y permite elegir niveles de brillo (mate 3062, satinado 3032), ofreciendo un rendimiento excelente (~ 24 m²/L por capa) sin necesidad de mezclar catalizadores. Rubio Monocoat Oil Plus 2C (1 sola capa bicomponente) gana en rapidez de obra (terminas en un solo día), gama de 40+ colores y curado químico ultrarrápido con 0 % VOC, aunque exige retirar meticulosamente el exceso con máquina rotativa o paños.",
+  "comparisonTable": {
+    "caption": "Duelo de aceites naturales para parquet: Osmo Polyx-Oil vs Rubio Monocoat Oil Plus 2C",
+    "headers": [
+      "Criterio técnico",
+      "Osmo Polyx-Oil (3062 Mate)",
+      "Rubio Monocoat Oil Plus 2C"
+    ],
+    "rows": [
+      [
+        "Número de capas necesarias",
+        "2 capas (8–10 h entre manos)",
+        "1 sola capa (enlace molecular)"
+      ],
+      [
+        "Componentes",
+        "Monocomponente (listo para usar)",
+        "Bicomponente (Aceite A + Acelerador B)"
+      ],
+      [
+        "Rendimiento real en roble",
+        "~ 12 m²/L acabado completo (2 capas)",
+        "~ 30 – 50 m²/L (1 capa muy estirada)"
+      ],
+      [
+        "Compuestos orgánicos (VOC)",
+        "Bajo en disolventes desaromatizados",
+        "0 % VOC (sin agua ni disolventes)"
+      ],
+      [
+        "Tacto y aspecto final",
+        "Sedoso mate cálido (ligera cera superficial)",
+        "Ultra-natural mate al tacto directo de la veta"
+      ],
+      [
+        "Curado total al agua/alfombras",
+        "7 – 10 días",
+        "5 días (con componente B)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Osmo Polyx-Oil 3062 Mate Original",
+      "badge": "Más Fácil en DIY",
+      "bestFor": "Particulares que acuchillan su propio parquet y buscan aplicación sencilla con rodillo sin prisas de mezcla",
+      "priceRange": "85 € – 105 € (2,5 L) / 34 € – 44 € (0,75 L)",
+      "keySpecs": [
+        "Aceite-cera natural monocomponente de 2 capas sin vida útil limitada en bote",
+        "Rendimiento de 24 m²/L por capa (12 m²/L sistema completo)",
+        "Reparable localmente en cualquier momento sin dejar cercos"
+      ],
+      "pros": [
+        "No tienes que mezclar dos botes ni correr contra el reloj antes de que gelifique",
+        "La segunda capa sella un poco más el poro frente a salpicaduras de agua en cocinas",
+        "Lo que sobra en la lata bien cerrada aguanta años para futuros retoques"
+      ],
+      "cons": [
+        "Requiere esperar 8–10 horas entre mano y mano (obra de dos días)",
+        "Desprende ligero olor a aceite vegetal/disolvente suave durante el secado"
+      ],
+      "analysis": "Osmo Polyx-Oil es el aliado perfecto cuando no tienes una máquina rotativa monodisco en casa. Aplicas una mano fina con rodillo de pelo corto de 4 mm, dejas secar toda la noche y das la segunda mano al día siguiente. Como incluye ceras duras de carnauba y candelilla además de aceites vegetales, deja una superficie ligeramente más cerrada y repelente al agua que un aceite puro monocapa, lo que da mucha tranquilidad en salones con niños o zonas de comedor.",
+      "queryES": "Osmo Polyx Oil 3062 mate 2.5L",
+      "queryUS": "Osmo Polyx Oil 3062 matte"
+    },
+    {
+      "name": "Rubio Monocoat Oil Plus 2C",
+      "badge": "Monocapa Pro 0% VOC",
+      "bestFor": "Profesionales con rotativa, pisos habitados que exigen olor cero y proyectos con tintes de color exactos",
+      "priceRange": "65 € – 85 € (kit 350 ml A+B) / 145 € – 180 € (kit 1,3 L A+B)",
+      "keySpecs": [
+        "Tecnología de enlace molecular en 1 sola capa (no admite segunda mano encima)",
+        "0 % VOC certificada: cero disolventes volátiles y olor casi nulo",
+        "Rendimiento altísimo de 30 a 50 m² por litro con acelerador B incluido"
+      ],
+      "pros": [
+        "Terminas todo el suelo en una sola jornada y en 5 días alcanza curado químico completo",
+        "Más de 40 tonos disponibles (como Pure, Smoke, Castle Brown, White 5%) en una sola pasada",
+        "El tacto conserva el relieve exacto de la madera cepillada sin capa superficial"
+      ],
+      "cons": [
+        "Una vez mezclado A+B tienes unas 4–6 horas para gastarlo; no se puede guardar la mezcla",
+        "Exige secar/pulir el 100 % del aceite sobrante a los 15 minutos o quedan parches pegajosos"
+      ],
+      "analysis": "Rubio Monocoat Oil Plus 2C revolucionó el acabado de parquets por su enlace molecular con las fibras de celulosa de los primeros micrones de la madera: en cuanto la madera se satura en una única mano, rechaza el resto del producto, evitando solapes visibles. Su kit de 1,3 L (1 L de aceite + 0,3 L de endurecedor B) cubre fácilmente 40–50 m² de roble lijado a grano 100–120. Eso sí, requiere disciplina en la aplicación: extender con espátula o pad beige, esperar 10–15 minutos y retirar absolutamente todo el exceso con pad blanco y trapos secos hasta que el suelo parezca casi seco al tacto.",
+      "queryES": "Rubio Monocoat Oil Plus 2C pure",
+      "queryUS": "Rubio Monocoat Oil Plus 2C pure"
+    }
+  ],
+  "sections": [
+    {
+      "id": "aplicacion-diy-rodillo-vs-rotativa",
+      "heading": "Facilidad de aplicación: rodillo manual (Osmo) vs retirada total (Rubio)",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a tratar 50 m² de parquet tú mismo en fin de semana sin alquilar una pulidora monodisco rotativa, Osmo Polyx-Oil perdona mucho más los errores. Solo necesitas un rodillo de microfibra de pelo corto con alargador telescópico y cuidado para no dejar charcos.",
+        "Con Rubio Monocoat 2C, trabajar a mano con trapos en un salón grande resulta agotador porque debes frotar cada metro cuadrado a los 15 minutos hasta dejarlo completamente seco de exceso. Con una máquina rotativa y pads beige/blanco, en cambio, Rubio es rapidísimo."
+      ],
+      "callout": {
+        "label": "Grano de lija recomendado",
+        "text": "Para Rubio Monocoat nunca lijes más fino de grano 100–120 en la última pasada (el poro muy cerrado reduce la reacción); en Osmo puedes terminar en grano 120 o 150."
+      }
+    },
+    {
+      "id": "coste-real-por-metro-cuadrado",
+      "heading": "Coste real por metro cuadrado: por qué Rubio no es tan caro como parece",
+      "level": 2,
+      "paragraphs": [
+        "Al ver que un kit de 1,3 litros de Rubio Monocoat cuesta alrededor de 160 € frente a los 95 € de una lata de 2,5 litros de Osmo, parece que Rubio cuesta casi el doble. Sin embargo, los números reales por metro cuadrado terminado son sorprendentemente parejos.",
+        "Con 2,5 L de Osmo a dos manos cubres unos 30 m² (aprox. 3,15 €/m²). Con 1,3 L de Rubio 2C a una sola mano cubres unos 45 m² (aprox. 3,55 €/m²). La diferencia real de coste en un salón de 40 m² apenas supera los 15–20 €."
+      ]
+    },
+    {
+      "id": "resistencia-manchas-agua-y-mantenimiento",
+      "heading": "Resistencia al agua, café y facilidad de reparación puntual",
+      "level": 2,
+      "paragraphs": [
+        "Ambos ofrecen una resistencia excelente frente a vino, café y refrescos si se limpian en un tiempo razonable. En pruebas de agua estancada prolongada (por ejemplo, bajo una maceta que gotea o junto al lavavajillas), las ceras superficiales de Osmo aguantan un poco más antes de dejar marca.",
+        "En reparaciones puntuales, Rubio Monocoat es imbatible en simplicidad si guardaste un poco de componente A sin mezclar: lijas el arañazo, aplicas una gota, limpias a los 10 minutos y no se nota ningún corte porque el enlace molecular solo actúa sobre la madera virgen recién lijada."
+      ]
+    },
+    {
+      "id": "colores-y-efecto-natural-en-roble",
+      "heading": "Tono final sobre roble: acabado miel vs efecto crudo y colores",
+      "level": 2,
+      "paragraphs": [
+        "El Osmo 3062 transparente aviva ligeramente el roble hacia un tono cálido natural; si quieres evitarlo debes pasar al Osmo 3041 Natural. Rubio Monocoat Pure también oscurece un punto la madera virgen, pero su versión Rubio Pure White 5% o Natural neutraliza el amarilleo con muchísima elegancia y su carta de más de 40 tonos permite teñir y proteger en un único paso."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según tu proyecto",
+    "paragraphs": [
+      "Elige Osmo Polyx-Oil si vas a aplicarlo tú mismo a mano con rodillo, buscas la mayor protección superficial de cera en cocinas o pasillos y prefieres un producto monocomponente que puedas guardar años.",
+      "Elige Rubio Monocoat Oil Plus 2C si quieres terminar en un solo día, necesitas 0 % VOC en un piso habitado con niños o mascotas, o buscas teñir el parquet en un color moderno en una sola capa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo aplicar Rubio Monocoat en dos capas para que proteja más?",
+      "answer": "No. Por su tecnología de enlace molecular con la celulosa, una segunda capa de Rubio Monocoat no tiene madera libre a la que unirse y quedaría pegajosa o brillante a parches. Si quieres más protección o brillo después, se usa su aceite de mantenimiento específico."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para fregar un suelo tratado con Osmo o Rubio?",
+      "answer": "En ambos casos puedes limpiar en seco (aspirador) a las 24–48 horas, pero debes esperar entre 5 días (Rubio 2C) y 7–10 días (Osmo) antes de pasar la mopa húmeda con su jabón específico."
+    },
+    {
+      "question": "¿Se puede usar Osmo o Rubio en tarima exterior?",
+      "answer": "Los modelos analizados (Polyx-Oil 3062 y Oil Plus 2C) son para interior. Para exterior ambas marcas tienen gamas específicas con filtro UV (Osmo Decking Oil y Rubio Durogrit / Hybrid Wood Protector)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

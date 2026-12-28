@@ -1,0 +1,236 @@
+{
+  "id": 249,
+  "slug": "adhesivos-pattex-rodapies-reformas",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Adhesivos Pattex para Rodapiés: SP101 vs No Más Clavos",
+  "metaDescription": "Guía de la gama de montaje Pattex en Amazon para elegir el cartucho adecuado según pared pintada, gotelé, azulejo o baño húmedo.",
+  "primaryKeyword": "adhesivos pattex pegar rodapies comparativa",
+  "secondaryKeywords": [
+    "pattex sp101 vs no mas clavos",
+    "catalogo pattex polimero ms",
+    "cual pattex usar madera pared"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar en Google y convertir en Amazon ES/US sobre adhesivos pattex pegar rodapies comparativa",
+  "amazonBrandsModels": [
+    "Pattex SP101 Polímero MS",
+    "Pattex No Más Clavos High Tack",
+    "Pattex No Más Clavos Original"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Adhesivos de montaje para rodapiés y zócalos",
+    "thicknessOrSpec": "Polímero MS (SP101) vs Acrílico Base Agua (No Más Clavos)",
+    "useCase": "Fijación de zócalos MDF, PVC y madera sin clavos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-02",
+  "publishedAt": "2027-04-02",
+  "updatedAt": "2027-04-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pegar rodapiés de PVC, baños, cocinas o paredes con gotelé y azulejo, el ganador indiscutible es Pattex SP101 Polímero MS: pega en húmedo, es 100 % elástico y sirve para sellar la junta superior. Si instalas rodapiés ligeros de MDF o pino sobre paredes interiores secas, lisas y porosas, Pattex No Más Clavos High Tack ofrece agarre inmediato sin puntas ni descuelgue, mientras que la versión Original es suficiente para molduras finas y zócalos rectos.",
+  "comparisonTable": {
+    "caption": "Comparativa de adhesivos de montaje Pattex para rodapiés y perfilería",
+    "headers": [
+      "Modelo Pattex",
+      "Base química",
+      "Agarre inicial",
+      "Apto PVC y azulejo",
+      "Uso en baños / exterior"
+    ],
+    "rows": [
+      [
+        "Pattex SP101 Polímero MS",
+        "Polímero Flextec / MS",
+        "Alto (350 kg/m² aprox.)",
+        "Sí (100 % compatible)",
+        "Sí (impermeable y sellador)"
+      ],
+      [
+        "Pattex No Más Clavos High Tack",
+        "Dispersión acrílica / MS según formato",
+        "Extremo inmediato (hasta 350 kg/m²)",
+        "Sí (versión High Tack Polímero)",
+        "Interior y exterior protegido"
+      ],
+      [
+        "Pattex No Más Clavos Original",
+        "Base agua (acrílico sin disolventes)",
+        "Medio-alto (100 kg/m²)",
+        "No (requiere al menos 1 cara porosa)",
+        "No (solo interiores secos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pattex SP101 Polímero MS",
+      "badge": "Ganador Todoterreno (Madera, PVC y Baños)",
+      "bestFor": "Rodapiés de PVC en baños/cocinas, azulejos, perfiles metálicos y gotelé",
+      "priceRange": "9 € – 14 € (cartucho 280 ml)",
+      "keySpecs": [
+        "Tecnología Polímero MS (Flextec) sin disolventes ni isocianatos",
+        "Pega incluso sobre superficies ligeramente húmedas y no porosas",
+        "Doble función: adhesivo de montaje estructural + sellador elástico pintable"
+      ],
+      "pros": [
+        "Adhiere rodapiés de PVC sobre gres porcelánico sin necesitar imprimación",
+        "Absorbe vibraciones y pequeños movimientos de paredes con gotelé o pladur",
+        "Resistente a moho, agua, rayos UV y cambios de temperatura (-30 °C a +80 °C)"
+      ],
+      "cons": [
+        "Más espeso al extruir con pistola manual sencilla que un acrílico al agua",
+        "Precio por cartucho un 35-40 % superior al No Más Clavos Original"
+      ],
+      "analysis": "Pattex SP101 es el cartucho más versátil de toda la gama Henkel para instaladores de suelos. Su formulación en polímero MS resuelve los dos grandes problemas de los adhesivos acrílicos tradicionales: no necesita que una de las superficies sea porosa para secar (por eso pega perfectamente zócalos de PVC sobre azulejo vitrificado o perfiles de aluminio sobre suelo vinílico) y mantiene una elasticidad permanente que evita que el rodapié se despegue cuando la pared dilata. Además, al ser neutro y no atacar espejos ni plásticos, permite realizar un cordón continuo en el encuentro entre rodapié y pared para sellar pequeñas irregularidades del gotelé en un solo paso.",
+      "queryES": "Pattex SP101 Polimero MS 280ml",
+      "queryUS": "Pattex SP101 polymer adhesive"
+    },
+    {
+      "name": "Pattex No Más Clavos High Tack",
+      "badge": "Mejor Agarre Instantáneo",
+      "bestFor": "Zócalos altos de MDF (10-12 cm) y rodapiés pesados ligeramente arqueados",
+      "priceRange": "9 € – 13 € (cartucho 370-440 g)",
+      "keySpecs": [
+        "Fuerza de sujeción inicial extrema sin necesidad de clavos de acero",
+        "Rellena huecos de hasta 10 mm en paredes irregulares",
+        "Pintable una vez curado (24 horas)"
+      ],
+      "pros": [
+        "Sostiene al instante rodapiés altos y pesados sin que se abran de la pared",
+        "Evita tener que sujetar las piezas con pesos o puntas durante el secado",
+        "Excelente comportamiento en paredes pintadas con temple o plástica firme"
+      ],
+      "cons": [
+        "Tiempo de rectificación muy corto: una vez presionado cuesta despegarlo",
+        "La boquilla requiere buen corte en V y pistola de cremallera metálica robusta"
+      ],
+      "analysis": "Cuando instalas rodapiés modernos de 10 o 12 cm de altura y 15 mm de grosor en MDF lacado blanco, muchas tiras llegan ligeramente curvadas del almacén. Un adhesivo convencional no tiene suficiente succión inicial para vencer esa tensión y la punta del zócalo se separa de la pared a los cinco minutos. Pattex No Más Clavos High Tack está formulado específicamente para ofrecer un agarre inmediato brutal desde el primer segundo de presión. Si presionas con firmeza durante 10 segundos contra el tabique, el rodapié queda fijo al instante sin necesidad de clavar puntas sin cabeza que luego obligan a emplastecer y retocar la laca blanca.",
+      "queryES": "Pattex No Mas Clavos High Tack cartucho",
+      "queryUS": "Loctite Power Grab Heavy Duty construction adhesive"
+    },
+    {
+      "name": "Pattex No Más Clavos Original",
+      "badge": "Mejor Económico para Pared Lisa",
+      "bestFor": "Rodapiés estándar de 7-8 cm en MDF o pino sobre tabiques interiores secos",
+      "priceRange": "6 € – 9 € (cartucho 370-450 g)",
+      "keySpecs": [
+        "Adhesivo acrílico en dispersión acuosa, sin olor ni disolventes",
+        "Fácil limpieza de rebabas con un trapo húmedo antes de secar",
+        "Apto para madera, yeso, ladrillo, poliestireno y cerámica porosa"
+      ],
+      "pros": [
+        "El más fácil de aplicar con pistola estándar y de limpiar si manchas la tarima",
+        "Permite deslizar y corregir la posición del rodapié durante varios minutos",
+        "Coste muy contenido para obras grandes con muchos metros lineales de zócalo"
+      ],
+      "cons": [
+        "No sirve para materiales no porosos entre sí (como PVC sobre azulejo esmaltado)",
+        "No resiste humedad continua ni zonas exteriores"
+      ],
+      "analysis": "Si tu vivienda tiene paredes interiores lisas de pladur o yeso pintado y vas a colocar un rodapié estándar de MDF hidrófugo de 7 u 8 cm de altura, Pattex No Más Clavos Original sigue siendo la opción más cómoda y rentable. Al ser base agua, no emite olores fuertes en habitaciones cerradas y cualquier exceso que rebose sobre el suelo laminado nuevo se limpia al momento con una esponja húmeda sin dejar manchas ni velos químicos. Solo ten en cuenta su regla física de curado: al menos una de las dos caras (la pared o el rodapié) debe ser porosa para que el agua del adhesivo pueda evaporarse.",
+      "queryES": "Pattex No Mas Clavos Original cartucho",
+      "queryUS": "Pattex No More Nails Original adhesive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-porosidad-pared-rodapie",
+      "heading": "La regla de oro: porosidad de pared y material del rodapié",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar adhesivo de montaje es elegir el bote más barato sin mirar qué dos materiales vas a unir. Un adhesivo acrílico al agua como No Más Clavos Original cura por evaporación: si pegas un rodapié de PVC (impermeable) sobre un azulejo de cocina (impermeable) o sobre una pintura plástica muy satinada, el agua queda atrapada en medio y el adhesivo sigue blando semanas después.",
+        "En cuanto uno de los dos lados sea plástico, metal o azulejo esmaltado, o haya humedad en la estancia, pasa directamente a un polímero MS como Pattex SP101, que cura por reacción química con la humedad ambiental incluso entre dos superficies totalmente estancas."
+      ]
+    },
+    {
+      "id": "consumo-real-cartuchos-por-metro",
+      "heading": "Cuántos cartuchos necesitas según los metros lineales de tu casa",
+      "level": 2,
+      "paragraphs": [
+        "Un cartucho estándar de 280-370 ml rinde aproximadamente entre 8 y 12 metros lineales aplicando un cordón en zigzag de 5-6 mm de diámetro. Si la pared tiene gotelé pronunciado o pequeños desplomes, necesitarás cordones más gruesos y el rendimiento bajará a unos 6-8 metros por cartucho.",
+        "Para calcular los metros lineales exactos de rodapié de tu vivienda (descontando los huecos de paso de puertas), puedes usar la Calculadora de MiTarima.top y dividir el total entre 8 para no quedarte sin pegamento el domingo por la tarde."
+      ],
+      "table": {
+        "caption": "Estimación de cartuchos Pattex necesarios según perímetro de rodapié",
+        "headers": [
+          "Perímetro neto de rodapié",
+          "Pared lisa (aprox. 10 m/cartucho)",
+          "Pared con gotelé (aprox. 7 m/cartucho)"
+        ],
+        "rows": [
+          [
+            "20 m lineales (1 habitación)",
+            "2 cartuchos",
+            "3 cartuchos"
+          ],
+          [
+            "50 m lineales (piso pequeño)",
+            "5 cartuchos",
+            "7 – 8 cartuchos"
+          ],
+          [
+            "80 m lineales (vivienda 90 m²)",
+            "8 cartuchos",
+            "11 – 12 cartuchos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-aplicacion-zigzag-y-pared-pintada",
+      "heading": "Cómo aplicar el cordón para que no arranque la pintura antigua",
+      "level": 2,
+      "paragraphs": [
+        "Aplica el adhesivo en cordón sinusoidal (zigzag) por la cara trasera del rodapié, dejando 1 cm libre respecto al borde superior para que no rebose al presionar contra la pared. Nunca apliques puntos sueltos separados medio metro: el rodapié debe apoyar de forma continua para no doblarse al pasar la aspiradora.",
+        "Si la pared está pintada con temple antiguo o pintura vieja que se descascarilla, raspa primero la franja donde irá el zócalo o da unos puntos de refuerzo con clavo de acero sin cabeza, ya que ningún adhesivo del mundo pega más fuerte que la cohesión de la pintura sobre la que se apoya."
+      ],
+      "callout": {
+        "label": "Consejo de acabado",
+        "text": "Para rematar la rendija superior entre rodapié blanco y pared irregular, usa masilla acrílica pintable (o el propio Pattex SP101 blanco en baños), nunca silicona brillante normal que amarillea y repele la pintura."
+      }
+    },
+    {
+      "id": "ingletes-esquinas-y-tiempos-curado",
+      "heading": "Ingletes en esquinas, pistolas de extrusión y tiempo de curado",
+      "level": 2,
+      "paragraphs": [
+        "Las esquinas interiores y exteriores a 45 grados sufren más tensión cuando las paredes no están perfectamente a escuadra. Aplica un cordón generoso en el último centímetro del extremo del rodapié y une las dos caras del inglete con un punto de adhesivo cianoacrilato con activador o cola blanca rápida para que la esquina cierre a hueso mientras el polímero MS termina de curar.",
+        "Para extruir cartuchos densos como Pattex SP101 o No Más Clavos High Tack sin fatigarte la mano, utiliza una pistola de silicona de cremallera metálica con relación de empuje mínima de 12:1 y corta la cánula en bisel a 45° con una abertura de 5-6 mm. Deja transcurrir 24 horas completas antes de pasar la aspiradora o mover muebles contra el zócalo recién pegado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué cartucho Pattex meter en el carrito según tu reforma",
+    "paragraphs": [
+      "Elige Pattex SP101 Polímero MS si vas a pegar rodapiés de PVC, zócalos en baños y cocinas, perfiles de transición de aluminio o si trabajas sobre azulejo. Es el más seguro y polivalente.",
+      "Elige Pattex No Más Clavos High Tack si montas rodapiés altos de MDF (más de 9 cm) en salones y pasillos secos y quieres olvidarte de sujetar las piezas con pesos. Y reserva el Original para molduras ligeras y paredes lisas porosas con presupuesto ajustado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede pintar encima de Pattex SP101 y No Más Clavos?",
+      "answer": "Sí, ambos son pintables una vez curados por completo (24 horas). Conviene hacer una pequeña prueba previa si usas esmaltes sintéticos al disolvente sobre SP101, aunque con pintura plástica al agua y esmaltes acrílicos funcionan sin problema."
+    },
+    {
+      "question": "¿Cómo quito un rodapié pegado con No Más Clavos sin destrozar el pladur?",
+      "answer": "Pasa primero un cúter afilado cortando la línea de pintura superior del rodapié para no rasgar el cartón del pladur. Luego introduce una espátula ancha desde arriba haciendo palanca suave poco a poco a lo largo de toda la tira."
+    },
+    {
+      "question": "¿Caducan los cartuchos de adhesivo de montaje si me sobran?",
+      "answer": "Un cartucho cerrado suele durar entre 12 y 18 meses en lugar fresco. Una vez abierto, enrosca bien el tapón o coloca un tornillo ancho en la punta de la cánula; aun así, el polímero MS tiende a curar en la boquilla en pocas semanas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

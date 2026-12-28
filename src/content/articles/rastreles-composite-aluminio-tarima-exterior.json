@@ -1,0 +1,245 @@
+{
+  "id": 199,
+  "slug": "rastreles-composite-aluminio-tarima-exterior",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "tarima-exterior-deck",
+  "title": "Rastreles de Aluminio y Composite para Tarima de Exterior",
+  "metaDescription": "Comparativa entre rastreles de aluminio, WPC macizo y pino autoclave Clase 4 para evitar pudrición y abombamientos en tu terraza.",
+  "primaryKeyword": "rastreles tarima exterior composite aluminio",
+  "secondaryKeywords": [
+    "subestructura deck sin pudricion",
+    "rastreles aluminio sobre plots",
+    "distancia entre rastreles wpc"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre rastreles tarima exterior composite aluminio",
+  "amazonBrandsModels": [
+    "Rastrel Aluminio Estructural",
+    "Rastrel Composite WPC",
+    "Bandas Caucho EPDM Rastreles"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Subestructura y Rastreles para Tarima Exterior",
+    "thicknessOrSpec": "Aluminio 40x20/40x40 mm | WPC 40x30 mm | Paso 30–40 cm",
+    "useCase": "Soporte indeformable y sin pudrición para decks composite y madera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1335,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que una tarima exterior composite WPC o de madera dure más de 20 años sin abombamientos ni podredumbre, la mejor subestructura es el rastrel de aluminio estructural (40 x 20 mm o 40 x 40 mm), ya que nunca se pudre, no se tuerce y admite apoyo directo sobre plots regulables. Los rastreles de composite WPC macizo son una alternativa económica para apoyar en continuo sobre solera de hormigón, pero no deben usarse nunca en puentes elevados entre pedestales.",
+  "comparisonTable": {
+    "caption": "Comparativa de rastreles para tarima exterior: aluminio, composite WPC y madera tratada",
+    "headers": [
+      "Tipo de rastrel",
+      "Apto sobre plots elevados",
+      "Durabilidad a la humedad",
+      "Distancia máx. entre apoyos",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Rastrel Aluminio Estructural (40x20 / 40x40)",
+        "Sí (alta rigidez)",
+        "Inmune (25–40 años)",
+        "50 – 70 cm entre plots",
+        "Terrazas sobre tela asfáltica, piscinas y decks"
+      ],
+      [
+        "Rastrel Composite WPC Macizo (40x30)",
+        "No (se comba en vanos)",
+        "Muy alta (sin pudrición)",
+        "Apoyo continuo o cada 30 cm",
+        "Sobre solera plana de hormigón o baldosa"
+      ],
+      [
+        "Pino Tratado Autoclave Clase 4",
+        "Sí (secciones 45x70 mm)",
+        "Media-Alta (12–18 años)",
+        "40 – 50 cm entre plots",
+        "Decks elevados con madera natural"
+      ],
+      [
+        "Bandas Caucho EPDM + Calzos",
+        "Complemento amortiguador",
+        "Inmune UV y agua",
+        "Bajo todo el rastrel",
+        "Aislamiento acústico y drenaje en solera"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rastrel de Aluminio Estructural para Tarima Exterior (Perfil 40x20 / 40x40 mm)",
+      "badge": "Máxima Estabilidad",
+      "bestFor": "Terrazas impermeabilizadas con plots regulables, bordes de piscina y tarimas composite de larga duración",
+      "priceRange": "14 € – 24 € (barra de 2 a 2,4 m)",
+      "keySpecs": [
+        "Aleación de aluminio extrusionado 6060/6063 anticorrosión (negro anodizado o bruto)",
+        "Sección 40 x 20 mm (baja altura) o 40 x 40 mm (portante sobre pedestales)",
+        "Cámara central o ala lisa para fijar grapas con tornillo autotaladrante inox"
+      ],
+      "pros": [
+        "Cero pudrición, cero ataque de termitas y cero torsiones por cambios de humedad",
+        "Soporta vanos libres entre plots regulables sin combarse con el peso ni el calor",
+        "La versión de 20 mm de altura resuelve terrazas con poco espacio bajo puertas balconeras"
+      ],
+      "cons": [
+        "Coste superior al de los rastreles de WPC o pino autoclave",
+        "Exige tornillería autotaladrante inoxidable para metal o pre-taladro en cada grapa"
+      ],
+      "analysis": "Si vas a invertir en una tarima exterior de composite encapsulado o madera termotratada con garantía de 25 años, no tiene sentido apoyarla sobre rastreles de madera barata que se pudrirán a los diez años. El rastrel de aluminio estructural ofrece una rectitud milimétrica desde el primer día y mantiene la fuerza de agarre de los tornillos de las grapas durante décadas. En terrazas sobre tela asfáltica donde no se puede taladrar el suelo, la versión de 40 x 40 mm apoyada sobre plots regulables permite salvar pendientes de desagüe con total rigidez.",
+      "queryES": "rastrel aluminio tarima exterior 40x20 40x40",
+      "queryUS": "aluminum deck joists framing substructure"
+    },
+    {
+      "name": "Rastrel de Composite WPC Macizo para Subestructura (40x30 mm)",
+      "badge": "Mejor Sobre Hormigón Plano",
+      "bestFor": "Terrazas con solera continua de hormigón o baldosa donde el rastrel apoya en toda su longitud",
+      "priceRange": "7 € – 12 € (barra de 2,2 m)",
+      "keySpecs": [
+        "Perfil macizo de composite WPC de 40 x 30 mm o 50 x 30 mm",
+        "Mismo coeficiente de dilatación térmica que las lamas de composite superiores",
+        "Fijación directa con tornillo inoxidable rosca madera sin punta broca"
+      ],
+      "pros": [
+        "Más económico y fácil de cortar con ingletadora de madera que el aluminio",
+        "Resistente al agua y a los hongos sobre soleras húmedas",
+        "No requiere tornillos especiales autotaladrantes para sujetar las grapas"
+      ],
+      "cons": [
+        "Prohibido usarlo elevado sobre plots separados: no es estructural y se vence con el peso",
+        "No permite atornillar cerca de los extremos sin pre-taladro previo (puede rajar)"
+      ],
+      "analysis": "El rastrel de WPC macizo funciona muy bien cuando se atornilla de forma continua sobre una losa de hormigón o pavimento cerámico firme (dejando debajo bandas de goma EPDM para permitir el paso del agua). Al compartir material con la tarima, se atornilla rápido y se corta con la misma sierra que las lamas. Su única limitación crítica es estructural: jamás lo utilices como viga puente sobre pedestales o plots separados cada 50 cm porque el WPC plástico se deforma bajo carga continua en verano.",
+      "queryES": "rastrel composite WPC tarima exterior",
+      "queryUS": "composite WPC deck substructure joist batten"
+    },
+    {
+      "name": "Bandas de Caucho EPDM para Rastreles (Rollo 10 m x 50 mm x 3 mm)",
+      "badge": "Aislante y Drenante",
+      "bestFor": "Colocar entre la solera y el rastrel (o sobre rastrel de aluminio) para evitar ruidos y agua estancada",
+      "priceRange": "12 € – 18 € (rollo 10 m)",
+      "keySpecs": [
+        "Caucho celular EPDM de 3 a 5 mm de espesor resistente al ozono, UV y heladas",
+        "Ancho de 45–50 mm adaptado a la base estándar de rastreles",
+        "Amortigua el ruido de pisada hueco y el contacto directo con charcos"
+      ],
+      "pros": [
+        "Elimina el molesto chasquido metálico o de plástico al pisar sobre solera dura",
+        "Eleva el rastrel unos milímetros facilitando la evacuación transversal del agua"
+      ],
+      "cons": [
+        "Añade un pequeño coste extra por metro lineal de rastrel"
+      ],
+      "analysis": "Un detalle que separa una instalación amateur de una profesional es colocar bandas de caucho EPDM bajo los rastreles cuando apoyan directamente sobre hormigón o baldosa. Esos 3 a 5 mm de goma absorben micro-desniveles de la solera, evitan que el rastrel repiquetee al caminar y protegen la tela impermeabilizante frente a roces por dilatación.",
+      "queryES": "banda caucho EPDM rastrel tarima exterior",
+      "queryUS": "EPDM rubber joist tape decking pads"
+    },
+    {
+      "name": "Plots / Pedestales Regulables en Altura para Rastreles (25–150 mm)",
+      "badge": "Solución Para Desniveles",
+      "bestFor": "Nivelar terrazas con pendientes fuertes o elevar el deck sin hacer solera de mortero",
+      "priceRange": "22 € – 38 € (pack 10–20 unidades)",
+      "keySpecs": [
+        "Polipropileno reciclado de alta carga (hasta 800–1.000 kg por pedestal)",
+        "Cabezal con lengüeta lateral para atornillar rastreles de aluminio o madera",
+        "Regulación milimétrica giratoria en altura sin herramientas especiales"
+      ],
+      "pros": [
+        "Evita taladrar la lámina impermeabilizante de terrazas y cubiertas planas",
+        "Permite ocultar tuberías de riego o cables eléctricos bajo la tarima"
+      ],
+      "cons": [
+        "Exige rastreles rígidos de aluminio o madera gruesa, nunca rastreles huecos de WPC"
+      ],
+      "analysis": "Cuando tienes una terraza con 4 o 5 cm de caída hacia el sumidero y quieres dejar la tarima completamente horizontal, los plots regulables combinados con rastreles de aluminio de 40 x 40 mm son el sistema más limpio. No perforan la tela asfáltica y dejan una cámara ventilada debajo perfecta para evacuar lluvias torrenciales.",
+      "queryES": "plots regulables tarima exterior rastreles",
+      "queryUS": "adjustable deck support pedestals joist"
+    }
+  ],
+  "sections": [
+    {
+      "id": "distancia-entre-rastreles-wpc",
+      "heading": "Distancia máxima entre rastreles según el tipo de tarima (30, 35 o 40 cm)",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno en terrazas composite es separar los rastreles a 50 cm como se hacía antiguamente con maderas macizas gruesas. El composite WPC, especialmente el alveolar hueco, pierde rigidez con el calor de agosto y acaba cediendo entre apoyos si la luz es excesiva.",
+        "Respeta siempre la separación entre ejes indicada por el fabricante: 30–35 cm para tarimas WPC alveolares estándar (20–23 mm), 35–40 cm para WPC macizo o bambú prensado, y 25–30 cm si instalas las lamas en diagonal a 45 grados."
+      ],
+      "bullets": [
+        "Lamas WPC huecas estándar: separación máx. 30–35 cm entre ejes.",
+        "Lamas WPC macizas / Madera dura 21 mm: separación máx. 35–40 cm.",
+        "Instalación en diagonal (45°): reducir distancia a 25–30 cm."
+      ],
+      "callout": {
+        "label": "Rastrel doble en testas",
+        "text": "Donde se encuentren dos puntas de lama a testa debes colocar obligatoriamente dos rastreles paralelos juntos (uno para cada punta con su grapa independiente). Nunca apoyes dos testas sobre un único rastrel estrecho de 40 mm."
+      }
+    },
+    {
+      "id": "no-bloquear-desague-agua",
+      "heading": "Orientación de rastreles para no crear presas de agua de lluvia",
+      "level": 2,
+      "paragraphs": [
+        "Los rastreles deben colocarse en el mismo sentido de la pendiente de desagüe de la terraza para que el agua corra libremente por los canales entre ellos hacia el sumidero. Si por el diseño de las lamas te ves obligado a cruzar los rastreles perpendicularmente a la caída del agua, nunca los apoyes pegados al suelo en toda su longitud.",
+        "En esos casos, eleva los rastreles sobre calzos de goma EPDM o plots cada 40 cm para dejar huecos libres por debajo por donde pueda pasar el agua de lluvia sin estancarse."
+      ]
+    },
+    {
+      "id": "dilatacion-de-los-propios-rastreles",
+      "heading": "Juntas de dilatación también en la subestructura",
+      "level": 2,
+      "paragraphs": [
+        "No solo las lamas vistas se dilatan: tanto los rastreles de aluminio como los de WPC varían de longitud con la temperatura. Nunca empalmes dos barras de rastrel tocándose a tope contra las paredes; deja siempre 10 a 15 mm de separación entre tramos de rastrel y respecto a los muros perimetrales."
+      ]
+    },
+    {
+      "id": "calculo-metros-lineales-rastreles",
+      "heading": "Cómo calcular los metros lineales de rastrel por m² de terraza",
+      "level": 2,
+      "paragraphs": [
+        "Con una separación estándar de 35 cm entre ejes, necesitas aproximadamente 3 metros lineales de rastrel por cada metro cuadrado de terraza, más un 15 % adicional para los dobles rastreles en encuentros de testas y cierres perimetrales (total unos 3,4 a 3,6 m/m²).",
+        "Puedes calcular primero la superficie exacta de tu terraza con la Calculadora de MiTarima.top y multiplicar ese resultado por 3,5 para pedir tus barras de rastrel sin quedarte corto a mitad de montaje."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué rastrel comprar según el estado de tu terraza",
+    "paragraphs": [
+      "Si vas a montar sobre tela asfáltica, necesitas nivelar desniveles con plots regulables o buscas una subestructura definitiva para más de 25 años, elige sin dudar rastreles de aluminio estructural (40 x 40 mm sobre plots o 40 x 20 mm en alturas reducidas).",
+      "Si tienes una losa de hormigón plana con buena caída y quieres contener el presupuesto en una tarima WPC residencial, los rastreles macizos de composite WPC apoyados sobre calzos o bandas EPDM son una opción fiable y rápida de atornillar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo atornillar rastreles de aluminio directamente a una terraza impermeabilizada?",
+      "answer": "No debes perforar nunca la lámina impermeabilizante de una cubierta o terraza sobre vivienda. En esos casos usa plots regulables apoyados sin taladros o pega calzos de goma EPDM con el peso propio del deck flotante."
+    },
+    {
+      "question": "¿Cuántos tornillos hacen falta para fijar los rastreles?",
+      "answer": "Si fijas rastreles sobre solera firme, coloca un anclaje inoxidable cada 50–60 cm. Para las grapas de las lamas encima del rastrel, calcula unos 22 tornillos inoxidables por m² (autotaladrantes si el rastrel es de aluminio)."
+    },
+    {
+      "question": "¿Sirven rastreles de pino normal sin tratar para tarima WPC?",
+      "answer": "No. El pino sin tratamiento en autoclave Clase 4 se pudre en 2 o 3 años en exterior aunque quede tapado por las lamas, obligándote a desmontar toda la tarima intacta para cambiar la base."
+    },
+    {
+      "question": "¿Qué altura mínima necesito para poner tarima exterior con rastrel de aluminio?",
+      "answer": "Con un rastrel plano de aluminio de 20 mm más una lama estándar de 22 mm y 3 mm de banda EPDM inferior, puedes resolver el suelo en apenas 45 mm de altura total."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

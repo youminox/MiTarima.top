@@ -1,0 +1,219 @@
+{
+  "id": 10,
+  "slug": "arbiton-secura-extra-aquastop-smart-5mm",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Arbiton Secura Extra Aquastop Smart 5 mm: Análisis Real",
+  "metaDescription": "Probamos la base plegable XPS 3 en 1 Arbiton Secura Extra Aquastop Smart de 5 mm con barrera de vapor integrada y cinta adhesiva de cierre.",
+  "primaryKeyword": "arbiton secura extra aquastop smart 5mm",
+  "secondaryKeywords": [
+    "base xps plegable 3 en 1",
+    "aislante 5 mm nivelar suelo",
+    "arbiton secura opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre arbiton secura extra aquastop smart 5mm",
+  "amazonBrandsModels": [
+    "Arbiton Secura Extra Aquastop Smart 5 mm",
+    "Cezar XPS 5 mm",
+    "Arbiton Multiprotec 1000"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tarima Laminada y Parquet Flotante",
+    "thicknessOrSpec": "XPS 5 mm | 3 en 1 con Aquastop | PC3 (3 mm)",
+    "useCase": "Aislamiento térmico máximo y nivelación ligera"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": true,
+  "image": "/images/articles/arbiton-secura-extra-aquastop-smart-5mm.webp",
+  "imageAlt": "Paneles plegables verdes de poliestireno extruido XPS de 5 mm con borde plateado barrera de vapor junto a lamas de laminado",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Arbiton Secura Extra Aquastop Smart 5 mm es la mejor base aislante 3 en 1 para viviendas frías sin suelo radiante donde necesitas aislar térmicamente del forjado, proteger frente a humedad residual y disimular irregularidades puntuales de hasta 3 mm sin verter pasta autonivelante. Su diseño en acordeón con cinta adhesiva integrada agiliza el montaje frente a placas sueltas, aunque no es apta para vinilo SPC ni para calefacción radiante.",
+  "comparisonTable": {
+    "caption": "Arbiton Secura Extra Aquastop Smart 5 mm frente a sus alternativas directas",
+    "headers": [
+      "Modelo",
+      "Espesor y material",
+      "Corrección baches (PC)",
+      "Resistencia térmica (R)",
+      "Apta suelo radiante"
+    ],
+    "rows": [
+      [
+        "Arbiton Secura Extra Aquastop Smart",
+        "5 mm XPS plegable 3 en 1",
+        "Hasta 3 mm (PC3)",
+        "0,18 m²K/W (muy aislante)",
+        "No"
+      ],
+      [
+        "Cezar XPS 5 mm (placas)",
+        "5 mm XPS placas sueltas",
+        "Hasta 2,5 mm",
+        "0,16 - 0,18 m²K/W",
+        "No"
+      ],
+      [
+        "Arbiton Multiprotec 1000",
+        "1,6 mm PUM en rollo",
+        "Hasta 0,8 mm",
+        "0,006 m²K/W (conductora)",
+        "Sí (óptima)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Modelo Analizado",
+      "bestFor": "Tarima laminada y parquet flotante sobre plantas bajas frías, garajes o baldosas antiguas",
+      "priceRange": "32 € – 44 € (paquete 5,5 m²)",
+      "keySpecs": [
+        "Poliestireno extruido (XPS) de 5 mm en formato acordeón 1,18 x 4,67 m",
+        "Sistema 3 en 1: base aislante + barrera de vapor Aquastop (SD > 75 m) + cinta de sellado",
+        "Aislamiento acústico de impacto de 21 dB y resistencia a compresión CS2 (90 kPa)"
+      ],
+      "pros": [
+        "Bloquea de forma notable el frío que sube desde el suelo gracias a su R = 0,18 m²K/W",
+        "Se despliega en tiras planas sin efecto memoria ni esquinas levantadas",
+        "Solapa metalizada y cinta autoadhesiva integrada que elimina comprar plástico y cinta aparte"
+      ],
+      "cons": [
+        "Prohibida con calefacción o refrigeración por suelo radiante",
+        "Incompatible con suelos vinílicos SPC/LVT por su espesor de 5 mm y 90 kPa",
+        "Los paquetes cubren 5,5 m², por lo que en pisos grandes hay que manejar varias cajas"
+      ],
+      "analysis": "La Arbiton Secura Extra Aquastop Smart 5 mm destaca en obra real por una cuestión práctica inmediata: ahorra la mitad del tiempo de preparación del soporte. En lugar de extender primero un rollo de plástico de 200 micras, pegarlo con cinta y luego ir cuadrando placas sueltas de XPS que se mueven al pisar, este formato en acordeón despliega 5,5 metros cuadrados de una tirada y queda perfectamente plano en el suelo. Su film metalizado Aquastop sobresale por un lateral formando una solapa de 3 cm con tira adhesiva integrada, sellando la barrera de vapor de forma limpia. En habitaciones sobre locales no calefactados o porches, la diferencia térmica al pisar descalzo respecto a una manta de 2 mm es evidente desde el primer día. Además, su densidad de 90 kPa aguanta bien tarimas laminadas de 8 a 12 mm sin hundirse en zonas de paso.",
+      "queryES": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "queryUS": "Arbiton Secura Extra 5mm XPS underlayment"
+    },
+    {
+      "name": "Cezar XPS 5 mm (Placas Sueltas)",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos ajustados sobre soportes secos o cuando ya tienes film barrera de vapor aparte",
+      "priceRange": "22 € – 30 € (paquete 5 m²)",
+      "keySpecs": [
+        "Placas independientes de poliestireno extruido de 5 mm",
+        "Aislamiento térmico similar y atenuación acústica de 19 dB",
+        "Sin lámina antihumedad ni cinta de unión incorporadas"
+      ],
+      "pros": [
+        "Aproximadamente un 30 % más barata por metro cuadrado",
+        "Fácil de encajar en armarios o huecos pequeños por ser placas individuales"
+      ],
+      "cons": [
+        "Exige comprar e instalar plástico PE de 0,2 mm y cinta de aluminio aparte",
+        "Más lenta de colocar y más propensa a dejar huecos entre placas si no se encinta bien"
+      ],
+      "analysis": "Las placas Cezar XPS de 5 mm ofrecen un aislamiento térmico comparable al de la Arbiton Secura Extra, pero al venir sin barrera de vapor ni adhesivo de unión, requieren sumar el coste y el tiempo del film de polietileno y varios rollos de cinta americana o de aluminio. Si valoras el ahorro puro y no te importa trabajar un poco más, cumplen bien; si buscas rapidez y sellado certificado, la Arbiton Smart compensa.",
+      "queryES": "Cezar XPS 5 mm placas aislantes",
+      "queryUS": "XPS 5mm flooring underlayment boards"
+    },
+    {
+      "name": "Arbiton Multiprotec 1000 (1,6 mm)",
+      "badge": "Alternativa para Suelo Radiante",
+      "bestFor": "Viviendas con suelo radiante o quienes buscan sonido macizo tipo parquet encolado",
+      "priceRange": "45 € – 62 € (rollo 8 m²)",
+      "keySpecs": [
+        "Poliuretano mineral (PUM) de 1,6 mm y 450 kPa de compresión",
+        "Resistencia térmica ultrabaja de 0,006 m²K/W",
+        "Reducción de ruido reflejado en la habitación (RWS) del 22 %"
+      ],
+      "pros": [
+        "Compatible al 100 % con suelo radiante y tráfico intenso",
+        "Elimina el sonido hueco al caminar con zapatos duros"
+      ],
+      "cons": [
+        "No aísla del frío de un forjado sin calefacción",
+        "No absorbe baches ni juntas de baldosas de 2-3 mm"
+      ],
+      "analysis": "Es exactamente el polo opuesto técnico a la Secura Extra 5 mm: donde la Secura Extra actúa como un abrigo térmico de 5 mm, la Multiprotec 1000 actúa como un conductor del calor ultrafino y ultraduro. Si tu piso tiene suelo radiante, debes elegir la Multiprotec 1000 obligatoriamente.",
+      "queryES": "Arbiton Multiprotec 1000 base aislante",
+      "queryUS": "Arbiton Multiprotec 1000 underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-3-en-1-y-formato-smart",
+      "heading": "Qué aporta el sistema 3 en 1 y el formato plegable Smart",
+      "level": 2,
+      "paragraphs": [
+        "El apellido 'Smart' en la Arbiton Secura Extra Aquastop hace referencia a su formato en acordeón plegado: cada paquete despliega una tira continua de 1,18 metros de ancho por 4,67 metros de largo (5,5 m²), con líneas de corte impresas cada 5 cm en la cara superior metalizada.",
+        "La denominación '3 en 1' indica que integra en una sola operación tres elementos: el cuerpo aislante de XPS de 5 mm, la barrera de vapor metalizada Aquastop con valor SD superior a 75 metros y la cinta autoadhesiva en la solapa lateral. En la práctica, esto evita errores de montaje típicos como olvidar solapar el plástico o usar cinta de baja adherencia."
+      ],
+      "bullets": [
+        "Cero efecto memoria: al desplegar el acordeón queda completamente liso sobre el suelo.",
+        "Cuadrícula impresa para cortar esquinas y pasos de puerta solo con un cúter.",
+        "Solapa de 3 cm con banda adhesiva protegida por film despegable."
+      ]
+    },
+    {
+      "id": "capacidad-real-nivelacion-y-aislamiento-termico",
+      "heading": "Cuántos milímetros nivela realmente y cuánto aísla del frío",
+      "level": 2,
+      "paragraphs": [
+        "Con sus 5 mm de espesor y clasificación PC3, la Secura Extra Aquastop Smart absorbe pequeñas irregularidades puntuales de hasta 3 mm: por ejemplo, juntas anchas de baldosas rústicas, pequeñas rebabas de mortero o ligeras ondulaciones locales donde una base de 2 mm dejaría la tarima bailando.",
+        "En el apartado térmico, su resistencia R = 0,18 m²K/W es una de las más altas del mercado en bases bajo tarima. En pisos situados sobre garajes abiertos, locales comerciales vacíos o soleras antiguas sin aislamiento bajo el forjado, reduce de forma palpable la sensación de suelo helado en invierno."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Recuerda que nivelar irregularidades de hasta 3 mm no equivale a corregir un suelo inclinado o hundido 1 cm en el centro del salón. Si el desnivel supera los 3 mm en regla de 2 metros, aplica antes mortero autonivelante."
+      }
+    },
+    {
+      "id": "como-colocarla-paso-a-paso-en-habitacion",
+      "heading": "Cómo instalarla correctamente para que la barrera de vapor funcione",
+      "level": 2,
+      "paragraphs": [
+        "Antes de desplegar el primer acordeón, barre y aspira a fondo el soporte para que no quede ninguna piedrecilla debajo que pueda perforar el XPS al pisar. Extiende las tiras en sentido perpendicular al que vayas a colocar las lamas de tarima flotante y deja la cara plateada Aquastop mirando hacia arriba.",
+        "Sube la base unos 2 o 3 cm por las paredes perimetrales o séllala con cinta de aluminio al llegar al borde para crear una cubeta estanca frente a la humedad ascendente. Retira el papel protector de la tira adhesiva y presiona con firmeza la solapa sobre la tira contigua antes de empezar a montar las primeras filas de laminado."
+      ]
+    },
+    {
+      "id": "cuando-no-debes-usar-arbiton-secura-extra-5mm",
+      "heading": "Cuándo NO debes comprar esta base de 5 mm",
+      "level": 2,
+      "paragraphs": [
+        "Hay tres escenarios en los que esta base está totalmente contraindicada. El primero es cualquier vivienda con suelo radiante o refrescante: con 0,18 m²K/W frenaría el paso del calor y dispararía el consumo de la caldera o aerotermia. El segundo es cualquier suelo vinílico SPC o LVT clic, cuyos encajes finos requieren bases rígidas de 1 a 1,5 mm y más de 200-400 kPa.",
+        "El tercer caso es cuando tienes puertas blindadas o de paso muy justas de altura que no puedes cepillar por debajo: sumar 5 mm de base más 8 mm de tarima eleva el suelo 13 mm completos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué verificar antes de pedir tus paquetes en Amazon",
+    "paragraphs": [
+      "Cada paquete de Arbiton Secura Extra Aquastop Smart 5 mm cubre exactamente 5,5 m². Calcula los metros de tu estancia añadiendo un 5 % extra de desperdicio para los recortes y redondea hacia arriba al número entero de paquetes.",
+      "Ten a mano también un rollo de cinta adhesiva metalizada o impermeable adicional para sellar las uniones de cabeza entre el final de una tira y el comienzo de la siguiente, ya que la banda autoadhesiva integrada viene en el borde longitudinal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se hunde la tarima con el tiempo sobre esta base de 5 mm?",
+      "answer": "Su resistencia a la compresión es de 90 kPa (equivalente a soportar unas 9 toneladas por metro cuadrado), más que suficiente para mobiliario doméstico, sofás y tarimas laminadas de 8 a 12 mm sin deformarse permanentemente en condiciones normales."
+    },
+    {
+      "question": "¿Hacia qué lado va la parte plateada brillante?",
+      "answer": "La cara metalizada Aquastop con la cuadrícula de corte impresa debe quedar mirando hacia arriba (en contacto con la cara inferior de la tarima), mientras que el lado verde de espuma XPS apoya directamente contra la solera o baldosa."
+    },
+    {
+      "question": "¿Puedo recortar las puertas menos si pongo esta base?",
+      "answer": "No; de hecho, al ser de 5 mm en lugar de los 2 mm habituales, tendrás que rebajar 3 mm más las jambas y hojas de las puertas. Mide siempre con un retal de tarima apoyado encima de la base de 5 mm antes de cortar."
+    },
+    {
+      "question": "¿Sirve para reducir el ruido de tacones hacia el piso de abajo?",
+      "answer": "Sí, ofrece una atenuación de ruido de impacto (IS) de 21 dB, una cifra muy alta para reducir golpes y pasos hacia la vivienda inferior, aunque dentro de la propia habitación el sonido de pisada es algo más hueco que con una base mineral PUM."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-multiprotec-vinyl-click-1-5mm",
+    "como-elegir-base-aislante-tarima-segun-suelo"
+  ]
+}

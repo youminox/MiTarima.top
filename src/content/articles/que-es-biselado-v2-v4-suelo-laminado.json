@@ -1,0 +1,155 @@
+{
+  "id": 176,
+  "slug": "que-es-biselado-v2-v4-suelo-laminado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Biselado V2 y V4 en Tarima: Ventajas, Estética y Limpieza",
+  "metaDescription": "Descubre por qué el microbisel en los 4 lados (V4) disimula micro-desniveles, imita la madera maciza y cómo se limpia sin acumular polvo.",
+  "primaryKeyword": "que es biselado v4 suelo laminado",
+  "secondaryKeywords": [
+    "tarima con bisel o sin bisel",
+    "acumula suciedad microbisel v4",
+    "estetica lamas biseladas"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder que es biselado v4 suelo laminado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Suelos Laminados y Vinílicos SPC",
+    "thicknessOrSpec": "Sin bisel (V0) | Bisel V2 (2 lados) | Microbisel V4 (4 lados)",
+    "useCase": "Elegir estética de lama, ocultar micro-cejas y facilitar limpieza"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El biselado V4 en un suelo laminado o vinílico SPC es un ligero rebaje en ángulo de 45° (microbisel de 0,8 a 1,5 mm) fresado en los cuatro bordes de cada lama, mientras que el V2 solo bisela los dos lados largos. Frente a la tarima sin bisel (V0), el V4 aporta realismo de tarima maciza, disimula pequeñas diferencias de altura entre juntas (cejas) y protege los cantos contra el astillado por humedad o roce; además, al ser poco profundo, se aspira sin dificultad.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre tarima sin bisel, bisel V2 y bisel V4",
+    "headers": [
+      "Tipo de canto",
+      "Lados biselados",
+      "Efecto visual",
+      "Tolerancia a micro-cejas",
+      "Facilidad de limpieza"
+    ],
+    "rows": [
+      [
+        "Sin bisel (V0 / Canto recto)",
+        "0 lados",
+        "Plano continuo uniforme",
+        "Baja (se nota cualquier escalón de 0,2 mm)",
+        "Máxima (superficie lisa total)"
+      ],
+      [
+        "Biselado V2",
+        "2 lados largos",
+        "Sensación de tablón infinito alargado",
+        "Media (oculta juntas longitudinales)",
+        "Muy alta (solo surcos longitudinales)"
+      ],
+      [
+        "Biselado V4 (Microbisel)",
+        "4 lados (largos y testas)",
+        "Tabla individual de madera maciza",
+        "Alta (disimula juntas largas y cortas)",
+        "Alta (el aspirador saca el polvo fácil)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bona Spray Mop para Suelos Laminados y Vinílicos",
+      "badge": "Limpieza de Biseles",
+      "bestFor": "Mantenimiento diario de tarimas biseladas V4 sin encharcar las ranuras",
+      "priceRange": "34 € – 44 €",
+      "keySpecs": [
+        "Pulverizador de niebla fina sin exceso de agua en las juntas",
+        "Mopa de microfibra lavable que penetra en microbiseles de 1 mm",
+        "Limpiador de pH neutro sin ceras ni residuos pegajosos"
+      ],
+      "pros": [
+        "Seca en menos de 1 minuto sin dejar cercos en los biseles V4",
+        "Evita que el agua estancada hinche los bordes del tablero HDF"
+      ],
+      "cons": [
+        "Requiere pasar previamente la aspiradora para retirar arenilla de las ranuras"
+      ],
+      "analysis": "El único cuidado extra de una tarima con bisel V4 es evitar la fregona tradicional empapada que arrastra agua sucia dentro de los surcos. La Bona Spray Mop pulveriza la dosis justa de limpiador neutro directamente delante de la microfibra, limpiando el fondo del microbisel sin mojar el núcleo HDF y dejando un acabado mate sin velos.",
+      "queryES": "Bona Spray Mop suelos laminados vinilicos",
+      "queryUS": "Bona hard surface floor spray mop"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-visual-y-tecnica-entre-v0-v2-y-v4",
+      "heading": "Qué significan exactamente V0, V2 y V4 en la ficha técnica de una tarima",
+      "level": 2,
+      "paragraphs": [
+        "Cuando lees «4V» o «V4» en una caja de suelo laminado o vinílico SPC, la V hace referencia a la forma en «V» que dibujan dos lamas al unirse por sus cantos fresados a 45 grados. Si el suelo no tiene bisel (V0), las lamas quedan completamente a paño formando una superficie continua similar a un tablero único.",
+        "En el formato V2, solo se fresan los dos bordes longitudinales, lo que alarga visualmente los pasillos estrechos creando efecto de tablón continuo. En el formato V4 (el más popular en gamas medias y altas), se biselan tanto los dos lados largos como las dos testas cortas, individualizando cada tabla exactamente igual que un parquet tradicional."
+      ],
+      "bullets": [
+        "Microbisel (0,8 – 1,0 mm): sutil, elegante y muy fácil de limpiar.",
+        "Macrobisel o bisel rústico (1,5 – 2,0 mm): más marcado, habitual en laminados de 10-12 mm con nudos."
+      ]
+    },
+    {
+      "id": "por-que-el-bisel-v4-protege-y-disimula-imperfecciones",
+      "heading": "Ventaja oculta del V4: disimular micro-cejas y evitar el desgaste de bordes",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la estética, el bisel V4 cumple una función mecánica muy valiosa en obra. En suelos sin bisel (V0), si la solera tiene una mínima onda o si una junta corta queda 0,2 mm más alta que la vecina, ese filo recto sufre el impacto directo de los zapatos y las patas de las sillas, pelándose la melamina en pocos meses.",
+        "Al estar rebajado el canto en V4, el borde vivo queda ligeramente protegido por debajo del plano de pisada. Además, esa pequeña sombra en V disimula ópticamente las micro-diferencias de altura y hace que cualquier dilatación estacional mínima pase totalmente inadvertida."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si tu suelo antiguo sobre el que vas a instalar tiene ligeras irregularidades y buscas la máxima tolerancia visual sin sorpresas, elige siempre tarima con microbisel V4 de 8-10 mm."
+      }
+    },
+    {
+      "id": "mito-de-la-suciedad-en-los-biseles",
+      "heading": "¿Acumula mucha suciedad el biselado V4? Realidad frente al mito",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los miedos más frecuentes al comprar laminado V4 es pensar que las ranuras se llenarán de migas y polvo negro imposibles de sacar. Esto solo ocurría en suelos rústicos antiguos con ranuras profundas en U de varios milímetros.",
+        "Los microbiseles modernos tienen apenas 1 mm de profundidad en ángulo abierto de 45°. Tanto un aspirador convencional con cepillo suave como un robot aspirador extraen el polvo de la V sin problema. El único requisito es no fregar con exceso de agua jabonosa sucia, que al evaporarse depositaría cal en el fondo del surco; basta usar mopa de microfibra ligeramente humedecida."
+      ]
+    },
+    {
+      "id": "como-afecta-el-bisel-al-corte-y-al-calculo",
+      "heading": "Cómo cortar lamas biseladas y calcular la cantidad exacta de material",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar tarima V4, recuerda que cada testa cortada contra la pared pierde su bisel de fábrica, pero queda oculta bajo el rodapié. En cambio, en encuentros con perfiles de transición o escalonados de filas, utiliza siempre los extremos de fábrica para mantener el microbisel en las juntas transversales visibles. Para pedir tus cajas con un 8-10 % de margen para cortes y escalonado, utiliza la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El biselado V4 hace que el suelo sea menos resistente al agua?",
+      "answer": "Al contrario en los laminados modernos hidrofugados: los fabricantes aplican un sellado de cera o laca especial dentro del bisel V4 (como HydroSeal) que impide que el agua penetre en el canto del tablero HDF."
+    },
+    {
+      "question": "¿Qué queda mejor en un piso pequeño, V0 sin bisel o V4?",
+      "answer": "En pisos pequeños con muebles modernos, un microbisel V4 muy sutil en tono claro aporta calidez y realismo sin recargar. Si buscas sensación de continuidad absoluta tipo microcemento o suelo continuo, opta por V0 sin bisel o lamas extra-anchas V2."
+    },
+    {
+      "question": "¿Los suelos vinílicos SPC también llevan biselado V4?",
+      "answer": "Sí, la gran mayoría de los suelos vinílicos SPC de gama media-alta incorporan microbisel V4 pintado o prensado en los cuatro lados para realzar el aspecto de madera natural."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

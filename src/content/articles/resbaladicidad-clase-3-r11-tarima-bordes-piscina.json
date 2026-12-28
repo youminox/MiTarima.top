@@ -1,0 +1,152 @@
+{
+  "id": 118,
+  "slug": "resbaladicidad-clase-3-r11-tarima-bordes-piscina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Resbaladicidad Clase 3 / R11: Exigencias para Bordes de Piscina",
+  "metaDescription": "Qué certificación antideslizante exige el Código Técnico en zonas húmedas de piscina y por qué la cara cepillada a veces supera a la ranurada.",
+  "primaryKeyword": "tarima exterior antideslizante piscina clase 3",
+  "secondaryKeywords": [
+    "normativa cte rd 45 piscina",
+    "r11 pies descalzos mojados",
+    "ranurado vs cepillado antideslizante"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder tarima exterior antideslizante piscina clase 3 con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima Exterior WPC y Madera de Piscina",
+    "thicknessOrSpec": "CTE Clase 3 (Rd > 45) · R11 / Clase C",
+    "useCase": "Seguridad antideslizante en zonas húmedas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para bordes de piscina, playas húmedas y duchas exteriores, la normativa española (CTE DB-SUA 1) exige una resistencia al deslizamiento Clase 3 (Rd > 45 en ensayo de péndulo húmedo), equivalente en la práctica a una clasificación alemana R11 o Clase B/C en pie descalzo mojado (DIN 51097). Además, las tarimas con acabado cepillado microtexturizado suelen ofrecer mejor agarre multidireccional y secado más higiénico que el ranurado grueso clásico.",
+  "comparisonTable": {
+    "caption": "Clasificación antideslizante CTE (España) y equivalencias DIN para tarimas exteriores",
+    "headers": [
+      "Clase CTE (DB-SUA 1)",
+      "Valor péndulo Rd",
+      "Equivalencia DIN 51130 / 51097",
+      "Zona de aplicación permitida"
+    ],
+    "rows": [
+      [
+        "Clase 1",
+        "15 < Rd ≤ 35",
+        "R9 – R10",
+        "Interiores secos con pendiente < 6 %"
+      ],
+      [
+        "Clase 2",
+        "35 < Rd ≤ 45",
+        "R10 – R11 básico",
+        "Terrazas cubiertas o exteriores secos sin piscina"
+      ],
+      [
+        "Clase 3 (Obligatoria piscina)",
+        "Rd > 45",
+        "R11 – R12 / Pies descalzos Clase B–C",
+        "Playas de piscina, duchas exteriores y rampas húmedas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casaria / Deuba Baldosas y Lamas WPC Antideslizantes Exterior",
+      "badge": "Superficie Texturizada Segura",
+      "bestFor": "Terrazas con zona húmeda, bordes de spa y caminos de jardín expuestos a lluvia",
+      "priceRange": "34 € – 48 € / m²",
+      "keySpecs": [
+        "Superficie WPC estriada/cepillada de alta fricción incluso mojada",
+        "Base drenante elevada que evita charcos permanentes bajo el pie",
+        "Sin astillas ni clavos salientes para caminar descalzo"
+      ],
+      "pros": [
+        "Evacúa el agua rápidamente reduciendo el riesgo de aquaplaning al caminar",
+        "No requiere lijados ni barnices que vuelvan resbaladiza la superficie"
+      ],
+      "cons": [
+        "En tonos oscuros retiene más calor solar al mediodía si se camina descalzo"
+      ],
+      "analysis": "En entornos de piscina y spa doméstico, la seguridad depende tanto de la microtextura de la lama como de la capacidad de drenaje para que no quede una película de agua estancada. Las losetas y lamas de WPC con acabado texturizado ofrecen un agarre muy estable al salir del agua sin riesgo de astillas en los pies, y su mantenimiento se limita a un cepillado periódico para evitar la formación de verdín.",
+      "queryES": "baldosas wpc exterior antideslizante piscina",
+      "queryUS": "non slip WPC deck tiles pool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-exige-el-cte-clase-3-y-r11",
+      "heading": "Qué significa realmente Clase 3 (Rd > 45) y R11 / Clase C",
+      "level": 2,
+      "paragraphs": [
+        "En España, el Documento Básico SUA 1 del Código Técnico de la Edificación clasifica los suelos de 0 a 3 mediante el ensayo del péndulo de fricción en húmedo (norma UNE-ENV 12633). Para exteriores húmedos y específicamente para bordes de piscina, la ley exige Clase 3 (Rd superior a 45).",
+        "En catálogos de fabricantes alemanes o europeos verás con frecuencia las etiquetas R11 (ensayo con calzado y aceite, DIN 51130) y Clase B o C (ensayo específico con pie descalzo y agua jabonosa, DIN 51097). Para caminar descalzo junto a una piscina, busca siempre fichas técnicas que certifiquen Clase 3 CTE y al menos R11 o Clase B/C en pie descalzo."
+      ],
+      "bullets": [
+        "Rd > 45 (Clase 3): obligatorio en piscinas públicas, comunitarias y muy recomendable en unifamiliares.",
+        "La norma DIN 51097 evalúa el ángulo máximo de inclinación sin resbalar con pies descalzos mojados (Clase B ≥ 18°, Clase C ≥ 24°)."
+      ]
+    },
+    {
+      "id": "ranurado-clasico-vs-cepillado-antideslizante",
+      "heading": "Por qué la cara cepillada a veces frena más que la ranurada",
+      "level": 2,
+      "paragraphs": [
+        "Durante décadas se asumió que una tarima con ranuras profundas (acabado rayado o acanalado) era automáticamente más antideslizante que una tabla lisa. Sin embargo, los ensayos de laboratorio demuestran dos matices importantes: en primer lugar, el ranurado solo ofrece resistencia si caminas perpendicularmente a las estrías; si resbalas en paralelo a los canales, el pie desliza casi como en una tabla lisa.",
+        "En segundo lugar, en los fondos de las ranuras se acumulan crema solar, hojas descompuestas y humedad constante, creando una película de algas y verdín que vuelve la tarima muy resbaladiza tras el invierno. Una tarima de madera o WPC encapsulado con acabado cepillado (microtextura rugosa multidireccional) evacúa mejor la suciedad y frena en los 360°."
+      ],
+      "callout": {
+        "label": "Consejo de seguridad",
+        "text": "Nunca apliques barnices sintéticos ni lasures formadores de película brillante sobre una tarima de madera junto a la piscina: sellan la textura natural de la fibra y convierten el suelo en una pista de patinaje cuando se moja."
+      }
+    },
+    {
+      "id": "limpieza-y-prevencion-de-verdin-en-zonas-humedas",
+      "heading": "El verdadero enemigo del agarre: biofilm y cremas solares",
+      "level": 2,
+      "paragraphs": [
+        "Incluso una tarima certificada Clase 3 / R11 perderá gran parte de su fricción si no se limpia al inicio y al final del verano. En zonas sombrías o húmedas junto a la piscina crece un biofilm microscópico (algas verdes o moho negro) que resulta extremadamente deslizante en cuanto cae una gota de agua.",
+        "Lava la tarima en primavera con un cepillo de cerdas duras (nunca metálicas) y un limpiador oxigenado o jabón neutro para decks, aclarando con agua a presión moderada desde una distancia prudencial de 30–40 cm para no levantar la fibra."
+      ]
+    },
+    {
+      "id": "calculo-de-material-y-juntas-de-drenaje",
+      "heading": "Drenaje, separación entre lamas y cálculo de superficie",
+      "level": 2,
+      "paragraphs": [
+        "Además de la textura superficial, deja siempre una separación de 5 a 6 mm entre lamas para que el agua de los chapuzones drene al instante hacia el sumidero inferior y no forme charcos.",
+        "Puedes calcular los metros cuadrados exactos de tarima y tornillería inoxidable A4 para el contorno de tu piscina utilizando la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio cumplir Clase 3 en la piscina de un chalet privado?",
+      "answer": "En viviendas unifamiliares privadas la inspección municipal no suele exigir ensayo in situ como en comunidades o hoteles, pero elegir tarima Clase 3 / R11 es la mejor garantía para evitar caídas graves de niños y mayores al salir del agua."
+    },
+    {
+      "question": "¿La tarima tecnológica WPC encapsulada resbala más que la madera natural?",
+      "answer": "Los modelos WPC antiguos de plástico liso sí resbalaban bastante al mojarse, pero los WPC modernos coextrusionados (encapsulados) con veteado profundo y acabado cepillado mate alcanzan perfectamente la certificación R11 / Clase 3."
+    },
+    {
+      "question": "¿Puedo hacer antideslizante una tarima de madera que ya resbala?",
+      "answer": "Sí. Primero realiza una limpieza profunda con desincrustante para eliminar algas y restos de aceite viejo, y posteriormente aplica un aceite protector mate específico que contenga microesferas antideslizantes o lija suavemente en grano grueso (grano 60) para abrir la textura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

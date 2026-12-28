@@ -1,0 +1,171 @@
+{
+  "id": 280,
+  "slug": "certificaciones-ecologicas-suelos-libres-ftalatos-cov",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Suelos Libres de Ftalatos y Certificaciones E1, A+ y FloorScore",
+  "metaDescription": "Qué sellos de calidad del aire interior garantizan un suelo laminado o vinílico SPC seguro para bebés, dormitorios y personas con alergias.",
+  "primaryKeyword": "suelos vinilicos libres ftalatos certificaciones cov",
+  "secondaryKeywords": [
+    "sello e1 a+ blue angel floorscore",
+    "suelo seguro dormitorios infantiles",
+    "bajas emisiones formaldehido"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder suelos vinilicos libres ftalatos certificaciones cov con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Wolfcraft VLC 800 Guillotina sin Polvo para Laminado y SPC"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado HDF, Vinílico SPC y Parquet Multicapa",
+    "thicknessOrSpec": "Norma E1, Clasificación A+, Blue Angel y FloorScore",
+    "useCase": "Calidad del aire interior en dormitorios infantiles y hogares saludables"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para garantizar que un suelo laminado, parquet o vinílico SPC es seguro para dormitorios infantiles y personas con alergias, exige al menos tres garantías verificables en su ficha técnica: ausencia total de plastificantes ftalatos (en vinílicos), clasificación E1 o CARB Phase 2 de bajas emisiones de formaldehído (<= 0,124 mg/m³ en laminados y madera) y un sello independiente de calidad del aire interior como A+ (Francia), Blue Angel (Alemania), FloorScore o GREENGUARD Gold.",
+  "comparisonTable": {
+    "caption": "Guía de certificaciones ecológicas y de emisiones COV en pavimentos interiores",
+    "headers": [
+      "Sello / Norma",
+      "Qué controla principalmente",
+      "Aplicable a",
+      "Nivel de exigencia"
+    ],
+    "rows": [
+      [
+        "Clase E1 (EN 13986)",
+        "Emisión máxima de formaldehído (<= 0,1 ppm)",
+        "Laminados HDF y parquet multicapa",
+        "Mínimo legal obligatorio en Europa"
+      ],
+      [
+        "Etiqueta Francesa A+",
+        "Emisiones totales de COV tras 28 días (< 1.000 µg/m³)",
+        "Laminados, vinílicos, colas y bases",
+        "Estándar muy fiable de aire interior"
+      ],
+      [
+        "Blue Angel (Der Blaue Engel)",
+        "COV, madera sostenible y cero sustancias tóxicas",
+        "Laminados, parquet y bases ecológicas",
+        "Muy exigente (referente alemán)"
+      ],
+      [
+        "FloorScore / GREENGUARD Gold",
+        "Bajas emisiones químicas para escuelas y hospitales",
+        "Suelos vinílicos SPC, LVT y laminados",
+        "Muy exigente (estándar internacional)"
+      ],
+      [
+        "Libre de Ftalatos (Ortho-Phthalate Free)",
+        "Sustitución de plastificantes nocivos por bio-plastificantes",
+        "Suelos vinílicos flexibles, LVT y SPC",
+        "Imprescindible en hogares con bebés"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft VLC 800 Guillotina Manual Sin Polvo para Laminado y SPC",
+      "badge": "Corte Limpio Sin Serrín en Casa",
+      "bestFor": "Instalar suelos certificados E1/A+ en dormitorios y pisos habitados sin llenar el aire de polvo fino respirable",
+      "priceRange": "115 € – 150 €",
+      "keySpecs": [
+        "Cizallamiento silencioso sin motor ni emisión de polvo en suspensión",
+        "Corta laminado hasta 11 mm y vinilo SPC hasta 6 mm",
+        "Ideal para reformas limpias en viviendas con niños o personas alérgicas"
+      ],
+      "pros": [
+        "Elimina el polvo fino de resinas HDF y carga mineral SPC al cortar las lamas",
+        "Permite trabajar dentro de la propia habitación sin contaminar colchones ni textiles"
+      ],
+      "cons": [
+        "No realiza cortes longitudinales complejos o curvos (requiere caladora puntual en exterior)"
+      ],
+      "analysis": "De poco sirve comprar el suelo más ecológico del mercado si durante la instalación llenas toda la casa de polvo ultrafino de resinas melamínicas o carbonato cálcico cortando con sierra circular sin aspiración. La guillotina Wolfcraft VLC 800 realiza el 85 % de los cortes transversales de un suelo laminado o vinílico SPC por presión limpia de cuchilla, sin levantar serrín ni partículas en suspensión en dormitorios infantiles o viviendas habitadas.",
+      "queryES": "Wolfcraft VLC 800 guillotina laminado vinilo",
+      "queryUS": "Wolfcraft VLC 800 laminate vinyl cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-ftalatos-en-vinilicos",
+      "heading": "Por qué importan los suelos libres de ftalatos en habitaciones de bebés",
+      "level": 2,
+      "paragraphs": [
+        "El PVC puro es un material rígido. Para darle flexibilidad a los suelos vinílicos tradicionales o en rollo se han utilizado históricamente plastificantes químicos llamados ftalatos (como DEHP o DBP), compuestos asociados a alteraciones endocrinas que migran lentamente al polvo doméstico.",
+        "Los fabricantes europeos y estadounidenses de referencia (como Gerflor, Tarkett, Quick-Step o BerryAlloc) sustituyeron hace años los ortoftalatos por plastificantes alternativos seguros aprobados incluso para juguetes infantiles. Además, los suelos rígidos SPC modernos contienen mucha menos proporción de plastificantes al usar un núcleo mineral de piedra caliza."
+      ]
+    },
+    {
+      "id": "formaldehido-e1-vs-super-e0",
+      "heading": "Formaldehído en tarimas laminadas: qué garantiza la norma E1",
+      "level": 2,
+      "paragraphs": [
+        "Los tableros de fibra de alta densidad (HDF) de los suelos laminados utilizan resinas aglutinantes que pueden liberar pequeñas trazas de formaldehído. En la Unión Europea es obligatorio cumplir la clase E1 (emisión inferior a 0,124 mg/m³ en cámara de ensayo).",
+        "Marcas de gama alta van un paso más allá cumpliendo límites cercanos a CARB Phase 2 o Blue Angel, reduciendo las emisiones a menos de la mitad del máximo legal E1. Desconfía siempre de partidas sin ficha técnica o importaciones sin marcado CE claro."
+      ],
+      "callout": {
+        "label": "No olvides los accesorios",
+        "text": "Un suelo con certificación Blue Angel o A+ pierde parte de su ventaja saludable si lo pegas con una cola al disolvente o usas selladores con isocianatos libres. Exige también adhesivos con sello EC1 Plus y barnices al agua."
+      }
+    },
+    {
+      "id": "como-reducir-exposicion-obra",
+      "heading": "Tres medidas prácticas al instalar un suelo nuevo en casa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con los mejores sellos ecológicos, cualquier material recién fabricado libera un ligero olor inicial al abrir el plástico retractilado. Ventila de forma cruzada las habitaciones durante los primeros 3 días tras la instalación.",
+        "Si estás planificando una reforma limpia en dormitorios, calcula los metros exactos y el menor número de cortes posibles con la Calculadora de MiTarima.top y prioriza el corte con guillotina manual frente a sierras eléctricas dentro de la habitación."
+      ]
+    },
+    {
+      "id": "diferencia-entre-cov-y-formaldehido",
+      "heading": "Diferencia práctica entre formaldehído y COV totales",
+      "level": 2,
+      "paragraphs": [
+        "El formaldehído es un compuesto orgánico volátil específico muy presente en resinas de tableros de madera prensada, mientras que los COV totales (TVOC) engloban cientos de sustancias químicas que pueden evaporarse de tintas de impresión, barnices, plastificantes y respaldos de espuma.",
+        "Por eso, un suelo puede cumplir la norma E1 en formaldehído y aun así emitir disolventes por su barniz o cola trasera. Exigir conjuntamente E1 + etiqueta A+ (o FloorScore) garantiza el control completo de ambos frentes."
+      ]
+    },
+    {
+      "id": "como-verificar-autenticidad-sellos",
+      "heading": "Cómo comprobar que los sellos de la caja son auténticos",
+      "level": 2,
+      "paragraphs": [
+        "Desconfía de etiquetas genéricas tipo 'Eco Friendly' o '100 % Natural' diseñadas por el propio vendedor sin logotipo oficial. Los sellos reales como Blue Angel, FloorScore, GREENGUARD Gold o la etiqueta francesa A+ cuentan con números de registro verificables en las bases de datos públicas de cada organismo.",
+        "Antes de comprar grandes cantidades para una vivienda habitual, descarga la Declaración de Prestaciones (DoP) o ficha técnica del fabricante en PDF y verifica la clasificación de emisiones declarada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El suelo vinílico SPC es más sano que el vinilo flexible tradicional?",
+      "answer": "En gamas certificadas (FloorScore, A+ o GREENGUARD Gold), ambos son muy seguros. El SPC tiene la ventaja de llevar un núcleo mineral rígido que requiere menos plastificantes químicos que el PVC flexible."
+    },
+    {
+      "question": "¿Un suelo laminado tiene ftalatos?",
+      "answer": "No. Los suelos laminados están compuestos por fibra de madera prensada (HDF), papel decorativo y resina de melamina, por lo que no llevan ftalatos; en su caso el parámetro clave a vigilar es el formaldehído (E1 o inferior)."
+    },
+    {
+      "question": "¿Qué significa el sello PEFC o FSC en las cajas de parquet y laminado?",
+      "answer": "No mide emisiones químicas en casa, sino que garantiza que la madera del tablero HDF o de la chapa noble proviene de bosques gestionados de forma sostenible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

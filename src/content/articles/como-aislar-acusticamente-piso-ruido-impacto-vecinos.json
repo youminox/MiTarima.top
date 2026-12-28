@@ -1,0 +1,192 @@
+{
+  "id": 82,
+  "slug": "como-aislar-acusticamente-piso-ruido-impacto-vecinos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Cómo Aislamiento Acústico Real: Ruido de Impacto (IS) vs RWS",
+  "metaDescription": "La diferencia clave entre el ruido que molesta al vecino de abajo (IS en dB) y el molesto sonido a hueco dentro de tu propio salón (RWS).",
+  "primaryKeyword": "aislar ruido pisadas tarima vecinos abajo",
+  "secondaryKeywords": [
+    "diferencia ruido impacto is vs rws",
+    "decibelios lw base acustica",
+    "quitar sonido tacones laminado"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder aislar ruido pisadas tarima vecinos abajo con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado, SPC y Tarima flotante",
+    "thicknessOrSpec": "Norma EN 16354 · IS dB & RWS %",
+    "useCase": "Aislamiento acústico de pisadas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para dejar de molestar al vecino de abajo debes fijarte en el índice IS (Impact Sound, medido en dB bajo la norma EN 16354), buscando bases que atenúen entre 18 dB y 22 dB. Si lo que quieres evitar es el sonido hueco a tambor dentro de tu propia vivienda, el parámetro clave es el RWS (Reflected Walking Sound), donde las mantas de poliuretano mineral (PUM) superan el 25–30 % de reducción.",
+  "comparisonTable": {
+    "caption": "Comparativa acústica real según material de base aislante (Norma EN 16354)",
+    "headers": [
+      "Tipo de base aislante",
+      "Espesor habitual",
+      "Atenuación vecino (IS)",
+      "Sonido interior (RWS)",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Espuma PE económica",
+        "2 – 3 mm",
+        "14 – 16 dB",
+        "< 10 % (suena hueco)",
+        "Estancias secundarias de bajo tránsito"
+      ],
+      [
+        "Poliestireno extruido (XPS)",
+        "3 – 5 mm",
+        "19 – 22 dB",
+        "12 – 18 %",
+        "Laminado estándar sobre solera algo irregular"
+      ],
+      [
+        "Fibra de madera prensada",
+        "4 – 7 mm",
+        "19 – 21 dB",
+        "18 – 24 %",
+        "Laminado/parquet con buen confort térmico"
+      ],
+      [
+        "Poliuretano mineral de alta densidad (PUM)",
+        "1,5 – 2 mm",
+        "18 – 21 dB",
+        "26 – 34 % (efecto macizo)",
+        "Laminado y suelo radiante; mínimo ruido interior"
+      ],
+      [
+        "Base específica SPC alta densidad",
+        "1 – 1,5 mm",
+        "16 – 19 dB",
+        "20 – 28 %",
+        "Vinílico SPC clic (protege las pestañas)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec 1000",
+      "badge": "Referencia Acústica PUM",
+      "bestFor": "Reducir al máximo el sonido hueco de pisadas en casa y atenuar 16–20 dB hacia el vecino",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Poliuretano mineral de 1,5 mm con altísima densidad (~1000 kg/m³)",
+        "Resistencia térmica muy baja (~0,006 m²K/W) apta para suelo radiante",
+        "Resistencia a la compresión > 300 kPa para proteger el clic"
+      ],
+      "pros": [
+        "Elimina el molesto ruido a tambor al caminar con tacones o zapatillas",
+        "Barrera antivapor integrada (SD > 75 m) con solape adhesivo"
+      ],
+      "cons": [
+        "Al tener solo 1,5 mm exige una solera bien nivelada (desnivel < 2 mm en 2 m)",
+        "Precio por m² superior al XPS o espuma básica"
+      ],
+      "analysis": "El Arbiton Multiprotec 1000 demuestra que más grosor no equivale a mejor acústica interior. Gracias a su núcleo de poliuretano con carga mineral y 1,5 mm de espesor, absorbe la vibración de alta frecuencia que produce el clásico clic-clac hueco de los suelos laminados flotantes. Al mismo tiempo, ofrece una atenuación de ruido de impacto hacia la planta inferior cercana a los 16–20 dB según el sistema suelo-forjado, con la ventaja añadida de soportar cargas pesadas sin hundirse.",
+      "queryES": "Arbiton Multiprotec 1000 base aislante",
+      "queryUS": "Arbiton Multiprotec polyurethane underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-is-ruido-vecinos-vs-rws-sonido-hueco",
+      "heading": "IS vs RWS: por qué un suelo silencioso para el vecino puede sonar a tambor en tu salón",
+      "level": 2,
+      "paragraphs": [
+        "Casi todas las etiquetas de bases aislantes en tiendas de bricolaje anuncian «aislamiento acústico de 20 dB» como si fuera una medida única. Sin embargo, la norma europea EN 16354 separa dos fenómenos físicos completamente distintos: el ruido transmitido al piso inferior (IS, Impact Sound, medido en decibelios ΔLw) y el ruido reflejado dentro de la propia habitación al caminar (RWS, Reflected Walking Sound, expresado en porcentaje de reducción o en sonios).",
+        "Una plancha blanda de poliestireno XPS de 5 mm amortigua muy bien el golpe seco hacia el forjado inferior —logrando hasta 21 o 22 dB de reducción IS—, pero al ser un material ligero y celular deja una pequeña cámara elástica bajo el laminado que amplifica las frecuencias medias dentro de la estancia. El resultado es un suelo que el vecino apenas oye, pero que al pisar con zapatos duros suena hueco dentro de casa. Por el contrario, una manta pesada de poliuretano mineral (PUM) de alta densidad acopla mejor la lama con la solera, reduciendo el RWS hasta un 30 % y logrando una pisada seca muy parecida a la del parquet encolado."
+      ],
+      "bullets": [
+        "IS (ΔLw en dB): mide cuánto baja el ruido de impacto en la vivienda de abajo. A partir de 18 dB se considera un rendimiento bueno.",
+        "RWS (% o sonios): mide cuánto disminuye el sonido de pisadas en tu propia habitación. Busca valores > 22 % si priorizas silencio interior.",
+        "Cada 10 dB reales de reducción percibida equivalen aproximadamente a reducir a la mitad la sensación sonora del oído humano."
+      ]
+    },
+    {
+      "id": "regla-oro-densidad-frente-a-espesor",
+      "heading": "Por qué doblar mantas o poner bases muy gruesas empeora el clic y el ruido",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más habituales cuando alguien quiere aislar al máximo es colocar dos rollos de espuma de 3 mm uno encima del otro. Esa práctica no solo no duplica los decibelios de aislamiento, sino que destruye la estabilidad mecánica del pavimento. Al superar el límite de compresión admisible, cada pisada flexiona las lengüetas del sistema clic varias décimas de milímetro hacia abajo; con el paso de los meses las juntas se abren, crujen al caminar y acaban rompiéndose.",
+        "La física acústica en pavimentos flotantes depende de la masa por metro cuadrado y de la elasticidad controlada del material, no del espesor bruto. Para suelo laminado de 8–12 mm, el espesor máximo seguro de una base compresible está entre 1,5 mm y 5 mm según su resistencia a la compresión (CS). Para suelo vinílico SPC de 4–6 mm, la norma es todavía más estricta: jamás superes 1,5 mm de base y exige una densidad elevada (> 200–400 kPa de CS), o utiliza directamente lamas que ya traen manta IXPE adherida en fábrica."
+      ]
+    },
+    {
+      "id": "puentes-acusticos-perimetro-y-rodapies",
+      "heading": "Los puentes acústicos ocultos que arruinan la mejor base aislante",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve invertir en una base de 20 dB si luego instalas la tarima tocando las paredes o clavas el rodapié atravesando el laminado hasta el forjado. La vibración de los pasos viaja por contacto rígido a través de los tabiques y pilares de hormigón, generando un puente acústico que transmite el sonido directamente al techo del vecino.",
+        "Para desacoplar el suelo flotante de la estructura del edificio, respeta siempre una junta perimetral de dilatación de 8 a 10 mm en todo el contorno, incluidas tuberías de radiadores y marcos de puertas. Además, al colocar el zócalo o rodapié, pégalo exclusivamente a la pared con polímero MS o clávalo al tabique dejando una holgura mínima de 1 mm respecto a la superficie de la tarima —o sellando ese encuentro con un cordón fino de silicona neutra elástica si buscas estanqueidad— para que el rodapié no haga de puente transmisor."
+      ],
+      "callout": {
+        "label": "Tip de instalador para puertas y tubos",
+        "text": "Nunca dejes que una cuña de montaje olvidada quede atrapada entre la última lama y la pared. Una sola cuña de plástico duro transmite los golpes de tacón a toda la estructura del tabique."
+      }
+    },
+    {
+      "id": "tabla-decision-segun-vivienda-y-suelo",
+      "heading": "Qué base elegir según el tipo de suelo y tu problema principal",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar rollos o planchas, identifica si tu prioridad es reducir la transmisión al vecino inferior en un edificio antiguo con forjado fino, o eliminar el eco interior en un salón amplio donde caminas con calzado de calle. También influye el estado de la solera: si hay pequeñas irregularidades de 2–3 mm y no vas a aplicar pasta autonivelante, una plancha de XPS de 5 mm o fibra de madera absorberá mejor el microdesnivel que un PUM de 1,5 mm.",
+        "Si necesitas calcular exactamente cuántos rollos o paquetes de base aislante pedir junto con tu tarima y rodapiés, utiliza la Calculadora de MiTarima.top para obtener los metros cuadrados netos más la merma recomendada de tu estancia y evitar quedarte corto a mitad de montaje."
+      ]
+    },
+    {
+      "id": "cuidados-adicionales-muebles-y-alfombras",
+      "heading": "Medidas complementarias para bajar otros 4–6 dB sin obras",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la mejor base bajo tarima, el arrastre de sillas de comedor y el impacto de patas rígidas generan picos de baja frecuencia muy molestos para la planta inferior. Colocar fieltros de alta densidad de al menos 4–5 mm en todas las patas de sillas, mesas y sofás corta de raíz ese ruido seco de arrastre.",
+        "En pasillos largos y zonas de juego infantil, combinar la tarima flotante con una alfombra de pelo medio o base de látex añade una capa extra de absorción superficial que reduce los picos agudos en otros 3 a 5 dB sin comprometer la estética del suelo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo leer la ficha técnica acústica antes de pagar",
+    "paragraphs": [
+      "Exige siempre valores certificados bajo la norma EN 16354 en lugar de promesas comerciales genéricas. Fíjate en tres cifras simultáneas: IS (≥ 18 dB para buen aislamiento al vecino), RWS (≥ 20–25 % si quieres pisada maciza en casa) y CS o resistencia a la compresión (≥ 60 kPa para laminado estándar y ≥ 200–400 kPa para vinílico SPC).",
+      "Recuerda incluir cinta adhesiva metalizada o antihumedad para sellar todas las juntas entre tiras de la base aislante; dejar huecos entre paños crea zonas huecas donde las lamas suenan distinto al pisar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos decibelios quita realmente una buena base bajo tarima?",
+      "answer": "En condiciones reales sobre forjado de hormigón, una base certificada de buena densidad reduce el ruido de impacto entre 18 dB y 22 dB respecto a no llevar amortiguación. Es una mejora muy notable en pisadas y caída de objetos ligeros, aunque no elimina golpes estructurales graves ni música con subgraves."
+    },
+    {
+      "question": "¿El suelo vinílico SPC hace menos ruido que el laminado?",
+      "answer": "El SPC tiene menor resonancia a hueco en frecuencias agudas dentro de la propia habitación (mejor RWS natural) porque es más denso y flexible que el tablero HDF del laminado. Sin embargo, al ser más fino (4–5 mm) y requerir bases muy finas (1–1,5 mm), su aislamiento hacia el vecino de abajo (IS) suele rondar los 16–19 dB, similar o ligeramente inferior a un laminado de 10 mm con buena base."
+    },
+    {
+      "question": "¿Puedo poner dos capas de aislante para aislar el doble?",
+      "answer": "No. Duplicar la base aumenta excesivamente la flexión bajo el peso corporal, rompe las pestañas del sistema clic en pocos meses y anula automáticamente la garantía del fabricante del suelo."
+    },
+    {
+      "question": "¿Qué base es mejor si además tengo calefacción por suelo radiante?",
+      "answer": "El poliuretano mineral (PUM) de 1,5 mm es la opción óptima porque combina la mejor absorción acústica interior (RWS ~30 %) con una resistencia térmica mínima (~0,006 m²K/W), permitiendo que el calor pase sin pérdidas hacia la estancia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

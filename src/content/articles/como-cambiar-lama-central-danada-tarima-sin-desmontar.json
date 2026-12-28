@@ -1,0 +1,173 @@
+{
+  "id": 90,
+  "slug": "como-cambiar-lama-central-danada-tarima-sin-desmontar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cómo Cambiar una Lama Central Dañada sin Desmontar el Salón",
+  "metaDescription": "Cirugía de precisión con sierra circular de inmersión, recorte del labio inferior de la lama nueva y encolado limpio en el centro de la habitación.",
+  "primaryKeyword": "cambiar una lama rota tarima en medio",
+  "secondaryKeywords": [
+    "sustituir tabla central suelo laminado",
+    "cortar pestana inferior pegar",
+    "reparar tabla quemada"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder cambiar una lama rota tarima en medio con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado clic, Vinílico SPC y Multicapa",
+    "thicknessOrSpec": "Corte de inmersión · Cola D3",
+    "useCase": "Sustitución puntual sin desmontar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar una sola lama dañada en el centro de un salón sin desmontar todo el suelo, haz dos cortes longitudinales paralelos y cuatro cortes en V hacia las esquinas con una sierra de inmersión o multiherramienta (ajustando la profundidad al grosor exacto de la lama para no cortar la base aislante). Extrae la pieza rota, recorta el labio inferior del clic en la lama de repuesto y fíjala con cola blanca D3 o adhesivo MS en los cantos bajo peso durante 12 horas.",
+  "comparisonTable": {
+    "caption": "Comparativa de herramientas y adhesivos según el tipo de suelo a reparar",
+    "headers": [
+      "Tipo de suelo",
+      "Herramienta de corte ideal",
+      "Qué labio recortar en la lama nueva",
+      "Adhesivo recomendado para fijar la pieza"
+    ],
+    "rows": [
+      [
+        "Suelo laminado HDF (7–12 mm)",
+        "Sierra circular de inmersión o multiherramienta oscilante",
+        "Labio inferior de la hembra (lado largo y testa)",
+        "Cola blanca PVA resistencia agua D3 (p. ej. Pattex / Soudal D3)"
+      ],
+      [
+        "Suelo vinílico SPC clic (4–6 mm)",
+        "Multiherramienta oscilante o cúter de gancho con regla",
+        "Labio inferior del encaje clic en 2 lados contiguos",
+        "Cianoacrilato con activador o adhesivo polímero MS transparente"
+      ],
+      [
+        "Parquet multicapa flotante (14–15 mm)",
+        "Sierra de inmersión con carril guía",
+        "Labio inferior de la ranura hembra en 2 o 3 lados",
+        "Cola D3 para madera en los machos/hembras (sin pegar al soporte)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch GOP 30-28 Professional",
+      "badge": "Herramienta Precisión",
+      "bestFor": "Realizar cortes de inmersión limpios hasta las esquinas exactas de la lama rota sin dañar las vecinas",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Motor de 300 W con interfaz StarlockPlus de cero holgura",
+        "Oscilación controlada ideal para vaciar esquinas a ras",
+        "Compatible con hojas bimetálicas anchas para madera y PVC"
+      ],
+      "pros": [
+        "Permite llegar justo al vértice interior de la junta sin pasarse a la lama contigua",
+        "Control total en espacios reducidos junto a patas o muebles"
+      ],
+      "cons": [
+        "Requiere marcar con cinta la profundidad exacta en la hoja para no rajar la manta",
+        "Más lenta en cortes largos que una sierra circular de inmersión"
+      ],
+      "analysis": "Cambiar una tabla central exige vaciar la pieza dañada sin tocar ni un milímetro las cuatro lamas sanas que la rodean. Una multiherramienta oscilante como la Bosch GOP 30-28 es la aliada más segura para cualquier usuario porque permite entrar verticalmente en la madera con una hoja recta ancha, llegar hasta las esquinas en diagonal y limpiar restos de lengüeta rota dentro de las ranuras sin riesgo de retroceso.",
+      "queryES": "Bosch GOP 30-28 multiherramienta oscilante",
+      "queryUS": "Bosch oscillating multi-tool StarlockPlus"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-sustituir-lama-vs-reparar-con-cera",
+      "heading": "Cuándo conviene cambiar la lama entera y cuándo basta con un kit de cera",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar la sierra, evalúa si el daño justifica abrir el suelo. Un desconchón superficial de 5–10 mm, un impacto de un objeto punzante o un arañazo profundo en un suelo laminado se disimulan en quince minutos con un kit de cera dura fundida y rotuladores de retoque del tono de la veta.",
+        "La sustitución quirúrgica de la lama central solo es obligatoria cuando la tabla está hinchada por agua en una junta, quemada por una brasa o plancha, astillada en todo el bisel o partida por un golpe fuerte. Además, asegúrate de contar con al menos una lama de repuesto del mismo lote (o rescatada de debajo de un armario fijo o electrodoméstico si no guardaste cajas)."
+      ]
+    },
+    {
+      "id": "paso-1-extraccion-quirurgica-lama-danada",
+      "heading": "Paso 1: vaciado limpio de la lama dañada sin rajar la base aislante",
+      "level": 2,
+      "paragraphs": [
+        "Protege el perímetro de las cuatro lamas sanas que rodean la pieza dañada pegando cinta de carrocero doble justo por fuera de la junta. Ajusta la profundidad de tu sierra de inmersión (o marca con cinta la hoja de la multiherramienta) exactamente 0,5 mm menos que el grosor de la lama: por ejemplo, a 7,5 mm si tu laminado es de 8 mm. Así evitas cortar la barrera de vapor o la manta acústica inferior.",
+        "Dibuja con lápiz sobre la lama dañada dos líneas paralelas a unos 2,5 cm de los bordes largos y cuatro líneas diagonales desde los extremos de esos cortes hasta las cuatro esquinas exactas. Corta primero el rectángulo central, retíralo haciendo palanca suave con un formón y después extrae las cuatro tiras perimetrales tirando hacia el centro hueco para liberarlas de los encajes clic sin forzar las lamas vecinas."
+      ],
+      "bullets": [
+        "Aspira a fondo toda la viruta y limpia las ranuras hembra y los machos de las lamas sanas que han quedado expuestos.",
+        "Comprueba que la base aislante inferior esté intacta; si se rasgó el film antihumedad, sella el corte con cinta de aluminio."
+      ]
+    },
+    {
+      "id": "paso-2-preparacion-lama-nueva-recorte-labios",
+      "heading": "Paso 2: qué pestañas recortar en la lama de repuesto para que encaje desde arriba",
+      "level": 2,
+      "paragraphs": [
+        "Una lama nueva intacta no puede entrar plana en un hueco cerrado porque sus cuatro bordes llevan pestañas macho y hembra que necesitan ángulo de inclinación para abrochar. Para insertarla verticalmente desde arriba, debes eliminar las partes que bloquean el descenso.",
+        "Con un cúter muy afilado, un cepillo pequeño o un formón bien afilado, rebaja por completo el labio inferior de la ranura hembra en el lado largo y en una de las testas de la lama nueva (o en los dos lados que quedarán hacia atrás al bascular). En muchos sistemas clic también es necesario recortar ligeramente la pequeña rebaba de bloqueo del macho en la testa para que asiente plano sin levantar el borde. Presenta siempre la lama en seco antes de echar cola para verificar que queda 100 % enrasada."
+      ],
+      "callout": {
+        "label": "Regla de flotabilidad",
+        "text": "Nunca pegues la lama nueva a la solera ni a la manta aislante inferior. El suelo debe seguir flotando como un bloque único; aplica el adhesivo únicamente en los cantos de unión entre lamas."
+      }
+    },
+    {
+      "id": "paso-3-encolado-prensado-y-limpieza",
+      "heading": "Paso 3: encolado en cantos y prensado durante 12 horas",
+      "level": 2,
+      "paragraphs": [
+        "Una vez comprobado el ajuste en seco, aplica un cordón fino y continuo de cola blanca resistente al agua (clase D3) para laminado o parquet —o adhesivo polímero MS transparente si se trata de vinílico SPC— sobre el perfil de los bordes donde retiraste el labio inferior y en el macho correspondiente.",
+        "Encaja primero el lado largo que conserva su perfil intacto con un ligero ángulo de 15° y baja suavemente la lama hasta que apoye plana. Si hace falta, golpea con un taco de goma y mazo de caucho blanco para cerrar la junta al 100 %. Limpia al instante el exceso de cola que rebose por la junta con un paño húmedo bien escurrido, coloca encima una tabla plana protectora y reparte entre 20 y 30 kg de peso (garrafas de agua o cajas de libros) durante 12 horas antes de pisar."
+      ]
+    },
+    {
+      "id": "precaución-si-no-tienes-lama-de-repuesto",
+      "heading": "Qué hacer si no guardaste cajas de reserva",
+      "level": 2,
+      "paragraphs": [
+        "Si la instalación tiene varios años y el modelo ya está descatalogado, no desesperes: busca una lama idéntica dentro de un armario empotrado, bajo el mueble del baño o debajo del zócalo de la cocina. Allí puedes extraer una pieza entera (o sustituirla por otra de tono similar que nadie verá) y trasplantar la original al centro del salón.",
+        "Recuerda que al planificar una reforma nueva, la Calculadora de MiTarima.top siempre recomienda guardar al menos 2 o 3 lamas sueltas de reserva del mismo lote en un trastero plano y seco para este tipo de reparaciones puntuales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Material básico necesario para realizar el cambio con éxito",
+    "paragraphs": [
+      "Necesitarás una sierra de inmersión o multiherramienta oscilante con hoja para madera/PVC, un formón afilado o cúter resistente, cinta de carrocero para proteger bordes, cola blanca D3 (o polímero MS para SPC), paños húmedos y pesos planos.",
+      "Trabaja sin prisas: el 80 % del éxito está en vaciar la pieza rota sin dañar las pestañas de las lamas vecinas y en probar el encaje en seco antes de aplicar la cola."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota la junta pegada después de cambiar una lama central?",
+      "answer": "Si realizas el corte limpiamente sin astillar los bordes de las lamas vecinas y prensas bien con peso durante 12 horas, la reparación queda prácticamente invisible, especialmente en suelos con bisel en V."
+    },
+    {
+      "question": "¿Puedo usar silicona normal para pegar la lama nueva?",
+      "answer": "No uses silicona común porque es demasiado blanda y con el paso del tiempo la lama cederá y crujirá al pisar. Usa cola blanca D3 específica para juntas de madera/laminado o polímero MS firme para SPC."
+    },
+    {
+      "question": "¿Cómo corto una lama de suelo vinílico SPC sin sierra eléctrica?",
+      "answer": "En vinílico SPC puedes marcar varias pasadas profundas con un cúter robusto de hoja nueva y regla metálica sobre los cortes interiores, y usar una hoja pequeña o formón caliente/afilado en las esquinas, aunque una multiherramienta acelera muchísimo el proceso."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar para pisar la lama recién cambiada?",
+      "answer": "Mantén el peso encima al menos 8 a 12 horas y evita fregar la zona durante las primeras 24 horas para que el adhesivo alcance su resistencia mecánica definitiva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

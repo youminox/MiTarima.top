@@ -1,0 +1,165 @@
+{
+  "id": 276,
+  "slug": "instalar-focos-led-empotrables-ip67-tarima-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Cómo Instalar Focos LED Empotrables IP67 en Tarima Exterior",
+  "metaDescription": "Elección de transformador 12V seguro, índice de estanqueidad IP67, perforación con corona y paso ordenado de cables bajo los rastreles.",
+  "primaryKeyword": "instalar luces led empotrables tarima exterior",
+  "secondaryKeywords": [
+    "focos suelo ip67 12v terraza",
+    "cableado seguro bajo rastreles",
+    "corona perforacion lamas wpc"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder instalar luces led empotrables tarima exterior con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "FVTLED Kit Focos LED Empotrables Suelo Exterior IP67 12V"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Iluminación Empotrable en Tarima Madera y WPC",
+    "thicknessOrSpec": "Baja Tensión 12V DC / Estanqueidad IP67 / Bisel Inox 304–316",
+    "useCase": "Balizado nocturno de terrazas, escalones y perímetros de piscina"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar focos LED empotrables en una tarima exterior de madera o composite WPC con total seguridad, utiliza siempre luminarias de baja tensión (12V DC) con certificación IP67 real (inmersión temporal) y aro de acero inoxidable. Realiza los taladros con sierra de corona bimetálica justo en el centro de la lama —evitando caer sobre un rastrel— y tiende el cableado paralelo por debajo antes de fijar las tablas definitivas.",
+  "comparisonTable": {
+    "caption": "Especificaciones mínimas exigibles para focos empotrables en decks exteriores",
+    "headers": [
+      "Componente",
+      "Especificación mínima segura",
+      "Qué evitar en exterior"
+    ],
+    "rows": [
+      [
+        "Tensión de alimentación",
+        "12V DC (con transformador IP67 protegido)",
+        "Focos directos a 230V AC bajo madera húmeda"
+      ],
+      [
+        "Grado de protección",
+        "IP67 (polvo total + inmersión 1 m / 30 min)",
+        "IP44 o IP54 (fallan con lluvia intensa o riego)"
+      ],
+      [
+        "Material del bisel",
+        "Acero inoxidable (AISI 304 o 316 en costa)",
+        "Aluminio pintado barato (se descascarilla)"
+      ],
+      [
+        "Resistencia al pisado",
+        "Carga estática >= 100 kg (vidrio templado)",
+        "Difusores de plástico fino que se rayan"
+      ],
+      [
+        "Temperatura de color",
+        "2700K – 3000K (luz cálida antideslumbrante)",
+        "6000K frío (efecto quirófano y atrae insectos)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "FVTLED Kit 10 Focos LED Empotrables Suelo Exterior IP67 12V",
+      "badge": "Kit Plug & Play IP67",
+      "bestFor": "Iluminar escalones de tarima, pasillos perimetrales y terrazas de madera o WPC sin empalmes eléctricos complejos",
+      "priceRange": "32 € – 48 € (kit 10 uds + transformador)",
+      "keySpecs": [
+        "Diámetro exterior 32 mm / Taladro de corte 22–24 mm",
+        "Conectores roscados estancos IP67 en paralelo a 12V DC",
+        "Aro de acero inoxidable con cuerpo de policarbonato y LED SMD cálido"
+      ],
+      "pros": [
+        "Cableado prearmado en paralelo: si falla un foco, el resto sigue luciendo",
+        "Profundidad reducida (23 mm) compatible con la mayoría de lamas y rastreles"
+      ],
+      "cons": [
+        "La longitud estándar entre focos (1 metro) obliga a planificar bien el recorrido o añadir cables de extensión"
+      ],
+      "analysis": "Los kits de baja tensión como el FVTLED IP67 de 12V simplifican enormemente la iluminación de tarimas exteriores porque eliminan el riesgo de electrocución en zonas húmedas y traen conectores macho-hembra con junta tórica. Al tener un diámetro de corte de apenas 22–24 mm, no debilitan estructuralmente una lama de 140 mm de ancho ni interfieren con el paso del agua bajo el deck. Conviene situar el transformador dentro de una caja estanca IP65 en la fachada o en un registro seco accesible.",
+      "queryES": "FVTLED focos LED empotrables suelo exterior IP67 12V",
+      "queryUS": "FVTLED 12V IP67 waterproof LED deck lights"
+    }
+  ],
+  "sections": [
+    {
+      "id": "planificacion-antes-de-atornillar-lamas",
+      "heading": "Planifica el trazado antes de fijar la tarima definitiva",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual es montar toda la tarima de madera o composite y decidir después dónde poner las luces. Pasar cables por debajo de un deck ya cerrado obliga a desmontar filas enteras o usar guías pasacables a ciegas con riesgo de pellizcar cables.",
+        "Durante la fase de rastrelado, marca con cinta de pintor sobre los rastreles dónde caerán los focos. Asegúrate de que cada punto de luz quede centrado en la lama y a un mínimo de 4–5 cm de distancia de cualquier rastrel o grapa para que el cuerpo del foco y su conector queden libres por debajo."
+      ]
+    },
+    {
+      "id": "perforacion-con-corona-madera-wpc",
+      "heading": "Cómo taladrar madera y WPC sin astillar los bordes",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza una sierra de corona bimetálica (o broca Forstner afilada) del diámetro exacto que pida el fabricante del foco (habitualmente 22 a 35 mm en focos de balizado, o 50–60 mm en focos de mayor potencia).",
+        "En lamas de composite WPC hueco, taladra a velocidad media-baja sin apretar en exceso para que la corona no derrita el plástico ni astille la cara vista. Si la tarima ya está barnizada o aceitada, aplica cinta de carrocero sobre la zona del agujero antes de taladrar para obtener un borde limpio."
+      ],
+      "callout": {
+        "label": "Regla eléctrica de seguridad",
+        "text": "Nunca dejes el transformador de 230V a 12V tirado directamente sobre el suelo bajo la tarima donde puede acumularse agua de lluvia. Fíjalo elevado en la pared dentro de una caja estanca o en un registro interior ventilado."
+      }
+    },
+    {
+      "id": "orden-conexion-cables-bajo-rastreles",
+      "heading": "Paso ordenado de cables y cálculo de caída de tensión",
+      "level": 2,
+      "paragraphs": [
+        "Sujeta los cables de 12V al lateral de los rastreles mediante grapas plásticas o bridas resistentes a los rayos UV, evitando que toquen el suelo húmedo. Si necesitas alargar un tramo más de 10–15 metros desde el transformador, utiliza cable de al menos 1,5 mm² de sección para que los últimos focos no pierdan intensidad luminosa.",
+        "Una vez encajados los focos, prueba toda la línea encendida durante 15 minutos antes de cerrar las últimas tablas. Si estás planificando la terraza completa, calcula primero las lamas y rastreles exactos en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "control-encendido-temporizador-exterior",
+      "heading": "Opciones de encendido automático y regulación nocturna",
+      "level": 2,
+      "paragraphs": [
+        "Conectar la entrada de 230V del transformador a un interruptor crepuscular o a un reloj astronómico dentro del cuadro eléctrico permite que las luces del deck se enciendan automáticamente al anochecer sin consumo innecesario de día.",
+        "También existen controladores dimmer de 12V compatibles con mando o Wi-Fi que permiten atenuar la intensidad al 30–50 % durante cenas en la terraza para crear una atmósfera cálida sin deslumbrar."
+      ]
+    },
+    {
+      "id": "mantenimiento-estanqueidad-anual",
+      "heading": "Revisión anual de juntas y limpieza de difusores",
+      "level": 2,
+      "paragraphs": [
+        "Si limpias la tarima exterior con hidrolimpiadora a presión, evita dirigir el chorro directo a menos de 30 cm sobre las juntas de los focos LED: aunque el grado IP67 soporta inmersión estática, un chorro de 130 bares puede forzar la junta tórica del cristal.",
+        "Limpia los biseles de acero inoxidable con agua y jabón neutro una vez al año para retirar restos de salitre o cal de piscina y mantener intacto el brillo metálico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se pueden instalar focos IP67 alrededor de una piscina de agua salada?",
+      "answer": "Sí, siempre que sean de 12V (muy baja tensión de seguridad) con transformador aislado fuera de la zona húmeda y que el aro frontal sea de acero inoxidable AISI 316 (A4) para resistir el salitre y el cloro."
+    },
+    {
+      "question": "¿Qué hago si se funde un foco LED años después de montar la tarima?",
+      "answer": "Los focos empotrables modernos entran a presión con pestañas metálicas o juntas de goma. Basta con apalancar suavemente el bisel desde arriba con una espátula fina protegida con cinta, tirar del cable sobrante que dejaste bajo la lama y desenroscar el conector IP67 para cambiar el foco sin levantar la tarima."
+    },
+    {
+      "question": "¿Cuánta separación se recomienda entre focos en un deck?",
+      "answer": "Para luz ambiental de balizado en terrazas o pasarelas, una separación de entre 1,20 y 1,80 metros ofrece un ritmo elegante sin deslumbrar al caminar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

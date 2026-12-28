@@ -1,0 +1,165 @@
+{
+  "id": 78,
+  "slug": "tiempo-aclimatacion-tarima-vinilo-antes-instalar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Tiempo de Aclimatación de Tarima y SPC antes de Instalar",
+  "metaDescription": "Por qué debes dejar las cajas cerradas en horizontal 48 horas a 18–24 °C en el ambiente de obra y cómo evitar deformaciones tras el montaje.",
+  "primaryKeyword": "cuanto tiempo aclimatar tarima antes instalar",
+  "secondaryKeywords": [
+    "aclimatar cajas cerradas 48 horas",
+    "humedad relativa 45 65 instalacion",
+    "error abrir paquetes antes"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder cuanto tiempo aclimatar tarima antes instalar con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Termohigrómetro Digital Interior"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado, Parquet Multicapa y Vinílico SPC",
+    "thicknessOrSpec": "48 h (laminado/madera) / 24–48 h (SPC)",
+    "useCase": "Estabilización térmica e higrométrica previa al montaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes aclimatar las cajas de suelo laminado o parquet multicapa durante un mínimo de 48 horas en la misma estancia donde se van a instalar, colocadas en horizontal (nunca apoyadas de pie contra la pared) y con el embalaje completamente cerrado, a una temperatura de 18–24 °C y humedad relativa del 45–65 %. En suelos vinílicos SPC bastan 24 a 48 horas para igualar su temperatura térmica antes de encajar el clic.",
+  "comparisonTable": {
+    "caption": "Tiempos y condiciones de aclimatación recomendados por tipo de pavimento",
+    "headers": [
+      "Tipo de suelo",
+      "Tiempo mínimo",
+      "Estado del embalaje",
+      "Temperatura y humedad ideal"
+    ],
+    "rows": [
+      [
+        "Suelo laminado HDF (EN 13329)",
+        "48 horas",
+        "Cajas cerradas en horizontal",
+        "18 – 24 °C / 45 – 65 % HR"
+      ],
+      [
+        "Parquet multicapa / madera",
+        "48 – 72 horas",
+        "Cajas cerradas en horizontal",
+        "18 – 22 °C / 45 – 60 % HR"
+      ],
+      [
+        "Suelo vinílico SPC / LVT",
+        "24 – 48 horas",
+        "Cajas cerradas en horizontal (pilas <= 5)",
+        "18 – 25 °C (humedad indiferente)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Termohigrómetro Digital de Interior con Registro Máx/Mín",
+      "badge": "Control Ambiental Barato",
+      "bestFor": "Verificar que la vivienda cumple el rango 18–24 °C y 45–65 % de humedad antes de montar",
+      "priceRange": "10 € – 18 €",
+      "keySpecs": [
+        "Lectura simultánea de temperatura (°C) y humedad relativa (% HR)",
+        "Memoria de picos máximos y mínimos en 24 horas",
+        "Precisión estándar ±1 °C y ±3–5 % HR"
+      ],
+      "pros": [
+        "Evita instalar tarima en pisos recién pintados o con yeso aún húmedo",
+        "Sirve después para vigilar el confort del hogar y proteger el parquet en invierno"
+      ],
+      "cons": [
+        "Mide la humedad del aire, no el contenido de agua interna de la solera de cemento",
+        "Debe dejarse al menos 1 hora en la estancia para estabilizar la lectura"
+      ],
+      "analysis": "Aclimatar un suelo sin saber si la habitación está al 80 % de humedad por pintura fresca o calefacción apagada es trabajar a ciegas. Un termohigrómetro digital económico de menos de 15 € colocado en el centro de la estancia te dice al instante si necesitas ventilar o poner un deshumidificador antes de abrir las cajas de laminado o madera.",
+      "queryES": "termohigrometro digital habitacion",
+      "queryUS": "digital hygrometer thermometer room"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-obligatorio-aclimatar",
+      "heading": "Qué ocurre físicamente dentro de las cajas durante esas 48 horas",
+      "level": 2,
+      "paragraphs": [
+        "Los tableros HDF de la tarima laminada y las capas de madera del parquet son materiales higroscópicos: absorben o ceden vapor de agua del aire hasta alcanzar su humedad de equilibrio con la habitación. Además, las cajas suelen viajar en camiones fríos o almacenes húmedos a 5–10 °C y llegan a una vivienda a 21 °C.",
+        "Si instalas las lamas recién bajadas de la furgoneta, ajustas las juntas en frío y al día siguiente la masa del suelo se calienta y cambia de humedad, todo el pavimento intentará expandirse o contraerse de golpe, abriendo separaciones en las testas o levantando juntas contra las paredes."
+      ]
+    },
+    {
+      "id": "error-de-abrir-las-cajas-antes",
+      "heading": "El error clásico de abrir los paquetes o apoyarlos de pie en la pared",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente abre el plástico retráctil de todas las cajas 'para que respiren mejor'. Es un error grave: si las lamas quedan sueltas y expuestas a una corriente de aire o humedad puntual, la cara superior y los bordes absorben humedad de forma desigual y las piezas se abarquillan (se curvan en forma de teja), haciendo casi imposible cerrar el clic.",
+        "Tampoco apoyes nunca las cajas en vertical inclinadas contra la pared. Bajo su propio peso de 15–20 kg, las lamas largas de 1,30 m se curvan permanentemente en forma de plátano en menos de 24 horas."
+      ],
+      "bullets": [
+        "Apila las cajas totalmente planas en el suelo, separadas al menos 50 cm de las paredes",
+        "No hagas pilas de más de 5 o 6 cajas de altura para evitar deformar las inferiores",
+        "Deja los paquetes cerrados con su plástico original hasta el momento exacto de colocarlos"
+      ]
+    },
+    {
+      "id": "condiciones-de-obra-pintura-y-calefaccion",
+      "heading": "Cuándo NO debes empezar a aclimatar todavía",
+      "level": 2,
+      "paragraphs": [
+        "Nunca metas las cajas de tarima laminada o madera si todavía hay albañiles enlucido paredes, pintando con pintura plástica o si la pasta autonivelante no ha secado por completo. La evaporación de agua de esos trabajos dispara la humedad ambiental por encima del 75–80 % y el HDF absorberá esa humedad excesiva.",
+        "Si la vivienda tiene calefacción por suelo radiante, asegúrate de que el sistema haya estado funcionando de forma estable al menos varios días antes y bájalo a unos 18 °C durante la aclimatación y el montaje."
+      ],
+      "callout": {
+        "label": "Dato en SPC",
+        "text": "Aunque el suelo vinílico SPC es impermeable y no absorbe humedad, sí sufre dilatación térmica. Si viene de un almacén a 4 °C, dejarlo 24–48 horas a temperatura ambiente evita que las lamas estén rígidas y quebradizas al encajar el clic."
+      }
+    },
+    {
+      "id": "excepciones-por-clima-extremo",
+      "heading": "Qué hacer en verano extremo o pisos muy húmedos en costa",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas de costa con humedades estivales del 75 % o en pisos recién reformados en invierno sin calefacción, aclimatar por debajo de 15 °C o por encima de 70 % HR falseará el equilibrio futuro del suelo.",
+        "En esos casos, enciende la calefacción o un deshumidificador portátil 48 horas antes para llevar la estancia al rango de uso habitual en el que vivirá la familia todo el año."
+      ]
+    },
+    {
+      "id": "planificacion-de-entrega-y-calculo",
+      "heading": "Cómo organizar la logística de entrega y verificar cajas dañadas",
+      "level": 2,
+      "paragraphs": [
+        "Programa la entrega del transportista al menos 2 o 3 días antes del inicio del montaje. Al recibir el palé, revisa visualmente las esquinas de las cajas por si alguna recibió un golpe en el transporte, sin abrir el film hasta el día de la instalación.",
+        "Para evitar pedir cajas de más o quedarte corto tras la aclimatación de 48 horas, calcula exactamente las unidades necesarias (incluyendo un 7–10 % de merma) en la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo aclimatar la tarima en el garaje o trastero antes de subirla al piso?",
+      "answer": "No sirve de nada. La aclimatación debe hacerse exactamente en las habitaciones donde se va a instalar el suelo, porque el garaje suele ser mucho más frío y húmedo que la vivienda."
+    },
+    {
+      "question": "¿Qué pasa si solo puedo aclimatar 24 horas un suelo laminado?",
+      "answer": "Si la diferencia de temperatura entre el almacén y tu casa es pequeña (por ejemplo, de 17 °C a 21 °C) el riesgo es bajo, pero en invierno con cambios bruscos de más de 10 °C, 24 horas no bastan para estabilizar el centro de las cajas apiladas."
+    },
+    {
+      "question": "¿Se deben mezclar lamas de varias cajas al instalar?",
+      "answer": "Sí, siempre. Una vez empieces a montar y vayas abriendo las cajas una a una, alterna lamas de 3 cajas abiertas a la vez para repartir de forma natural las variaciones sutiles de veta y tono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

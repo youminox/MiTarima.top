@@ -1,0 +1,174 @@
+{
+  "id": 44,
+  "slug": "como-nivelar-suelo-mortero-autonivelante-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Cómo Aplicar Mortero Autonivelante Paso a Paso antes de Tarima",
+  "metaDescription": "Guía completa: limpieza, imprimación, amasado exacto sin exceso de agua, extendido con llana dentada, rodillo de púas y tiempo de secado.",
+  "primaryKeyword": "como aplicar mortero autonivelante paso a paso",
+  "secondaryKeywords": [
+    "proporcion agua pasta niveladora",
+    "puente union imprimacion solera",
+    "pasar rodillo puas autonivelante"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como aplicar mortero autonivelante paso a paso con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Preparación de Soleras",
+    "thicknessOrSpec": "1,6 kg/m² por mm de espesor",
+    "useCase": "Nivelación previa a tarima o SPC"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1090,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para aplicar mortero autonivelante correctamente antes de poner tarima debes aspirar el soporte a fondo, aplicar una imprimación puente de unión según sea absorbente o no, mezclar cada saco de 25 kg con la cantidad exacta de agua indicada por el fabricante (sin pasarte para no debilitar la superficie), extender la pasta con llana dentada o rastrillo y pasar inmediatamente un rodillo de púas para eliminar burbujas de aire.",
+  "comparisonTable": {
+    "caption": "Consumo orientativo, agua de amasado y tiempos de secado por saco de 25 kg",
+    "headers": [
+      "Espesor aplicado",
+      "Rendimiento saco 25 kg",
+      "Consumo aproximado",
+      "Transitable (pisar)",
+      "Secado antes de tarima (20 °C)"
+    ],
+    "rows": [
+      [
+        "2 mm (alisado fino)",
+        "~ 7,5 – 8 m²",
+        "3,2 – 3,4 kg/m²",
+        "3 – 4 horas",
+        "24 horas"
+      ],
+      [
+        "5 mm (nivelación estándar)",
+        "~ 3,0 – 3,1 m²",
+        "8,0 – 8,5 kg/m²",
+        "4 – 6 horas",
+        "48 – 72 horas"
+      ],
+      [
+        "10 mm (relleno alto)",
+        "~ 1,5 m²",
+        "16 – 17 kg/m²",
+        "6 – 8 horas",
+        "5 – 7 días (o secado rápido)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Nivel Láser 360° + Rodillo de Púas para Autonivelante",
+      "badge": "Acabado sin Burbujas",
+      "bestFor": "Marcar cotas exactas de nivel en las paredes y desairear el mortero recién vertido",
+      "priceRange": "22 € – 35 € (rodillo) / 140 € (láser)",
+      "keySpecs": [
+        "Rodillo de púas de poliamida resistente a disolventes con ancho de 250–500 mm",
+        "Púas de 11–14 mm ideales para capas de 2 a 10 mm de autonivelante",
+        "Rosca universal compatible con mango telescópico para no pisar la pasta"
+      ],
+      "pros": [
+        "Elimina el aire atrapado y unifica las líneas de vertido entre cubos distintos",
+        "Evita cráteres y poros superficiales que debilitan el soporte"
+      ],
+      "cons": [
+        "Debe limpiarse con agua abundante justo al terminar antes de que fragüe",
+        "Si se pasa demasiado tarde cuando el mortero empieza a tirar, deja marcas"
+      ],
+      "analysis": "Verter mortero autonivelante con cubo sin desairearlo después deja microburbujas atrapadas y marcas de unión entre amasadas sucesivas. Pasar un rodillo de púas con mango telescópico justo tras extender la pasta rompe la tensión superficial, libera el aire y ayuda a que el mortero fluya formando un plano continuo sin crestas, ahorrando horas de lijado posterior antes de colocar tu suelo laminado o vinílico SPC.",
+      "queryES": "rodillo puas mortero autonivelante",
+      "queryUS": "spiked roller self leveling compound"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limpieza-sellado-juntas-e-imprimacion-obligatoria",
+      "heading": "Paso 1 y 2: Limpieza exhaustiva, sellado de fugas e imprimación",
+      "level": 2,
+      "paragraphs": [
+        "El mortero autonivelante se despega en placas si encuentra polvo suelto, restos de grasa, pintura descascarillada o yeso en la solera. Rasca cualquier pegote con espátula, aspira con aspirador industrial (no basta con barrer) y sella con espuma de poliuretano o masilla acrílica cualquier grieta pasante o hueco bajo rodapiés por donde el mortero líquido pudiera fugarse hacia el piso inferior o a través de tubos.",
+        "Aplica después la imprimación (puente de unión) con rodillo: en soleras porosas de cemento o mortero usa imprimación acrílica concentrada para regular la absorción y evitar que el soporte robe el agua al autonivelante; sobre gres, terrazo o cerámica esmaltada usa imprimación con árido de cuarzo para crear rugosidad mecánica."
+      ]
+    },
+    {
+      "id": "junta-perimetral-y-marcado-de-cotas-con-laser",
+      "heading": "Paso 3: Cinta perimetral de espuma y marcado de cotas",
+      "level": 2,
+      "paragraphs": [
+        "Pega una banda perimetral de espuma de polietileno de 5 a 8 mm de espesor alrededor de todas las paredes y pilares antes de verter. Esta banda cumple dos funciones vitales: absorbe la dilatación térmica de la nueva capa cementosa y evita que el mortero entre en contacto directo con los tabiques de yeso.",
+        "Si vas a corregir un desnivel importante en una habitación grande, proyecta un plano horizontal con un nivel láser 360° y coloca pequeños tacos de nivelación regulables (o tornillos con arandela en el suelo) marcando la altura exacta de vertido para no quedarte corto ni pasarte de espesor."
+      ]
+    },
+    {
+      "id": "regla-de-oro-en-el-amasado-no-anadir-agua-de-mas",
+      "heading": "Paso 4: Amasado exacto (por qué nunca debes añadir agua de más)",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al aplicar autonivelante es añadir medio litro extra de agua «para que corra mejor». El exceso de agua provoca segregación: la arena pesada se hunde al fondo, mientras los aditivos y el agua suben a la superficie formando una costra blanquecina blanda y polvorienta que se deshace al pisar.",
+        "Usa un cubo graduado para medir los litros exactos indicados en el saco (normalmente entre 5,5 y 6,2 litros por cada 25 kg), vierte primero el agua, añade el polvo lentamente mientras bates con mezclador eléctrico helicoidal a bajas revoluciones (400–600 rpm) durante 2–3 minutos, deja reposar 1 minuto y vuelve a batir 30 segundos antes de verter."
+      ],
+      "callout": {
+        "label": "Organización de obra",
+        "text": "Si vas a cubrir más de 15 m², trabaja entre dos personas: una bate cubos sin parar mientras la otra vierte y extiende. Dispones de unos 15–20 minutos de tiempo abierto antes de que empiece el fraguado."
+      }
+    },
+    {
+      "id": "vertido-extendido-y-paso-del-rodillo-de-puas",
+      "heading": "Paso 5: Vertido en franjas, extendido y rodillo de púas",
+      "level": 2,
+      "paragraphs": [
+        "Empieza por la esquina más alejada de la puerta de salida y vierte el mortero en franjas continuas de unos 40–50 cm de ancho. Ayuda al producto a repartirse con una llana dentada de 6–10 mm o un rastrillo regulador de altura, teniendo en cuenta que el autonivelante no se nivela solo por arte de magia si la capa es muy fina (2–3 mm).",
+        "Inmediatamente después de extender cada dos o tres cubos, pasa el rodillo de púas con mango largo en dos direcciones cruzadas (norte-sur y este-oeste). Esto rompe la tensión superficial, elimina las burbujas de aire que crean cráteres al secar y borra la frontera entre un cubo y el siguiente."
+      ],
+      "bullets": [
+        "Usa calzado con suela de púas si necesitas pisar dentro del paño húmedo en salas grandes.",
+        "Cierra ventanas y apaga corrientes de aire directas las primeras 12 horas para evitar fisuras por secado rápido.",
+        "Calcula los m² exactos de tu estancia antes de comprar sacos y tarima en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "tiempo-de-secado-antes-de-instalar-tarima-o-spc",
+      "heading": "Paso 6: Tiempos reales de secado y comprobación antes de poner tarima",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la mayoría de los morteros autonivelantes permiten caminar sobre ellos a las 3 o 4 horas, eso NO significa que estén secos por dentro para encerrarlos debajo de una barrera de vapor y una tarima laminada. Un espesor de 3 mm necesita al menos 24 horas a 20 °C; una capa de 5 a 8 mm puede requerir entre 48 y 72 horas (o 1 día por cada milímetro en condiciones húmedas).",
+        "Si tienes prisa en obra, elige un mortero autonivelante de secado rápido (fragüe rápido certificado para revestimientos a las 24 horas). Antes de extender el plástico antihumedad, comprueba visualmente que no queden manchas oscuras húmedas y verifica la humedad residual si es posible."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprar para nivelar una habitación de 20 m² (capa media 3 mm)",
+    "paragraphs": [
+      "Para 20 m² con un espesor medio de 3 mm necesitarás unos 100 kg de material (4 sacos de 25 kg a razón de 1,6–1,7 kg/m²/mm), 1 garrafa de 5 litros de imprimación adecuada a tu soporte y 1 rollo de banda perimetral.",
+      "Invierte siempre en un mezclador eléctrico potente o alquílalo por un día: mezclar mortero autonivelante con un taladro pequeño quema el motor al tercer saco y deja grumos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo echar mortero autonivelante directamente encima de baldosas viejas?",
+      "answer": "Sí, siempre que las baldosas estén firmemente adheridas (sin piezas huecas al golpear), limpias de grasa y hayas aplicado previamente una imprimación puente de unión específica para soportes no absorbentes."
+    },
+    {
+      "question": "¿Cuántos sacos de autonivelante necesito por metro cuadrado?",
+      "answer": "La referencia estándar es de 1,6 a 1,7 kg de polvo por m² y por cada milímetro de espesor. Un saco de 25 kg cubre aproximadamente 5 m² a 3 mm de grosor o 3 m² a 5 mm."
+    },
+    {
+      "question": "¿Qué pasa si quedan pequeñas crestas o marcas de llana al secar?",
+      "answer": "Una vez seco (a las 12–24 horas), puedes rascar suavemente cualquier rebaba puntual con una espátula rígida o piedra de carburo de silicio antes de aspirar y colocar la tarima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

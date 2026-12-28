@@ -1,0 +1,169 @@
+{
+  "id": 132,
+  "slug": "reparar-baldosas-sueltas-huecas-antes-piso-flotante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Cómo Reparar Baldosas Sueltas o Huecas antes de Poner Tarima",
+  "metaDescription": "Cómo detectar baldosas despegadas dando golpes suaves y consolidarlas con mortero rápido o resina inyectada para evitar hundimientos futuros.",
+  "primaryKeyword": "baldosas huecas sueltas debajo tarima",
+  "secondaryKeywords": [
+    "fijar losa rota antes laminar",
+    "rellenar hueco mortero rapido",
+    "evitar ruidos huecos tarima"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder baldosas huecas sueltas debajo tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Bostik / Sika Resina Epoxi Fluida o Mortero Rápido"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Soporte cerámico, Gres y Terrazo",
+    "thicknessOrSpec": "Detección acústica + consolidación firme",
+    "useCase": "Preparación de soporte previo a tarima o SPC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Instalar tarima laminada o suelo vinílico SPC encima de baldosas sueltas o huecas provoca ruidos de chasquido al pisar y termina partiendo las juntas clic por flexión. Antes de colocar la base aislante, recorre toda la estancia golpeando suavemente las losas con el mango de un destornillador o mazo de goma: las piezas que suenen a hueco y se muevan deben retirarse y rellenarse con mortero rápido, o consolidarse inyectando resina fluida si están firmes pero ahuecadas.",
+  "comparisonTable": {
+    "caption": "Diagnóstico del estado de las baldosas y método de reparación adecuado",
+    "headers": [
+      "Estado detectado en la baldosa",
+      "Riesgo si tapas sin reparar",
+      "Solución recomendada",
+      "Tiempo de secado antes de tarima"
+    ],
+    "rows": [
+      [
+        "Suena maciza y no se mueve",
+        "Ninguno (soporte apto)",
+        "Limpiar, desengrasar y revisar planimetría (< 3 mm / 2 m)",
+        "Inmediato"
+      ],
+      [
+        "Suena a hueco pero no bascula ni cruje",
+        "Bajo-medio; amplifica ruido de pisada",
+        "Taladrar 2 orificios en junta e inyectar resina epoxi/poliuretano fluida",
+        "12–24 horas"
+      ],
+      [
+        "Se mueve, bascula o está partida",
+        "Alto: rompe el sistema clic y hunde el suelo",
+        "Levantar pieza entera, limpiar mortero viejo y rellenar a ras con mortero rápido",
+        "24 horas (mortero rápido)"
+      ],
+      [
+        "Falta una baldosa completa (hueco > 4 mm)",
+        "Crítico: escalón bajo la manta aislante",
+        "Rellenar con pasta niveladora o mortero de reparación con regla",
+        "24–48 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Fix-A-Floor Adhesivo Reparador Inyectable para Baldosas Huecas",
+      "badge": "Solución sin obra",
+      "bestFor": "Consolidar baldosas de gres o mármol ahuecadas sin levantarlas ni hacer polvo",
+      "priceRange": "24 € – 34 €",
+      "keySpecs": [
+        "Resina elastomérica extra-fluida en cartucho estándar de pistola",
+        "Incluye boquilla fina para taladros de 3–5 mm en la lechada",
+        "Curado completo en 24 horas con alta resistencia a compresión"
+      ],
+      "pros": [
+        "Evita picar baldosas intactas que solo han perdido adherencia parcial",
+        "Sin escombros, ruido de radial ni polvo en la vivienda",
+        "Seca ligeramente flexible absorbiendo dilataciones térmicas"
+      ],
+      "cons": [
+        "No sirve si la baldosa está partida en trozos o le falta mortero estructural de más de 1 cm",
+        "Exige broca de diamante o widia fina para perforar la junta"
+      ],
+      "analysis": "Cuando tienes dos o tres baldosas en medio del salón que suenan claramente a tambor hueco al golpearlas pero no están rotas, levantarlas con cincel suele dañar las piezas vecinas y generar un hueco profundo difícil de nivelar. Un adhesivo inyectable fluido como Fix-A-Floor permite perforar dos pequeños orificios en la junta de lechada con broca de 4 mm, aspirar el polvo e inyectar la resina hasta rellenar la cámara de aire inferior. Tras colocar un peso encima durante 24 horas, la losa queda maciza y lista para recibir la manta aislante.",
+      "queryES": "fix a floor adhesivo inyectable baldosas",
+      "queryUS": "fix a floor tile adhesive injection"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-acustica-del-suelo-ceramico",
+      "heading": "Cómo hacer la prueba acústica para detectar baldosas despegadas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pedir materiales o extender la manta, haz una inspección metódica por cuadrículas de toda la habitación. Toma el mango de madera o plástico de un destornillador (o una pelota de golf) y da golpecitos suaves en el centro y las cuatro esquinas de cada baldosa.",
+        "Una losa bien adherida devuelve un sonido seco, agudo y sólido. En cambio, una baldosa despegada del mortero cola produce un sonido grave, sordo y vibrante. Marca todas las piezas sospechosas con cinta de carrocero y pisa con el talón en sus bordes para comprobar si existe movimiento vertical o crujido de arena suelta debajo."
+      ],
+      "bullets": [
+        "Presta especial atención a las zonas de paso frente a puertas, cocinas y ventanales soleados, donde el choque térmico despega más baldosas.",
+        "En terrazas cerradas o pisos antiguos con terrazo sobre cama de arena, el abombamiento suele afectar a grupos de 4 a 8 piezas juntas."
+      ]
+    },
+    {
+      "id": "metodo-1-levantar-y-rellenar-con-mortero",
+      "heading": "Método 1: levantar las piezas móviles y rellenar con mortero rápido",
+      "level": 2,
+      "paragraphs": [
+        "Si la baldosa bascula al pisar, cruje o está fisurada, la única reparación fiable es retirarla. Para no romper las baldosas colindantes al hacer palanca, pasa primero un cúter o una hoja de sierra por la junta de lechada perimetral para cortar la unión.",
+        "Extrae los fragmentos sueltos, aspira a fondo el polvo y los restos de mortero disgregado e imprime el hueco con una imprimación acrílica o agua limpia ligeramente humedecida. Rellena el vacío con mortero de reparación rápida o cemento cola C2TE mezclado espeso, y enrasa perfectamente con una regla metálica apoyada sobre las baldosas sanas contiguas."
+      ],
+      "callout": {
+        "label": "No hace falta poner baldosa nueva",
+        "text": "Si vas a instalar tarima laminada o SPC encima, no necesitas comprar una baldosa de repuesto para tapar el hueco: basta dejar el relleno de mortero rápido completamente a ras (0 mm de escalón) respecto al suelo circundante."
+      }
+    },
+    {
+      "id": "metodo-2-inyeccion-de-resina-sin-levantar",
+      "heading": "Método 2: consolidar baldosas huecas sin picar mediante inyección",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la losa está intacta y a nivel, pero suena hueca en el centro, la técnica de inyección ahorra horas de trabajo sucio. Realiza dos pequeños taladros de 4 mm en las juntas opuestas de la baldosa afectada hasta atravesar la capa de mortero cola y llegar a la cámara hueca.",
+        "Aspira el polvo de los orificios con la boquilla estrecha del aspirador, inyecta la resina fluida por uno de los agujeros hasta que empiece a asomar por el contrario (señal de que el aire ha salido) y coloca un cubo lleno de agua o unas cajas de tarima encima durante 24 horas para asegurar el asiento."
+      ]
+    },
+    {
+      "id": "tolerancias-de-planimetria-y-cejas",
+      "heading": "Cejas entre baldosas y tolerancias reales antes de poner SPC o laminado",
+      "level": 2,
+      "paragraphs": [
+        "Además de fijar las piezas sueltas, comprueba con una regla de aluminio de 2 metros que no existan 'cejas' (escalones entre una baldosa y la siguiente) superiores a 1,5–2 mm ni hundimientos mayores de 3 mm en 2 metros.",
+        "Las juntas anchas de gres rústico (de más de 4–5 mm de ancho y 3 mm de profundidad) también deben emplastecerse con pasta niveladora antes de instalar suelo vinílico SPC fino, ya que de lo contrario las ranuras terminan marcándose por efecto memoria (telegrafiado) en la superficie del vinilo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Materiales básicos para sanear el soporte cerámico",
+    "paragraphs": [
+      "Ten preparado un saco pequeño de 5 kg de mortero de reparación rápida (fragua en 30–60 minutos y admite carga ligera en pocas horas) y una llana lisa para dejar cualquier hueco perfectamente enrasado.",
+      "Si vas a calcular las cajas de tarima después de sanear el suelo, utiliza la calculadora de MiTarima.top para ajustar metros netos y merma sin sorpresas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo tapar una baldosa ligeramente hundida poniendo doble manta aislante solo en esa zona?",
+      "answer": "No. Poner doble capa de espuma blanda en un punto concreto crea un efecto muelle que sobrecarga el sistema clic y acaba partiendo la lengüeta de la lama. Siempre se nivela con mortero o pasta rígida."
+    },
+    {
+      "question": "¿Cuánto tengo que esperar después de rellenar un hueco con mortero rápido?",
+      "answer": "Aunque el mortero rápido permite pisar a las 2–3 horas, conviene esperar 24 horas (y comprobar con higrómetro si el parche es grande) antes de taparlo con barrera de vapor y tarima para no encerrar humedad de amasado."
+    },
+    {
+      "question": "¿El suelo vinílico SPC aguanta mejor las baldosas huecas que el laminado?",
+      "answer": "Al contrario: el SPC suele tener solo 4–5 mm de espesor y un clic más fino, por lo que una baldosa que bascula 2 mm debajo rompe la pestaña mineral del SPC mucho antes que en un laminado HDF de 8–10 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

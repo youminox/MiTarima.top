@@ -1,0 +1,171 @@
+{
+  "id": 240,
+  "slug": "parquet-macizo-vs-multicapa-vs-laminado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Parquet Macizo vs Multicapa vs Tarima Laminada: Comparativa",
+  "metaDescription": "Analizamos estabilidad dimensional, número de lijados posibles según espesor de capa noble, mantenimiento y revalorización real de la vivienda.",
+  "primaryKeyword": "parquet macizo vs multicapa vs tarima laminada",
+  "secondaryKeywords": [
+    "cuantos acuchillados admite multicapa",
+    "vida util madera natural",
+    "revalorizacion vivienda parquet"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder parquet macizo vs multicapa vs tarima laminada con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Madera Maciza vs Multicapa vs Laminado HDF",
+    "thicknessOrSpec": "Estabilidad, Lijados (0 a 6) y Coste Total de Propiedad",
+    "useCase": "Elegir el pavimento óptimo según vivienda, presupuesto y clima"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-28",
+  "publishedAt": "2027-03-28",
+  "updatedAt": "2027-03-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El parquet macizo (14-22 mm de madera noble) dura más de 60 años y admite 4 a 6 acuchillados, pero es el más caro y sensible a cambios de humedad. El parquet multicapa (madera noble de 2,5-4 mm sobre base estabilizadora) ofrece el mismo tacto cálido con mucha mayor estabilidad dimensional y 1-2 acuchillados. La tarima laminada (tablero HDF + melamina AC4/AC5) no se puede lijar, pero resiste mejor arañazos de mascotas, cuesta la mitad y se instala en días.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica integral: parquet macizo, multicapa y tarima laminada",
+    "headers": [
+      "Criterio técnico",
+      "Parquet Macizo",
+      "Parquet Multicapa (Ingeniería)",
+      "Tarima Laminada (AC4 / AC5)"
+    ],
+    "rows": [
+      [
+        "Composición",
+        "100 % madera maciza (14-22 mm)",
+        "Capa noble (2,5-4 mm) + contrachapado/pino",
+        "Papel melamínico + óxido aluminio + HDF"
+      ],
+      [
+        "Estabilidad dimensional",
+        "Media-baja (dilata y contrae más)",
+        "Alta (capas cruzadas compensan tensión)",
+        "Muy alta (núcleo HDF estable)"
+      ],
+      [
+        "Acuchillados posibles",
+        "4 a 6 lijados completos",
+        "1 a 2 lijados (según capa noble)",
+        "0 (no admite lijado)"
+      ],
+      [
+        "Resistencia a arañazos/mascotas",
+        "Media (depende de dureza especie y barniz)",
+        "Media (igual que macizo en superficie)",
+        "Muy alta (AC5 resiste uñas y tacones)"
+      ],
+      [
+        "Compatibilidad suelo radiante",
+        "Limitada (requiere especies estables y <= 15 mm)",
+        "Excelente (especialmente encolado)",
+        "Muy buena (con base PUM baja R)"
+      ],
+      [
+        "Precio orientativo instalado",
+        "70 – 130 €/m²",
+        "50 – 95 €/m²",
+        "22 – 45 €/m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft VLC 800",
+      "badge": "Corte Limpio Laminado",
+      "bestFor": "Instalar tarima laminada AC4/AC5 sin polvo ni ruido en pisos habitados",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Corta tarima laminada de hasta 11 mm de grosor y 465 mm de ancho",
+        "Cuchilla especial dentada de corte por cizallamiento sin serrín",
+        "Tope integrado de 90° y 45° para cortes rápidos en serie"
+      ],
+      "pros": [
+        "Permite montar tú mismo una tarima laminada en un fin de semana sin llenar la casa de polvo",
+        "No requiere electricidad ni cambios frecuentes de discos"
+      ],
+      "cons": [
+        "No sirve para cortar parquet macizo ni multicapa de madera (requieren sierra)"
+      ],
+      "analysis": "Uno de los factores que inclina la balanza hacia la tarima laminada en reformas particulares es la rapidez de montaje frente a la madera maciza o el multicapa encolado. Con una guillotina manual como la Wolfcraft VLC 800 puedes cortar todas las filas rectas de laminado dentro del propio salón sin generar polvo fino de HDF, reduciendo drásticamente el coste total de mano de obra de la reforma.",
+      "queryES": "Wolfcraft VLC 800 guillotina tarima laminada",
+      "queryUS": "Wolfcraft VLC 800 laminate floor cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estabilidad-dimensional-y-clima",
+      "heading": "Estabilidad dimensional: por qué el multicapa desplazó al macizo en obra nueva",
+      "level": 2,
+      "paragraphs": [
+        "La madera maciza es un material vivo higroscópico: absorbe humedad en invierno dilatándose a lo ancho y la pierde con la calefacción en verano contrayéndose. En tarimas macizas muy anchas (18-22 cm), esos movimientos pueden abrir grietas estacionales entre lamas o provocar abarquillado si no se controla la humedad relativa del aire (40-60 %).",
+        "El parquet multicapa resuelve este problema mediante ingeniería de capas cruzadas: pega una lámina superior de roble o nogal de 3-4 mm sobre un tablero contrachapado fenólico de abedul o listones transversales de abeto. Al cruzar la dirección de las fibras a 90°, las tensiones internas se anulan entre sí, permitiendo lamas anchas estables incluso sobre suelo radiante."
+      ]
+    },
+    {
+      "id": "vida-util-y-acuchillados",
+      "heading": "Vida útil real, acuchillados y resistencia al desgaste diario",
+      "level": 2,
+      "paragraphs": [
+        "Si miras únicamente la longevidad estructural, nada iguala al parquet macizo: con 4 a 6 acuchillados espaciados cada 12-15 años, supera fácilmente los 60-80 años de servicio. El multicapa de 3,5 mm de capa noble alcanza 30-45 años con 1 o 2 lijados y algún refresco superficial.",
+        "Sin embargo, en resistencia superficial inmediata a los golpes de juguetes, tacones y uñas de perros grandes, una tarima laminada AC5 de buena calidad aguanta mucho mejor el trote diario sin abollarse ni rayarse. El problema del laminado es que cuando se daña gravemente un borde por agua o pasan 15-20 años, toca sustituir el suelo completo porque no se puede acuchillar."
+      ],
+      "callout": {
+        "label": "Regla práctica de elección",
+        "text": "Si tienes perros grandes, niños pequeños o buscas máximo aguante por euro invertido, la tarima laminada AC5 (o el SPC en zonas húmedas) te dará menos disgustos diarios que un barniz blando sobre pino o roble."
+      }
+    },
+    {
+      "id": "revalorizacion-inmobiliaria",
+      "heading": "Cuánto revaloriza la vivienda cada tipo de suelo",
+      "level": 2,
+      "paragraphs": [
+        "En el mercado inmobiliario de segunda mano y vivienda premium, la madera natural auténtica (ya sea maciza o multicapa de capa noble gruesa) sigue siendo un argumento de venta de alto valor percibido frente al laminado sintético.",
+        "En viviendas de gama media o pisos destinados a alquiler, en cambio, instalar un parquet de 90 €/m² rara vez se recupera en la renta mensual; ahí una tarima laminada estética biselada a 4 lados en tono roble natural ofrece el mejor retorno de inversión. Sea cual sea tu elección, puedes calcular los metros exactos por habitación y su margen de desperdicio en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "resumen-decision-rapida",
+      "heading": "Cuál elegir según tu presupuesto, uso y tipo de vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Resumir la decisión resulta sencillo si priorizas tus tres condicionantes principales:"
+      ],
+      "bullets": [
+        "Elige parquet macizo si buscas una vivienda definitiva de alta gama, quieres estética tradicional encolada o clavada y asumes acuchillar cada 12-15 años.",
+        "Elige parquet multicapa si quieres calidez y olor a madera natural real, pero tienes suelo radiante, lamas anchas o instalación rápida en clic.",
+        "Elige tarima laminada AC4/AC5 si priorizas resistencia a arañazos de mascotas, presupuesto controlado y cero mantenimiento de barnices."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿A simple vista se nota la diferencia entre un buen laminado y un parquet multicapa?",
+      "answer": "Los laminados modernos con poro sincronizado y biselado V4 imitan muy bien la veta a la vista, pero al caminar descalzo y al tacto la diferencia es clara: la madera natural del multicapa resulta más cálida, menos resonante y nunca repite el mismo dibujo de nudo entre lamas."
+    },
+    {
+      "question": "¿Se puede poner parquet multicapa en la cocina?",
+      "answer": "Aunque algunos fabricantes lo permiten si se sellan juntas y se secan salpicaduras al instante, en cocinas de uso intensivo es mucho más seguro optar por suelo vinílico SPC o laminado hidrófugo certificado."
+    },
+    {
+      "question": "¿Qué espesor mínimo de capa noble debe tener un buen parquet multicapa?",
+      "answer": "Exige al menos 2,5 a 3,5 mm de madera noble superior. Los suelos multicapa baratos con apenas 0,6-1,0 mm de chapa fina no admiten ni un solo acuchillado completo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

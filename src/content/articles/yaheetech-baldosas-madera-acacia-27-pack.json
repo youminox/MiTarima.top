@@ -1,0 +1,223 @@
+{
+  "id": 71,
+  "slug": "yaheetech-baldosas-madera-acacia-27-pack",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tarima-exterior-deck",
+  "title": "Yaheetech Pack 27 Baldosas Madera Acacia: Análisis y Prueba",
+  "metaDescription": "Evaluamos el lote de 27 baldosas encajables de acacia Yaheetech (2.43 m²): calidad de la rejilla de polipropileno, drenaje y coste por m².",
+  "primaryKeyword": "yaheetech baldosas acacia opiniones",
+  "secondaryKeywords": [
+    "pack 27 baldosas 2.43 m2 exterior",
+    "losetas madera balcon amazon",
+    "yaheetech deck tiles"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre yaheetech baldosas acacia opiniones",
+  "amazonBrandsModels": [
+    "Yaheetech Acacia 27 Pack",
+    "Deuba Baldosas Acacia 30x30",
+    "Casaria Baldosas WPC 30x30"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Madera Natural de Acacia + Base PP",
+    "thicknessOrSpec": "Pack 27 uds (2,43 m²) / 30x30x2,4 cm",
+    "useCase": "Balcones, terrazas urbanas, duchas exteriores y bordes de spa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1370,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pack de 27 baldosas de madera de acacia Yaheetech cubre exactamente 2,43 m² en formato 30x30 cm y destaca por su relación coste por metro cuadrado muy competitiva frente a packs pequeños de 10 o 11 unidades. La madera de acacia aceitada aporta calidez natural bajo los pies descalzos y la base de polipropileno drena bien el agua, aunque como toda madera natural al sol exige aplicar aceite protector una vez al año para no agrisarse.",
+  "comparisonTable": {
+    "caption": "Yaheetech Acacia 27 Pack frente a Deuba Acacia y baldosas WPC Casaria",
+    "headers": [
+      "Modelo",
+      "Material superficie",
+      "Superficie por pack",
+      "Altura total",
+      "Mantenimiento anual"
+    ],
+    "rows": [
+      [
+        "Yaheetech Acacia 27 Pack",
+        "Madera natural acacia (6 listones)",
+        "2,43 m² (27 piezas)",
+        "24 mm",
+        "Aceite teca/acacia 1 vez/año"
+      ],
+      [
+        "Deuba Baldosas Acacia 30x30",
+        "Madera natural acacia (10–12 listones)",
+        "1 m² o 2 m² (11 / 22 piezas)",
+        "25 mm",
+        "Aceite teca/acacia 1 vez/año"
+      ],
+      [
+        "Casaria Baldosas WPC 30x30",
+        "Composite WPC (sin madera vista)",
+        "1 m² o 2 m² (11 / 22 piezas)",
+        "22 mm",
+        "Solo agua y jabón neutro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yaheetech Pack 27 Baldosas Madera Acacia (30x30 cm)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Renovar balcones y terrazas de 5 a 15 m² con madera natural real al mejor precio por m²",
+      "priceRange": "58 € – 76 € (pack 2,43 m²)",
+      "keySpecs": [
+        "27 losetas de 30 x 30 cm (cobertura total 2,43 m²)",
+        "Espesor total ~24 mm (listones de acacia + rejilla drenante PP)",
+        "Sistema de encaje macho-hembra en los 4 lados (diseño recto o damero)"
+      ],
+      "pros": [
+        "Coste por metro cuadrado muy ajustado al comprar en formato lote grande",
+        "Tacto fresco y natural al sol: no quema los pies como el WPC oscuro o el gres",
+        "Se pueden recortar fácilmente con sierra de calar en las esquinas de bajantes"
+      ],
+      "cons": [
+        "Sin aceitado anual la madera pierde el tono miel y adquiere pátina gris",
+        "Los listones vienen atornillados desde abajo; hay que evitar cortar justo encima de un tornillo"
+      ],
+      "analysis": "El lote de 27 piezas de Yaheetech es uno de los formatos más prácticos para calcular superficies reales de balcones medianos sin quedarse corto con packs pequeños de 1 m². Cada baldosa combina seis listones de madera dura de acacia preaceitados sobre una retícula de polipropileno negro con pestañas de clic perimetrales. Al pisarlas descalzo, la acacia transmite una calidez orgánica que ningún composite sintético imita del todo, y además se calienta mucho menos bajo el sol directo de julio y agosto. La rejilla inferior eleva los listones unos 10–12 mm del suelo de hormigón o cerámica, permitiendo que el agua de lluvia o riego circule hacia el desagüe sin pudrir la madera por contacto permanente con charcos. Eso sí, al recibir el paquete conviene inspeccionar las piezas y aplicar una mano extra de aceite de teca antes del primer verano si la terraza está muy expuesta a la intemperie.",
+      "queryES": "Yaheetech 27 baldosas madera acacia 30x30",
+      "queryUS": "Yaheetech 27 pack acacia wood deck tiles"
+    },
+    {
+      "name": "Deuba Baldosas Madera Acacia 30x30 cm",
+      "badge": "Alternativa Diseño Mosaico",
+      "bestFor": "Quienes prefieren listones más estrechos (mosaico 12 listones) o packs exactos de 1 m²",
+      "priceRange": "28 € – 36 € / m²",
+      "keySpecs": [
+        "Formato 30 x 30 x 2,5 cm",
+        "Disponible en packs de 11 uds (1 m²) o 22 uds (2 m²)",
+        "Certificación de madera FSC según lote"
+      ],
+      "pros": [
+        "Variedad de diseños (6 listones, 12 listones o patrón diagonal)",
+        "Packs de 1 m² cómodos para completar metros sueltos sin sobrante excesivo"
+      ],
+      "cons": [
+        "Ligero sobreprecio por metro cuadrado frente al lote de 27 de Yaheetech",
+        "Mismo requisito de mantenimiento periódico con aceite"
+      ],
+      "analysis": "Las baldosas de acacia Deuba son el rival directo de Yaheetech en Amazon Europa. A nivel de madera y rejilla plástica ofrecen un rendimiento muy parecido, destacando Deuba por ofrecer más variantes estéticas (como el patrón de 12 listones finos o en espiga) y formatos de 1 m² que ayudan a ajustar compras pequeñas. Si te gusta el diseño clásico de 6 listones paralelos y buscas cubrir más de 5 m² gastando menos, el pack de 27 de Yaheetech suele salir más económico.",
+      "queryES": "Deuba baldosas madera acacia 30x30",
+      "queryUS": "Deuba acacia wood deck tiles"
+    },
+    {
+      "name": "Casaria Baldosas Exterior WPC 30x30 cm",
+      "badge": "Alternativa Cero Mantenimiento",
+      "bestFor": "Terrazas sin techo donde no quieres aplicar aceite protector nunca",
+      "priceRange": "32 € – 46 € / m²",
+      "keySpecs": [
+        "Compuesto WPC (fibras de madera + polímero plástico)",
+        "Sin astillas ni necesidad de barniz o aceite",
+        "Base de polipropileno con clic compatible"
+      ],
+      "pros": [
+        "Olvídate de lijar o aceitado anual: solo manguera y cepillo",
+        "Color más estable a lo largo de los años frente a la lluvia"
+      ],
+      "cons": [
+        "Los tonos antracita o marrón oscuro alcanzan mayor temperatura al sol",
+        "Aspecto algo más uniforme y menos natural que la acacia maciza"
+      ],
+      "analysis": "Si sabes que no vas a sacar una brocha una vez al año para nutrir la madera, las losetas Casaria de WPC son la alternativa lógica frente a Yaheetech. Sacrifican el tacto fresco y la veta irrepetible de la acacia natural a cambio de cero mantenimiento químico y resistencia total a la humedad continuada junto a piscinas o jardineras.",
+      "queryES": "Casaria baldosas exterior WPC 30x30",
+      "queryUS": "Casaria WPC interlocking deck tiles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calidad-de-acacia-y-rejilla-pp",
+      "heading": "Construcción de la loseta: madera de acacia y base de polipropileno",
+      "level": 2,
+      "paragraphs": [
+        "La acacia es una madera frondosa de densidad media-alta (en torno a 650–750 kg/m³) muy utilizada en mobiliario de jardín por su contenido natural en aceites y taninos que repelen la humedad mejor que el pino tratado. En las baldosas Yaheetech, cada pieza lleva 6 listones cepillados y ligeramente biselados atornillados desde la cara inferior a la parrilla plástica.",
+        "La base de polipropileno negro incorpora pequeños tacos de apoyo que reparten el peso de sillas y mesas de terraza, mientras los anclajes laterales macho-hembra permiten unir las piezas a presión con la mano o un toque suave de pie."
+      ],
+      "bullets": [
+        "Patrón alternable: puedes colocar todas las piezas paralelas o girarlas 90° en damero",
+        "Canales inferiores abiertos que evitan charcos estancados bajo la madera",
+        "Altura total de 24 mm: comprueba la holgura bajo la hoja de la puerta del balcón"
+      ]
+    },
+    {
+      "id": "instalacion-y-recortes-perimetrales",
+      "heading": "Montaje en una tarde y cómo hacer recortes en esquinas",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas pegamento ni tornillos al suelo. Empieza siempre desde una esquina visible y recta del balcón, dejando unos 5 a 10 mm de margen contra la pared para ventilación y dilatación de la madera.",
+        "Cuando llegues a un pilar, desagüe o pared fuera de escuadra, marca la línea de corte sobre la baldosa. Utiliza una sierra de calar para cortar tanto los listones de acacia como la rejilla plástica inferior a la vez, comprobando antes por debajo que la línea de corte no pasa justo por encima de uno de los tornillos de fijación."
+      ],
+      "callout": {
+        "label": "Consejo de montaje",
+        "text": "Si al recortar una loseta algún extremo de listón queda suelto sin tornillo que lo sujete a la rejilla, fíjalo por debajo con un tornillo corto de acero inoxidable o una gota de adhesivo de polímero MS."
+      }
+    },
+    {
+      "id": "mantenimiento-y-envejecimiento",
+      "heading": "Cómo evitar que la acacia se ponga gris y pierda tono",
+      "level": 2,
+      "paragraphs": [
+        "Aunque las baldosas Yaheetech llegan ligeramente aceitadas de fábrica, el sol directo y la lluvia lavan esa protección superficial en los primeros 4 a 6 meses. Si no haces nada, la acacia pasará de un tono miel cálido a un gris plateado natural.",
+        "Para mantener el color original y evitar pequeñas grietas por resecamiento, limpia las losetas con agua y jabón neutro al llegar la primavera y aplica una capa fina de aceite de teca o protector UV para exteriores con brocha o rodillo."
+      ]
+    },
+    {
+      "id": "drenaje-y-limpieza-del-soporte",
+      "heading": "Limpieza periódica debajo de las baldosas",
+      "level": 2,
+      "paragraphs": [
+        "En balcones con árboles cercanos o polvo urbano, es normal que pasados unos meses se acumulen hojas secas o tierra bajo la rejilla de polipropileno.",
+        "La gran ventaja de este sistema encajable frente a una tarima atornillada es que puedes desencajar un tramo de 4 o 6 losetas en dos minutos, pasar la manguera o el aspirador por el suelo original y volver a encajarlas."
+      ]
+    },
+    {
+      "id": "para-quien-son-recomendables",
+      "heading": "Cuándo comprar el pack de 27 Yaheetech y cuándo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Es una compra sobresaliente para terrazas de piso de alquiler (te las llevas si te mudas), balcones cubiertos o semicubiertos y zonas de descanso alrededor de jacuzzis hinchables.",
+        "Evítalas si el suelo base tiene baches grandes o pendientes irregulares muy pronunciadas (la rejilla rígida bailará) o si quieres un pavimento 100 % libre de mantenimiento anual."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular cuántos packs de 27 unidades necesitas",
+    "paragraphs": [
+      "Un pack de Yaheetech trae 27 baldosas y cubre 2,43 m² teóricos (0,09 m² por cada loseta de 30x30 cm). Divide los metros cuadrados de tu balcón entre 2,43 y redondea siempre al alza para tener piezas de repuesto para los recortes perimetrales.",
+      "Antes de confirmar el pedido, mide la distancia libre entre el suelo actual y la parte inferior de la puerta de salida a la terraza: necesitas al menos 26–28 mm libres para que la puerta abra sin rozar sobre los 24 mm de la baldosa."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se pueden colocar directamente sobre césped o tierra?",
+      "answer": "No es recomendable. La rejilla de polipropileno necesita una base firme y drenante como hormigón, baldosa cerámica o grava compactada muy lisa; sobre tierra blanda se hundirán de forma desigual."
+    },
+    {
+      "question": "¿Resbalan cuando están mojadas?",
+      "answer": "Los listones tienen un ligero ranurado o textura natural de madera que ofrece buen agarre con calzado o pie descalzo, aunque como cualquier madera exterior conviene limpiar el verdín si están en zona muy sombría."
+    },
+    {
+      "question": "¿Cuántos packs necesito para un balcón de 6 m²?",
+      "answer": "Con 2 packs cubres 4,86 m², así que para 6 m² necesitarás 3 packs (7,29 m² en total), quedándote margen suficiente para los cortes contra paredes y bajantes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

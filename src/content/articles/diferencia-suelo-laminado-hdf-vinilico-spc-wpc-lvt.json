@@ -1,0 +1,168 @@
+{
+  "id": 160,
+  "slug": "diferencia-suelo-laminado-hdf-vinilico-spc-wpc-lvt",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Diferencia entre Suelo Laminado HDF, Vinílico SPC, WPC y LVT",
+  "metaDescription": "Guía definitiva para no confundir núcleos: qué ofrece cada tecnología en impermeabilidad, estabilidad al sol, acústica, tacto y precio.",
+  "primaryKeyword": "diferencia suelo laminado spc wpc lvt",
+  "secondaryKeywords": [
+    "que es suelo spc stone plastic composite",
+    "laminado vs vinilico diferencias tecnicas",
+    "tabla comparativa pavimentos"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder diferencia suelo laminado spc wpc lvt con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado HDF, Vinílico SPC, WPC y LVT",
+    "thicknessOrSpec": "Núcleos 2–12 mm · Agua, sol, acústica y resistencia",
+    "useCase": "Comparativa técnica definitiva antes de elegir pavimento"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre estos cuatro suelos está en su núcleo: el laminado HDF usa fibra de madera prensada (muy cálido y resistente al rayado AC5, pero sensible al agua estancada), el SPC combina polvo mineral de piedra y PVC (rígido, 100 % impermeable y estable al sol), el WPC mezcla fibra de madera espumada y PVC (más grueso y silencioso pero menos rígido que el SPC) y el LVT es vinilo flexible fino (ideal encolado o autoadhesivo).",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre núcleos de suelo laminado HDF y vinílicos SPC, WPC y LVT",
+    "headers": [
+      "Tecnología de núcleo",
+      "Grosor habitual",
+      "Impermeabilidad",
+      "Estabilidad al sol",
+      "Confort acústico / pisada",
+      "Precio medio material"
+    ],
+    "rows": [
+      [
+        "Laminado HDF (AC4/AC5)",
+        "7 – 12 mm",
+        "Baja-Media (hidrófugo solo 24–72 h)",
+        "Muy alta",
+        "Cálido; algo ruidoso sin buena base",
+        "14 € – 28 € / m²"
+      ],
+      [
+        "Vinílico SPC (Piedra + PVC)",
+        "4 – 6,5 mm",
+        "100 % impermeable",
+        "Alta (soporta ventanales)",
+        "Firme y denso (mejor con IXPE)",
+        "24 € – 38 € / m²"
+      ],
+      [
+        "Vinílico WPC (Madera + PVC)",
+        "5,5 – 8 mm",
+        "100 % impermeable",
+        "Media (sensible a calor >40 °C)",
+        "Muy silencioso y mullido al pisar",
+        "28 € – 42 € / m²"
+      ],
+      [
+        "Vinílico LVT flexible",
+        "2 – 4,5 mm",
+        "100 % impermeable",
+        "Baja-Media (calca juntas si no se alisa)",
+        "Silencioso y fino (no roza puertas)",
+        "16 € – 30 € / m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gerflor Senso Clic 30 / Premium (SPC Rígido) o VEVOR SPC 5 mm",
+      "badge": "Estándar impermeable actual",
+      "bestFor": "Viviendas completas incluyendo cocina y baño sin juntas de transición",
+      "priceRange": "24 € – 40 € / m²",
+      "keySpecs": [
+        "Núcleo mineral SPC resistente a la humedad al 100 %",
+        "Capa de desgaste transparente de 0,30 a 0,55 mm para tránsito intenso",
+        "Instalación rápida con sistema clic sobre cerámica existente"
+      ],
+      "pros": [
+        "Combina estética de madera mate con resistencia total al agua",
+        "No requiere lijar puertas si tiene 4,5–5 mm de espesor total"
+      ],
+      "cons": [
+        "Exige una solera plana (desniveles <= 2 mm en 2 m) para no forzar el clic"
+      ],
+      "analysis": "Si dudas entre laminado tradicional y vinílico para poner el mismo suelo en salón, pasillo y cocina abierta, el núcleo SPC ha desplazado prácticamente al WPC y al LVT de clic gracias a su mayor densidad mineral (alrededor de 2.000 kg/m³). Resiste mejor las patas de muebles pesados y los cambios de temperatura junto a ventanales sin abarquillarse.",
+      "queryES": "suelo vinilico spc clic",
+      "queryUS": "spc rigid core vinyl plank flooring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "suelo-laminado-hdf-pros-contras",
+      "heading": "Suelo laminado HDF: el rey del rayado y la calidez en zonas secas",
+      "level": 2,
+      "paragraphs": [
+        "El laminado no es madera maciza ni plástico: su núcleo es un tablero de fibras de madera de alta densidad (HDF, en torno a 850–900 kg/m³) prensado con resinas, coronado por un papel decorativo y una capa superior de melamina con óxido de aluminio (clasificación AC4 o AC5 según norma EN 13329).",
+        "Esa capa superficial lo hace mucho más resistente a los arañazos de mascotas, juguetes y arrastre de sillas que cualquier suelo vinílico. Sin embargo, al ser madera prensada, si sufre una fuga de lavadora o agua estancada en un baño, el tablero absorbe humedad por las juntas y se hincha de forma irreversible."
+      ],
+      "bullets": [
+        "Mejor opción si buscas relación dureza-precio en dormitorios y salones secos.",
+        "Tacto más cálido al caminar descalzo sobre forjados fríos.",
+        "Existen laminados hidrófugos (sellado de cantos) que aguantan derrames superficiales 24–72 h, pero siguen sin ser inmunes a inundaciones."
+      ],
+      "callout": {
+        "label": "Regla práctica",
+        "text": "Si tienes perros grandes de más de 25 kg en un salón seco, un laminado AC5 de 10 mm resiste los arañazos de uñas mucho mejor que un vinílico económico."
+      }
+    },
+    {
+      "id": "vinilico-spc-vs-wpc-nucleos-rigidos",
+      "heading": "SPC (Stone Plastic Composite) vs WPC (Wood Plastic Composite)",
+      "level": 2,
+      "paragraphs": [
+        "Ambos son suelos vinílicos rígidos de instalación flotante en clic y ambos son 100 % resistentes al agua, pero su receta interna cambia por completo su comportamiento. El WPC mezcla PVC con fibra de madera y agentes espumantes, creando un núcleo más grueso (5,5 a 8 mm), ligero y ligeramente elástico que amortigua el ruido de pisada.",
+        "El SPC sustituye la madera por un 65 %–75 % de polvo de piedra caliza (carbonato cálcico) mezclado con PVC virgen. El resultado es un núcleo mucho más fino (4 a 5 mm), ultradenso y rígido que no se hunde bajo muebles pesados, transmite mejor el calor del suelo radiante y sufre mucha menos dilatación térmica cuando le da el sol directo."
+      ]
+    },
+    {
+      "id": "lvt-flexible-encolado-autoadhesivo",
+      "heading": "LVT flexible (Glue-Down y autoadhesivo): cuándo sigue teniendo sentido",
+      "level": 2,
+      "paragraphs": [
+        "El LVT (Luxury Vinyl Tile) tradicional es flexible y mide entre 2 y 3 mm de espesor. Aunque en formato clic ha perdido terreno frente al SPC porque el calor del sol lo ablandaba y abría las juntas, en formato encolado o autoadhesivo sigue siendo imbatible en dos escenarios: reformas donde no puedes subir la altura del suelo ni 4 mm (puertas blindadas sin margen) y locales comerciales con tráfico extremo de carritos donde el suelo pegado no tiene juntas flotantes que puedan partir."
+      ]
+    },
+    {
+      "id": "como-decidir-segun-tu-vivienda",
+      "heading": "Guía rápida para elegir el pavimento exacto según tu estancia",
+      "level": 2,
+      "paragraphs": [
+        "No existe un único suelo perfecto para todas las casas. Elige laminado HDF AC5 de 8–10 mm si priorizas presupuesto contenido, resistencia máxima a rayazos y calidez en habitaciones secas. Elige SPC de 5 mm con base IXPE si vas a cubrir baños, cocinas o toda la casa en continuo sin miedo al agua.",
+        "Y si quieres ajustar exactamente cuántas cajas y metros de base aislante necesitas según el ancho de lama de tu elección, utiliza la Calculadora de MiTarima.top para obtener el desglose con merma incluida antes de comprar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El suelo vinílico SPC se raya más fácil que una tarima laminada AC5?",
+      "answer": "Sí, en igualdad de condiciones la capa de melamina con óxido de aluminio de un laminado AC5 es más dura frente a arena en las suelas o uñas de perro que el poliuretano de la capa de uso de un vinilo SPC."
+    },
+    {
+      "question": "¿Qué significa que un SPC tenga capa de uso de 0,30 mm o 0,55 mm?",
+      "answer": "Es el grosor de la película transparente superior que protege el dibujo decorativo. 0,30 mm (12 mil) basta para uso doméstico; 0,55 mm (22 mil) está pensado para uso comercial intenso o viviendas con mucho trasiego."
+    },
+    {
+      "question": "¿Cuál es más silencioso al pisar con tacones o zapatos duros?",
+      "answer": "El WPC y el LVT flexible pegado son los más silenciosos al pisar. El SPC con base IXPE integrada ocupa un buen término medio, mientras que el laminado HDF suena hueco si no pones debajo una base acústica densa de calidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "id": 100,
+  "slug": "solucionar-humedad-capilaridad-plantas-bajas-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Humedad por Capilaridad en Plantas Bajas: Qué Suelo Poner",
+  "metaDescription": "Cómo diagnosticar humedad ascendente en bajos o sótanos, cuándo aplicar barrera de vapor epoxi y por qué el SPC supera al HDF en estos casos.",
+  "primaryKeyword": "humedad capilaridad debajo tarima planta baja",
+  "secondaryKeywords": [
+    "sotano poner suelo vinilico o laminado",
+    "barrera epoxi antihumedad solera",
+    "evitar moho bajo tarima"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder humedad capilaridad debajo tarima planta baja con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Plantas bajas, Sótanos y Garajes",
+    "thicknessOrSpec": "Resina Epoxi + Vinílico SPC rígido",
+    "useCase": "Control de humedad ascendente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si tienes humedad por capilaridad en una planta baja o sótano (> 2,5 % CM en cemento), nunca instales suelo laminado HDF ni parquet de madera porque absorberán el vapor y se abombarán. La solución segura es bloquear la subida de agua con dos manos de imprimación epoxi barrera de vapor sobre el hormigón lijado (o lámina impermeable drenante) y colocar encima un suelo vinílico SPC de núcleo mineral 100 % impermeable con rodapiés de PVC.",
+  "comparisonTable": {
+    "caption": "Comportamiento de distintos pavimentos ante humedad ascendente por capilaridad en bajos",
+    "headers": [
+      "Tipo de pavimento",
+      "Resistencia a humedad inferior",
+      "Riesgo de hinchazón / abombamiento",
+      "Viabilidad en planta baja húmeda"
+    ],
+    "rows": [
+      [
+        "Parquet madera maciza / multicapa",
+        "Muy baja",
+        "Crítico (se arquea y pudre)",
+        "Prohibido sin impermeabilización estructural"
+      ],
+      [
+        "Suelo laminado HDF (incluso hidrófugo)",
+        "Baja (el núcleo es fibra de madera)",
+        "Muy alto en testas y perímetro",
+        "No recomendado sobre capilaridad activa"
+      ],
+      [
+        "Vinílico SPC clic núcleo mineral",
+        "Muy alta (núcleo PVC + piedra caliza)",
+        "Cero hinchazón del material",
+        "Óptimo tras tratar el soporte (evita moho bajo el film)"
+      ],
+      [
+        "Loseta vinílica autoadhesiva",
+        "Media-baja (falla la cola)",
+        "Se despegan esquinas por presión de vapor",
+        "No recomendada en soleras húmedas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klein Tools ET140",
+      "badge": "Diagnóstico Previo Clave",
+      "bestFor": "Detectar humedad ascendente en soleras y en la parte baja de tabiques antes de elegir pavimento",
+      "priceRange": "48 € – 65 €",
+      "keySpecs": [
+        "Escaneo inductivo no destructivo hasta 19 mm de profundidad",
+        "Modos específicos para mampostería/hormigón y placa de yeso",
+        "Alarma sonora y barra gráfica para delimitar focos húmedos"
+      ],
+      "pros": [
+        "Permite comprobar en minutos si la humedad sube por el suelo o baja por las paredes",
+        "Evita taladrar o dañar baldosas existentes durante el diagnóstico"
+      ],
+      "cons": [
+        "En hormigón ofrece lectura relativa orientativa (confirmar con plástico 48 h)",
+        "No sustituye al tratamiento impermeabilizante del soporte"
+      ],
+      "analysis": "Antes de gastar dinero en tarima para un bajo o sótano, necesitas saber si el problema es capilaridad del terreno o condensación puntual. El Klein Tools ET140 en modo Masonry permite escanear tanto la losa del suelo como los primeros 50 cm de los muros perimetrales, identificando exactamente hasta dónde asciende el agua para dimensionar la barrera de vapor y el tipo de rodapié necesario.",
+      "queryES": "Klein Tools ET140 medidor humedad",
+      "queryUS": "Klein Tools ET140 pinless moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-diagnosticar-capilaridad-frente-a-condensacion",
+      "heading": "Cómo saber si tu planta baja sufre capilaridad real o condensación superficial",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir el suelo, distingue dos patologías muy distintas. La condensación ocurre cuando el aire cálido interior choca con una losa fría sin aislar en invierno, mojando la superficie de forma uniforme. La capilaridad, en cambio, es agua líquida y vapor del subsuelo que asciende por los poros del hormigón desde la cimentación.",
+        "Los síntomas delatadores de capilaridad son manchas oscuras persistentes en juntas de baldosas, eflorescencias blancas (salitre) en los primeros 30–60 cm de las paredes junto al suelo, pintura abombada en la parte baja y una prueba positiva de plástico sellado (gotas de agua bajo un polietileno pegado 48 horas con cinta americana). Si además el suelo huele a tierra húmeda al levantar una alfombra, tienes humedad ascendente activa."
+      ],
+      "bullets": [
+        "Salitre blanco o pintura descascarillada en la parte baja del muro = capilaridad segura.",
+        "Solo humedad en esquinas frías tras ducharse o cocinar = condensación por falta de ventilación/aislamiento."
+      ]
+    },
+    {
+      "id": "por-que-spc-gana-al-laminado-en-bajos",
+      "heading": "Por qué el vinílico SPC supera al laminado HDF (incluso a los hidrófugos)",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores caen en el error de instalar un suelo laminado «resistente al agua 72 horas» en un sótano húmedo pensando que resistirá la capilaridad. Es un fallo grave: esos laminados llevan un tratamiento hidrófugo en el bisel superior para aguantar salpicaduras desde arriba, pero su núcleo sigue siendo tablero de fibras de madera (HDF) y su cara inferior es igual de vulnerable al vapor constante desde abajo.",
+        "El suelo vinílico SPC (Stone Plastic Composite) está fabricado con polvo de piedra caliza y PVC virgen, sin fibras vegetales ni madera. Por tanto, es dimensionalmente estable y 100 % imputrescible aunque esté en contacto con ambientes húmedos: jamás se hinchará ni levantará por absorción de agua. Además, al combinarlo con rodapiés de PVC blanco en lugar de MDF (que es cartón prensado y se hincha en bajos húmedos), eliminas todos los materiales orgánicos del perímetro."
+      ]
+    },
+    {
+      "id": "barrera-vapor-epoxi-y-laminas-drenantes",
+      "heading": "Cómo preparar el soporte: barrera de vapor epoxi o lámina nodular con microventilación",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el SPC no se pudra, colocarlo directamente encima de una solera que suda agua sin tratarla creará una cámara estanca llena de agua estancada, moho negro y mal olor que saldrá por las juntas de dilatación. Tienes dos soluciones técnicas fiables según la gravedad de la humedad.",
+        "Si la humedad residual está entre el 2,5 % y el 4,5 % CM sin encharcamiento líquido, lija o granalla el hormigón para abrir el poro y aplica dos manos cruzadas de imprimación epoxi bicomponente antihumedad (barrera de vapor química) respetando los gramos por m² del fabricante. Si el sótano tiene humedad intensa o presión hidrostática, la solución más inteligente es instalar primero una lámina drenante/ventilada con nódulos (tipo membrana alveolar fina o sistema de cámara de aire de 5–7 mm) conectada a una mínima rejilla perimetral oculta bajo rodapié ventilado, y colocar encima un tablero hidrofugado o el pavimento rígido."
+      ],
+      "callout": {
+        "label": "No encierres la humedad solo con un plástico fino",
+        "text": "Un film de polietileno de 200 micras protege el laminado en soleras casi secas (2,0–2,5 % CM), pero en capilaridad real empuja la humedad hacia los tabiques acelerando el salitre en las paredes."
+      }
+    },
+    {
+      "id": "atencion-al-reverso-ixpe-y-rodapies-pvc",
+      "heading": "Cuidado con la base aislante y los rodapiés en plantas bajas",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a poner SPC en una planta baja previamente sellada con epoxi o barrera de vapor certificada (SD > 75 m), elige un SPC con base IXPE de célula cerrada o una manta de poliuretano mineral (PUM) de 1,5 mm con barrera antivapor integrada. Evita bases orgánicas de fibra de madera o corcho en sótanos, ya que pueden desarrollar hongos si falla el sellado.",
+        "Igualmente importante es el zócalo: sustituye el clásico rodapié de MDF lacado por rodapié de PVC macizo o polímero rígido HDPS pegado con polímero MS. Si hay restos de humedad en la parte baja de la pared, el MDF se hinchará en meses como una esponja, mientras que el PVC permanecerá intacto."
+      ]
+    },
+    {
+      "id": "calculo-materiales-reforma-planta-baja",
+      "heading": "Planifica tu reforma en planta baja con las medidas exactas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar el pavimento SPC, las resinas epoxi y los rodapiés de PVC, mide cada estancia de la planta baja y calcula las cajas exactas con su porcentaje de merma en la Calculadora de MiTarima.top.",
+        "Recuerda dejar una junta de dilatación perimetral de 8 a 10 mm en todo el contorno para que el suelo trabaje libre y permita cierta respiración perimetral."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist en 4 pasos antes de poner suelo en un bajo o sótano",
+    "paragraphs": [
+      "1) Haz la prueba del plástico sellado 48 horas y revisa el pie de los muros con medidor de humedad. 2) Si hay capilaridad activa, trata primero el soporte con resina epoxi barrera de vapor o lámina ventilada.",
+      "3) Elige suelo vinílico SPC clic de 5–6 mm (evita laminado HDF y tarima maciza). 4) Remata siempre con rodapié de PVC o polímero impermeable pegado con adhesivo MS."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner tarima laminada hidrófuga en un sótano si pongo plástico debajo?",
+      "answer": "Es arriesgado si hay capilaridad real. El plástico bloquea el paso directo, pero la humedad sigue subiendo por las paredes y acumulándose bajo el plástico, pudiendo entrar por los bordes de dilatación hacia el tablero HDF."
+    },
+    {
+      "question": "¿El suelo vinílico SPC se despega o abomba si hay humedad debajo?",
+      "answer": "El material SPC clic flotante no se hincha ni se pudre con el agua. Sin embargo, si no sellas la humedad del soporte con epoxi o barrera de vapor, puede aparecer moho y mal olor debajo de las lamas."
+    },
+    {
+      "question": "¿Cuánto cuesta aplicar una barrera de vapor epoxi antes de poner el suelo?",
+      "answer": "El material bicomponente epoxi suele rondar entre 12 € y 22 € por metro cuadrado (para dos manos), a lo que hay que sumar el lijado/preparación previa del hormigón si tenía pintura o cola vieja."
+    },
+    {
+      "question": "¿Qué rodapié debo poner si las paredes tienen algo de humedad abajo?",
+      "answer": "Rodapié de PVC blanco o de poliestireno extruido de alta densidad (HDPS), fijado con adhesivo polímero MS resistente a la humedad. Nunca uses rodapié de MDF en paredes con capilaridad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

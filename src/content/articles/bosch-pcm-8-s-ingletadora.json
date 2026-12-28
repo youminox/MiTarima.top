@@ -1,0 +1,212 @@
+{
+  "id": 173,
+  "slug": "bosch-pcm-8-s-ingletadora",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-corte-tarima",
+  "title": "Bosch PCM 8 S: Análisis de la Ingletadora Telescópica",
+  "metaDescription": "Análisis detallado de la Bosch PCM 8 S para cortes transversales precisos en suelo laminado, parquet multicapa y zócalos blancos.",
+  "primaryKeyword": "bosch pcm 8 s analisis",
+  "secondaryKeywords": [
+    "ingletadora telescopica bosch",
+    "cortar tarima flotante inglete",
+    "sierra ingletadora 1200w"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre bosch pcm 8 s analisis",
+  "amazonBrandsModels": [
+    "Bosch PCM 8 S",
+    "Einhell TC-SM 2131/1 Dual",
+    "Bosch GCM 8 SJL"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Herramienta de Corte de Precisión",
+    "thicknessOrSpec": "1200 W | Disco 216 mm | Capacidad corte 65 x 220 mm",
+    "useCase": "Cortes limpios en lamas anchas, parquet y rodapiés a 45°"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-23",
+  "publishedAt": "2027-02-23",
+  "updatedAt": "2027-02-23",
+  "readTime": "7 min de lectura",
+  "wordCount": 1320,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Bosch PCM 8 S es una ingletadora telescópica de 1200 W con disco de 216 mm pensada para reformas domésticas exigentes donde necesitas cortar lamas anchas de tarima (hasta 220 mm), parquet multicapa y rodapiés altos a 45° con gran precisión. Frente a una guillotina manual, permite hacer ingletes impecables en zócalos y perfiles de aluminio, aunque genera más polvo de serrín y exige cambiar el disco de serie por uno de 48-60 dientes para evitar astillados.",
+  "comparisonTable": {
+    "caption": "Bosch PCM 8 S frente a sus alternativas directas para instalar tarima y rodapiés",
+    "headers": [
+      "Modelo",
+      "Potencia / Disco",
+      "Ancho máx. corte (90°)",
+      "Peso",
+      "Perfil recomendado"
+    ],
+    "rows": [
+      [
+        "Bosch PCM 8 S",
+        "1200 W / 216 mm",
+        "220 mm (65 mm alto)",
+        "15,5 kg",
+        "Bricolaje avanzado y reforma integral"
+      ],
+      [
+        "Einhell TC-SM 2131/1 Dual",
+        "1800 W / 210 mm",
+        "310 mm (62 mm alto)",
+        "11,0 kg",
+        "Presupuesto ajustado y lamas muy anchas"
+      ],
+      [
+        "Bosch GCM 8 SJL",
+        "1600 W / 216 mm",
+        "312 mm (70 mm alto)",
+        "17,3 kg",
+        "Instalador profesional diario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch PCM 8 S",
+      "badge": "Equilibrio Precisión-Tamaño",
+      "bestFor": "Instalar laminado, parquet, mamperlanes de escalera y rodapiés lacados en casa",
+      "priceRange": "225 € – 275 €",
+      "keySpecs": [
+        "Motor de 1200 W a 4800 rpm con disco de 216 mm (eje 30 mm)",
+        "Capacidad de corte a 90° de 65 x 220 mm gracias al carro telescópico",
+        "Láser de línea integrado, extensiones laterales y mordaza de sujeción rápida"
+      ],
+      "pros": [
+        "Guías telescópicas suaves sin holguras apreciables en cortes a 45°",
+        "Base compacta manejable para trabajar dentro de habitaciones",
+        "Incluye tope de profundidad útil para hacer rebajes o canales"
+      ],
+      "cons": [
+        "Ancho máximo de 220 mm: si compras lamas extra-anchas de 240 mm, deberás girar la pieza",
+        "El disco de 40 dientes de fábrica es algo basto para rodapié blanco lacado"
+      ],
+      "analysis": "La Bosch PCM 8 S ocupa el punto dulce para quien va a instalar el suelo de toda su vivienda y quiere que los encuentros de los rodapiés en las esquinas queden milimétricos. Al ser telescópica, la cabeza se desliza sobre dos barras horizontales, permitiendo cortar de una sola pasada lamas estándar de 190-200 mm de ancho (y hasta 220 mm) o listones de madera maciza de 65 mm de grosor. Su láser integrado marca con claridad dónde morderá el diente en cortes transversales rápidos, y las alas extensibles laterales con tope te permiten repetir la misma medida en varios peldaños o zócalos sin medir cada pieza. Su punto débil en comparación con máquinas de gama azul profesional es que el ancho de corte se queda en 220 mm (justo para lamas XL de 24 cm) y que su bolsa recogepolvo solo retiene una parte del serrín fino de HDF; conectarla a un aspirador de taller transforma por completo la limpieza en obra.",
+      "queryES": "Bosch PCM 8 S ingletadora telescopica",
+      "queryUS": "Bosch sliding miter saw 8.5 inch"
+    },
+    {
+      "name": "Einhell TC-SM 2131/1 Dual",
+      "badge": "Mejor Capacidad Económica",
+      "bestFor": "Presupuestos ajustados o lamas muy anchas de más de 240 mm",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Motor de 1800 W con disco de 210 mm",
+        "Gran capacidad de corte transversal hasta 310 mm de ancho",
+        "Cabezal inclinable hacia ambos lados (dual) para ingletes complejos"
+      ],
+      "pros": [
+        "Corta lamas extra-anchas de 240-300 mm de una sola pasada",
+        "Precio muy inferior al de la gama verde o azul de Bosch"
+      ],
+      "cons": [
+        "Menor rigidez en los topes de ángulo y guías que requieren calibración inicial",
+        "Acabados plásticos más sencillos en la mordaza y las extensiones"
+      ],
+      "analysis": "Si tu suelo tiene lamas formato XL de 240 o 280 mm de ancho y quieres hacer los cortes de una pasada sin gastar más de 200 euros, la Einhell TC-SM 2131/1 Dual ofrece unos impresionantes 310 mm de recorrido. Sin embargo, en el ajuste fino de ingletes a 45° para rodapiés lacados blancos —donde medio grado de error abre una rendija visible—, la estabilidad de la mesa y la suavidad del carro de la Bosch PCM 8 S ofrecen mayor repetibilidad sin estar reajustando la escuadra.",
+      "queryES": "Einhell TC-SM 2131/1 Dual ingletadora",
+      "queryUS": "Einhell sliding compound miter saw 8-1/4"
+    },
+    {
+      "name": "Bosch GCM 8 SJL",
+      "badge": "Salto Profesional",
+      "bestFor": "Instaladores autónomos y carpinteros que trabajan a diario en obra",
+      "priceRange": "340 € – 420 €",
+      "keySpecs": [
+        "Motor potente de 1600 W con arranque suave y freno eléctrico",
+        "Capacidad de corte de 70 x 312 mm para todo tipo de lamas y vigas",
+        "Doble punto de aspiración de polvo altamente eficiente"
+      ],
+      "pros": [
+        "Precisión industrial en ingletes y biseles durante años de uso",
+        "Corta sin esfuerzo lamas anchas de 30 cm y maderas tropicales de exterior"
+      ],
+      "cons": [
+        "Más pesada (17,3 kg) y voluminosa para pisos pequeños sin ascensor",
+        "Inversión excesiva para instalar el suelo de una sola vivienda"
+      ],
+      "analysis": "La hermana profesional azul de la PCM 8 S es la Bosch GCM 8 SJL. Amplía el ancho de corte hasta 312 mm, mejora drásticamente la captación de polvo gracias a su doble conducto de aspiración y añade arranque suave para no dar tirones en la red eléctrica doméstica. Es la máquina definitiva si te dedicas a instalar tarimas o pérgolas cada semana, aunque para una reforma particular la PCM 8 S cubre el 95 % de las necesidades por mucho menos dinero.",
+      "queryES": "Bosch Professional GCM 8 SJL ingletadora",
+      "queryUS": "Bosch GCM8SJL sliding miter saw"
+    }
+  ],
+  "sections": [
+    {
+      "id": "disco-adecuado-para-laminado-spc-y-rodapie",
+      "heading": "El disco correcto: el secreto para no astillar rodapiés blancos ni laminado",
+      "level": 2,
+      "paragraphs": [
+        "La Bosch PCM 8 S viene equipada de serie con un disco Optiline de 40 dientes. Ese disco corta rápido madera estructural y pino, pero si intentas ingletar un rodapié de DM lacado en blanco o una tarima laminada AC5 cara arriba, verás pequeños saltos en el esmalte o en la melamina.",
+        "La mejora más rentable que puedes hacer el primer día es montar un disco de 216 x 30 mm con 60 u 80 dientes de carburo (dentado trapecio-plano TCG o ATB fino). Ese dentado fino entra en la melamina y el aluminio de los perfiles de transición como un bisturí, dejando cantos listos para encajar sin masilla."
+      ],
+      "bullets": [
+        "Para tarima laminada: corta con la cara decorativa hacia arriba y baja el disco de forma continua y controlada.",
+        "Para perfiles de transición de aluminio: usa un disco multimaterial de 60-80 dientes con diente negativo y sujeta bien la pletina con la mordaza."
+      ]
+    },
+    {
+      "id": "ingletadora-vs-guillotina-manual-en-obra",
+      "heading": "Cuándo usar la Bosch PCM 8 S y cuándo conviene más una guillotina",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a instalar suelo laminado o vinílico SPC en un piso habitado, una guillotina manual (como Wolfcraft VLC 800) te permite cortar las lamas en silencio y sin polvo dentro de la propia habitación. Pero la guillotina no puede cortar a lo largo, no corta madera maciza ni parquet grueso, y tampoco hace ingletes precisos en rodapiés altos.",
+        "La Bosch PCM 8 S brilla precisamente en todo lo que la guillotina no alcanza: parquet multicapa de 14 mm, tarima exterior de madera tropical o composite, mamperlanes de escalera y, sobre todo, el ingletado limpio de rodapiés y tapajuntas. Si tienes balcón o terraza para instalar la ingletadora con un aspirador conectado, es la máquina más versátil."
+      ],
+      "callout": {
+        "label": "Consejo de seguridad y precisión",
+        "text": "Antes de hacer el primer inglete de rodapié, comprueba la escuadra real a 90° y 45° de la máquina con una escuadra metálica de carpintero sobre un recorte de madera, y ajusta los topes si es necesario."
+      }
+    },
+    {
+      "id": "truco-para-cortar-lamas-de-240-mm",
+      "heading": "Cómo cortar lamas anchas de 240 mm si la carrera es de 220 mm",
+      "level": 2,
+      "paragraphs": [
+        "Al tener una capacidad máxima de 220 mm, si has elegido una tarima formato ancho (240 o 245 mm), te faltarán apenas 2 cm para terminar el corte de una sola bajada. El truco sencillo es cortar hasta el tope, levantar el disco, girar la lama 180° apoyándola por el otro canto contra la guía trasera y completar esos últimos 20 mm siguiendo la misma línea del láser."
+      ]
+    },
+    {
+      "id": "ajuste-del-laser-y-aspiracion-de-polvo",
+      "heading": "Calibración del láser de corte y gestión del polvo en pisos",
+      "level": 2,
+      "paragraphs": [
+        "El láser de línea de la Bosch PCM 8 S viene preajustado de fábrica, pero tras varios traslados conviene comprobar en un listón de prueba si el haz coincide con el lado izquierdo o el centro del diente del disco. Sabiendo exactamente en qué lado muerde la hoja, evitarás quedarte 2 mm corto en ingletes de rodapié.",
+        "Para trabajar dentro de una vivienda habitada, conecta la toma trasera de aspiración a un aspirador con filtro HEPA o bolsa desechable: el tablero HDF y el PVC del SPC generan polvo muy fino que conviene capturar en origen."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué accesorios añadir junto a la Bosch PCM 8 S",
+    "paragraphs": [
+      "Además de un disco fino de 60 dientes (216 x 30 mm), valora conectar la salida trasera de 35 mm a un aspirador doméstico con bolsa o aspirador de obra: el tablero HDF de los laminados genera un polvo muy fino que se cuela por toda la casa si confías solo en la bolsita de tela incluida.",
+      "También es muy práctico apoyarla sobre un banco plegable con rodillos o dos caballetes estables a la altura de la cintura para no trabajar agachado durante horas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Bosch PCM 8 S para cortar suelos vinílicos SPC?",
+      "answer": "Sí, aunque el polvo mineral del SPC desgasta rápido los dientes de acero normal; usa un disco de carburo de 60 dientes y aspiración conectada para no respirar polvo de PVC y carbonato cálcico."
+    },
+    {
+      "question": "¿Incluye el disco de sierra en la caja?",
+      "answer": "Sí, incluye de serie un disco Bosch Optiline Wood de 216 mm con 40 dientes, válido para cortes generales en madera y tarima básica."
+    },
+    {
+      "question": "¿Puedo cortar perfiles de transición de aluminio con esta ingletadora?",
+      "answer": "Sí, siempre que sustituyas el disco de madera por un disco específico para aluminio/multimaterial con dentado negativo, sujetes el perfil firmemente con la mordaza y uses gafas de protección."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

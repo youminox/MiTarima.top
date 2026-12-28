@@ -1,0 +1,154 @@
+{
+  "id": 156,
+  "slug": "instalar-perfiles-transicion-adhesivos-vs-atornillados",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Perfiles de Transición Atornillados vs Pegados (Suelo Radiante)",
+  "metaDescription": "Cómo fijar perfiles duraderos con polímero MS cuando hay tuberías de calefacción debajo y por qué las cintas finas se despegan en zonas de paso.",
+  "primaryKeyword": "instalar perfil transicion sin taladrar suelo",
+  "secondaryKeywords": [
+    "perfil base clip vs autoadhesivo",
+    "fijar perfil sobre suelo radiante",
+    "pegar guia con sikaflex"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder instalar perfil transicion sin taladrar suelo con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Perfiles de transición aluminio/PVC bajo puertas",
+    "thicknessOrSpec": "Polímero MS elástico · Prohibido taladrar en suelo radiante",
+    "useCase": "Fijación segura de pletinas en pasos de puerta sin perforar tubos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sobre suelo radiante nunca debes taladrar el pavimento para atornillar un perfil de transición, ya que las tuberías de agua o cables eléctricos pasan a apenas 3–5 cm de profundidad. En su lugar, utiliza perfiles de aluminio de base + clic (o pletinas planas) pegando la guía inferior directamente a la solera limpia con adhesivo de polímero MS elástico (como Pattex SP101 o Sikaflex 11 FC), evitando las cintas autoadhesivas finas que se despegan en zonas de paso.",
+  "comparisonTable": {
+    "caption": "Comparativa de métodos de fijación para perfiles de transición en pasos de puerta",
+    "headers": [
+      "Sistema de fijación",
+      "Seguridad en suelo radiante",
+      "Durabilidad en zona de paso",
+      "Permite dilatación del suelo"
+    ],
+    "rows": [
+      [
+        "Base atornillada con taco + perfil clic",
+        "Prohibido (riesgo de pinchar tubo)",
+        "Máxima (sujeción mecánica)",
+        "Sí (el perfil cubre sin apretar)"
+      ],
+      [
+        "Base clic pegada a solera con polímero MS",
+        "100 % segura (sin taladros)",
+        "Muy alta (resistente a cizalla y calor)",
+        "Sí (deja libre el movimiento de lamas)"
+      ],
+      [
+        "Pletina autoadhesiva con cinta de fábrica",
+        "Segura (sin taladros)",
+        "Baja-Media (despega por calor/fregona)",
+        "Limitada (si pega sobre la lama la frena)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pattex SP101 Polímero MS Adhesivo de Montaje Elástico (290 ml)",
+      "badge": "Fijación segura sin taladro",
+      "bestFor": "Pegar guías de perfiles de transición sobre mortero radiante y pegar rodapiés",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Tecnología Flextec Polímero MS libre de disolventes e isocianatos",
+        "Elasticidad permanente que absorbe vibraciones y dilataciones térmicas de -30 °C a +80 °C",
+        "Adhesión fuerte sobre aluminio anodizado, hormigón, cerámica y PVC"
+      ],
+      "pros": [
+        "Soporta los cambios térmicos diarios del suelo radiante sin cristalizar ni despegarse",
+        "Agarre inicial alto que mantiene la guía en su sitio sin desplazarse",
+        "Apto para baños y cocinas húmedas sin perder adherencia"
+      ],
+      "cons": [
+        "Requiere pistola aplicadora estándar de silicona y 24 horas de curado completo"
+      ],
+      "analysis": "Cuando no puedes usar taladro por miedo a perforar un circuito de calefacción radiante, la clave para que el perfil de la puerta no acabe bailando al año es usar un adhesivo estructural elástico como el Pattex SP101 en lugar de siliconas comunes o colas acrílicas rígidas. Aplicando dos cordones generosos bajo la guía de aluminio fijada al hueco de mortero entre las dos habitaciones, consigues una unión tan sólida como un taco metálico pero con cero riesgo de fuga de agua.",
+      "queryES": "pattex sp101 polimero ms",
+      "queryUS": "ms polymer construction adhesive heavy duty"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fallan-cintas-autoadhesivas",
+      "heading": "Por qué los perfiles autoadhesivos con cinta fina acaban despegándose",
+      "level": 2,
+      "paragraphs": [
+        "En ferreterías y Amazon abundan las pletinas metálicas planas que incorporan una tira de cinta adhesiva de doble cara en el reverso. Aunque parecen la solución más cómoda para evitar el taladro, en un paso de puerta real sufren tres agresiones constantes: el esfuerzo de cizalla cada vez que alguien pisa o gira el pie encima, la humedad de la fregona y, en suelo radiante, el calor que ablanda el adhesivo acrílico de la cinta.",
+        "Además, las pletinas autoadhesivas se pegan directamente encima de los bordes de las lamas en lugar de anclarse a la solera inferior. Al unir mecánicamente dos suelos que necesitan dilatar por separado, el movimiento estacional de la tarima termina arrancando la cinta o abriendo una junta en la puerta."
+      ],
+      "bullets": [
+        "Si ya compraste un perfil con cinta de fábrica, retira la tira protectora o úsala solo como sujeción auxiliar y refuerza con cordones de polímero MS.",
+        "Nunca pegues un perfil directamente sobre la superficie de las dos lamas flotantes uniendo ambas habitaciones: ancla siempre la guía a la solera inferior.",
+        "En puertas de baño, sella los bordes internos del encuentro contra salpicaduras sin bloquear la holgura."
+      ],
+      "callout": {
+        "label": "Dato de obra",
+        "text": "En suelo radiante, la capa de mortero sobre los tubos suele tener entre 30 y 45 mm, pero en pasos de puerta a veces sube cerca de la superficie para cruzar de estancia; no taladres ni con broca corta."
+      }
+    },
+    {
+      "id": "sistema-guia-clic-pegada-solera",
+      "heading": "El sistema profesional sin taladro: perfil de base + clip pegado con polímero MS",
+      "level": 2,
+      "paragraphs": [
+        "La técnica correcta para instalar un perfil duradero sin perforar consiste en usar un perfil de dos piezas (guía base en forma de U o riel + pletina superior encajable o abatible). Al dejar la junta de dilatación obligatoria de 12–16 mm entre el suelo del pasillo y el de la habitación, queda un canal libre donde se ve la solera de hormigón o baldosa antigua.",
+        "Aspira a fondo ese canal para eliminar todo el polvo de corte (el polvo es el enemigo número uno del pegado), desengrasa el reverso de la guía metálica con alcohol y aplica un cordón continuo de polímero MS (Pattex SP101 o Sikaflex 11 FC) sobre la base del riel. Presiona el riel centrado en el canal y coloca un par de objetos pesados encima durante 4–6 horas antes de encajar la tapa superior a presión."
+      ]
+    },
+    {
+      "id": "como-salvar-desniveles-entre-estancias",
+      "heading": "Perfiles de transición vs perfiles de desnivel entre tarima y gres",
+      "level": 2,
+      "paragraphs": [
+        "No todos los encuentros bajo puerta están a la misma altura. Si unes dos habitaciones con la misma tarima de 8 mm, usa un perfil plano de dilatación (T-molding). Pero si pasas de una tarima laminada de 8 mm + 3 mm de base (11 mm totales) a un gres antiguo o a un vinílico SPC de 5 mm, necesitas un perfil de desnivel o transición inclinada.",
+        "Asegúrate de que el sistema de riel elegido admite basculación (normalmente regulan desniveles de 0 a 15 mm). Si usas polímero MS en el riel base, la tapa basculará apoyándose limpiamente sobre ambos pavimentos sin dejar escalones peligrosos para tropezar. Calcula los metros lineales totales de perfiles y rodapiés usando la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-atornillar",
+      "heading": "Cuándo sigue siendo mejor el perfil atornillado tradicional",
+      "level": 2,
+      "paragraphs": [
+        "Si tu vivienda tiene calefacción por radiadores de pared tradicionales (sin tubos bajo el suelo) y vas a colocar un perfil en una zona de altísimo desgaste —como la entrada principal de casa, un local comercial o un paso donde entran carritos pesados—, la guía atornillada con tacos de nailon de 5–6 mm ofrece una resistencia mecánica imbatible.",
+        "Aun en esos casos, si el subsuelo es cerámica muy dura (porcelánico) donde taladrar exige brocas de diamante refrigeradas, pegar la guía con polímero MS tras limpiar bien el esmalte con acetona o alcohol sigue siendo una alternativa limpia y muy fiable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El polímero MS despega si algún día quiero cambiar el suelo?",
+      "answer": "Sujeta muy fuerte, pero al mantenerse ligeramente elástico puede retirarse haciendo palanca con una espátula rígida o cortando el cordón con cúter, sin destrozar el mortero inferior."
+    },
+    {
+      "question": "¿Puedo pegar el perfil directamente con silicona caliente de pistola?",
+      "answer": "No. La cola termofusible se vuelve quebradiza con el tiempo y se reblandece en cuanto el suelo radiante alcanza 25–27 °C, soltando el perfil en pocos días."
+    },
+    {
+      "question": "¿Qué distancia debe quedar debajo de la hoja de la puerta para que no roce el perfil?",
+      "answer": "Deja entre 3 y 5 mm libres entre la parte superior del perfil de transición y la parte inferior de la puerta cerrada, descontando el grosor de la pletina (normalmente 2 a 4 mm sobre el suelo)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

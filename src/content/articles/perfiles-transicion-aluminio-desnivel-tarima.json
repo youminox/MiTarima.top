@@ -1,0 +1,250 @@
+{
+  "id": 185,
+  "slug": "perfiles-transicion-aluminio-desnivel-tarima",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Perfiles de Transición de Aluminio para Salvar Desniveles",
+  "metaDescription": "Cómo elegir perfiles reductores de aluminio anodizado (atornillados o autoadhesivos para suelo radiante) entre tarima y gres de distinta altura.",
+  "primaryKeyword": "perfiles transicion aluminio desnivel tarima",
+  "secondaryKeywords": [
+    "platabanda desnivel suelo baldosa",
+    "perfil reductor aluminio adhesivo",
+    "unir tarima con cocina"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre perfiles transicion aluminio desnivel tarima",
+  "amazonBrandsModels": [
+    "Perfil Desnivel Aluminio Anodizado 40 mm",
+    "Perfil Transición Autoadhesivo Roble",
+    "Cezar Perfil Reductor"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Perfiles Reductores y Platabandas de Aluminio",
+    "thicknessOrSpec": "Ancho 35–42 mm / Desniveles de 0 a 18 mm",
+    "useCase": "Remate seguro entre tarima laminada o SPC y cerámica, mármol o moqueta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para salvar un desnivel entre tarima flotante y gres o cerámica sin tropezones ni roturas de bordes, la mejor solución es un perfil reductor de aluminio anodizado de 35 a 42 mm de ancho. Usa modelos atornillados con taco oculto cuando el salto supere los 8 mm o haya mucho paso, y perfiles autoadhesivos con cinta acrílica VHB cuando tengas suelo radiante y no puedas taladrar la solera.",
+  "comparisonTable": {
+    "caption": "Comparativa de perfiles de transición de aluminio para tarima y cerámica",
+    "headers": [
+      "Modelo",
+      "Sistema de fijación",
+      "Desnivel compatible",
+      "Ancho y longitud",
+      "Apto suelo radiante"
+    ],
+    "rows": [
+      [
+        "Perfil Desnivel Aluminio Anodizado 40 mm",
+        "Taco + tornillo o carril oculto",
+        "4 – 16 mm",
+        "40 mm x 90 / 270 cm",
+        "Solo con carril pegado"
+      ],
+      [
+        "Perfil Transición Autoadhesivo Roble / Plata",
+        "Adhesivo acrílico alta adherencia",
+        "0 – 12 mm (según rampa)",
+        "38 mm x 90 / 100 cm",
+        "Sí (sin taladros)"
+      ],
+      [
+        "Cezar Perfil Reductor de Aluminio",
+        "Tornillo avellanado o fijación oculta",
+        "5 – 15 mm",
+        "36–40 mm x 93 / 186 cm",
+        "Pegado con polímero MS"
+      ],
+      [
+        "Perfil T-Molding / Rampa Aluminio Negro",
+        "Carril inferior + clic o adhesivo",
+        "0 – 8 mm",
+        "35 mm x 90 cm",
+        "Sí (instalación sin broca)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Perfil Desnivel Aluminio Anodizado 40 mm (Fijación Oculta o Atornillada)",
+      "badge": "Más Resistente",
+      "bestFor": "Puertas de paso muy transitadas con saltos de 5 a 16 mm entre tarima sobre baldosa y suelo original",
+      "priceRange": "12 € – 22 € (tira de 90–100 cm)",
+      "keySpecs": [
+        "Aleación de aluminio extrusionado anodizado en plata mate, bronce, oro o negro",
+        "Ancho útil de 40 mm que cubre holgadamente la junta de dilatación de 10 mm",
+        "Incluye tacos de nailon y tornillos ocultos en carril o avellanados a ras"
+      ],
+      "pros": [
+        "El anodizado no se pela con el roce de zapatos ni con fregonas húmedas",
+        "La rampa inclinada absorbe desniveles acusados sin crear escalón cortante",
+        "Soporta perfectamente el paso de carros de compra o sillas de ruedas"
+      ],
+      "cons": [
+        "Exige taladrar la solera si se usa con tacos (prohibido sobre suelo radiante)",
+        "El corte a medida requiere sierra de metal o ingletadora con disco de aluminio"
+      ],
+      "analysis": "Cuando instalas tarima laminada de 8 mm más base de 3 mm encima de un pasillo, generas un escalón de 11 mm justo en el umbral de la cocina o el baño. Un perfil plano no sirve: necesitas una pletina en rampa de 40 mm capaz de apoyar simultáneamente sobre ambos pavimentos. Los modelos de aluminio anodizado con carril inferior oculto ofrecen el acabado más limpio, ya que la cabeza del tornillo queda escondida bajo la pletina superior. En puertas estándar de 72,5 u 82,5 cm de hoja, una tira de 90 cm permite cortar a medida exacta sin desperdiciar material.",
+      "queryES": "perfil transicion desnivel aluminio anodizado 40 mm",
+      "queryUS": "anodized aluminum floor transition strip reducer"
+    },
+    {
+      "name": "Perfil de Transición Autoadhesivo de Aluminio (Roble, Plata o Negro)",
+      "badge": "Ideal Suelo Radiante",
+      "bestFor": "Viviendas con calefacción por suelo radiante o usuarios que quieren montar sin taladro ni polvo",
+      "priceRange": "11 € – 19 € (90–100 cm)",
+      "keySpecs": [
+        "Aluminio recubierto con lámina CPL efecto roble o anodizado liso",
+        "Doble banda adhesiva acrílica de alta tenacidad resistente hasta 60 °C",
+        "Perfil ligeramente curvado válido para mismo nivel o desniveles de hasta 8–10 mm"
+      ],
+      "pros": [
+        "Cero riesgo de perforar tuberías de agua caliente o cables en suelo radiante",
+        "Instalación en dos minutos tras desengrasar la zona con alcohol",
+        "Acabado muy limpio sin cabezas de tornillo a la vista"
+      ],
+      "cons": [
+        "Sobre cerámica muy porosa o sucia puede despegarse si no se limpia a fondo antes",
+        "No recomendable para desniveles bruscos mayores de 10 mm sin apoyo firme"
+      ],
+      "analysis": "En reformas sobre suelo radiante, clavar un solo taco en el marco de una puerta puede convertirse en una avería de miles de euros si se pincha un tubo PEX. Los perfiles de transición autoadhesivos de aluminio eliminan ese riesgo por completo. La clave para que no se muevan nunca está en la aplicación: el adhesivo debe pisar sobre el borde firme de la baldosa y sobre la cara superior de la tarima una vez limpia de polvo de corte, nunca sobre el hueco vacío de la junta. Si el tránsito es intenso, puedes reforzar la línea central con un cordón fino de polímero MS.",
+      "queryES": "perfil transicion suelo aluminio autoadhesivo",
+      "queryUS": "self adhesive aluminum floor transition strip"
+    },
+    {
+      "name": "Cezar Perfil Reductor de Aluminio (Serie Desnivel)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Remates largos en salones abiertos o pasillos con cambios entre SPC fino y tarima gruesa",
+      "priceRange": "10 € – 18 € (93 cm / 186 cm)",
+      "keySpecs": [
+        "Disponible en largos de 93 cm y 186 cm para cubrir puertas dobles sin empalmes",
+        "Sistema de fijación regulable en ángulo para adaptarse a desniveles de 5 a 15 mm",
+        "Acabados metálicos anodizados y foliados imitación madera"
+      ],
+      "pros": [
+        "Excelente relación rigidez-precio para reformas integrales de vivienda",
+        "La versión de 186 cm permite cruzar arcos de paso amplios de una sola pieza",
+        "Bordes biselados suaves que no enganchan calcetines ni fregonas"
+      ],
+      "cons": [
+        "Los tacos incluidos en algunos lotes son básicos; conviene usar tacos Fischer de 6 mm",
+        "En tonos madera foliados, un golpe muy fuerte de objeto metálico puede marcar la lámina"
+      ],
+      "analysis": "Cezar es una marca muy extendida en ferretería europea por la buena geometría de sus perfiles reductores. Su diseño con pata articulada o base inclinada permite compensar desde pequeños saltos de 5 mm —típicos al pasar de un vinílico SPC a un gres— hasta escalones de 15 mm de una tarima multicapa sobre rastrel. Un detalle práctico importante es comprar la longitud de 186 cm cuando tienes que unir una cocina americana abierta al salón: evitarás el feo empalme en mitad del paso que acaba acumulando suciedad.",
+      "queryES": "Cezar perfil aluminio desnivel suelo",
+      "queryUS": "Cezar aluminum floor reducer transition profile"
+    },
+    {
+      "name": "Perfil en T / Rampa Aluminio Negro Mate (Estilo Minimalista)",
+      "badge": "Diseño Moderno",
+      "bestFor": "Interiores contemporáneos con puertas lacadas, perfilería negra o suelos vinílicos SPC",
+      "priceRange": "14 € – 24 € (90 cm)",
+      "keySpecs": [
+        "Aluminio anodizado negro mate de 30–35 mm de ancho visto",
+        "Espesor reducido de perfil que sobresale menos de 2,5 mm sobre el suelo alto",
+        "Compatible con adhesivo de montaje polímero MS o fijación por carril"
+      ],
+      "pros": [
+        "Combina con manillas negras, mamparas y zócalos modernos sin recargar",
+        "Mucho más discreto que las antiguas pletinas doradas brillantes",
+        "Muy fácil de limpiar al no tener ranuras ni tornillos vistos"
+      ],
+      "cons": [
+        "El acabado negro mate muestra más el polvo de yeso durante la obra; colocar al final",
+        "Su ancho más estrecho (30–35 mm) exige dejar una junta de dilatación exacta de 8–10 mm"
+      ],
+      "analysis": "Cuando todo el piso lleva herrajes en negro mate y suelos efecto roble natural o microcemento, una platabanda ancha color plata o imitación madera suele romper la estética. Los perfiles reductores estrechos en aluminio anodizado negro mate ofrecen un corte limpio y arquitectónico entre estancias. Al tener 30 o 35 mm de ancho total, es fundamental medir bien la junta de dilatación de la tarima para que la pestaña cubra al menos 10 mm sobre cada pavimento sin aprisionar el movimiento flotante de las lamas.",
+      "queryES": "perfil transicion aluminio negro mate suelo",
+      "queryUS": "matte black aluminum floor transition strip"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-medir-desnivel-exacto",
+      "heading": "Cómo medir el desnivel exacto antes de comprar la platabanda",
+      "level": 2,
+      "paragraphs": [
+        "Antes de elegir perfil, apoya una regla metálica recta sobre el suelo más alto dejando que sobresalga hacia el suelo más bajo y mide con un metro o pie de rey la distancia vertical exacta hasta el pavimento inferior. No te fíes solo del grosor nominal de la tarima: debes sumar el espesor de la base aislante (1 a 5 mm).",
+        "Si el salto es de 0 a 3 mm, te basta un perfil de transición plano o en T. Entre 4 y 15 mm necesitas obligatoriamente un perfil reductor o de desnivel con pendiente progresiva."
+      ],
+      "bullets": [
+        "0 – 3 mm: perfil plano autoadhesivo o perfil en T con carril.",
+        "4 – 10 mm: perfil reductor estándar (tarima SPC o laminado sobre cerámica).",
+        "11 – 18 mm: perfil de desnivel alto con pata inclinada o rampa ancha."
+      ],
+      "callout": {
+        "label": "Regla de oro bajo puertas",
+        "text": "Coloca el perfil centrado justo debajo del eje de la hoja de la puerta cuando está cerrada. Así, desde ninguna de las dos habitaciones verás el cambio de suelo mientras la puerta permanezca cerrada."
+      }
+    },
+    {
+      "id": "fijacion-atornillada-vs-adhesiva-ms",
+      "heading": "Atornillado, autoadhesivo o pegado con polímero MS: qué aguanta más",
+      "level": 2,
+      "paragraphs": [
+        "La fijación mecánica con taco y tornillo oculto es la más resistente frente a golpes laterales o arrastre de muebles, pero resulta inviable si tienes suelo radiante o tuberías de agua superficiales en los pasos de puerta.",
+        "En esos casos, la alternativa profesional al autoadhesivo estándar es usar un perfil sin agujeros y fijar su carril inferior (o el propio perfil sobre el lado fijo de cerámica) con adhesivo de montaje polímero MS. Este material soporta la dilatación térmica sin cristalizarse y no ataca el anodizado del aluminio."
+      ]
+    },
+    {
+      "id": "respetar-junta-dilatacion-tarima",
+      "heading": "Error grave: bloquear la dilatación de la tarima con el perfil",
+      "level": 2,
+      "paragraphs": [
+        "El perfil de transición nunca debe atornillarse ni pegarse atravesando el tablero de la tarima flotante. Si fijas la tarima al forjado en el umbral de la puerta, bloqueas su movimiento libre y provocarás abombamientos en el centro del pasillo en cuanto suba la humedad.",
+        "La fijación del perfil debe anclarse siempre en el hueco libre de la junta de dilatación (de unos 10 mm entre la tarima y la baldosa) o sobre el pavimento cerámico fijo, permitiendo que la tarima deslice libremente por debajo del ala del perfil."
+      ]
+    },
+    {
+      "id": "corte-y-ajuste-bajo-jambas",
+      "heading": "Corte exacto contra las jambas de la puerta",
+      "level": 2,
+      "paragraphs": [
+        "Para un remate limpio, mide la distancia exacta entre las dos jambas del marco a ras de suelo con un metro metálico. Corta el perfil de aluminio 1 mm más corto con una sierra de arco para metal de diente fino (24 o 32 TPI) y repasa las rebabas con una lima plana.",
+        "Si las jambas tienen forma moldurada, nunca intentes copiar la moldura en el aluminio: es mucho más limpio rebajar la parte inferior de la jamba de madera con una multiherramienta oscilante y meter el perfil 2 o 3 mm por debajo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué perfil de transición elegir según tu caso",
+    "paragraphs": [
+      "Mide la anchura de tus pasos de puerta (72,5 cm, 82,5 cm o pasos dobles de 140 cm) y el desnivel exacto en milímetros. Si no tienes suelo radiante y el salto supera los 8 mm, elige un perfil de aluminio anodizado de 40 mm con carril oculto atornillado al hueco de junta.",
+      "Si tienes suelo radiante o buscas una instalación sin taladros en cinco minutos, opta por un perfil autoadhesivo de aluminio o fíjalo sobre el borde de la baldosa con polímero MS respetando siempre la holgura de dilatación de la tarima."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pegar un perfil de transición directamente sobre la tarima?",
+      "answer": "Sí, en perfiles autoadhesivos ligeros, pero nunca debes pegar ambos lados a la vez con silicona rígida o bloquear la tarima contra la solera. Lo ideal es fijar el perfil al lado fijo (cerámica) dejando que cubra el borde de la tarima sin inmovilizarla."
+    },
+    {
+      "question": "¿Qué perfil pongo si la tarima y la baldosa están exactamente al mismo nivel?",
+      "answer": "Utiliza un perfil plano de transición o un perfil en T de aluminio anodizado de 25 a 35 mm de ancho. Cubre la junta de dilatación obligatoria entre ambos materiales sobresaliendo apenas 1,5 o 2 mm."
+    },
+    {
+      "question": "¿Es mejor aluminio anodizado o PVC imitación madera?",
+      "answer": "En zonas de mucho paso como la entrada de la cocina o el pasillo principal, el aluminio anodizado dura muchos más años sin pelarse ni partirse por golpes de tacones o carros."
+    },
+    {
+      "question": "¿Cuánta junta de dilatación debo dejar debajo del perfil?",
+      "answer": "Deja entre 8 y 10 mm entre el corte de la tarima y el borde de la baldosa o del carril del perfil, asegurándote de que la pletina superior cubre al menos 12 mm sobre la tarima para que nunca quede rendija visible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

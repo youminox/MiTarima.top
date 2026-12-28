@@ -1,0 +1,170 @@
+{
+  "id": 206,
+  "slug": "poner-tarima-debajo-muebles-cocina-o-hasta-patas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "¿Poner la Tarima Antes de los Muebles de Cocina o Solo hasta Patas?",
+  "metaDescription": "Por qué el peso fijo de armarios bajos e islas bloquea la dilatación de un suelo flotante y la forma correcta de rematar bajo el zócalo de cocina.",
+  "primaryKeyword": "poner tarima debajo muebles cocina o no",
+  "secondaryKeywords": [
+    "peso muebles isla sobre suelo flotante",
+    "bloquear dilatacion cocina",
+    "instalar vinilo antes muebles"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder poner tarima debajo muebles cocina o no con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado Hidrófugo, SPC y Tarima Flotante",
+    "thicknessOrSpec": "Carga máxima flotante / Remate oculto bajo patas",
+    "useCase": "Reformas de cocina evitando bloqueo de dilatación y pérdida de garantía"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No instales tarima flotante ni suelo vinílico SPC debajo de los muebles bajos o islas fijas de la cocina. El peso concentrado de armarios y encimeras inmoviliza un extremo del pavimento, bloqueando su dilatación natural y provocando abombamientos o rotura de clics. Monta primero los muebles, lleva las lamas hasta sobrepasar 2–3 cm las patas delanteras y oculta la junta bajo el zócalo desmontable.",
+  "comparisonTable": {
+    "caption": "Criterios de instalación según el tipo de pavimento en cocina",
+    "headers": [
+      "Tipo de suelo",
+      "¿Se pone bajo muebles?",
+      "Dónde termina la lama",
+      "Riesgo si se pisa con muebles"
+    ],
+    "rows": [
+      [
+        "Laminado HDF hidrófugo (clic)",
+        "No (prohibido por fabricantes)",
+        "2–3 cm detrás de las patas frontales",
+        "Abombamiento central y pérdida de garantía"
+      ],
+      [
+        "Vinilo rígido SPC (clic)",
+        "No (salvo islas ligeras no fijadas)",
+        "Bajo el zócalo, 2 cm tras patas",
+        "Apertura de juntas y rotura del machihembrado"
+      ],
+      [
+        "Parquet o vinilo pegado (Glue-down)",
+        "Sí (opcional sin riesgo)",
+        "Hasta pared o bajo muebles",
+        "Ninguno (al ir adherido a solera no flota)"
+      ],
+      [
+        "Gres porcelánico",
+        "Sí (recomendado)",
+        "Toda la superficie antes de muebles",
+        "Ninguno"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000 Kit Completo de Instalación (Cuñas, Taco y Barra Tiradora)",
+      "badge": "Kit Esencial para Cocina",
+      "bestFor": "Ajustar la junta de dilatación junto a patas de muebles y rematar bajo zócalos",
+      "priceRange": "20 € – 28 €",
+      "keySpecs": [
+        "Incluye 30 cuñas separadoras, taco de golpeo y barra tiradora metálica",
+        "Válido para laminado, parquet multicapa y SPC",
+        "Permite trabajar en huecos bajos cerca de electrodomésticos"
+      ],
+      "pros": [
+        "La barra tiradora facilita encajar la última lama bajo el hueco del lavavajillas",
+        "Las cuñas mantienen la holgura de 10 mm junto a las patas fijas",
+        "Reutilizable en toda la vivienda"
+      ],
+      "cons": [
+        "En SPC muy fino (inferior a 4,5 mm) conviene golpear con mucha suavidad sobre el taco",
+        "No incluye mazo de goma"
+      ],
+      "analysis": "Cuando instalas el suelo después de haber montado la cocina, los remates más incómodos ocurren justo delante de las patas regulables y en el hueco del lavavajillas o frigorífico, donde apenas queda espacio para inclinar la lama. Este kit básico de Wolfcraft incluye una barra tiradora de acero que te permite cerrar las juntas encajando desde el frente sin necesidad de espacio detrás, además de cuñas para mantener la junta de dilatación libre junto a los obstáculos fijos.",
+      "queryES": "wolfcraft 6931000 kit instalacion tarima",
+      "queryUS": "wolfcraft laminate vinyl flooring installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-peso-bloquea-suelo-flotante",
+      "heading": "La física del bloqueo: por qué 600 kg de encimera arruinan un suelo flotante",
+      "level": 2,
+      "paragraphs": [
+        "Un suelo flotante no está pegado ni clavado al forjado; descansa libre sobre una base aislante para poder expandirse y contraerse en bloque entre 1 y 2 mm por metro lineal cuando cambian la temperatura y la humedad relativa de la vivienda. Cuando colocas encima una bancada de cocina de 4 metros con muebles bajos, vajilla y una encimera de cuarzo o granito, estás aplicando entre 500 y 900 kg de carga muerta fija sobre un borde del pavimento.",
+        "Ese peso aplasta la base aislante y clava literalmente la tarima contra el hormigón. Cuando llega el verano o enciendes la calefacción, el suelo intenta expandirse hacia todos los lados, pero al estar anclado bajo los muebles de cocina toda la tensión se acumula en el centro de la estancia o en la unión con el salón, provocando levantamientos en forma de tienda de campaña, separación de testas y chasquidos constantes al pisar."
+      ],
+      "bullets": [
+        "Pérdida automática de garantía: Quick-Step, Egger, Pergo, BerryAlloc y Gerflor anulan la garantía si se instalan muebles fijos pesados sobre suelo flotante.",
+        "Reparación imposible: si hay una fuga en el lavavajillas o en el desagüe del fregadero y se hincha una lama bajo el mueble, tendrías que desmontar toda la bancada y la encimera para cambiarla."
+      ]
+    },
+    {
+      "id": "como-rematar-bajo-zocalo-y-electrodomesticos",
+      "heading": "El método exacto: hasta dónde llevar las lamas y cómo ocultar el corte",
+      "level": 2,
+      "paragraphs": [
+        "La instalación profesional sigue este orden estricto: primero se nivelan y montan todos los muebles bajos de la cocina dejando los zócalos inferiores sin colocar. A continuación se extiende la base aislante y se instala la tarima o el suelo vinílico SPC haciendo llegar las lamas 2 o 3 cm por detrás de la línea de las patas delanteras, dejando siempre al menos 10 mm de holgura libre alrededor de cada pata regulable.",
+        "Finalmente, el montador de la cocina o tú mismo recortáis unos milímetros la parte inferior del zócalo desmontable si hace falta por altura, y lo encajáis con sus pinzas sobre las patas. El zócalo debe apoyar suavemente sobre la tarima sin atornillarse ni sellarse con silicona rígida contra ella, permitiendo que el suelo siga moviéndose libremente por debajo."
+      ],
+      "callout": {
+        "label": "Excepción de electrodomésticos",
+        "text": "Bajo el hueco del frigorífico, lavavajillas y lavadora SÍ debes meter la tarima hasta la pared trasera (dejando su junta de 10 mm). Si no lo haces, el electrodoméstico quedará 8–12 mm más bajo y no podrás sacarlo en el futuro porque chocará con el borde de la tarima."
+      }
+    },
+    {
+      "id": "que-hacer-con-islas-de-cocina",
+      "heading": "Qué pasa con las islas de cocina y muebles exentos pesados",
+      "level": 2,
+      "paragraphs": [
+        "Las islas de cocina presentan el dilema más delicado en cocinas abiertas al salón. Si la isla va anclada al suelo con escuadras, o si lleva tomas de agua, desagüe o cableado eléctrico subiendo por su interior, jamás debes pasar la tarima por debajo: instala la isla directamente sobre la solera firme y rodea toda su base dejando una junta perimetral de 10 mm que taparás con el zócalo de la propia isla o un perfil perimetral.",
+        "Solo en islas pequeñas móviles o muebles auxiliares ligeros sin anclaje al suelo se puede apoyar sobre SPC rígido o laminado de alta densidad, siempre que no existan tornillos atravesando el pavimento y el peso no supere los límites de carga puntual de la base aislante."
+      ]
+    },
+    {
+      "id": "caso-cocinas-abiertas-salon-continuo",
+      "heading": "Cómo resolver cocinas abiertas al salón sin cortar el pavimento",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la cocina forma un único espacio abierto con un salón de 35 o 45 m², el bloqueo bajo los muebles de cocina es aún más peligroso porque el paño entero intenta dilatar en bloque hacia la zona de muebles. Si un lado está libre frente al ventanal del salón y el otro está pillado bajo 4 metros de armarios altos y despensas, el suelo se deformará seguro.",
+        "Manteniendo las patas de los muebles apoyadas directamente sobre el forjado y metiendo la tarima únicamente bajo el zócalo delantero, todo el paño continuo respira con libertad y puedes disfrutar de un suelo sin juntas ni perfiles de transición en medio del salón-cocina (siempre dentro de las medidas máximas que autorice el fabricante)."
+      ]
+    },
+    {
+      "id": "ahorro-material-y-calculo-metros",
+      "heading": "Cuánto material ahorras y cómo calcular los metros reales de cocina",
+      "level": 2,
+      "paragraphs": [
+        "Instalar la tarima solo en la zona vista y bajo electrodomésticos no solo protege el suelo frente a bloqueos y averías: también supone un ahorro económico directo. En una cocina estándar de 12 m² con 4 metros lineales de muebles bajos de 60 cm de fondo, te ahorras unos 2,4 m² de tarima y base aislante (casi dos cajas completas de material).",
+        "Para no quedarte corto en los recortes alrededor de las patas y los huecos de lavadora o nevera, mide únicamente la superficie pisable más los huecos de electrodomésticos y añade un 10 % de merma con la calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Y si la cocina ya está montada con su zócalo puesto y no quiero desmontarlo?",
+      "answer": "Casi todos los zócalos de cocina modernos van sujetos con clips a las patas regulables de plástico. Tirando suavemente hacia fuera salen en segundos sin herramientas. Si tu cocina es antigua de obra con zócalo fijo de ladrillo o madera clavada, deberás rematar contra el zócalo dejando 8–10 mm de junta y tapar con un junquillo o cuarto de caña sellado con polímero MS."
+    },
+    {
+      "question": "¿El peso de un frigorífico americano lleno de comida daña la tarima?",
+      "answer": "Un frigorífico de 100–130 kg apoyado en cuatro patas pequeñas puede marcar una base aislante muy blanda (como espuma XPS de 5 mm). Usa una base de alta resistencia compresiva (superior a 200–300 kPa) en la cocina y coloca bases protectoras bajo las patas del frigorífico para repartir la carga."
+    },
+    {
+      "question": "¿Si pongo suelo vinílico autoadhesivo o pegado sí puedo ponerlo antes de los muebles?",
+      "answer": "Sí. Los suelos vinílicos pegados con adhesivo total a la solera (glue-down) y el parquet encolado no son flotantes, por lo que puedes cubrir toda la habitación antes de que entren los montadores de cocina sin ningún riesgo de bloqueo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

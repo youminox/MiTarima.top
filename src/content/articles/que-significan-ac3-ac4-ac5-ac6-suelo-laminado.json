@@ -1,0 +1,186 @@
+{
+  "id": 38,
+  "slug": "que-significan-ac3-ac4-ac5-ac6-suelo-laminado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Qué Significan AC3, AC4, AC5 y AC6 en Suelos Laminados",
+  "metaDescription": "Guía técnica de la norma EN 13329: por qué la clase de uso (31, 32, 33) importa tanto como el nivel AC para no pagar de más al comprar tarima.",
+  "primaryKeyword": "diferencia ac3 ac4 ac5 ac6 suelo laminado",
+  "secondaryKeywords": [
+    "norma en 13329 clases uso 32 33",
+    "que resistencia elegir casa mascotas",
+    "tabla abrasion tarima"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder diferencia ac3 ac4 ac5 ac6 suelo laminado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Suelo Laminado HDF",
+    "thicknessOrSpec": "Norma EN 13329 (AC3–AC6)",
+    "useCase": "Elección de resistencia y tráfico"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las siglas AC3, AC4, AC5 y AC6 miden únicamente la resistencia superficial al desgaste por abrasión (prueba Taber bajo la norma europea EN 13329), expresada en revoluciones antes de perforar el papel decorativo. Sin embargo, para acertar en una vivienda o local debes cruzar el nivel AC con la clase de uso (31, 32 o 33), que evalúa impactos, manchas y resistencia del tablero HDF.",
+  "comparisonTable": {
+    "caption": "Tabla técnica de clasificación EN 13329: nivel AC, revoluciones Taber y clase de uso",
+    "headers": [
+      "Nivel AC",
+      "Revoluciones Taber (IP)",
+      "Clase de uso habitual",
+      "Espesor HDF típico",
+      "Uso recomendado real"
+    ],
+    "rows": [
+      [
+        "AC3",
+        ">= 2.000 vueltas",
+        "Clase 23 / 31",
+        "7 mm – 8 mm",
+        "Dormitorios de invitados, trasteros y uso doméstico moderado"
+      ],
+      [
+        "AC4",
+        ">= 4.000 vueltas",
+        "Clase 32",
+        "8 mm",
+        "Vivienda completa con niños, mascotas y oficinas pequeñas"
+      ],
+      [
+        "AC5",
+        ">= 6.000 vueltas",
+        "Clase 33",
+        "8 mm – 10 mm",
+        "Salones muy transitados, comercios, restaurantes y pasillos"
+      ],
+      [
+        "AC6",
+        ">= 8.500 vueltas",
+        "Clase 33+",
+        "10 mm – 12 mm",
+        "Centros comerciales, aeropuertos y tráfico comercial extremo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft VLC 800 Guillotina para Laminado y Vinilo",
+      "badge": "Corte Limpio en AC4–AC6",
+      "bestFor": "Cortar tarimas de alta densidad AC5 y AC6 de hasta 11 mm sin generar polvo abrasivo",
+      "priceRange": "115 € – 145 €",
+      "keySpecs": [
+        "Corta lamas laminadas de hasta 11 mm de espesor y 465 mm de ancho",
+        "Cuchilla con recubrimiento especial que resiste el óxido de aluminio de los AC5/AC6",
+        "Corte silencioso sin electricidad y sin polvo de resinas melamínicas"
+      ],
+      "pros": [
+        "No desafila las hojas como ocurre con las sierras de calar baratas en suelos AC5",
+        "Permite trabajar dentro del piso habitado sin ensuciar muebles"
+      ],
+      "cons": [
+        "No realiza cortes longitudinales estrechos ni cajeados en forma de L",
+        "Requiere apoyar bien la lama para cortes en ángulo de 45 grados"
+      ],
+      "analysis": "Cuanto mayor es la clasificación AC de una tarima, mayor es la concentración de corindón (óxido de aluminio) en su capa superior overlay, lo que destruye el filo de las hojas de sierra convencionales en pocos metros. La guillotina Wolfcraft VLC 800 trabaja por cizallamiento mecánico con una cuchilla dentada de larga duración capaz de seccionar tableros HDF de 8 a 11 mm y suelos vinílicos SPC sin levantar polvo nocivo ni perder escuadra en los remates.",
+      "queryES": "Wolfcraft VLC 800 guillotina laminado",
+      "queryUS": "Wolfcraft VLC 800 laminate cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "prueba-taber-en-13329-que-mide-realmente-ac",
+      "heading": "Qué mide exactamente la prueba Taber de la norma EN 13329",
+      "level": 2,
+      "paragraphs": [
+        "El acrónimo AC proviene de Abrasion Criteria (criterio de abrasión). En laboratorio, una muestra del suelo laminado se somete al ensayo Taber: dos ruedas abrasivas recubiertas con papel de lija calibrado giran sobre la superficie bajo una carga constante mientras se cuentan las revoluciones necesarias hasta alcanzar el Punto Inicial de Desgaste (IP), momento en que el papel decorativo queda expuesto.",
+        "Para superar el nivel AC3 bastan 2.000 vueltas; el AC4 exige al menos 4.000; el AC5 sube a 6.000 y el AC6 supera las 8.500 revoluciones. Esta resistencia superficial se consigue añadiendo partículas microscópicas de óxido de aluminio (corindón) en la lámina transparente protectora superior llamada overlay."
+      ],
+      "bullets": [
+        "AC3 (IP >= 2.000): suficiente para dormitorios secundarios con calzado blando.",
+        "AC4 (IP >= 4.000): el estándar equilibrado para viviendas familiares en España y Latinoamérica.",
+        "AC5 (IP >= 6.000): pensado para locales comerciales, pasillos principales y hogares con perros grandes.",
+        "AC6 (IP >= 8.500): diseñado para tráfico público continuo con calzado de calle y arena abrasiva."
+      ]
+    },
+    {
+      "id": "por-que-clase-de-uso-31-32-33-importa-tanto-como-ac",
+      "heading": "Por qué la clase de uso (31, 32, 33) importa tanto como el nivel AC",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al comprar tarima es fijarse solo en el sello AC5 del folleto e ignorar la clase de uso (un pictograma de dos dígitos: 21–23 para uso doméstico y 31–33 para uso comercial). La norma EN 13329 exige superar pruebas de impacto de bola grande y pequeña (IC1, IC2, IC3), resistencia al arrastre de sillas con ruedas, hinchamiento del tablero HDF tras inmersión y resistencia a manchas o quemaduras de cigarrillo.",
+        "Un laminado económico puede incorporar un overlay AC5 muy duro sobre un tablero HDF blando de baja densidad (menos de 800 kg/m³) y espesor de 7 mm, obteniendo apenas una clase 31 o 32. En cambio, un buen AC4 Clase 32 de 8 mm o un AC5 Clase 33 de 8 a 10 mm ofrece un núcleo de fibra de alta densidad (850–920 kg/m³) con sistema clic mucho más robusto frente a golpes de objetos pesados."
+      ],
+      "callout": {
+        "label": "Dato técnico de obra",
+        "text": "Un suelo AC4 Clase 32 de fabricante europeo reconocido suele resistir mejor la caída de una sartén o el paso de sillas de oficina que un AC5 de marca blanca montado sobre tablero HDF de baja densidad."
+      }
+    },
+    {
+      "id": "que-resistencia-elegir-vivienda-mascotas-o-comercio",
+      "heading": "Qué resistencia elegir si tienes mascotas, niños o suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "Las uñas de perros medianos y grandes rara vez perforan un overlay AC4 por simple fricción, pero sí pueden marcar suelos brillantes o mal equilibrados si el animal corre y derrapa con arenilla de la calle bajo las patas. En viviendas con mascotas o entrada directa desde jardín, un laminado AC4 o AC5 Clase 32–33 con acabado mate y relieve sincronizado (EIR) disimula mucho mejor las micro-rayas.",
+        "Si vas a instalar sobre calefacción por suelo radiante, conviene priorizar un espesor de 8 mm (máximo 10 mm) para mantener baja la resistencia térmica del conjunto (por debajo de 0,15 m²K/W sumando la base aislante). Pagar un sobrecoste por un AC6 de 12 mm en un dormitorio particular no aporta ventajas prácticas y empeora la transmisión de calor."
+      ]
+    },
+    {
+      "id": "espesor-hdf-y-bisel-v-factores-que-completan-calidad",
+      "heading": "Espesor del tablero HDF, sellado de cantos y biselado",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el nivel AC protege la cara superior frente al roce, la durabilidad real de un suelo laminado en cocina, pasillo o salón depende de tres factores mecánicos que no aparecen en las siglas AC: la densidad del núcleo HDF, el tratamiento hidrófugo de las juntas (parafina o resinas selladoras) y el perfil del clic.",
+        "Para uso residencial exigente, busca un espesor mínimo de 8 mm, junta con bisel en V (4V) sellado contra salpicaduras y absorción de hinchamiento inferior al 12 % en 24 horas. Antes de encargar el material, puedes calcular el número exacto de cajas con su merma incluida en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "mitos-comunes-sobre-ac5-y-ac6-no-pagar-de-mas",
+      "heading": "Mitos comunes sobre AC5 y AC6 para no pagar de más en tu reforma",
+      "level": 2,
+      "paragraphs": [
+        "Existe la creencia extendida de que un suelo AC6 es irrompible, impermeable o inmune a los arañazos profundos de un mueble sin fieltros. En realidad, si arrastras un sofá con una grapa metálica saliente o un grano de cuarzo atrapado bajo la pata, rayarás tanto un AC4 como un AC6 porque la presión puntual supera cualquier barniz melamínico.",
+        "Tampoco es cierto que un AC5 dure el doble de años que un AC4 en una casa normal. En tráfico doméstico (descalzo o con zapatillas), un AC4 Clase 32 de 8 mm tarda más de 20 años en mostrar desgaste en zonas de paso; el salto a AC5 solo se justifica cuando la diferencia de precio es pequeña (2–4 €/m²) o cuando el proyecto incluye local comercial, oficina o pasillos con mucho calzado de calle."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para acertar con tu compra",
+    "paragraphs": [
+      "Para el 85 % de las viviendas, la combinación ganadora en relación calidad-precio es un suelo laminado AC4 o AC5 con Clase de Uso 32 o 33, espesor de 8 mm y tablero HDF de alta densidad.",
+      "Exige siempre ver en la ficha técnica o en la etiqueta de la caja el código completo de la norma EN 13329 (por ejemplo, 32 / AC4 o 33 / AC5) y descarta cualquier producto que oculte la clase de uso."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se nota mucha diferencia en casa entre un suelo laminado AC4 y un AC5?",
+      "answer": "En uso doméstico normal apenas hay diferencia visible durante los primeros 15 años, siempre que ambos tengan Clase 32 o 33 y 8 mm de espesor. El AC5 aporta un margen extra frente a arena de calle y mascotas muy activas."
+    },
+    {
+      "question": "¿Un suelo AC5 o AC6 es resistente al agua?",
+      "answer": "No necesariamente. Las siglas AC miden abrasión superficial, no impermeabilidad. Para cocinas o baños debes buscar laminados hidrófugos certificados (24–72 h frente a agua estancada) o suelos vinílicos SPC."
+    },
+    {
+      "question": "¿Merece la pena comprar AC3 para un dormitorio?",
+      "answer": "Solo si el presupuesto es muy ajustado y es una habitación de invitados con poco uso. Hoy la diferencia de precio frente a un AC4 de 8 mm es mínima y el AC4 soporta mucho mejor el movimiento de muebles."
+    },
+    {
+      "question": "¿Qué significa que un suelo tenga Clase 33 pero sea AC5?",
+      "answer": "Es la combinación estándar y equilibrada para uso comercial intenso y residencial exigente: supera las 6.000 vueltas Taber en superficie y cumple los requisitos más altos de impacto, sillas con ruedas y estabilidad del tablero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

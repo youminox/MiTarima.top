@@ -1,0 +1,248 @@
+{
+  "id": 225,
+  "slug": "rodillos-puas-desaireadores-mortero-autonivelante",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Rodillos de Púas y Zapatos de Clavos para Autonivelante",
+  "metaDescription": "Qué rodillo desaireador de púas (11 a 28 mm) y zapatos con pinchos comprar en Amazon para dejar un mortero autonivelante liso como espejo.",
+  "primaryKeyword": "rodillo puas mortero autonivelante",
+  "secondaryKeywords": [
+    "zapatos clavos autonivelante",
+    "llana dentada pasta niveladora",
+    "quitar burbujas autonivelante"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre rodillo puas mortero autonivelante",
+  "amazonBrandsModels": [
+    "Rodillo Púas 250 mm + Protector",
+    "Zapatos Clavos Autonivelante",
+    "Rubi Llana Dentada"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Pasta Niveladora y Mortero Autonivelante",
+    "thicknessOrSpec": "Púas 11-28 mm + Zapatos pinchos 25-30 mm",
+    "useCase": "Eliminar burbujas y marcas de vertido antes de instalar SPC o tarima"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para que una pasta autonivelante quede plana y sin cráteres antes de colocar vinilo SPC o parquet encolado, necesitas un rodillo desaireador de púas con protector antisalpicaduras (púas de 11-14 mm para capas finas de 2-5 mm; de 20-28 mm para recrecidos gruesos), unos zapatos de clavos para caminar sobre la mezcla fresca sin dejar huellas y una llana dentada para repartir el espesor homogéneo.",
+  "comparisonTable": {
+    "caption": "Herramientas esenciales de desaireado y extendido para mortero autonivelante",
+    "headers": [
+      "Producto / Tipo",
+      "Medida recomendada",
+      "Espesor de capa óptimo",
+      "Función principal en obra"
+    ],
+    "rows": [
+      [
+        "Rodillo de púas 250 mm + Protector",
+        "Ancho 25 cm / Púas 11-14 mm",
+        "1 a 8 mm",
+        "Rompe burbujas de aire y borra ondas entre amasadas"
+      ],
+      [
+        "Rodillo de púas ancho 500 mm",
+        "Ancho 50 cm / Púas 20-28 mm",
+        "5 a 20 mm",
+        "Nivelado rápido de salones grandes en capas gruesas"
+      ],
+      [
+        "Zapatos de clavos autonivelante",
+        "Suela universal / Pinchos 25-30 mm",
+        "1 a 15 mm",
+        "Permiten pisar la pasta fresca para pasar el rodillo"
+      ],
+      [
+        "Llana o rastrillo dentado Rubi",
+        "Diente 6x6 a 10x10 mm",
+        "2 a 10 mm",
+        "Controlar la altura uniforme del vertido antes de desairear"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rodillo Púas 250 mm + Protector",
+      "badge": "Imprescindible en Obra",
+      "bestFor": "Habitaciones, pasillos y salones hasta 40 m² con capas de 2 a 8 mm",
+      "priceRange": "18 € – 29 €",
+      "keySpecs": [
+        "Ancho de trabajo de 250 mm (25 cm) con púas de polipropileno rígido de 11-14 mm",
+        "Incluye chapón o visera protectora antisalpicaduras en acero galvanizado",
+        "Mango compatible con pértiga o palo telescópico estándar"
+      ],
+      "pros": [
+        "El protector metálico evita salpicarte cara, paredes y rodapiés al rodar rápido",
+        "Los 25 cm permiten maniobrar bien entre esquinas y marcos de puerta",
+        "Fácil de limpiar con agua nada más terminar antes de que fragüe el mortero"
+      ],
+      "cons": [
+        "En naves o salones diáfanos de más de 60 m² se queda algo estrecho frente a uno de 50 cm",
+        "No incluye el palo telescópico en la mayoría de kits básicos"
+      ],
+      "analysis": "Un rodillo de púas de 250 mm con visera protectora es la herramienta que transforma un vertido irregular lleno de microburbujas en una solera lisa lista para vinilo adhesivo o SPC fino. Al rodar en dos pasadas cruzadas (norte-sur y este-oeste) dentro de los primeros 10 minutos tras verter cada amasada, las púas rompen la tensión superficial del mortero, liberan el aire atrapado durante el batido y funden las uniones entre cubos. La presencia del protector metálico superior resulta determinante en pisos ya pintados: sin él, el mortero líquido sale despedido hacia arriba y hacia las paredes en cuanto aceleras el movimiento del mango.",
+      "queryES": "rodillo puas mortero autonivelante 250 mm protector",
+      "queryUS": "spiked roller self leveling compound 9 inch splash guard"
+    },
+    {
+      "name": "Zapatos Clavos Autonivelante",
+      "badge": "Acceso Total",
+      "bestFor": "Caminar dentro del paño fresco para desairear habitaciones cerradas sin salida",
+      "priceRange": "15 € – 25 €",
+      "keySpecs": [
+        "Plataforma de polipropileno resistente con 13 a 15 pinchos metálicos por pie",
+        "Correas ajustables de nailon con hebillas para cualquier talla de bota (38-46)",
+        "Longitud de clavo de 25 a 30 mm con punta cónica"
+      ],
+      "pros": [
+        "Permiten llegar al centro de la habitación con el rodillo sin dejar cráteres",
+        "Los pinchos finos dejan microorificios que el propio autonivelante cierra al instante",
+        "Se colocan y quitan sobre las botas de seguridad en menos de un minuto"
+      ],
+      "cons": [
+        "Requieren apretar bien las tuercas de los clavos con llave antes del primer uso",
+        "Caminar con ellos sobre hormigón seco resbala; póntelos justo al pisar la pasta"
+      ],
+      "analysis": "Intentar nivelar una habitación de 4×4 metros desde la puerta solo con un palo largo termina casi siempre en desastre: no ves bien los ángulos muertos y la presión en la punta del palo es irregular. Los zapatos de clavos permiten entrar directamente sobre el autonivelante recién vertido mientras el rodillo trabaja a tus pies. Sus pinchos de 25 a 30 mm atraviesan la pasta hasta apoyar en la solera imprimada, desplazando un volumen mínimo de material que vuelve a fluir y nivelarse en segundos. El único detalle crítico previo es revisar con una llave fija todas las tuercas autoblocantes antes de empezar para no perder un clavo en mitad del salón.",
+      "queryES": "zapatos clavos mortero autonivelante",
+      "queryUS": "spiked shoes self leveling epoxy concrete"
+    },
+    {
+      "name": "Rubi Llana Dentada",
+      "badge": "Control de Espesor",
+      "bestFor": "Repartir homogéneamente la pasta niveladora y aplicar adhesivos de parquet",
+      "priceRange": "14 € – 24 €",
+      "keySpecs": [
+        "Lámina de acero especial de alta resistencia al desgaste (280 × 120 mm)",
+        "Mango ergonómico cerrado Rubiflex o madera barnizada muy cómodo",
+        "Dentado calibrado (disponible en U10, B11 o 6×6 / 8×8 mm)"
+      ],
+      "pros": [
+        "Garantiza un reparto uniforme en mm para no gastar sacos de más en zonas altas",
+        "Reutilizable tanto para nivelar como para pegar parquet o losetas vinílicas",
+        "Hoja rígida que no se ondula bajo presión contra la solera"
+      ],
+      "cons": [
+        "Obliga a trabajar agachado si no usas rastrillo nivelador con mango largo",
+        "Para espesores mayores de 8 mm conviene complementar con rastra de pines regulables"
+      ],
+      "analysis": "Muchos instaladores aficionados vierten los sacos de autonivelante esperando que el producto se reparta por arte de magia de una esquina a otra del salón. En la práctica, las pastas niveladoras tienen un límite de fluidez y necesitan ayuda mecánica para alcanzar el grosor de diseño. Una llana dentada Rubi permite estirar la mezcla recién vertida desde los puntos altos hacia las depresiones, rompiendo la película inicial y dejando surcos calibrados que el rodillo de púas unifica inmediatamente después. Además, si vas a instalar luego parquet multicapa encolado o vinilo adhesivo, te servirá la misma marca con el dentado correspondiente.",
+      "queryES": "Rubi llana dentada mortero autonivelante",
+      "queryUS": "notched trowel self leveling floor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-usar-rodillo-puas",
+      "heading": "Por qué el rodillo de púas es obligatorio antes de vinilo o tarima",
+      "level": 2,
+      "paragraphs": [
+        "Al batir un saco de mortero autonivelante con hélice mezcladora, se incorpora inevitablemente aire microscópico en la masa. Si no pasas el rodillo de púas, esas burbujas suben a la superficie cuando la pasta empieza a tirar y explotan formando pequeños cráteres o poros duros.",
+        "Mientras una tarima laminada de 8 mm con manta debajo perdona un poro de 1 mm, un suelo vinílico autoadhesivo o un LVT fino de 2-3 mm calca cada cráter y cada onda de vertido en menos de tres meses. Además, el rodillo elimina las marcas de unión entre cubos batidos con 5 minutos de diferencia."
+      ],
+      "bullets": [
+        "Rompe la tensión superficial del mortero facilitando que fluya a nivel cero.",
+        "Elimina el aire ocluido evitando cráteres y puntos débiles superficiales.",
+        "Homogeneiza el espesor entre zonas vertidas consecutivamente."
+      ],
+      "callout": {
+        "label": "Regla de tiempos en obra",
+        "text": "Pasa el rodillo de púas entre 3 y 10 minutos después de extender cada amasada. Si lo pasas cuando el mortero ya ha empezado a gelificar (pasados 20-25 minutos), las púas dejarán marcas permanentes."
+      }
+    },
+    {
+      "id": "longitud-puas-segun-espesor",
+      "heading": "Cómo elegir la longitud de las púas (11 mm vs 28 mm)",
+      "level": 2,
+      "paragraphs": [
+        "No todas las púas sirven para todos los espesores. La norma práctica es que la púa debe ser entre 2 y 3 veces más larga que el espesor de mortero que vas a verter, para que el eje central del rodillo no roce nunca contra la superficie líquida.",
+        "Si el cilindro central toca la pasta, en lugar de desairear arrastrará una ola delante y dejará surcos. Para recrecidos finos de regularización bajo SPC (2 a 5 mm), un rodillo de púas de 11 a 14 mm es el ideal; para rellenos profundos de 10 a 15 mm necesitarás púas de 25 a 28 mm."
+      ],
+      "table": {
+        "caption": "Relación entre espesor de autonivelante y altura de púa recomendada",
+        "headers": [
+          "Espesor de capa vertida",
+          "Altura de púa adecuada",
+          "Tipo de suelo posterior habitual"
+        ],
+        "rows": [
+          [
+            "1 a 4 mm (capa fina)",
+            "11 – 14 mm",
+            "Vinilo autoadhesivo, LVT o SPC fino"
+          ],
+          [
+            "5 a 8 mm (regularización media)",
+            "14 – 20 mm",
+            "Tarima laminada o parquet multicapa"
+          ],
+          [
+            "9 a 15 mm (recrecido grueso)",
+            "25 – 28 mm",
+            "Corrección de desniveles severos o suelo radiante"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "orden-correcto-vertido",
+      "heading": "Secuencia exacta de trabajo para una habitación perfecta",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de un autonivelante se decide antes de abrir el primer saco. Tras aspirar a fondo y aplicar la imprimación puente de adherencia (dejar secar según fabricante, habitualmente 2-4 horas), coloca tiras de espuma perimetral en todas las paredes para absorber dilataciones.",
+        "Trabaja siempre en pareja si la estancia supera los 15 m²: una persona bate y vierte siguiendo un orden desde el fondo hacia la puerta, mientras la segunda extiende con llana o rastra, calza los zapatos de clavos y pasa el rodillo de púas en pasadas cruzadas lentas."
+      ],
+      "bullets": [
+        "Usa dos cubos grandes para batir en cadena y no perder fluidez entre amasadas.",
+        "No añadas nunca más agua de la indicada en el saco: debilita la resistencia superficial y provoca polvo.",
+        "Lava el rodillo de púas y los zapatos en un cubo de agua limpia nada más salir de la estancia."
+      ]
+    },
+    {
+      "id": "limpieza-y-mantenimiento",
+      "heading": "Cuidado de las púas de plástico y las tuercas de los zapatos",
+      "level": 2,
+      "paragraphs": [
+        "Un rodillo de púas descuidado se convierte en un bloque de piedra inservible tras el primer uso. Como los morteros autonivelantes de fraguado rápido endurecen en menos de 45 minutos, ten preparado un cubo con agua tibia junto a la salida de la habitación.",
+        "Sumerge el rodillo y cepilla los restos entre las púas antes de recoger las herramientas. En el caso de los zapatos de clavos, aclara las suelas y seca los pinchos metálicos para evitar oxidación en los tornillos de fijación."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué kit mínimo comprar en Amazon para nivelar tu piso",
+    "paragraphs": [
+      "Para cualquier reforma doméstica de entre 15 y 50 m², la combinación ganadora consta de un rodillo de púas de 250 mm con protector metálico, un par de zapatos de clavos y una llana dentada o rastra acoplable a mango.",
+      "Evita comprar rodillos de púas sin visera antisalpicaduras: acabarás manchando rodapiés, puertas y ropa en cuanto intentes cruzar una pasada a ritmo normal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar un rodillo de pintura normal en vez de uno de púas?",
+      "answer": "No. Un rodillo de pelo o espuma arrastra el mortero, introduce aún más aire en la masa y deja textura rugosa. Solo un rodillo rígido con púas separadas rompe las burbujas sin levantar la pasta."
+    },
+    {
+      "question": "¿Es obligatorio usar zapatos de clavos en habitaciones pequeñas?",
+      "answer": "En pasillos estrechos o baños de menos de 5 m² puedes alcanzar toda la superficie desde la puerta usando un palo telescópico largo. En dormitorios o salones de más de 3 metros de fondo, los zapatos de clavos son prácticamente imprescindibles para trabajar cómodo y en el ángulo correcto."
+    },
+    {
+      "question": "¿Cuánto tiempo hay que esperar tras pasar el rodillo para pisar e instalar la tarima?",
+      "answer": "Aunque la mayoría de autonivelantes son transitables a las 3-4 horas, para instalar tarima laminada o vinilo SPC debes esperar a que la humedad residual baje del límite (habitualmente 24 a 72 horas según espesor y ventilación) y comprobarlo con un higrómetro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

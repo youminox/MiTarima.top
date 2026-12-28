@@ -1,0 +1,231 @@
+{
+  "id": 99,
+  "slug": "roberts-airguard-5-in-1",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Roberts AirGuard 5-in-1: Análisis de la Manta Antihumedad",
+  "metaDescription": "Analizamos la tecnología de microcanales de aire y film de vapor de Roberts AirGuard para suelos laminados y madera de ingeniería.",
+  "primaryKeyword": "roberts airguard underlayment analisis",
+  "secondaryKeywords": [
+    "roberts 70-105 base aislante",
+    "aislante 5 en 1 barrera vapor",
+    "roberts airguard opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre roberts airguard underlayment analisis",
+  "amazonBrandsModels": [
+    "Roberts AirGuard 5-in-1",
+    "QuietWalk Plus",
+    "Arbiton Secura Extra Aquastop Smart 5 mm"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado HDF y Madera ingeniería",
+    "thicknessOrSpec": "Espuma PE + Microcanales · ~2 mm",
+    "useCase": "Barrera de vapor y montaje rápido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1315,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Roberts AirGuard 5-in-1 (ref. 70-105) es una manta aislante de espuma de polietileno/EVA de ~2 mm con microperforaciones de aireación inferiores y barrera de vapor integrada con tira adhesiva de solape. Es una de las opciones más vendidas en Amazon.com por su relación precio-superficie y facilidad de montaje en suelos laminados y madera de ingeniería, aunque ofrece menor masa acústica interior que QuietWalk Plus y no es apta para vinílicos SPC finos.",
+  "comparisonTable": {
+    "caption": "Roberts AirGuard 5-in-1 frente a QuietWalk Plus y Arbiton Secura Extra",
+    "headers": [
+      "Modelo",
+      "Material",
+      "Espesor",
+      "Aislamiento acústico",
+      "Barrera de vapor",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Roberts AirGuard 5-in-1 (70-105)",
+        "Espuma celda cerrada + film PE microcanalizado",
+        "~2,0 mm (5/64\")",
+        "IIC 68 / STC 66",
+        "Sí (film integrado + solape 7,5 cm)",
+        "38 € – 55 € (rollo 100 sq ft / ~9,3 m²)"
+      ],
+      [
+        "QuietWalk Plus",
+        "Fibra sintética reciclada densa",
+        "~3,0 mm (1/8\")",
+        "IIC 71 / STC 66",
+        "Sí (DriWick + film superior)",
+        "50 € – 75 € (rollo 100 sq ft)"
+      ],
+      [
+        "Arbiton Secura Extra Aquastop Smart",
+        "XPS en acordeón plegado",
+        "5,0 mm",
+        "IS 21 dB · RWS 15 %",
+        "Sí (Aquastop integrado + solape)",
+        "40 € – 58 € (paquete 5,5 m²)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roberts AirGuard 5-in-1",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Instalaciones de laminado de 8–12 mm y tarima de ingeniería sobre hormigón seco o tablero con presupuesto equilibrado",
+      "priceRange": "38 € – 55 €",
+      "keySpecs": [
+        "Rollo de 100 sq ft (~9,29 m², dimensiones 1 m × 9,3 m aprox.) y espesor de ~2 mm",
+        "Tecnología AirGuard con microcanales inferiores y película protectora superior",
+        "Incluye solapa plástica de 3 pulgadas (7,5 cm) y tira adhesiva integrada"
+      ],
+      "pros": [
+        "Muy ligera, limpia de cortar con tijeras o cúter y rapidísima de extender",
+        "Precio por metro cuadrado contenido con barrera antihumedad ya integrada",
+        "Compatible con sistemas de calefacción por suelo radiante (valor R bajo)"
+      ],
+      "cons": [
+        "Al ser espuma de 2 mm, no corrige baches pronunciados de más de 1,5 mm en la solera",
+        "Menor amortiguación del ruido seco a hueco que las mantas de fibra densa o poliuretano mineral"
+      ],
+      "analysis": "La Roberts AirGuard 5-in-1 (referencia 70-105) se ha ganado un hueco fijo en Amazon gracias a que resuelve cinco necesidades básicas en un solo rollo ligero: barrera contra humedad ascendente, amortiguación acústica básica (IIC 68 / STC 66), confort térmico ligero, protección antimicrobiana y sellado rápido entre tiras sin comprar cinta aparte. Frente a las espumas blancas genéricas de 2 mm que se rasgan con solo mirarlas, AirGuard incorpora una lámina plástica azul/plateada resistente que soporta el arrastre de las lamas durante el montaje sin romperse. Su sistema de microperforaciones en la capa de espuma permite que pequeñas trazas de humedad residual bajo la losa no queden estancadas en burbujas, mientras el film superior sella la tarima. No tiene la contundencia maciza de QuietWalk Plus ni del poliuretano mineral de 400 kPa, pero para dormitorios, pisos de alquiler o reformas donde el presupuesto manda, cumple con nota.",
+      "queryES": "Roberts AirGuard 5 in 1 underlayment",
+      "queryUS": "Roberts AirGuard 5 in 1 underlayment 70-105"
+    },
+    {
+      "name": "QuietWalk Plus",
+      "badge": "Alternativa Superior en Acústica",
+      "bestFor": "Salones y pasillos donde priorizas eliminar el sonido hueco del laminado al caminar",
+      "priceRange": "50 € – 75 €",
+      "keySpecs": [
+        "Fieltro de fibra reciclada de 3 mm de alta densidad",
+        "Clasificación IIC 71 / STC 66",
+        "Apta para instalación flotante y encolada"
+      ],
+      "pros": [
+        "Pisada mucho más sorda y maciza que la espuma PE",
+        "Mayor resistencia a la compresión bajo muebles pesados"
+      ],
+      "cons": [
+        "Cuesta entre un 30 % y un 40 % más por rollo que Roberts AirGuard",
+        "Algo más trabajosa de cortar por las fibras"
+      ],
+      "analysis": "Si tu presupuesto permite estirar unos 15 euros por rollo, QuietWalk Plus mejora claramente la sensación acústica interior respecto a Roberts AirGuard gracias a su núcleo fibroso denso de 3 mm. AirGuard gana en ligereza, facilidad de corte y precio.",
+      "queryES": "QuietWalk Plus base aislante",
+      "queryUS": "QuietWalk Plus underlayment"
+    },
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Alternativa Europea XPS 5 mm",
+      "bestFor": "Compradores en España con soleras algo irregulares que necesitan 5 mm de nivelación y 21 dB de aislamiento",
+      "priceRange": "40 € – 58 €",
+      "keySpecs": [
+        "Planchas plegadas en acordeón de XPS de 5 mm",
+        "Atenuación de ruido de impacto IS de 21 dB hacia el vecino",
+        "Nivelación de microdesniveles de hasta 3–4 mm"
+      ],
+      "pros": [
+        "Disponibilidad inmediata en Amazon España sin importación",
+        "Absorbe pequeñas irregularidades del suelo antiguo mejor que cualquier manta de 2 mm"
+      ],
+      "cons": [
+        "No apta para calefacción por suelo radiante por su alto aislamiento térmico",
+        "Menor reducción del ruido interior (RWS) que el poliuretano mineral"
+      ],
+      "analysis": "En Europa, la Arbiton Secura Extra Aquastop Smart es una alternativa excelente a Roberts AirGuard cuando necesitas ganar 5 mm de espesor para disimular un terrazo o baldosa ligeramente irregular y aislar al vecino de abajo, aunque si tienes suelo radiante deberás evitar el XPS de 5 mm.",
+      "queryES": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "queryUS": "Arbiton Secura Extra underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-5-en-1-y-microcanales-airguard",
+      "heading": "Qué significa «5-in-1» en la Roberts AirGuard y cómo trabajan sus microcanales",
+      "level": 2,
+      "paragraphs": [
+        "El nombre «5-in-1» de Roberts hace referencia a las cinco funciones que integra el rollo: barrera contra humedad y vapor, reducción de sonido de impacto y transmisión (IIC 68 / STC 66), protección frente a moho/bacterias en la propia manta, suavizado de microimperfecciones del soporte y compatibilidad con suelo radiante.",
+        "La particularidad técnica de la referencia 70-105 es su estructura laminada con microcanales de aire en la cara inferior. En lugar de ser una lámina plástica totalmente plana pegada al hormigón, la capa de espuma permite una mínima circulación de aire bajo el film superior impermeable, ayudando a equilibrar la presión de vapor residual sobre soleras de cemento correctamente curadas."
+      ],
+      "bullets": [
+        "Espesor real: ~2 mm (5/64 pulgadas)",
+        "Cobertura estándar: 100 sq ft (~9,29 m²) o formato grande de 630 sq ft (~58,5 m²)",
+        "Incluye solapa transparente de 7,5 cm con banda autoadhesiva"
+      ]
+    },
+    {
+      "id": "comportamiento-en-obra-corte-y-solape",
+      "heading": "Experiencia de montaje: por qué es tan rápida de instalar",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los puntos fuertes de Roberts AirGuard frente a planchas sueltas es la velocidad de colocación. El rollo es ligero, se desenrolla recto sin apenas efecto memoria en los extremos y se corta con unas tijeras grandes de bricolaje o un cúter estándar sin generar polvo ni virutas.",
+        "Al colocar la segunda tira junto a la primera (a testa, nunca montando espuma sobre espuma), solo tienes que levantar la tira protectora del adhesivo integrado en la solapa de 7,5 cm y pasar la mano presionando para dejar sellada la unión antihumedad. En diez minutos has cubierto una habitación de 15 m² lista para empezar a encajar lamas."
+      ],
+      "callout": {
+        "label": "No la uses bajo suelo vinílico SPC fino",
+        "text": "Aunque es una gran manta para laminado HDF (8–12 mm) y tarima de ingeniería, su espuma de 2 mm es demasiado compresible para lamas vinílicas SPC finas de 4–5 mm. Para SPC usa bases específicas rígidas de 1–1,5 mm con > 300 kPa."
+      }
+    },
+    {
+      "id": "acustica-real-y-suelo-radiante",
+      "heading": "Rendimiento acústico real y comportamiento sobre suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "Con un índice IIC 68 en ensayos sobre losa de hormigón con falso techo, Roberts AirGuard amortigua decentemente el ruido de pasos hacia la planta inferior y mejora claramente respecto a poner una espuma blanca básica de 2 mm sin densidad. No obstante, al ser una espuma de polietileno ligera, en salones amplios con laminado de 8 mm sigue percibiéndose cierto chasquido agudo si caminas con suela dura.",
+        "Su ventaja frente a mantas gruesas de 3 a 5 mm es que ofrece una resistencia térmica contenida (valor R bajo), lo que permite instalarla sobre sistemas de calefacción por suelo radiante siempre que el fabricante del pavimento lo apruebe y no se superen los 27 °C en superficie."
+      ]
+    },
+    {
+      "id": "espana-vs-usa-cuando-buscar-equivalente",
+      "heading": "Disponibilidad en España vs USA: cuándo comprarla y cuándo elegir equivalente local",
+      "level": 2,
+      "paragraphs": [
+        "Roberts AirGuard es un producto diseñado y distribuido masivamente para el mercado norteamericano (Home Depot, Lowe's y Amazon.com), donde cada rollo de 100 sq ft suele costar entre 35 y 48 dólares. En Amazon España suele aparecer a través de vendedores externos o importación internacional.",
+        "Si el precio con envío en España se mantiene por debajo de 45–50 € por rollo (~5 €/m²), sigue siendo competitiva. Si el coste de importación dispara el metro cuadrado por encima de 6,50 €, te conviene comprar en Europa una manta de poliuretano mineral (Arbiton Multiprotec 1000) o XPS Aquastop, que te darán mejor rendimiento acústico certificado bajo norma europea EN 16354."
+      ]
+    },
+    {
+      "id": "resumen-perfil-comprador",
+      "heading": "Conclusión práctica: para qué proyecto es ideal Roberts AirGuard",
+      "level": 2,
+      "paragraphs": [
+        "Elige Roberts AirGuard 5-in-1 si estás instalando suelo laminado de 8 a 12 mm o tarima flotante de madera en una vivienda en EE. UU. o con buena oferta en Amazon, buscas un montaje rapidísimo sin herramientas especiales y necesitas barrera de vapor integrada a precio razonable.",
+        "Si buscas la máxima sensación de suelo macizo silencioso en tu salón o estás colocando vinílico SPC clic, invierte en una base de fibra densa o poliuretano mineral de alta compresión."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular los rollos de Roberts AirGuard necesarios",
+    "paragraphs": [
+      "Cada rollo estándar 70-105 cubre 9,29 m² (100 pies cuadrados). Divide los metros cuadrados netos de tus habitaciones entre 9 para incluir un margen de recorte del 3–5 % en esquinas y marcos.",
+      "Ten a mano cinta americana o cinta de aluminio por si necesitas reforzar algún empalme transversal en las puntas de los rollos donde no hay tira adhesiva lateral."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hacia qué lado se coloca la Roberts AirGuard 5-in-1?",
+      "answer": "La cara con el film plástico brillante (azul o plateado con texto impreso) va mirando hacia arriba, en contacto con la tarima. La cara de espuma con microcanales queda hacia abajo tocando el suelo."
+    },
+    {
+      "question": "¿Sirve para poner debajo de tarima de madera maciza clavada?",
+      "answer": "No se recomienda para tarima clavada porque los clavos perforarían la barrera de vapor. Está diseñada para instalación flotante (laminado clic o multicapa flotante) o doble encolado específico si el fabricante lo aprueba."
+    },
+    {
+      "question": "¿Puedo usarla sobre suelo antiguo de baldosa cerámica?",
+      "answer": "Sí, siempre que las baldosas estén firmes y las juntas no sean profundas ni anchas (> 3 mm). Si hay desniveles marcados, es mejor nivelar antes o usar una base XPS de 5 mm."
+    },
+    {
+      "question": "¿Evita por sí sola una fuga de agua o humedad por capilaridad grave?",
+      "answer": "No. Ninguna manta aislante soluciona filtraciones activas ni humedad capilar ascendente en sótanos sin impermeabilización previa con resina epoxi."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

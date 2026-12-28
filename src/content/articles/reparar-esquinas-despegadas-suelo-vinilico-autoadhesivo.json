@@ -1,0 +1,153 @@
+{
+  "id": 154,
+  "slug": "reparar-esquinas-despegadas-suelo-vinilico-autoadhesivo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cómo Reparar Esquinas Despegadas en Suelo Vinílico Adhesivo",
+  "metaDescription": "Cuándo basta reactivar el adhesivo con calor suave y peso, y qué adhesivo acrílico usar cuando la suciedad ha inutilizado el pegamento original.",
+  "primaryKeyword": "reparar loseta vinilica autoadhesiva despegada",
+  "secondaryKeywords": [
+    "reactivar pegamento vinilo secador",
+    "cola contacto transparente pvc",
+    "evitar levantar esquinas"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder reparar loseta vinilica autoadhesiva despegada con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Losetas y lamas vinílicas autoadhesivas (1,5–2,5 mm)",
+    "thicknessOrSpec": "Reactivación térmica 50–60 °C o cola acrílica / polímero MS",
+    "useCase": "Reparación limpia de esquinas levantadas sin sustituir toda la fila"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si una esquina de loseta vinílica autoadhesiva se ha levantado recientemente y el reverso sigue limpio y pegajoso, reactívala calentándola suavemente con secador de pelo a unos 50–60 °C, presiona con un rodillo o paño y deja 20 kg de peso encima durante 12 horas. Si el adhesivo original está cubierto de polvo o se ha secado por humedad, limpia ambos lados con alcohol isopropílico y pega con adhesivo acrílico para PVC o una capa muy fina de polímero MS.",
+  "comparisonTable": {
+    "caption": "Qué método elegir según el estado de la esquina despegada",
+    "headers": [
+      "Estado de la esquina y reverso",
+      "Método de reparación",
+      "Tiempo de curado con peso",
+      "Riesgo si se hace mal"
+    ],
+    "rows": [
+      [
+        "Despegado reciente, reverso limpio y pegajoso",
+        "Calor suave (secador) + rodillo + peso",
+        "12 horas",
+        "Sobrecalentar >80 °C y deformar el PVC"
+      ],
+      [
+        "Reverso sucio con pelusas o seco",
+        "Limpieza alcohol + adhesivo acrílico PVC / MS",
+        "24 horas",
+        "Exceso de cola creando bulto bajo la loseta"
+      ],
+      [
+        "Esquina doblada o rota por golpe",
+        "Sustitución de la loseta completa con calor",
+        "24 horas",
+        "Arrancar el resto de losetas colindantes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roberts 10-952 Rodillo Extensible de Presión para Vinilo",
+      "badge": "Fijación sin burbujas",
+      "bestFor": "Compactar losetas reparadas y repasar el resto de esquinas de la estancia",
+      "priceRange": "32 € – 48 €",
+      "keySpecs": [
+        "3 rodillos independientes que ejercen presión uniforme en juntas y bordes",
+        "Mango extensible hasta 69 cm para cargar peso con comodidad",
+        "Goma no marcante segura sobre PVC claro o satinado"
+      ],
+      "pros": [
+        "Garantiza el contacto total del adhesivo reactivado o nuevo sin bolsas de aire",
+        "Permite repasar toda la habitación para prevenir futuros levantamientos"
+      ],
+      "cons": [
+        "Para reparar una sola esquina aislada basta un rodillo pequeño o bloque de madera"
+      ],
+      "analysis": "Cuando varias losetas empiezan a despegarse en una habitación, casi siempre se debe a falta de compactación el día de la instalación. Usar el Roberts 10-952 tras aplicar calor o adhesivo nuevo en las esquinas permite sellar la junta con fuerza homogénea y repasar el resto del pavimento para evitar que otras piezas repitan el fallo.",
+      "queryES": "roberts 10-952 rodillo vinilo",
+      "queryUS": "roberts 10-952 extendable floor roller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-despegan-esquinas-vinilo",
+      "heading": "Por qué se levantan las esquinas de los suelos autoadhesivos",
+      "level": 2,
+      "paragraphs": [
+        "Las losetas vinílicas autoadhesivas incorporan en el reverso un adhesivo acrílico sensible a la presión (PSA). Ese pegamento funciona muy bien sobre superficies lisas, secas e imprimadas, pero falla por tres motivos concretos: polvo residual en la solera antes de pegar, exceso de agua al fregar durante las primeras 48 horas tras la instalación, o falta de rodillado en los bordes.",
+        "También ocurre con frecuencia en juntas de baldosa cerámica antigua que no se rellenaron previamente: al pisar justo encima de una llaga hueca, la loseta de 2 mm cede hacia abajo y la tensión acaba despegando la esquina contigua."
+      ],
+      "bullets": [
+        "Espera siempre 48–72 horas tras instalar un suelo autoadhesivo antes de fregar con agua.",
+        "Nunca instales losetas autoadhesivas sobre soleras polvorientas sin dar antes una mano de imprimación acrílica.",
+        "Si el problema es una junta de baldosa hundida debajo, rellena primero ese milímetro con pasta reparadora antes de volver a pegar la esquina."
+      ],
+      "callout": {
+        "label": "Precaución térmica",
+        "text": "Usa un secador de pelo doméstico en potencia media, nunca una pistola de aire caliente industrial a menos de 15 cm: el PVC se reblandece y encoge por encima de 75 °C."
+      }
+    },
+    {
+      "id": "metodo-1-reactivar-calor-suave",
+      "heading": "Método 1: Reactivación térmica cuando el adhesivo sigue limpio",
+      "level": 2,
+      "paragraphs": [
+        "Si la esquina se ha levantado hace pocos días en una zona sin polvo ni grasa, levanta suavemente la punta un par de centímetros (sin doblarla en ángulo recto para no marcar una arruga blanca en el PVC) y comprueba con el dedo si aún tiene pegajosidad.",
+        "Aplica aire caliente con un secador durante 20–30 segundos sobre el reverso y sobre la zona de soporte correspondiente. Cuando el adhesivo se ablande al tacto (unos 50 °C), baja la esquina progresivamente desde el centro hacia la punta, pasa un rodillo o un taco de madera envuelto en un trapo ejerciendo fuerte presión, y coloca encima una pila de libros o una garrafa de agua de 20 kg durante toda la noche."
+      ]
+    },
+    {
+      "id": "metodo-2-adhesivo-acrilico-o-polimero-ms",
+      "heading": "Método 2: Qué cola usar cuando el pegamento original ha muerto",
+      "level": 2,
+      "paragraphs": [
+        "Si han pasado semanas con la esquina levantada, habrá entrado polvo, pelusa o agua de fregona que inutilizan el adhesivo de fábrica. En ese caso, calentar no servirá de nada. Limpia el reverso de la loseta y el suelo con un bastoncillo o paño impregnado en alcohol isopropílico y deja evaporar 5 minutos.",
+        "Aplica una capa ultrafina y uniforme de adhesivo acrílico específico para PVC (tipo cola de montaje para vinilo) o, para una reparación puntual rápida, unos puntos muy finos de polímero MS transparente extendidos con una espátula dentada fina o tarjeta de plástico. Evita los pegamentos de cianocrilato (Super Glue), porque cristalizan rígidos y pueden quemar o manchar el vinilo, y evita también la cola de contacto con disolventes agresivos si no especifica compatibilidad con PVC."
+      ]
+    },
+    {
+      "id": "sustituir-loseta-completa-si-esta-rota",
+      "heading": "Cuándo conviene cambiar la loseta entera en lugar de pegarla",
+      "level": 2,
+      "paragraphs": [
+        "Si la esquina levantada se ha enganchado con una puerta o una silla y tiene un pliegue blanco permanente o un trozo roto, pegarla dejará un defecto visible. Calienta toda la loseta dañada con el secador durante dos minutos para ablandar su adhesivo, levántala con una espátula metálica fina, limpia la base y coloca una pieza nueva de las cajas de repuesto.",
+        "Si aún no has comprado tus cajas o estás planificando una reforma nueva, recuerda calcular siempre un 10 % adicional en la Calculadora de MiTarima.top para guardar al menos 4 o 5 losetas de reserva del mismo lote."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar silicona normal para pegar una esquina de loseta vinílica?",
+      "answer": "No es recomendable. La silicona acética o neutra común tiene poco agarre inicial, tarda horas en curar y suele dejar un grosor elástico que hace que la esquina sobresalga respecto a las piezas vecinas."
+    },
+    {
+      "question": "¿Sirve la cinta de doble cara fina para arreglar una esquina levantada?",
+      "answer": "Solo como solución temporal de emergencia. Aunque sea fina, añade entre 0,15 y 0,3 mm de espesor localizado y con la humedad de la fregona acaba despegándose."
+    },
+    {
+      "question": "¿Cómo quito los restos de cola que rebosan por la junta al presionar?",
+      "answer": "Si usas adhesivo acrílico al agua o polímero MS, retira cualquier exceso en fresco al instante con un paño húmedo (o toallita limpiadora en el caso de polímero MS) antes de poner el peso encima."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

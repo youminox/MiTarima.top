@@ -1,0 +1,179 @@
+{
+  "id": 86,
+  "slug": "junta-dilatacion-tarima-composite-wpc-verano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Juntas de Dilatación en Tarima WPC: Evita que se Levante al Sol",
+  "metaDescription": "Tabla de holgura longitudinal en testas según temperatura ambiente el día del montaje para absorber la expansión térmica del polímero.",
+  "primaryKeyword": "dilatacion tarima composite wpc milimetros",
+  "secondaryKeywords": [
+    "separacion testas wpc verano",
+    "evitar abombamiento deck sol",
+    "junta perimetral muros"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder dilatacion tarima composite wpc milimetros con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima exterior composite WPC y encapsulada",
+    "thicknessOrSpec": "Coef. ~0,04–0,06 mm/(m·°C)",
+    "useCase": "Prevención de pandeo térmico al sol"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una lama de tarima composite WPC de 2,2 metros puede estirarse entre 4 y 6 mm longitudinalmente al pasar del invierno al pleno sol de verano (donde la superficie alcanza 55–65 °C). Por eso debes dejar una junta longitudinal en testas de 3 a 7 mm según la temperatura del día de montaje, 5–6 mm entre cantos laterales para drenaje y un mínimo de 15–20 mm de holgura contra muros y pilares.",
+  "comparisonTable": {
+    "caption": "Separación recomendada en testas (encuentro punta con punta) en lamas WPC de 2,2–2,4 m",
+    "headers": [
+      "Temperatura ambiente al instalar",
+      "Junta mínima en testas (punta con punta)",
+      "Junta lateral (entre lamas)",
+      "Holgura perimetral contra muros/muretes"
+    ],
+    "rows": [
+      [
+        "Frío (< 10 °C)",
+        "6 – 7 mm",
+        "5 – 6 mm",
+        "20 mm"
+      ],
+      [
+        "Templado (10 °C – 22 °C)",
+        "4 – 5 mm",
+        "5 mm",
+        "15 – 20 mm"
+      ],
+      [
+        "Caluroso (23 °C – 32 °C)",
+        "3 mm",
+        "5 mm",
+        "15 mm"
+      ],
+      [
+        "Muy caluroso (> 32 °C al sol)",
+        "2 – 3 mm",
+        "4 – 5 mm",
+        "12 – 15 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casaria Baldosas Exterior WPC 30×30",
+      "badge": "Alternativa Modular Sin Obras",
+      "bestFor": "Terrazas y balcones donde prefieres evitar el replanteo complejo de rastreles y juntas largas",
+      "priceRange": "32 € – 48 €",
+      "keySpecs": [
+        "Módulos de 30 × 30 cm con base drenante clic de polipropileno",
+        "Microjuntas integradas en cada pieza para absorber dilatación térmica",
+        "Montaje flotante sin tornillos ni rastreles"
+      ],
+      "pros": [
+        "Cada loseta dilata de forma independiente sin acumular tensión en metros lineales",
+        "Instalación reversible rápida en terrazas urbanas de hormigón o gres"
+      ],
+      "cons": [
+        "Estética cuadriculada frente a la continuidad de lama larga sobre rastrel",
+        "No sustituye a una estructura elevada para salvar grandes desniveles"
+      ],
+      "analysis": "Si tu terraza tiene muchos quiebros, muretes cerrados o poco espesor disponible y temes equivocarte calculando las dilataciones de lamas largas de 2,4 metros, las baldosas modulares Casaria WPC 30×30 simplifican el problema. Al dividirse en módulos pequeños con rejilla plástica inferior incorporada, la expansión térmica se reparte automáticamente en cada clic de 30 cm, bastando dejar 10–15 mm contra las paredes perimetrales.",
+      "queryES": "Casaria baldosas exterior WPC 30x30",
+      "queryUS": "WPC interlocking deck tiles 12x12"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-wpc-dilata-mas-a-lo-largo-que-a-lo-ancho",
+      "heading": "La física del WPC al sol: por qué se estira a lo largo y revienta los clips",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la madera tropical maciza, que hincha y merma principalmente en anchura por absorción de humedad, la tarima composite WPC (Wood Plastic Composite) contiene entre un 35 % y un 50 % de polímeros termoplásticos como polietileno de alta densidad (HDPE) o PVC. Eso la hace casi inmune a la lluvia, pero la vuelve muy sensible a los cambios de temperatura.",
+        "Cuando una terraza orientada al sur pasa de 5 °C en una madrugada de enero a 60 °C superficiales en una tarde de agosto (un salto térmico de 55 °C), una lama estándar de 2,4 metros con un coeficiente de dilatación lineal de 0,045 mm/(m·°C) aumenta su longitud en casi 6 milímetros. Si las testas se instalaron pegadas sin holgura, el empuje acumulado de dos o tres lamas en línea supera cientos de kilos de fuerza: arranca los clips de los rastreles, dobla los tornillos y levanta la tarima formando ondas."
+      ],
+      "bullets": [
+        "Los colores oscuros (antracita, wengué, café) alcanzan hasta 12–15 °C más al sol que los tonos arena o gris claro, dilatando un 20–25 % más.",
+        "La dilatación ocurre en longitud; en anchura (14–15 cm) apenas varía 0,5 mm, aunque el hueco lateral de 5 mm es vital para drenar agua y ventilar."
+      ]
+    },
+    {
+      "id": "regla-doble-rastrel-en-testas",
+      "heading": "La regla del doble rastrel en las uniones de testa",
+      "level": 2,
+      "paragraphs": [
+        "Un error constructivo gravísimo en terrazas de composite es apoyar las puntas de dos lamas enfrentadas sobre un único rastrel de 40 mm de ancho. Aunque en el momento del montaje parezca sólido, cada punta apoya menos de 18 mm y el mismo clip central intenta sujetar dos piezas que dilatan en sentidos opuestos, bloqueando el movimiento libre.",
+        "Para garantizar que cada lama se expanda sin frenos, coloca siempre dos rastreles paralelos separados 15–20 mm bajo cada encuentro de testas. Cada extremo de lama tendrá así su propio punto de apoyo completo (35–40 mm) y su propio clip de fijación independiente, manteniendo la junta abierta entre 3 y 7 mm según la temperatura del día."
+      ],
+      "callout": {
+        "label": "Aclimatación previa obligatoria",
+        "text": "Deja los paquetes de tarima WPC desencintados y apoyados en plano en la propia terraza al menos 48 horas antes de instalar, protegidos del sol directo extremo, para que estabilicen su temperatura antes de medir las juntas."
+      }
+    },
+    {
+      "id": "errores-fijacion-que-impiden-dilatar",
+      "heading": "Tornillos bloqueados y muros cerrados: los fallos que provocan el abombamiento",
+      "level": 2,
+      "paragraphs": [
+        "Incluso dejando la junta correcta en testas, muchas tarimas WPC se abomban porque el instalador atornilló la lama directamente al rastrel a través del alma o apretó en exceso los clips de bloqueo en toda la superficie. En un deck de composite flotante sobre clips, únicamente el clip central de cada lama (o un tornillo testigo en el centro exacto de la tabla) debe fijarla longitudinalmente; el resto de clips permiten que la lama deslice suavemente por sus ranuras laterales al dilatarse.",
+        "Igualmente crítico es el remate contra fachadas, jardineras de obra, piscinas elevadas o marcos de puertas correderas. Nunca encajes una lama de composite a presión entre dos paredes de ladrillo. Deja entre 15 y 20 mm libres en todo el perímetro y cubre esa ranura con un perfil angular de aluminio o un remate perimetral fijado al rastrel, nunca presionando el canto de la lama."
+      ]
+    },
+    {
+      "id": "calculo-practico-junta-y-material",
+      "heading": "Cómo ajustar el diseño de la terraza para minimizar testas",
+      "level": 2,
+      "paragraphs": [
+        "Siempre que la geometría de tu terraza lo permita, orienta las lamas en la dirección en la que puedas cubrir el ancho con una sola pieza entera, o bien divide paños largos de más de 6–7 metros mediante una tabla maestra transversal (breaker board) con doble rastrel y junta a ambos lados. De ese modo evitas alinear tres o cuatro lamas seguidas sumando dilataciones.",
+        "Antes de pedir lamas, clips y rastreles, calcula con precisión la superficie neta y el despiece usando la Calculadora de MiTarima.top para contemplar la merma real de los encuentros en doble rastrel."
+      ]
+    },
+    {
+      "id": "diferencia-wpc-tradicional-vs-encapsulado",
+      "heading": "WPC tradicional vs composite encapsulado (Co-extruded): ¿dilatan igual?",
+      "level": 2,
+      "paragraphs": [
+        "El composite encapsulado de nueva generación añade una camisa exterior polimérica que sella el núcleo frente a manchas de aceite, vino y rayos UV, pero su núcleo interior sigue teniendo base termoplástica. Por tanto, su dilatación longitudinal es prácticamente idéntica a la del WPC convencional y exige exactamente las mismas holguras en testas y perímetro.",
+        "Solo algunos perfiles de composite con núcleo mineral o refuerzo de fibra de vidrio reducen el coeficiente de expansión térmica a la mitad. En cualquier caso, consulta siempre la ficha técnica exacta de tu fabricante antes de cerrar las juntas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de verificación rápida antes de atornillar el primer clip",
+    "paragraphs": [
+      "Mide la temperatura ambiente a la sombra antes de empezar la jornada y elige el separador de testa adecuado (3 mm en verano caluroso, 5 mm en primavera/otoño, 6–7 mm en invierno frío).",
+      "Comprueba que los rastreles también tengan su propia junta de dilatación de 10 mm entre tramos longitudinales y 15 mm respecto a muros, usando rastreles de aluminio o WPC macizo para igualar la durabilidad de la tarima."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner las testas de tarima WPC totalmente juntas en verano porque ya está dilatada?",
+      "answer": "No es recomendable dejarlas a cero. Aunque en un día de 35 °C esté expandida, la superficie al sol directo puede superar los 60 °C y dilatar aún más. Deja siempre un mínimo de 2 a 3 mm incluso en pleno verano."
+    },
+    {
+      "question": "¿Qué pasa si no pongo doble rastrel en las uniones de punta?",
+      "answer": "Cada punta apoyará apenas unos 15–18 mm sobre el rastrel único. Con los ciclos térmicos de dilatación y contracción, las puntas pueden astillarse, soltarse del clip o quedar desniveladas creando tropiezos."
+    },
+    {
+      "question": "¿Cuánta separación lateral hay que dejar entre lamas de exterior?",
+      "answer": "Lo estándar es entre 5 mm y 6 mm entre cantos largos (medida que ya suelen dar automáticamente los clips ocultos de montaje). Esa ranura permite que el agua de lluvia drene rápido, que circule aire bajo el deck y que no se acumulen hojas."
+    },
+    {
+      "question": "¿Se puede arreglar una tarima WPC que ya se ha levantado por falta de junta?",
+      "answer": "Sí, pero requiere desmontar la fila afectada o repasar las testas tocadas con una sierra circular de inmersión o multiherramienta para abrir los 4–5 mm de holgura perimetral y en testas que faltaban, sustituyendo los clips doblados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

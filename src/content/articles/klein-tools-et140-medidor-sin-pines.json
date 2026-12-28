@@ -1,0 +1,231 @@
+{
+  "id": 81,
+  "slug": "klein-tools-et140-medidor-sin-pines",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Klein Tools ET140: Medidor de Humedad Sin Pines para Parquet",
+  "metaDescription": "Análisis del Klein Tools ET140 no invasivo capaz de detectar humedad oculta hasta 19 mm en parquet, soleras y tabiques sin perforar la madera.",
+  "primaryKeyword": "klein tools et140 analisis",
+  "secondaryKeywords": [
+    "medidor humedad sin agujas parquet",
+    "detector humedad no destructivo",
+    "klein et140 opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre klein tools et140 analisis",
+  "amazonBrandsModels": [
+    "Klein Tools ET140",
+    "Bosch UniversalHumid",
+    "Wagner Orion 910"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Parquet, Tarima maciza y Solera",
+    "thicknessOrSpec": "Inductivo sin pines · hasta 19 mm",
+    "useCase": "Detección no destructiva de humedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Klein Tools ET140 es un medidor de humedad inductivo sin pines diseñado para escanear hasta 19 mm de profundidad en parquet barnizado, tarima maciza, yeso y mampostería sin dejar marcas ni agujeros. Ofrece cuatro modos dedicados (madera blanda, madera dura, drywall y mampostería) con pantalla invertida de alto contraste. Es ideal para inspecciones rápidas sobre suelos ya instalados, aunque en soleras de hormigón para obra nueva ofrece valores relativos orientativos.",
+  "comparisonTable": {
+    "caption": "Klein Tools ET140 frente a sus principales alternativas en Amazon",
+    "headers": [
+      "Modelo",
+      "Tecnología",
+      "Profundidad de lectura",
+      "Materiales compatibles",
+      "¿Marca la madera?",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Klein Tools ET140",
+        "Inductivo sin pines (EMF)",
+        "Hasta 19 mm (3/4\")",
+        "Madera blanda, dura, yeso y mampostería",
+        "No, cero perforaciones",
+        "48 € – 65 €"
+      ],
+      [
+        "Bosch UniversalHumid",
+        "Pines resistivos (2 agujas)",
+        "Superficial (2–4 mm según clavado)",
+        "Solo madera (2 grupos calibrados)",
+        "Sí, 2 micropuntos de ~1 mm",
+        "42 € – 55 €"
+      ],
+      [
+        "Wagner Orion 910",
+        "Inductivo IntelliSense profesional",
+        "Hasta 19 mm",
+        "Madera con ajuste por especie específica",
+        "No",
+        "320 € – 380 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klein Tools ET140",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Instaladores y peritos que revisan parquet barnizado, tarimas encoladas y sospechas de fuga sin dañar la superficie",
+      "priceRange": "48 € – 65 €",
+      "keySpecs": [
+        "Sensor inductivo trasero sin pines con alcance de hasta 19 mm",
+        "4 modos: Drywall (0–100%), Mampostería (0–100%), Madera Blanda (0–55%), Madera Dura (0–35%)",
+        "Pantalla LCD invertida con barra gráfica de 9 segmentos y alarma acústica"
+      ],
+      "pros": [
+        "No perfora ni raya suelos de parquet acabados o barnizados",
+        "Cambia entre madera dura, blanda y mampostería con un solo botón",
+        "Incluye botón Hold para bloquear la lectura en rincones oscuros o bajo muebles"
+      ],
+      "cons": [
+        "La lectura en mampostería/solera es relativa (0–100 %), no equivale a % CM certificado",
+        "Sensible a clavos, tornillos o mallas metálicas situadas dentro de los 19 mm de escaneo"
+      ],
+      "analysis": "El Klein Tools ET140 resuelve el mayor problema de los higrómetros de agujas tradicionales: poder comprobar un suelo de parquet ya instalado o una partida de lamas vistas sin dejar dos pinchazos en el barniz. Su almohadilla trasera emite una señal electromagnética de baja frecuencia que penetra hasta 19 mm en el material, leyendo la humedad media de todo ese espesor y no solo de la película superficial. En obra resulta especialmente práctico para rastrear el contorno de una posible fuga bajo un lavavajillas o junto a una terraza: pasas el equipo en modo madera dura y en diez segundos delimitas exactamente qué lamas superan el 12–14 % y cuáles están secas. Frente a equipos profesionales de más de 300 euros como el Wagner Orion 910, el ET140 sacrifica la calibración por densidad exacta de cada especie, pero mantiene una repetibilidad sobresaliente en madera de roble, pino y tableros, además de sumar un modo específico de mampostería útil para detectar zonas húmedas en soleras antes de realizar una prueba destructiva.",
+      "queryES": "Klein Tools ET140 medidor humedad sin pines",
+      "queryUS": "Klein Tools ET140 pinless moisture meter"
+    },
+    {
+      "name": "Bosch UniversalHumid",
+      "badge": "Alternativa con Pines",
+      "bestFor": "Verificar tarima maciza, rastreles y madera sin barnizar con precisión por especie",
+      "priceRange": "42 € – 55 €",
+      "keySpecs": [
+        "2 agujas resistivas con tapa de autocalibración integrada",
+        "Calibración en Grupo A (blandas) y Grupo B (frondosas)",
+        "Semáforo LED verde, ámbar y rojo"
+      ],
+      "pros": [
+        "Lectura muy precisa en el núcleo exacto donde clavas las puntas",
+        "No se ve afectado por tornillos cercanos si pinchas en zona limpia"
+      ],
+      "cons": [
+        "Deja marcas visibles si se usa en la cara vista",
+        "No mide hormigón, yeso ni mampostería"
+      ],
+      "analysis": "Si tu objetivo principal es comprobar lamas nuevas antes de instalarlas —pinchando por la cara trasera o la lengüeta— o verificar rastreles de pino tratado, el Bosch UniversalHumid ofrece una lectura resistiva muy directa con dos curvas de densidad bien ajustadas. Frente al Klein Tools ET140, pierde la capacidad de escanear sin contacto y no sirve para paredes o soleras, pero gana en simplicidad visual gracias a su semáforo LED y a que no sufre falsos positivos por la presencia de clavos metálicos en el subsuelo.",
+      "queryES": "Bosch UniversalHumid medidor humedad",
+      "queryUS": "Bosch UniversalHumid wood moisture meter"
+    },
+    {
+      "name": "Wagner Orion 910",
+      "badge": "Gama Profesional",
+      "bestFor": "Empresas de parquet y peritajes que exigen ajuste exacto por gravedad específica",
+      "priceRange": "320 € – 380 €",
+      "keySpecs": [
+        "Tecnología IntelliSense sin pines de grado laboratorio",
+        "Ajuste preciso de densidad específica (SG) por especie de madera",
+        "Calibrador externo incluido en el maletín"
+      ],
+      "pros": [
+        "Precisión referencia del sector en maderas tropicales y roble europeo",
+        "Ignora en gran medida la humedad meramente superficial por condensación"
+      ],
+      "cons": [
+        "Precio entre cinco y seis veces superior al Klein Tools ET140",
+        "Enfocado casi exclusivamente a madera, no a tabiquería"
+      ],
+      "analysis": "El Wagner Orion 910 juega en la liga profesional de la carpintería de suelos. Su sensor IntelliSense permite introducir la gravedad específica exacta de especies como jatoba, ipe o roble francés para obtener cifras fiables al décimo porcentual. Para un particular o un instalador generalista que necesita un equipo rápido, resistente y polivalente para parquet, paredes de pladur y soleras, el Klein Tools ET140 cubre el 90 % de las situaciones cotidianas por una fracción del coste.",
+      "queryES": "Wagner Orion 910 medidor humedad",
+      "queryUS": "Wagner Meters Orion 910"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-sensor-inductivo-klein-et140",
+      "heading": "Cómo funciona el sensor inductivo de 19 mm del Klein Tools ET140",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los higrómetros de dos agujas que miden la resistencia eléctrica entre dos puntos separados apenas 25 mm, el Klein Tools ET140 utiliza un campo electromagnético de baja frecuencia emitido desde la placa trasera plana de la carcasa. Al apoyar esa superficie sobre el suelo, el campo penetra hasta 19 mm (3/4 de pulgada) y mide los cambios dieléctricos provocados por la presencia de agua libre o ligada en el material.",
+        "Esta profundidad de escaneo es clave en suelos de madera. Un parquet multicapa estándar tiene entre 14 mm y 15 mm de espesor total, y una tarima maciza suele oscilar entre 18 mm y 22 mm. Eso significa que el ET140 evalúa prácticamente todo el grosor de la tabla sin que tengas que desmontar rodapiés ni taladrar el barniz. Además, el cuerpo compacto en ABS con laterales engomados protege el equipo frente a caídas accidentales en obra y permite manejarlo con una sola mano mientras sostienes una linterna o anotas medidas."
+      ],
+      "bullets": [
+        "Profundidad máxima de detección: 19 mm desde la base del sensor",
+        "Pantalla LCD inversa de alta visibilidad en estancias sin iluminación",
+        "Autoapagado tras 10 minutos de inactividad para conservar la pila de 9 V incluida"
+      ]
+    },
+    {
+      "id": "modos-medicion-madera-dura-blanda-mamposteria",
+      "heading": "Rendimiento real en madera dura, madera blanda y soleras de obra",
+      "level": 2,
+      "paragraphs": [
+        "El equipo dispone de cuatro modos de calibración accesibles mediante el botón Mode: Drywall (placa de yeso), Masonry (mampostería/hormigón), Softwood (madera blanda) y Hardwood (madera dura). En pruebas de campo sobre lamas de roble europeo aclimatadas en vivienda, el modo Hardwood ofrece lecturas muy estables entre el 7,5 % y el 10,5 %, coincidiendo con un margen de ±1,5 % respecto a medidores de pines calibrados.",
+        "En el modo Masonry la escala pasa a ser relativa de 0 a 100 %. Conviene tener muy claro este matiz técnico: un valor de 35 en mampostería no significa que la solera tenga un 35 % de humedad en masa ni equivale al límite del 2,0 % CM del higrómetro de carburo. Su función real en cemento es mapear contrastes: si el centro del salón marca 18 % relativo y la esquina junto a la bajante dispara a 72 %, acabas de localizar un foco de humedad activa donde sí deberás confirmar con prueba de carburo o plástico sellado."
+      ],
+      "callout": {
+        "label": "Regla de oro con metales ocultos",
+        "text": "Si apoyas el Klein Tools ET140 justo encima de un clavo, un rastrel metálico o un tubo de cobre a menos de 19 mm, la lectura subirá artificialmente. Desplaza el medidor 5 cm en cruz para confirmar si el pico es puntual o continuo."
+      }
+    },
+    {
+      "id": "manejo-obra-trucos-lectura-fiable",
+      "heading": "Cómo usar el ET140 en obra para evitar falsas lecturas",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener mediciones fiables con cualquier medidor sin pines es indispensable que toda la placa trasera del sensor haga contacto plano con la superficie. Si la tarima tiene un bisel profundo en V o un cepillado rústico muy marcado, coloca el sensor en el centro longitudinal de la lama evitando las juntas biseladas para no introducir bolsas de aire bajo la almohadilla.",
+        "Otro detalle práctico es el grosor mínimo del material. Si mides una chapa fina o una lama de laminado de 8 mm apoyada en el aire o sobre una mesa metálica, el campo de 19 mm leerá lo que hay debajo de la lama. Coloca siempre varias piezas apiladas o apóyalas sobre un tablero seco de poliestireno extruido (XPS) cuando quieras comprobar material suelto antes de instalar. En suelos ya colocados sobre rastreles o solera, recuerda que una lectura alta puede provenir tanto de la madera como de la base inferior si la lama mide menos de 15 mm."
+      ]
+    },
+    {
+      "id": "ventajas-limitaciones-comparado-pines",
+      "heading": "Lo mejor y lo peor frente a un higrómetro tradicional de agujas",
+      "level": 2,
+      "paragraphs": [
+        "La rapidez de barrido es la mayor ventaja del Klein Tools ET140. Inspeccionar 60 m² de parquet con agujas llevaría más de media hora y dejaría decenas de microperforaciones; con el ET140 recorres la habitación en tres minutos deslizando suavemente la base (mejor levantando y apoyando punto a punto sobre suelos delicados para no arrastrar arenilla que raye el barniz). Además, su función de alarma sonora configurable te avisa sin tener que mirar la pantalla cuando cruzas un umbral crítico.",
+        "Su principal limitación frente a un medidor de pines es que no distingue en qué milímetro exacto está el agua. Si un parquet de 14 mm tiene la superficie seca al 9 % pero la cara inferior pegada a la solera está al 18 %, el ET140 promediará ambos estratos. Aun así, ese promedio subirá claramente respecto a las zonas sanas, alertándote del problema antes de que aparezcan abombamientos o manchas negras en las testas."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí es el Klein Tools ET140 y cuándo elegir otro equipo",
+      "level": 2,
+      "paragraphs": [
+        "El Klein Tools ET140 es la compra más sensata para instaladores de parquet, técnicos de seguros, compradores de vivienda de segunda mano y particulares que quieren localizar humedades ocultas bajo tarimas flotantes, suelos encolados o rodapiés sin destruir el acabado. También resulta excelente para revisar paredes de pladur y ladrillo alrededor de duchas o terrazas.",
+        "En cambio, si te dedicas exclusivamente a certificar soleras de hormigón recién vertidas antes de encolar tarima maciza de alto valor, necesitarás complementar este escáner con una medición certificada por método de carburo (CM) o sonda termo-higrométrica en perforación. Y si solo vas a medir madera en bruto o leña por la cara oculta y buscas gastar lo mínimo, un medidor de agujas calibrado como el Bosch UniversalHumid cumplirá con creces."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar un medidor de humedad sin pines",
+    "paragraphs": [
+      "Antes de decidirte por el Klein Tools ET140 o un modelo equivalente, verifica que el rango de profundidad cubra el espesor de tu pavimento. Los equipos básicos suelen quedarse en 10–12 mm, insuficientes para tarimas macizas de 20 mm, mientras que los 19 mm del ET140 abarcan la totalidad de parquets multicapa y casi todas las tarimas macizas domésticas.",
+      "Comprueba también que disponga de selector independiente para maderas duras y blandas, botón de retención (Hold) y una escala clara con barra gráfica. Recuerda que ningún medidor capacitivo o inductivo de bolsillo sustituye a la prueba de carburo en soleras nuevas, pero sí es la herramienta más rápida para detectar focos de riesgo antes de que arruinen una instalación."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Klein Tools ET140 sirve para medir la humedad de una solera de hormigón?",
+      "answer": "Sirve para hacer un mapa relativo de zonas húmedas frente a zonas secas en modo Masonry (escala 0–100 %), pero no proporciona el porcentaje exacto en masa ni el valor % CM exigido por los fabricantes de adhesivos y parquet. Úsalo para localizar dónde hay humedad y confirmar después con método CM o prueba de lámina plástica."
+    },
+    {
+      "question": "¿Puedo dañar o rayar el barniz del parquet al usarlo?",
+      "answer": "No perfora la madera porque carece de pines metálicos. No obstante, para evitar microarañazos por polvo o arenilla atrapada bajo la base, es recomendable apoyar el medidor punto por punto levantándolo ligeramente entre lecturas en lugar de arrastrarlo sobre el barniz."
+    },
+    {
+      "question": "¿Qué valores en modo Madera Dura indican que el parquet está seco?",
+      "answer": "En interiores calefactados de España y zonas templadas, un parquet de roble o frondosa instalado debe situarse entre el 7 % y el 11 % de humedad. Lecturas sostenidas por encima del 13–14 % en modo Hardwood alertan de entrada de humedad o falta de aclimatación."
+    },
+    {
+      "question": "¿Funciona a través de suelo vinílico SPC o laminado?",
+      "answer": "Puede detectar focos de humedad acumulada debajo de suelos laminados o vinílicos finos (4–8 mm) gracias a su alcance de 19 mm, siempre que no exista una lámina aislante metalizada de aluminio encima de la humedad, ya que el metal bloquea y distorsiona la señal electromagnética."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": 136,
+  "slug": "tono-suelo-madera-segun-orientacion-luz-vivienda",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Qué Tono de Suelo Elegir según la Orientación de tu Vivienda",
+  "metaDescription": "Por qué los pisos orientados al norte piden robles miel cálidos mientras los del sur permiten tonos arena, ceniza suave o nogal natural.",
+  "primaryKeyword": "elegir tono suelo segun orientacion norte sur",
+  "secondaryKeywords": [
+    "suelo piso poca luz natural",
+    "pisos orientacion norte tonos calidos",
+    "luz solar directa decoloracion"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder elegir tono suelo segun orientacion norte sur con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Gerflor Senso Lamas Vinílicas Roble Claro / Cálido"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado, Vinílico SPC y Parquet",
+    "thicknessOrSpec": "Temperatura de luz natural (4.000 K – 6.500 K)",
+    "useCase": "Selección cromática según orientación N/S/E/O"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La orientación cardinal de tu vivienda transforma por completo cómo percibes el color de una tarima. Los pisos orientados al norte reciben una luz indirecta más fría y azulada, por lo que necesitan tonos cálidos como roble natural o miel para evitar un ambiente apagado; en cambio, las viviendas orientadas al sur reciben sol directo intenso que admite suelos grises, arena o nogales oscuros sin perder luminosidad.",
+  "comparisonTable": {
+    "caption": "Guía cromática de tarima y SPC según la orientación cardinal de la estancia",
+    "headers": [
+      "Orientación",
+      "Tipo de luz natural",
+      "Tonos recomendados",
+      "Tonos a evitar"
+    ],
+    "rows": [
+      [
+        "Norte (luz fría indirecta)",
+        "Azulada, difusa y constante todo el día",
+        "Roble miel, roble natural cálido, pino claro",
+        "Grises ceniza fríos y wengués oscuros (entristecen)"
+      ],
+      [
+        "Sur (sol directo intenso)",
+        "Cálida, brillante y con alto contraste UV",
+        "Roble blanqueado, arena, gris piedra o nogal medio",
+        "Amarillos muy saturados o barnices alto brillo (reflejan)"
+      ],
+      [
+        "Este (sol de mañana)",
+        "Luz cálida matinal y sombra neutra por la tarde",
+        "Roble claro neutro, haya vaporizada suave",
+        "Tonos muy oscuros en dormitorios pequeños"
+      ],
+      [
+        "Oeste (sol de tarde)",
+        "Luz anaranjada rasante al atardecer",
+        "Roble natural mate, tonos topo y grises cálidos (greige)",
+        "Cerezo rojizo o brillos satinados (acentúan polvo a contraluz)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gerflor Senso Lamas Vinílicas Roble Claro / Natural",
+      "badge": "Acabado mate antireflejo",
+      "bestFor": "Comprobar cómo responde un tono roble equilibrado en habitaciones con distinta luz",
+      "priceRange": "36 € – 48 € (caja 2,20 m²)",
+      "keySpecs": [
+        "Acabado mate superficial que evita reflejos molestos en orientación sur/oeste",
+        "Microbisel perimetral que define cada lama sin oscurecer el conjunto",
+        "Alta solidez cromática frente a la luz UV interior"
+      ],
+      "pros": [
+        "Tono roble neutro que funciona igual de bien en pisos interiores que soleados",
+        "No marca huellas ni polvo a contraluz rasante",
+        "Instalación limpia para probar en estancias concretas"
+      ],
+      "cons": [
+        "Al ser autoadhesivo de 2 mm exige soporte muy liso",
+        "Para salones grandes es mejor la versión SPC clic de 4–5 mm"
+      ],
+      "analysis": "Al elegir suelo en tienda bajo focos LED neutros, es muy fácil equivocarse con el matiz real que tendrá en casa. Las lamas mate en tonos roble natural equilibrado —como la gama clara de Gerflor Senso o los robles sincrónicos mates en SPC— son el comodín más seguro porque carecen de subtonos excesivamente amarillos o azulados y absorben los reflejos rasantes de la tarde sin parecer un espejo.",
+      "queryES": "gerflor senso roble claro vinilico",
+      "queryUS": "gerflor senso light oak vinyl planks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orientacion-norte-y-pisos-interiores",
+      "heading": "Orientación norte y pisos interiores: por qué huir del gris frío",
+      "level": 2,
+      "paragraphs": [
+        "La moda de los suelos grises ceniza ha dejado muchas viviendas orientadas al norte o a patios de luces con una sensación fría y hospitalaria. Esto sucede porque la luz del norte carece de radiación solar directa y tiene una temperatura de color más alta (fría y azulada), que apaga los pigmentos grises y convierte el blanco en grisáceo.",
+        "Para compensar esa falta de calidez, elige maderas o laminados en tonos roble natural suave, miel claro o beige arena con subtono cálido. Combinados con paredes en blanco roto (no blanco puro clínico), multiplican la sensación de confort térmico visual sin restar metros cuadrados."
+      ]
+    },
+    {
+      "id": "orientacion-sur-y-proteccion-uv",
+      "heading": "Orientación sur: aprovechamiento de luz y cuidado frente al sol directo",
+      "level": 2,
+      "paragraphs": [
+        "En salones orientados al sur con grandes ventanales, la luz cálida del mediodía intensifica los tonos dorados y rojizos. Un suelo de pino amarillo o cerezo puede llegar a resultar visualmente saturado en verano.",
+        "En estas estancias funcionan de maravilla los robles lavados o nórdicos, los tonos greige (mezcla de gris y beige) e incluso maderas oscuras como el nogal si el salón supera los 25 m². Eso sí, recuerda que las maderas naturales (especialmente cerezo, jatoba y roble barnizado) cambian de tono con el sol directo: si tienes alfombras junto al ventanal, al moverlas tras dos años notarás la diferencia de color."
+      ],
+      "callout": {
+        "label": "Tip de compra imprescindible",
+        "text": "Nunca elijas el tono del suelo mirando solo una foto en el móvil o bajo los tubos fluorescentes del almacén. Pide una muestra suelta, llévala a tu habitación y obsérvala en el suelo a las 10:00, a las 16:00 y de noche con tus lámparas encendidas."
+      }
+    },
+    {
+      "id": "orientacion-oeste-y-acabado-mate-vs-brillo",
+      "heading": "Luz rasante de tarde (oeste) y el papel decisivo del acabado mate",
+      "level": 2,
+      "paragraphs": [
+        "Las habitaciones orientadas al oeste reciben el sol bajo y horizontal al final de la tarde. Esa luz rasante actúa como una lupa sobre el suelo: cualquier mota de polvo, huella de pisada o ligera ondulación de la manta aislante se multiplica si el suelo tiene acabado satinado o brillo.",
+        "Elige siempre acabados extramates (poro sincronizado o mate profundo). Un barniz mate dispersa la luz lateral en lugar de reflejarla, disimulando infinitamente mejor el uso diario entre limpieza y limpieza."
+      ],
+      "bullets": [
+        "Suelos muy oscuros (wengué, antracita) + luz rasante = muestran cada mota de polvo en cuestión de horas.",
+        "Tonos medios con veta suave (roble natural, arena) = los más sufridos y fáciles de mantener limpios a la vista."
+      ]
+    },
+    {
+      "id": "sentido-de-las-lamas-y-calculo-de-cajas",
+      "heading": "Dirección de las lamas respecto a la ventana principal",
+      "level": 2,
+      "paragraphs": [
+        "Una vez elegido el color, instala las lamas apuntando longitudinalmente hacia la ventana principal (paralelas a los rayos de luz que entran). De ese modo, la luz resbala a lo largo de las tablas y disimula las juntas transversales entre testas.",
+        "Cuando tengas definida la orientación y el formato de lama, introduce los metros de cada estancia en la calculadora de MiTarima.top para obtener el número exacto de cajas con su 8–10 % de merma."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla rápida de los 3 pasos para no fallar con el color",
+    "paragraphs": [
+      "Primero define si tu estancia es fría (norte/patio) o cálida (sur/oeste); segundo, evita contrastes extremos si tu piso tiene menos de 60 m²; y tercero, combina la muestra física del suelo junto a tus puertas y rodapiés reales antes de encargar el palet completo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los suelos laminados y vinílicos SPC también se decoloran con el sol?",
+      "answer": "Mucho menos que la madera natural. Los laminados de calidad cumplen la norma EN 13329 con alta resistencia a la luz UV (nivel >= 6 en escala azul), aunque en ventanales sin filtro UV con sol extremo durante años conviene usar estores o cortinas ligeras en las horas pico."
+    },
+    {
+      "question": "¿Es mejor poner el mismo tono en toda la casa o cambiar en los dormitorios?",
+      "answer": "Mantener el mismo suelo continuo en salón, pasillo y dormitorios da sensación de mayor amplitud y continuidad visual, especialmente en pisos de menos de 100 m²."
+    },
+    {
+      "question": "¿Qué tono agranda visualmente un pasillo estrecho y oscuro?",
+      "answer": "Un roble claro cálido o tono arena mate en lama ancha o estándar sin biseles negros muy marcados, instalado a lo largo del pasillo (o en continuidad desde el salón)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

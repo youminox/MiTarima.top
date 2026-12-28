@@ -1,0 +1,161 @@
+{
+  "id": 288,
+  "slug": "calendario-anual-mantenimiento-tarimas-interior-exterior",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Calendario Anual de Mantenimiento para Tarimas Interior y Exterior",
+  "metaDescription": "Checklist estación por estación: control de humedad invernal (45–60%), limpieza primaveral de decks, revisión de fieltros y protección solar estival.",
+  "primaryKeyword": "calendario mantenimiento parquet tarima exterior",
+  "secondaryKeywords": [
+    "cuidados invierno calefaccion humedad",
+    "revision primavera terraza wpc madera",
+    "checklist anual suelos"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder calendario mantenimiento parquet tarima exterior con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Bona Spray Mop Parquet"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Parquet, Laminado, Vinílico SPC y Tarima Exterior",
+    "thicknessOrSpec": "Humedad 45–60 % RH / Temperatura 18–24 °C / Checklist 4 estaciones",
+    "useCase": "Alargar la vida útil del pavimento sin lijados prematuros ni grietas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El mantenimiento anual de cualquier tarima interior y exterior gira en torno a cuatro hitos estacionales: en invierno vigilar que la humedad relativa no baje del 40–45 % por la calefacción para evitar juntas abiertas en madera; en primavera limpiar a fondo la tarima exterior y aceitada antes del calor; en verano proteger el suelo interior del sol directo y renovar fieltros; y en otoño despejar sumideros y felpudos antes de las lluvias.",
+  "comparisonTable": {
+    "caption": "Calendario maestro de tareas por estación según tipo de suelo",
+    "headers": [
+      "Estación",
+      "Parquet Natural / Aceitado",
+      "Laminado HDF y Vinílico SPC",
+      "Tarima Exterior (Madera / WPC)"
+    ],
+    "rows": [
+      [
+        "Invierno (Dic–Feb)",
+        "Controlar humedad (45–60 % RH) con higrómetro/humidificador",
+        "Evitar fregar con exceso de agua; limpiar sal de calzado",
+        "No usar pala metálica con hielo; revisar desagües"
+      ],
+      [
+        "Primavera (Mar–May)",
+        "Limpieza profunda + jabón nutritivo o aceite de mantenimiento",
+        "Revisar juntas en baños y renovar fieltros de sillas",
+        "Lavado cepillo suave + aplicar aceite de teca (si es madera)"
+      ],
+      [
+        "Verano (Jun–Ago)",
+        "Bajar persianas en horas pico UV; vigilar aire acondicionado",
+        "Proteger ventanales en SPC ante > 35–40 °C directos",
+        "Limpiar manchas de grasa/barbacoa rápido; hidratar madera"
+      ],
+      [
+        "Otoño (Sep–Nov)",
+        "Colocar doble felpudo de entrada y revisar pletinas",
+        "Aplicar renovador mate si hay micro-roces de verano",
+        "Retirar hojas secas entre ranuras para evitar moho y pudrición"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bona Spray Mop para Parquet",
+      "badge": "Mantenimiento Diario",
+      "bestFor": "Limpieza semanal sin encharcamientos de parquet barnizado, laminado y tarima flotante",
+      "priceRange": "38 € – 48 €",
+      "keySpecs": [
+        "Pulverizador integrado con dosificación controlada de niebla fina",
+        "Cartucho recargable de 850 ml con limpiador pH neutro sin residuos",
+        "Mopa de microfibra lavable a máquina hasta 300 ciclos"
+      ],
+      "pros": [
+        "Elimina el cubo de agua, reduciendo a cero el riesgo de hinchar juntas en laminado y parquet",
+        "Seca en menos de 2 minutos sin dejar velos ni marcas de pisadas"
+      ],
+      "cons": [
+        "No sustituye al aceitado anual si tienes parquet natural al aceite",
+        "Los recambios originales cuestan algo más que limpiadores genéricos"
+      ],
+      "analysis": "La causa número uno de deterioro prematuro en tarimas interiores no es el desgaste del paso, sino fregar cada semana con cubo, fregona empapada y detergentes multiusos con ceras o amoniaco. Sustituir el cubo por el Bona Spray Mop garantiza la dosis justa de humedad para disolver la suciedad cotidiana sin penetrar en los machihembrados.",
+      "queryES": "Bona Spray Mop parquet limpiador",
+      "queryUS": "Bona Hardwood Floor Spray Mop"
+    }
+  ],
+  "sections": [
+    {
+      "id": "invierno-calefaccion-humedad-relativa-45-60",
+      "heading": "Invierno: el peligro silencioso de la calefacción y el aire seco",
+      "level": 2,
+      "paragraphs": [
+        "Al encender radiadores o suelo radiante en invierno, la humedad relativa interior suele desplomarse por debajo del 30–35 %. La madera natural es un material higroscópico que cede humedad al ambiente seco y se contrae, abriendo rendijas visibles de 1 a 2 mm entre tablillas de parquet o provocando crujidos en tarimas flotantes.",
+        "Coloca un termohigrómetro digital en el salón para mantener el ambiente entre el 45 % y el 60 % de humedad relativa (con temperatura entre 19 y 23 °C). En pisos muy secos con suelo radiante, un humidificador ultrasónico o evaporativo evita mermas irreversibles."
+      ],
+      "callout": {
+        "label": "Regla de suelo radiante",
+        "text": "Nunca subas el termostato de golpe al volver de un viaje: aumenta la temperatura gradualmente en tramos de 2–3 °C cada 24 horas."
+      }
+    },
+    {
+      "id": "primavera-puesta-punto-exterior-fieltros",
+      "heading": "Primavera: puesta a punto de tarimas exteriores y cambio de fieltros",
+      "level": 2,
+      "paragraphs": [
+        "Con la llegada del buen tiempo toca recuperar la terraza. Si tienes tarima de madera natural (ipe, teca, acacia o pino tratado), limpia la superficie con cepillo de cerdas duras plásticas y limpiador específico desgrisador, deja secar 48 horas y aplica una mano fina de aceite protector con filtro UV antes de que apriete el sol.",
+        "Si tu terraza es de composite WPC, basta con agua a presión moderada (máximo 80–100 bares y abanico ancho a 30 cm de distancia) y jabón neutro. En el interior, aprovecha la limpieza de primavera para despegar todos los fieltros aplastados de sillas y mesas y poner fieltros nuevos de 4–5 mm."
+      ]
+    },
+    {
+      "id": "verano-proteccion-solar-ventanales-spc",
+      "heading": "Verano: radiación UV y picos de calor tras los cristales",
+      "level": 2,
+      "paragraphs": [
+        "El sol directo de verano atravesando un ventanal sin filtro puede elevar la temperatura superficial de una lama oscura hasta los 50–55 °C. En suelos vinílicos SPC y LVT flotantes, ese choque térmico localizado puede provocar dilataciones excesivas o efecto teja si las juntas perimetrales quedaron justas.",
+        "En parquets naturales, la radiación UV oxida la madera y aclara u oscurece de forma desigual la zona que no cubren las alfombras. Utiliza estores screen o baja persianas en las horas centrales de sol directo y rota la orientación de las alfombras una vez al año."
+      ]
+    },
+    {
+      "id": "otono-hojas-sumideros-felpudos",
+      "heading": "Otoño: limpieza de ranuras exteriores y barrera contra arena húmeda",
+      "level": 2,
+      "paragraphs": [
+        "En otoño el mayor enemigo de una tarima exterior de madera o WPC son las hojas húmedas acumuladas en las juntas de dilatación entre lamas. Si obstruyen el drenaje, retienen agua estancada durante semanas, favoreciendo algas resbaladizas y manchas negras de taninos.",
+        "Pasa un gancho limpiador o espátula fina por las ranuras y despeja los sumideros bajo los rastreles antes de las primeras lluvias fuertes. En el interior, coloca un felpudo exterior de coco o goma y otro textil absorbente dentro de casa para frenar la arenilla mojada que raya el suelo como papel de lija."
+      ],
+      "bullets": [
+        "Revisa siliconas de sellado en baños y cocinas con tarima resistente al agua cada otoño.",
+        "Si planeas renovar alguna estancia el próximo año, calcula materiales y mermas con antelación en la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que aceitar un parquet o tarima exterior de madera?",
+      "answer": "En tarima exterior expuesta al sol y lluvia se recomienda aplicar aceite de teca o lasur protector 1 o 2 veces al año (primavera y opcionalmente final de verano). En parquet interior aceitado basta con una capa de aceite de mantenimiento cada 12–24 meses en las zonas de mayor tránsito."
+    },
+    {
+      "question": "¿Puedo usar vaporeta para desinfectar el suelo laminado o SPC en primavera?",
+      "answer": "No se recomienda en laminados HDF porque el vapor a presión penetra por las micro-juntas e hincha el tablero de madera prensada. En vinílicos SPC tampoco es aconsejable por el choque térmico a más de 60–80 °C, que puede deformar los clics."
+    },
+    {
+      "question": "¿Cómo quito las manchas blancas o de cal en una tarima exterior WPC?",
+      "answer": "Limpia la zona con agua tibia y un chorro suave de vinagre blanco diluido o limpiador neutro específico para composite, frotando siempre en el sentido del cepillado o ranurado de la lama."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

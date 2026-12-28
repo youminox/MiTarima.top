@@ -1,0 +1,212 @@
+{
+  "id": 33,
+  "slug": "pattex-sp101-vs-sikaflex-11-fc",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "rodapies-perfiles-acabado",
+  "title": "Pattex SP101 vs Sikaflex-11 FC Purform: Cuál Pegar Mejor",
+  "metaDescription": "Comparativa técnica entre polímero MS Pattex SP101 y poliuretano Sikaflex-11 FC en agarre inicial, elasticidad, olor y pintabilidad.",
+  "primaryKeyword": "pattex sp101 vs sikaflex 11 fc",
+  "secondaryKeywords": [
+    "polimero ms vs poliuretano rodapies",
+    "sikaflex 11 fc o pattex sp101",
+    "mejor adhesivo sellador tarima"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre pattex sp101 vs sikaflex 11 fc",
+  "amazonBrandsModels": [
+    "Pattex SP101 Polímero MS",
+    "Sikaflex-11 FC Purform"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Rodapiés, Perfiles y Juntas tarima",
+    "thicknessOrSpec": "Polímero MS vs Poliuretano",
+    "useCase": "Comparativa de adhesivos-selladores"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pattex SP101 (polímero MS) y el Sikaflex-11 FC Purform (poliuretano) son dos de los mejores adhesivos-selladores del mercado, pero destacan en escenarios distintos: el Pattex SP101 es más limpio, prácticamente inodoro, no amarillea en interiores claros y sirve mejor sobre soportes ligeramente húmedos; el Sikaflex-11 FC Purform ofrece mayor resistencia mecánica al desgarro y agarre sobre hormigón y metal en perfiles de alto tránsito.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Pattex SP101 Polímero MS vs Sikaflex-11 FC Purform",
+    "headers": [
+      "Parámetro",
+      "Pattex SP101 Polímero MS",
+      "Sikaflex-11 FC Purform"
+    ],
+    "rows": [
+      [
+        "Química base",
+        "Polímero MS (Flextec)",
+        "Poliuretano monocomponente Purform"
+      ],
+      [
+        "Olor en interiores cerrados",
+        "Muy bajo / prácticamente inodoro",
+        "Leve olor característico de poliuretano"
+      ],
+      [
+        "Resistencia mecánica y desgarro",
+        "Alta (uso interior/exterior)",
+        "Muy alta (referencia en juntas pisables)"
+      ],
+      [
+        "Estabilidad de color (blanco)",
+        "Excelente (no amarillea con UV)",
+        "Puede amarillear levemente al sol"
+      ],
+      [
+        "Aplicación sobre soporte húmedo",
+        "Sí, admite humedad ligera",
+        "Requiere soporte seco"
+      ],
+      [
+        "Limpieza de manchas frescas",
+        "Relativamente fácil antes de curar",
+        "Más pegajoso y difícil de limpiar en piel/madera"
+      ],
+      [
+        "Precio orientativo",
+        "8 € – 12 € (280 ml)",
+        "8 € – 12 € (300 ml)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pattex SP101 Polímero MS",
+      "badge": "Ganador en Interior, Blancos y Baños",
+      "bestFor": "Rodapiés blancos de MDF/PVC, sellado perimetral en baños/cocinas y viviendas habitadas",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Polímero MS libre de disolventes e isocianatos",
+        "Alta resistencia UV y elasticidad permanente",
+        "Apto para sellar y pegar en soportes húmedos"
+      ],
+      "pros": [
+        "Apenas huele al aplicarlo dentro de dormitorios cerrados",
+        "El cordón blanco mantiene su tono puro sin amarillear",
+        "Alisado fino y cómodo en juntas vistas de rodapié"
+      ],
+      "cons": [
+        "En perfiles metálicos sometidos a mucho cizallamiento es algo menos tenaz que el poliuretano",
+        "Agarre inicial moderado si el rodapié está arqueado"
+      ],
+      "analysis": "El Pattex SP101 Polímero MS es el aliado más cómodo cuando trabajas dentro de una casa ya amueblada o con niños. Su química de silano modificado evita los vapores molestos y consigue un acabado estético superior en juntas visibles. Si instalas rodapiés lacados en blanco y quieres sellar la pequeña rendija superior contra la pared pintada, el SP101 blanco se alisa con facilidad y conserva el blanco puro con el paso de los años. También responde mejor si tienes que sellar el perímetro de un suelo vinílico SPC en un baño donde el ambiente tiene humedad residual, ya que el polímero MS tolera soportes ligeramente húmedos sin formar burbujas en el curado.",
+      "queryES": "Pattex SP101 Polimero MS",
+      "queryUS": "Pattex SP101 MS polymer"
+    },
+    {
+      "name": "Sikaflex-11 FC Purform",
+      "badge": "Ganador en Tránsito Intenso y Obra Pesada",
+      "bestFor": "Perfiles de transición metálicos en zonas de paso, juntas de dilatación y pegado sobre hormigón",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Poliuretano Purform de última generación (< 0,1 % monómero)",
+        "Dureza Shore A equilibrada y altísima resistencia al desgarro",
+        "Adhesión sobresaliente en cemento, piedra y aluminio"
+      ],
+      "pros": [
+        "Soporta golpes, carros y tráfico intenso en perfiles de suelo",
+        "Muerde con enorme fuerza sobre soleras de mortero y hormigón",
+        "Cartucho de 300 ml muy rendidor"
+      ],
+      "cons": [
+        "Mancha muchísimo si roza la tarima por accidente; exige usar cinta de carrocero",
+        "El poliuretano blanco tiende a amarillear ligeramente en zonas muy soleadas"
+      ],
+      "analysis": "El Sikaflex-11 FC Purform mantiene la fama histórica de Sika en resistencia mecánica pura. Su versión Purform reduce drásticamente los diisocianatos libres frente a los poliuretanos antiguos, haciéndolo más seguro, aunque sigue siendo un producto más «industrial» al tacto que un polímero MS. Donde marca diferencias claras es en la fijación de pletinas de aluminio o latón en pasillos, locales comerciales o portales, y en juntas de dilatación sometidas a pisadas continuas o vibración. Eso sí, al aplicarlo cerca de tarima barnizada o laminado mate, protege siempre los bordes con cinta de pintor porque limpiar un manchón de poliuretano curado es muy engorroso.",
+      "queryES": "Sikaflex 11 FC Purform",
+      "queryUS": "Sikaflex 11 FC Purform"
+    }
+  ],
+  "sections": [
+    {
+      "id": "polimero-ms-vs-poliuretano-en-obra",
+      "heading": "Polímero MS frente a Poliuretano: qué cambia en adherencia y elasticidad",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos curan con la humedad del aire y forman una goma elástica capaz de absorber movimientos de dilatación, sus propiedades mecánicas difieren. El poliuretano (Sikaflex-11 FC Purform) ofrece mayor resistencia al desgarro y a la abrasión superficial, cualidad clave cuando el cordón queda en el propio plano del suelo.",
+        "El polímero MS (Pattex SP101) sacrifica un pequeño porcentaje de dureza mecánica máxima a cambio de mejor comportamiento frente a rayos UV, compatibilidad sobre superficies algo húmedas, ausencia total de burbujas en días calurosos y una aplicación mucho más limpia."
+      ]
+    },
+    {
+      "id": "pegar-rodapies-y-sellar-encuentros",
+      "heading": "En rodapiés blancos y paredes pintadas: limpieza y estabilidad de color",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a pegar rodapiés de MDF blanco o PVC y rematar la junta superior contra el tabique, el Pattex SP101 es claramente más agradecido. No desprende olor fuerte en habitaciones cerradas y el blanco no vira a crema con el sol que entra por la ventana.",
+        "Ambos admiten pintura una vez curados por completo, pero el poliuretano requiere respetar escrupulosamente el tiempo de curado o puede cuartear pinturas acrílicas rígidas si se pinta demasiado pronto."
+      ],
+      "bullets": [
+        "Rodapiés en dormitorios y salones: ventaja para Pattex SP101 por olor, limpieza y blancura.",
+        "Zócalos cerámicos o perfiles metálicos en garajes/locales: ventaja para Sikaflex-11 FC Purform."
+      ]
+    },
+    {
+      "id": "perfiles-transicion-y-umbral-puerta",
+      "heading": "En perfiles de transición y umbrales de puerta sin taladrar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pegas un perfil de aluminio sobre solera de mortero o gres para cubrir la junta de dilatación entre dos estancias, la unión soporta cargas verticales y cizallamiento cada vez que alguien pisa el umbral.",
+        "Tanto SP101 como Sikaflex-11 FC sujetan el perfil sin problema en viviendas normales, pero en puertas de entrada muy transitadas o sobre hormigón algo polvoriento, el mordiente mecánico del Sikaflex-11 FC Purform da un plus de seguridad."
+      ],
+      "callout": {
+        "label": "Consejo de aplicación limpia",
+        "text": "Con Sikaflex-11 FC Purform coloca siempre dos tiras paralelas de cinta de carrocero delimitando la junta o el perfil antes de apretar el gatillo; retira la cinta inmediatamente tras alisar el cordón."
+      }
+    },
+    {
+      "id": "pintabilidad-y-limpieza-manchas",
+      "heading": "Limpieza en caso de accidente sobre la tarima nueva",
+      "level": 2,
+      "paragraphs": [
+        "Un descuido frecuente al colocar rodapiés es manchar con la punta del cartucho la lama recién puesta. Con Pattex SP101 fresco, un paño húmedo con alcohol o disolvente suave limpia el resto sin dejar cerco si actúas en los primeros minutos.",
+        "Con Sikaflex-11 FC, la resina de poliuretano se agarra con muchísima fuerza a los poros de la madera o a la textura mate del laminado; si no llevas toallitas limpiadoras específicas o acetona (cuidado con el PVC del vinilo), te costará bastante eliminarlo."
+      ]
+    },
+    {
+      "id": "veredicto-sp101-vs-sikaflex",
+      "heading": "Cuál comprar según tu proyecto de tarima",
+      "level": 2,
+      "paragraphs": [
+        "Elige Pattex SP101 Polímero MS si vas a instalar rodapiés en vivienda habitual, sellar juntas perimetrales en baños/cocinas con vinilo SPC o buscas la máxima comodidad de aplicación sin olores.",
+        "Elige Sikaflex-11 FC Purform si tu prioridad es fijar perfiles metálicos en zonas de mucho trote, pegar sobre soleras de cemento exigentes o sellar juntas constructivas que vayan a recibir desgaste mecánico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir y calcular los cartuchos para tu reforma",
+    "paragraphs": [
+      "Recuerda que ninguno de estos dos productos es un adhesivo de agarre instantáneo tipo High Tack para paredes muy curvas: si tu tabique tiene desplomes fuertes, ten preparada cinta de carrocero resistente o pesos para sujetar el zócalo mientras fragua.",
+      "Calcula los metros lineales totales de rodapié y perfiles de transición en la Calculadora de MiTarima.top y divide entre 9 metros por cartucho para saber cuántas unidades necesitas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál aguanta mejor la humedad en un cuarto de baño con suelo vinílico SPC?",
+      "answer": "El Pattex SP101 Polímero MS es más recomendable en baños porque admite soportes con humedad residual sin burbujear y ofrece gran resistencia al moho en blanco o transparente."
+    },
+    {
+      "question": "¿Sirven ambos para pegar rodapiés de poliestireno extruido o PVC?",
+      "answer": "Sí, ninguno contiene disolventes agresivos que derritan el PVC o el poliestireno, a diferencia de las colas de contacto tradicionales."
+    },
+    {
+      "question": "¿Puedo usar Pattex SP101 para rellenar una junta de dilatación en exterior?",
+      "answer": "Sí, el Pattex SP101 resiste perfectamente el sol (rayos UV) y la lluvia en exteriores sin agrietarse ni amarillear."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "como-cortar-rodapies-inglete-esquinas-no-90-grados"
+  ]
+}

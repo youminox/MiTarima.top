@@ -1,0 +1,160 @@
+{
+  "id": 228,
+  "slug": "detectar-tuberias-ocultas-suelo-antes-taladrar-perfiles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Cómo Detectar Tuberías Ocultas antes de Atornillar Perfiles",
+  "metaDescription": "Cómo localizar circuitos de calefacción y agua en el suelo y cuándo sustituir los tornillos por polímero MS de alta adherencia.",
+  "primaryKeyword": "detectar tuberias suelo radiante antes taladrar",
+  "secondaryKeywords": [
+    "poner perfiles sin perforar tubos",
+    "detector metales tuberias suelo",
+    "alternativa adhesiva suelo radiante"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder detectar tuberias suelo radiante antes taladrar con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Suelos con Calefacción Radiante o Fontanería",
+    "thicknessOrSpec": "Detección térmica / radar vs Pegado con Polímero MS",
+    "useCase": "Fijación segura de perfiles de transición y topes de puerta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-22",
+  "publishedAt": "2027-03-22",
+  "updatedAt": "2027-03-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de taladrar un perfil de transición o un tope de puerta en un piso con suelo radiante o tuberías de agua empotradas, evita perforar a ciegas: los tubos suelen ir a apenas 30-45 mm de profundidad bajo el pavimento. Utiliza una cámara termográfica con la calefacción encendida o un escáner radar de pared/suelo, y siempre que sea posible sustituye los tacos y tornillos por adhesivo de montaje polímero MS o perfil con base autoadhesiva.",
+  "comparisonTable": {
+    "caption": "Métodos para localizar tuberías y alternativas de fijación sin taladro",
+    "headers": [
+      "Método / Solución",
+      "Qué detecta o resuelve",
+      "Profundidad / Fiabilidad",
+      "Recomendación en obra"
+    ],
+    "rows": [
+      [
+        "Cámara termográfica (móvil o dedicada)",
+        "Circuitos de suelo radiante y agua caliente",
+        "Hasta 60-80 mm / Muy alta con calefacción encendida",
+        "Método más seguro para ver el trazado exacto de los tubos"
+      ],
+      [
+        "Detector multiescáner (radar UWB / metales)",
+        "Tuberías multicapa con aluminio, cobre y cables",
+        "Hasta 60-120 mm / Alta en tuberías metálicas",
+        "Útil sobre hormigón; menos fiable en tubo PEX sin metal"
+      ],
+      [
+        "Adhesivo Polímero MS (Pattex SP101 / Sikaflex)",
+        "Fijación de perfiles y topes sin taladrar",
+        "Riesgo cero de perforación",
+        "Opción preferida por instaladores en suelo radiante"
+      ],
+      [
+        "Tornillo con taco corto (<= 20 mm)",
+        "Fijación mecánica solo en capa superficial",
+        "Limitado por tope de broca",
+        "Solo si conoces el espesor exacto del mortero sobre el tubo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch UniversalHumid / Detectores Bosch",
+      "badge": "Control de Soporte",
+      "bestFor": "Comprobar humedad de solera y localizar conducciones metálicas antes de fijar perfiles",
+      "priceRange": "55 € – 85 €",
+      "keySpecs": [
+        "Medición rápida sin dañar el pavimento antes de cerrar juntas",
+        "Compatible con flujo de inspección previa de soleras de cemento y madera",
+        "Lectura digital clara para tomar decisiones seguras en obra"
+      ],
+      "pros": [
+        "Evita sorpresas costosas por humedad o errores de diagnóstico en el soporte",
+        "Tamaño compacto ideal para llevar siempre en el maletín de instalación"
+      ],
+      "cons": [
+        "Para tubos 100 % plásticos PEX sin alma de aluminio se requiere termografía activa"
+      ],
+      "analysis": "Antes de fijar perfiles en los pasos de puerta o colocar topes de retención, comprobar el estado del soporte evita averías muy caras. Un detector de conducciones Bosch junto con el control previo de humedad de la solera permite localizar rápidamente bajantes metálicas, cables eléctricos o tuberías de cobre/multicapa que cruzan justo bajo los umbrales de paso.",
+      "queryES": "Bosch detector tuberias metales pared suelo",
+      "queryUS": "Bosch wall scanner pipe detector"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-peligroso-taladrar",
+      "heading": "A qué profundidad van realmente los tubos en una vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Muchos particulares asumen que las tuberías de calefacción o agua sanitaria van enterradas a diez centímetros dentro del forjado. En realidad, en pisos reformados a partir de los años 90, los circuitos de suelo radiante suelen quedar cubiertos por apenas 30 a 45 mm de mortero autonivelante, y en pasos de puerta donde se ha rebajado el recrecido pueden estar a menos de 20 mm.",
+        "Pinchar un circuito de agua caliente o un tubo multicapa con una broca de 6 mm obliga a picar el suelo recién puesto, cortar el suministro de toda la vivienda, reparar con manguito prensado y rehacer la tarima. El riesgo es especialmente alto en los umbrales de puertas, justo donde convergen todos los tubos hacia el colector."
+      ],
+      "callout": {
+        "label": "Regla de seguridad en umbrales",
+        "text": "Los pasillos y los marcos de puerta son las zonas con mayor densidad de tuberías de la casa. En un piso con suelo radiante, nunca atornilles perfiles de transición ni topes de puerta en los umbrales."
+      }
+    },
+    {
+      "id": "como-detectar-tubos-con-precision",
+      "heading": "Termografía y detectores electrónicos: qué funciona y qué falla",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a trabajar en un piso con suelo radiante de agua, el método más fiable no es un detector de metales barato, sino una cámara termográfica (hoy existen módulos conectables al móvil desde unos 200 € o en alquiler por días). Al encender la calefacción durante 30 minutos, los circuitos dibujan líneas cálidas nítidas en pantalla y puedes marcar con cinta de carrocero los huecos libres entre tubos.",
+        "Los detectores de metales y tensión convencionales funcionan bien para tuberías de cobre, hierro o multicapa con lámina de aluminio, pero no detectan tubos de polietileno reticulado (PEX) puro ni polibutileno. Para esos plásticos sin metal hace falta un escáner de pared de tecnología radar (UWB) o termografía activa."
+      ],
+      "bullets": [
+        "Enciende la calefacción 20-30 minutos antes de escanear para crear contraste térmico.",
+        "Marca con tiza o cinta de carrocero las zonas seguras antes de perforar nada.",
+        "Si el suelo ya tiene tarima puesta, el calor tarda más en dibujarse pero sigue siendo visible con cámara térmica."
+      ]
+    },
+    {
+      "id": "alternativa-adhesivo-ms",
+      "heading": "La solución profesional: pegar perfiles y topes con polímero MS",
+      "level": 2,
+      "paragraphs": [
+        "Hoy en día, la inmensa mayoría de instaladores profesionales ya no taladran los perfiles de transición entre habitaciones ni los topes de puerta cuando existe el mínimo riesgo de tubería oculta. Los perfiles con base guía de aluminio o los perfiles planos con pestaña inferior se fijan directamente con adhesivo elástico de polímero MS de alto agarre inicial.",
+        "Un cordón bien aplicado sobre la solera limpia y desengrasada (o sobre el propio pavimento en topes de puerta planos) resiste años de pisadas y golpes de puerta sin soltarse, tolera el calor del suelo radiante hasta 90 °C y elimina por completo el riesgo de inundación. Además, recuerda calcular bien los metros de perfiles y lamas con la Calculadora de MiTarima.top antes de hacer tu pedido."
+      ]
+    },
+    {
+      "id": "si-es-imprescindible-atornillar",
+      "heading": "Qué hacer si no queda más remedio que fijar con tornillo",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones puntuales —como un perfil de desnivel sometido a mucho paso de carros pesados o una guía metálica de puerta corredera— puede ser necesario un anclaje mecánico. Si tras escanear no detectas tubos pero quieres añadir un margen extra de seguridad, limita físicamente la profundidad del taladro.",
+        "Coloca un tope de profundidad en la broca (o varias vueltas de cinta aislante bien prieta) a un máximo de 20 mm, utiliza tacos cortos de 5×20 mm y perfora sin percusión al principio si atraviesas baldosa cerámica."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Los topes de puerta adhesivos aguantan igual que los atornillados?",
+      "answer": "Los topes con cinta de espuma fina suelen despegarse al año, pero un tope metálico pesado pegado con polímero MS (como Pattex SP101 o Sikaflex-11 FC) tras limpiar con alcohol la superficie aguanta prácticamente igual que uno atornillado sin perforar nada."
+    },
+    {
+      "question": "¿Un detector de metales barato detecta los tubos del suelo radiante?",
+      "answer": "Solo si los tubos son de cobre o multicapa con alma de aluminio y están a menos de 30-40 mm de profundidad. Si la instalación está hecha con tubo PEX o polibutileno sin capa metálica, un detector magnético no pitará."
+    },
+    {
+      "question": "¿Se puede pegar un perfil de transición directamente encima de las lamas flotantes?",
+      "answer": "No debes pegar un perfil fijando a la vez las dos habitaciones entre sí, porque bloquearías la junta de dilatación. El perfil debe pegarse únicamente al hueco central de la solera entre ambos paños, dejando espacio libre debajo de las alas para que las lamas se muevan."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

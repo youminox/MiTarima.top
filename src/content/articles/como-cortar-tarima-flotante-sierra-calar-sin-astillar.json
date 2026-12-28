@@ -1,0 +1,165 @@
+{
+  "id": 64,
+  "slug": "como-cortar-tarima-flotante-sierra-calar-sin-astillar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Cómo Cortar Tarima Flotante con Sierra de Calar sin Astillar",
+  "metaDescription": "Aprende cuándo cortar boca arriba o boca abajo según el dentado de la hoja, velocidad de carrera y uso de cinta de carrocero para bordes limpios.",
+  "primaryKeyword": "como cortar tarima flotante sin astillar",
+  "secondaryKeywords": [
+    "cortar laminado boca abajo o arriba",
+    "dentado inverso t101br caladora",
+    "evitar desportillar melanina"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como cortar tarima flotante sin astillar con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Bosch T101BR"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Suelo Laminado HDF",
+    "thicknessOrSpec": "Hojas T101BR / T101B / T101AO",
+    "useCase": "Cortes curvos, cajeados en L y remates sin desportillar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cortar tarima flotante con sierra de calar sin astillar la melamina, debes hacer coincidir la dirección del diente con la cara vista de la lama: usa una hoja de dentado inverso (como la Bosch T101BR) cortando con el dibujo boca arriba, o una hoja estándar de diente ascendente cortando siempre con la lama boca abajo. Además, anula el movimiento pendular (posición 0) y pega cinta de carrocero sobre la línea de trazo.",
+  "comparisonTable": {
+    "caption": "Guía rápida de orientación de la lama según el tipo de hoja de calar",
+    "headers": [
+      "Tipo de hoja",
+      "Dirección del diente",
+      "Posición de la lama",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Dentado inverso (T101BR / T119BO)",
+        "Hacia abajo",
+        "Cara decorativa BOCA ARRIBA",
+        "Cortes rectos visibles y cajeados en L"
+      ],
+      [
+        "Dentado estándar limpio (T101B / T101AO)",
+        "Hacia arriba",
+        "Cara decorativa BOCA ABAJO",
+        "Cortes ocultos bajo rodapié o curvas"
+      ],
+      [
+        "Carburo de tungsteno (T141HM)",
+        "Hacia arriba (grano)",
+        "Cara decorativa BOCA ABAJO",
+        "Laminados AC5/AC6 muy abrasivos (>10 mm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Professional Pack Hojas T101BR (Dentado Inverso)",
+      "badge": "Hoja Imprescindible Laminado",
+      "bestFor": "Cortar suelo laminado con la cara vista hacia arriba sin desportillar la melamina",
+      "priceRange": "8 € – 14 €",
+      "keySpecs": [
+        "Longitud total 100 mm con paso de diente de 2,5 mm",
+        "Dentado invertido: corta en la carrera descendente",
+        "Vástago en T compatible con el 95 % de sierras de calar"
+      ],
+      "pros": [
+        "Permite medir y dibujar directamente sobre la cara vista de la lama",
+        "Deja el borde superior completamente limpio para juntas visibles o perfiles"
+      ],
+      "cons": [
+        "Requiere sujetar firme la sierra hacia abajo porque el diente empuja la máquina hacia arriba",
+        "Se desafila antes en tableros AC6 con alto contenido en óxido de aluminio"
+      ],
+      "analysis": "La Bosch T101BR es el estándar en obra cuando necesitas cortar laminado con sierra de calar viendo el dibujo en todo momento. Al tener los dientes orientados hacia abajo, el corte de entrada se produce sobre la película decorativa, comprimiéndola contra el núcleo HDF en lugar de arrancarla. Conviene llevar unas 5 hojas de repuesto por cada 50 m² instalados, ya que la capa de desgaste de los suelos AC4 y AC5 devora el filo de acero HCS con rapidez.",
+      "queryES": "Bosch T101BR hojas sierra calar",
+      "queryUS": "Bosch T101BR jigsaw blades"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-astilla-la-sierra-de-calar",
+      "heading": "Por qué se desportilla la melamina al cortar tarima",
+      "level": 2,
+      "paragraphs": [
+        "La capa superior de un suelo laminado (EN 13329) está formada por papel impregnado en resinas melamínicas y partículas de corindón (óxido de aluminio), un material extremadamente duro y quebradizo. Bajo ella hay un tablero de fibras de densidad media o alta (HDF) de 7 a 14 mm.",
+        "Una hoja de sierra de calar convencional corta en la carrera ascendente, es decir, cuando sube hacia el patín de la máquina. Si apoyas la tarima boca arriba, los dientes empujan el papel melamínico hacia arriba sin apoyo superior y lo astillan en forma de dientes de sierra."
+      ],
+      "bullets": [
+        "El astillado aparece en el lado por donde SALE el diente de la sierra",
+        "Las hojas de paso grueso (4 mm o más) arrancan trozos de hasta 3 mm en cada pasada",
+        "El movimiento pendular acelera el avance pero multiplica el desportillado"
+      ]
+    },
+    {
+      "id": "regla-boca-arriba-vs-boca-abajo",
+      "heading": "Cuándo cortar boca arriba y cuándo boca abajo",
+      "level": 2,
+      "paragraphs": [
+        "Si dispones de hojas de dentado estándar (dientes apuntando hacia arriba, como la clásica T101B para madera limpia), gira la lama y corta siempre boca abajo. Así la cara decorativa queda apretada contra los caballetes o la mesa de trabajo y el astillado se produce en la cara inferior oculta.",
+        "Si prefieres medir sobre la vista para no confundirte con las simetrías en cortes en L o rodeos de marcos, monta una hoja de dentado inverso (T101BR). En este caso la sierra corta al bajar, por lo que la cara vista queda intacta. Eso sí, presiona bien el patín de la caladora contra la tabla para contrarrestar el empuje ascendente."
+      ]
+    },
+    {
+      "id": "configuracion-de-la-caladora",
+      "heading": "Ajustes de velocidad, pendular y cinta de carrocero",
+      "level": 2,
+      "paragraphs": [
+        "Coloca siempre la palanca del movimiento pendular (orbital) en posición 0. La acción orbital hace que la hoja golpee hacia delante en cada subida, algo útil para cortar vigas rápidas pero letal para la melamina.",
+        "Regula el selector electrónico de revoluciones entre el 65 % y el 80 % de la velocidad máxima (alrededor de 2.000 a 2.500 carreras por minuto). Ir demasiado lento provoca tirones; ir al 100 % recalienta la resina del HDF y quema el filo de la hoja en diez minutos."
+      ],
+      "callout": {
+        "label": "Truco de precisión",
+        "text": "Pega una tira de cinta de carrocero sobre la línea de corte y marca encima con lápiz. La cinta sujeta las fibras superficiales y evita que el patín metálico de la caladora raye la tarima."
+      }
+    },
+    {
+      "id": "tecnica-de-corte-y-sujecion",
+      "heading": "Cómo sujetar la lama y guiar el corte sin vibraciones",
+      "level": 2,
+      "paragraphs": [
+        "Nunca cortes una lama sujetándola solo con la mano al aire sobre un taburete. La vibración de la caladora hace rebotar el tablero y rompe la lengüeta del sistema clic. Sujeta la pieza con dos sargentos rápidos a una mesa auxiliar o dos caballetes estables, dejando el corte a menos de 10 cm del apoyo.",
+        "Avanza sin forzar la máquina: deja que los dientes coman el HDF a su ritmo. Si empujas con fuerza, la hoja se flexionará lateralmente en tableros de 10 o 12 mm y el corte quedará oblicuo por debajo, impidiendo que la junta encaje bien."
+      ]
+    },
+    {
+      "id": "cuando-cambiar-de-herramienta",
+      "heading": "Límites de la caladora frente a la guillotina y cálculo de merma",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la caladora resuelve curvas, tubos de calefacción y cortes longitudinales, hacer los 60 o 90 cortes rectos de un piso entero con ella genera mucho serrín y gasta varias hojas. Combinarla con una guillotina manual para los cortes rectos y reservar la caladora solo para remates complejos duplica la velocidad de obra.",
+        "Ten en cuenta que un corte mal astillado o un error de simetría al girar la lama boca abajo suele desperdiciar piezas enteras. Antes de comprar las cajas, introduce tus metros cuadrados reales en la Calculadora de MiTarima.top para añadir entre un 7 % y un 10 % de merma con total seguridad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos cortes dura una hoja de calar en suelo laminado AC5?",
+      "answer": "Una hoja estándar de acero HCS dura entre 15 y 25 cortes transversales antes de perder filo y empezar a quemar o astillar el HDF. Si instalas más de 40 m² de laminado AC5 o AC6, te conviene usar hojas bimetálicas (BIM) o de carburo de tungsteno."
+    },
+    {
+      "question": "¿Se puede usar la misma hoja para cortar suelo vinílico SPC?",
+      "answer": "Sí, aunque el polvo mineral del SPC desafila rápido los dientes finos de madera. Para SPC es preferible usar una hoja para metal o plástico duro de paso fino (como la T118A o T101A) o directamente la técnica de marcado y quiebre con cúter."
+    },
+    {
+      "question": "¿Qué hago si un corte visible queda ligeramente astillado?",
+      "answer": "Si el astillado es menor a 8 mm y va pegado a la pared, el rodapié o el perfil de transición lo cubrirán por completo. Si ha ocurrido en un encuentro visto junto a un marco metálico, tendrás que disimularlo con masilla acrílica del tono exacto de la tarima o repetir la pieza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

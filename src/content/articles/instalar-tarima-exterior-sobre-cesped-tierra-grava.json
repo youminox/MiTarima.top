@@ -1,0 +1,169 @@
+{
+  "id": 246,
+  "slug": "instalar-tarima-exterior-sobre-cesped-tierra-grava",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Cómo Instalar Tarima Exterior sobre Tierra o Césped Natural",
+  "metaDescription": "Preparación del terreno con excavación ligera, malla geotextil, lecho de grava drenante y apoyos nivelados para que la madera nunca toque el barro.",
+  "primaryKeyword": "instalar tarima exterior sobre tierra cesped",
+  "secondaryKeywords": [
+    "malla geotextil antihierbas deck",
+    "cama grava compactada losetas apoyo",
+    "estructura elevada jardin"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder instalar tarima exterior sobre tierra cesped con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima exterior WPC o madera sobre terreno natural",
+    "thicknessOrSpec": "Cama grava 8–10 cm | Geotextil ≥ 100 g/m² | Pendiente 1,5 %",
+    "useCase": "Jardines, pérgolas y terrazas sobre tierra o césped"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca apoyes baldosas ni rastreles de tarima directamente sobre tierra o césped: la humedad capilar y las raíces deformarán el deck en una sola temporada. El sistema correcto exige retirar 10-12 cm de capa vegetal, colocar malla geotextil antihierbas (≥ 100 g/m²), extender 8-10 cm de grava drenante compactada con pendiente del 1,5 % y apoyar los rastreles sobre losetas de hormigón o plots regulables.",
+  "comparisonTable": {
+    "caption": "Capas constructivas para instalar tarima exterior sobre tierra o césped",
+    "headers": [
+      "Capa (de abajo a arriba)",
+      "Espesor / Especificación",
+      "Función técnica principal",
+      "Error a evitar"
+    ],
+    "rows": [
+      [
+        "1. Excavación y compactado",
+        "10 – 12 cm profundidad",
+        "Retirar raíces y tierra orgánica blanda",
+        "Dejar césped vivo debajo"
+      ],
+      [
+        "2. Malla geotextil",
+        "Polipropileno 100 – 150 g/m²",
+        "Evita malas hierbas y separa tierra/grava",
+        "Usar plástico impermeable que encharca"
+      ],
+      [
+        "3. Lecho de grava drenante",
+        "8 – 10 cm (grava 12-20 mm)",
+        "Drenaje rápido de lluvia y base firme",
+        "Usar arena fina que se lava con lluvia"
+      ],
+      [
+        "4. Apoyos y rastreles",
+        "Losetas 30×30 o plots + rastrel aluminio/WPC",
+        "Elevación ventilada ≥ 40 mm sobre grava",
+        "Apoyar madera tratada directa en grava"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casaria Baldosas Exterior WPC 30x30",
+      "badge": "Solución Modular Rápida",
+      "bestFor": "Zonas de jardín preparadas con cama de grava compactada y malla antihierbas",
+      "priceRange": "38 € – 52 € (pack 11 uds / 1 m²)",
+      "keySpecs": [
+        "Formato 30 × 30 cm con base de polipropileno drenante integrada",
+        "Compuesto WPC resistente a lluvia, heladas y rayos UV",
+        "Sistema de encaje en clic sin tornillería vista"
+      ],
+      "pros": [
+        "La rejilla plástica inferior eleva el composite unos milímetros favoreciendo el drenaje",
+        "Cero mantenimiento de aceitado anual frente a la madera tropical",
+        "Se desmonta fácilmente si necesitas acceder al terreno"
+      ],
+      "cons": [
+        "Exige una cama de grava muy bien enrasada o losetas base, ya que no admite plots altos",
+        "Se calienta al sol directo más que la madera natural clara"
+      ],
+      "analysis": "Si quieres crear una zona de comedor bajo una pérgola sobre el jardín sin meterte en carpintería de vigas complejas, las baldosas modulares Casaria de WPC 30×30 cm son una opción muy práctica siempre que prepares bien la base. Su rejilla inferior de polipropileno permite que el agua de lluvia atraviese las ranuras y filtre hacia el lecho de grava compactada. Eso sí, al ser módulos de 30 cm sin rastrel largo, la grava debe quedar perfectamente nivelada con regla o cubrirse con losetas económicas de hormigón de 40×40 cm como asiento firme.",
+      "queryES": "Casaria baldosas exterior WPC 30x30",
+      "queryUS": "WPC interlocking deck tiles 12x12 outdoor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-apoyar-sobre-tierra",
+      "heading": "Por qué falla cualquier tarima apoyada directamente en tierra o césped",
+      "level": 2,
+      "paragraphs": [
+        "La tierra vegetal cambia de volumen cada vez que llueve y se seca, y las lombrices o raíces alteran su cota en pocos meses. Si colocas rastreles de madera o baldosas de clic directamente encima del césped, la humedad constante pudre la madera por la cara inferior, oxida los tornillos y convierte las tablas en un balancín.",
+        "Además, sin ventilación inferior (una cámara de aire mínima de 40 a 50 mm bajo el entablado), las tablas de composite WPC o madera maciza absorben agua por debajo mientras el sol seca la cara superior. Esa diferencia de humedad provoca el temido efecto teja o abarquillado de los tablones."
+      ]
+    },
+    {
+      "id": "paso-1-excavacion-y-geotextil",
+      "heading": "Paso 1: Excavación de 10-12 cm y colocación de malla geotextil",
+      "level": 2,
+      "paragraphs": [
+        "Delimita el perímetro de la futura terraza con estacas y cuerda, añadiendo unos 10 cm extra por cada lado. Retira con azada o pala el césped y unos 10 a 12 cm de tierra blanda superficial, dando al fondo del hoyo una ligera pendiente del 1,5 % (1,5 cm por cada metro lineal) alejándose de la fachada de la casa.",
+        "Compacta el fondo con pisón manual y extiende encima una malla geotextil no tejida de al menos 100-150 g/m², solapando las tiras 15 cm entre sí. Nunca utilices plástico negro impermeable en lugar de geotextil: el plástico crea una piscina estancada bajo tu tarima en días de tormenta."
+      ]
+    },
+    {
+      "id": "paso-2-cama-de-grava-drenante",
+      "heading": "Paso 2: Cama de grava compactada de 8 a 10 cm",
+      "level": 2,
+      "paragraphs": [
+        "Vierte sobre el geotextil una capa de 8 a 10 cm de grava limpia de granulometría 12-20 mm o zahorra artificial bien drenante (evita la arena fina de río porque se desplaza con las lluvias fuertes). Extiéndela con rastrillo y pásale un pisón o bandeja vibrante hasta dejar una plataforma firme y estable.",
+        "Si vas a instalar baldosas modulares de 30×30 cm, remata los últimos 2 cm con gravilla fina (4-8 mm) enrasada con una regla de aluminio para obtener una superficie plana. Si vas a montar tarima de lamas largas sobre rastreles, coloca losetas de hormigón de 30×30 cm cada 50-60 cm o utiliza plots regulables con base ancha."
+      ],
+      "bullets": [
+        "Separación entre puntos de apoyo de rastreles: máximo 50 cm en WPC y 60 cm en madera tropical.",
+        "Distancia entre ejes de rastreles: 35 a 40 cm para lamas de WPC estándar.",
+        "Altura libre recomendada bajo tabla: mínimo 40 mm para ventilación cruzada."
+      ]
+    },
+    {
+      "id": "paso-3-rastreles-y-juntas-dilatacion",
+      "heading": "Paso 3: Rastreles de aluminio o clase IV y juntas de dilatación",
+      "level": 2,
+      "paragraphs": [
+        "En instalaciones sobre jardín húmedo, los rastreles de aluminio anodizado o de composite macizo superan ampliamente en vida útil a los rastreles de pino tratado, ya que no se tuercen ni pudren. Si usas madera tratada en autoclave, exige clase de uso 4 (contacto con el suelo) y protege la cara superior del rastrel con cinta bituminosa.",
+        "Respeta escrupulosamente las juntas de dilatación longitudinales y perimetrales: el WPC se expande hasta 3-4 mm por metro lineal con el calor del verano. Puedes calcular los metros cuadrados exactos de lamas o baldosas con un 10 % de margen de corte en la Calculadora de MiTarima.top."
+      ],
+      "callout": {
+        "label": "Regla de drenaje",
+        "text": "Mantén siempre una pendiente mínima del 1 al 2 % en la estructura hacia el jardín para que el agua de lluvia escurra por las tablas y no se acumule junto a las puertas correderas de la vivienda."
+      }
+    },
+    {
+      "id": "remate-perimetral-bordillos-jardin",
+      "heading": "Remate perimetral contra el césped y rodapiés de cierre",
+      "level": 2,
+      "paragraphs": [
+        "Para evitar que la grava se desparrame hacia el césped con las lluvias o al pasar el cortacésped, delimita el perímetro de la excavación con bordillos de acero galvanizado, traviesas ecológicas o pletinas de aluminio enterradas al ras del terreno. En tarimas elevadas más de 6 cm, cierra los laterales visibles con una tabica o perfil de remate del mismo material WPC dejando una ranura inferior de 15 mm para que siga circulando el aire bajo el entablado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner tarima exterior sobre césped artificial existente?",
+      "answer": "No es recomendable apoyarla directamente encima porque el césped artificial retiene humedad y su base blanda cede bajo el peso de muebles. Es mejor recortar la zona del césped artificial o levantar esa parte para asentar los apoyos sobre grava o solera firme."
+    },
+    {
+      "question": "¿Es obligatorio hacer solera de hormigón para una tarima de jardín?",
+      "answer": "No es obligatorio. Una base bien compactada de grava de 10 cm sobre malla geotextil y apoyos de losetas de hormigón o plots ofrece un drenaje excelente, es mucho más económica que hormigonar y evita licencias de obra mayor en muchos municipios."
+    },
+    {
+      "question": "¿Cada cuánto tiempo se colocan los plots o losetas de apoyo bajo los rastreles?",
+      "answer": "Para rastreles estándar de 40×60 mm, coloca un apoyo cada 40 a 50 cm a lo largo del rastrel, y separa los rastreles entre sí unos 35-40 cm según indique el fabricante de tu lama."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

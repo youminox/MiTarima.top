@@ -1,0 +1,161 @@
+{
+  "id": 210,
+  "slug": "reducir-sonido-hueco-efecto-tambor-tarima-flotante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Cómo Eliminar el Efecto Tambor y Sonido a Hueco en Tarima",
+  "metaDescription": "Por qué el peso específico de las bases minerales (PUM) apaga el chasquido metálico de los suelos laminados hasta sonar como parquet pegado.",
+  "primaryKeyword": "quitar sonido hueco efecto tambor tarima",
+  "secondaryKeywords": [
+    "por que suena plastico al pisar",
+    "base alta masa densidad pum",
+    "mejorar acustica laminado"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder quitar sonido hueco efecto tambor tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Acústica de Tarima Laminada y Parquet Flotante",
+    "thicknessOrSpec": "Atenuación RWS 22–28 % / Bases PUM 1,5–2 mm (≥ 1,2 kg/m²)",
+    "useCase": "Eliminar el sonido plástico y hueco dentro de la propia habitación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El sonido a hueco o efecto tambor de una tarima flotante aparece cuando la lama vibra sobre una espuma ligera (foam PE o XPS fino) o sobre una solera con baches. Para eliminarlo y lograr una pisada sorda similar al parquet pegado, instala una base de poliuretano mineral (PUM) de 1,5–2 mm con alto índice RWS (> 22 %) y asegura una planeidad inferior a 2 mm.",
+  "comparisonTable": {
+    "caption": "Reducción del sonido reflejado (RWS) según el material de la base aislante",
+    "headers": [
+      "Tipo de base aislante",
+      "Densidad aproximada",
+      "Reducción sonido en sala (RWS)",
+      "Sensación al pisar"
+    ],
+    "rows": [
+      [
+        "Polietileno (PE) blanco 2 mm",
+        "25 – 35 kg/m³",
+        "5 – 8 % (muy pobre)",
+        "Sonido agudo a plástico hueco"
+      ],
+      [
+        "Poliestireno extruido (XPS) 3–5 mm",
+        "40 – 60 kg/m³",
+        "10 – 14 %",
+        "Sonido medio, algo mullido"
+      ],
+      [
+        "Fibra de madera prensada 5 mm",
+        "230 – 250 kg/m³",
+        "15 – 18 %",
+        "Pisada firme y cálida"
+      ],
+      [
+        "Poliuretano Mineral (PUM) 1,5–2 mm",
+        "800 – 1.000 kg/m³",
+        "22 – 28 % (máxima)",
+        "Sonido grave y sólido tipo parquet pegado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec 1000 (Base Poliuretano Mineral 1,5 mm)",
+      "badge": "Rey Antirruido en Sala",
+      "bestFor": "Tarima laminada y parquet flotante donde se busca eliminar el sonido hueco y aprovechar suelo radiante",
+      "priceRange": "55 € – 75 € (rollo 8 m²)",
+      "keySpecs": [
+        "Espesor 1,5 mm en poliuretano mineral de altísima densidad (PUM)",
+        "Reducción de sonido reflejado en sala (RWS) de hasta 22 %",
+        "Resistencia a la compresión de 310 kPa y R = 0,006 m²K/W"
+      ],
+      "pros": [
+        "Apaga por completo el chasquido metálico típico del laminado barato",
+        "No se aplasta con el paso de los años bajo muebles pesados",
+        "Incluye barrera de vapor integrada con solape adhesivo"
+      ],
+      "cons": [
+        "No disimula irregularidades grandes de solera (exige suelo plano)",
+        "Coste por m² superior al foam básico o XPS"
+      ],
+      "analysis": "La diferencia acústica al cambiar una manta de espuma blanca convencional por la Arbiton Multiprotec 1000 es inmediata desde la primera pisada. Su altísimo peso específico aporta masa debajo de la lama flotante, absorbiendo las vibraciones de alta frecuencia que generan el molesto sonido a hueco dentro de la vivienda. Es la opción de referencia tanto en suelos radiantes como en salones donde se quiere que el laminado suene sólido.",
+      "queryES": "arbiton multiprotec 1000 base aislante",
+      "queryUS": "arbiton multiprotec polyurethane mineral underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ruido-impacto-is-vs-reflejado-rws",
+      "heading": "Por qué las cajas prometen 20 dB pero tu piso sigue sonando a hueco",
+      "level": 2,
+      "paragraphs": [
+        "En las fichas técnicas de las bases aislantes aparecen dos siglas acústicas que casi todo el mundo confunde: IS (Impact Sound) y RWS (Reflected Walking Sound). El índice IS mide cuántos decibelios de ruido de pisadas deja de escuchar el vecino del piso de abajo. Una espuma blanda y gruesa de 5 mm obtiene un IS muy alto (20–22 dB) porque amortigua el golpe hacia el forjado.",
+        "Sin embargo, el sonido que tú escuchas dentro de tu propia casa al caminar con tacones o zapatos duros se mide con el parámetro RWS (sonido de pisada reflejado hacia la habitación). Las espumas ligeras llenas de aire rebotan la vibración contra el tablero HDF de la lama y producen ese sonido hueco y agudo tan característico."
+      ],
+      "bullets": [
+        "IS (Impact Sound): protege al vecino de abajo.",
+        "RWS (Reflected Walking Sound): elimina el efecto tambor dentro de tu propia casa."
+      ]
+    },
+    {
+      "id": "papel-masa-densidad-y-espesor-lama",
+      "heading": "Cómo la masa de la base y el grosor de la lama apagan el tambor",
+      "level": 2,
+      "paragraphs": [
+        "En acústica, solo la masa y el contacto íntimo entre capas amortiguan la resonancia de un tablero rígido. Una base de poliuretano mineral (PUM) pesa más de 1 kg por metro cuadrado frente a los 60 gramos de un rollo de polietileno espumado. Ese peso hace que la tarima descanse sobre una cama densa y elástica que disipa la energía del paso en lugar de amplificarla.",
+        "El propio pavimento también influye: un laminado de 10 o 12 mm de espesor vibra menos y suena mucho más grave que uno económico de 7 mm, y un suelo vinílico rígido SPC con manta IXPE integrada suena más apagado que un laminado básico mal apoyado."
+      ]
+    },
+    {
+      "id": "solera-irregular-y-camara-de-aire",
+      "heading": "Cuando el sonido a hueco no es culpa de la base sino de la solera",
+      "level": 2,
+      "paragraphs": [
+        "Si pisas una zona concreta del pasillo y notas que la tarima cede medio milímetro hacia abajo haciendo un 'cloc' hueco, el problema no es acústico sino mecánico: debajo de esa lama hay un pequeño hundimiento en la solera donde el suelo queda literalmente en el aire.",
+        "Por eso es obligatorio comprobar toda la superficie con una regla de 2 metros antes de extender la base aislante. Ninguna base acústica del mundo puede eliminar el tamborileo si la lama está puenteando un bache de 4 mm."
+      ],
+      "callout": {
+        "label": "Prueba rápida antes de comprar",
+        "text": "Si tu tarima ya está instalada y suena a hueco solo en un punto concreto junto a la puerta, puede que un fallo de planeidad o una junta de dilatación bloqueada esté levantando ligeramente el paño."
+      }
+    },
+    {
+      "id": "se-puede-quitar-efecto-tambor-suelo-ya-puesto",
+      "heading": "¿Se puede arreglar un suelo ya instalado que suena a tambor?",
+      "level": 2,
+      "paragraphs": [
+        "Si el sonido hueco es generalizado por haber puesto una espuma barata de 2 mm, no existe ningún spray ni truco mágico desde arriba: la única solución definitiva es desmontar con cuidado las lamas (si el clic lo permite sin romperse), retirar la espuma vieja, instalar una base PUM de alta densidad y volver a montar. Si vas a aprovechar para renovar o sustituir piezas dañadas, calcula la merma con la calculadora de MiTarima.top.",
+        "Cuando el problema es puntual en una o dos lamas hundidas en una zona poco accesible, algunos instaladores recurren a micro-inyecciones de resina de poliuretano de baja expansión a través de un taladro de 2 mm en la junta, aunque es un recurso delicado reservado a profesionales."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿El corcho natural en rollo quita el efecto tambor mejor que la espuma?",
+      "answer": "El corcho aglomerado de alta densidad (2–3 mm) mejora bastante respecto a la espuma blanca de polietileno y ofrece buen confort térmico, aunque en reducción de ruido reflejado (RWS) las bases modernas de poliuretano mineral (PUM) siguen superándolo claramente y además resisten mejor la humedad si llevan film integrado."
+    },
+    {
+      "question": "¿Puedo poner doble capa de base aislante para que suene menos?",
+      "answer": "Rotundamente no. Poner dos bases una encima de otra crea un colchón excesivamente blando que flexa en cada pisada, aumenta el efecto tambor en lugar de reducirlo y acaba partiendo los clics de las lamas en pocos meses."
+    },
+    {
+      "question": "¿Los suelos vinílicos SPC hacen efecto tambor?",
+      "answer": "Mucho menos que los laminados HDF porque su núcleo mineral es más denso y menos resonante, especialmente si llevan una manta trasera IXPE de 1 a 1,5 mm o se instalan sobre base específica de alta compresión (> 400 kPa)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

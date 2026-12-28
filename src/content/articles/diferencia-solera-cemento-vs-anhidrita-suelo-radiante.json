@@ -1,0 +1,167 @@
+{
+  "id": 260,
+  "slug": "diferencia-solera-cemento-vs-anhidrita-suelo-radiante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Solera de Cemento vs Anhidrita: Qué Cambia al Poner Tarima",
+  "metaDescription": "Lijado de la película superficial en anhidrita, protocolo de calentamiento previo y límites estrictos de humedad antes de cerrar el pavimento.",
+  "primaryKeyword": "solera anhidrita vs mortero cemento parquet",
+  "secondaryKeywords": [
+    "lijar capa superficial anhidrita",
+    "humedad maxima 0.5 anhidrita",
+    "protocolo encendido suelo radiante"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder solera anhidrita vs mortero cemento parquet con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Soleras sobre suelo radiante (Cemento vs Anhidrita/Sulfato cálcico)",
+    "thicknessOrSpec": "Límite humedad ≤ 0,3–0,5 % CM (Anhidrita) vs ≤ 1,8 % CM (Cemento)",
+    "useCase": "Control previo antes de instalar tarima, parquet o SPC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las soleras autonivelantes de anhidrita (sulfato cálcico) son cada vez más comunes sobre suelo radiante por su alta conductividad térmica, pero exigen tres cuidados que no aplican al mortero de cemento: lijar la película superficial blanquecina antes de instalar o imprimar, respetar un límite de humedad mucho más estricto (≤ 0,3 % CM con suelo radiante frente a ≤ 1,8 % CM del cemento) y completar el protocolo de puesta en marcha térmica.",
+  "comparisonTable": {
+    "caption": "Diferencias técnicas críticas entre solera de cemento y solera de anhidrita",
+    "headers": [
+      "Parámetro técnico",
+      "Solera de mortero de cemento",
+      "Solera de anhidrita (sulfato cálcico)"
+    ],
+    "rows": [
+      [
+        "Humedad máx. sin suelo radiante",
+        "≤ 2,0 % CM",
+        "≤ 0,5 % CM"
+      ],
+      [
+        "Humedad máx. CON suelo radiante",
+        "≤ 1,8 % CM",
+        "≤ 0,3 % CM"
+      ],
+      [
+        "Lijado superficial obligatorio",
+        "Solo si hay lechada o rebabas",
+        "Sí siempre (grano 16-24 para quitar película)"
+      ],
+      [
+        "Conductividad térmica",
+        "Media (1,2 – 1,4 W/mK)",
+        "Alta (1,6 – 2,2 W/mK, más eficiente)"
+      ],
+      [
+        "Sensibilidad al agua",
+        "Baja (no se disgrega)",
+        "Muy alta (si se encharca se deshace)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klein Tools ET140 Medidor de Humedad Sin Pines",
+      "badge": "Control Rápido de Soleras",
+      "bestFor": "Detectar bolsas de humedad residual en soleras de cemento y anhidrita sin perforar tuberías",
+      "priceRange": "48 € – 65 €",
+      "keySpecs": [
+        "Medición electromagnética no invasiva hasta 19 mm de profundidad",
+        "Modos específicos para mampostería/solera, madera blanda y madera dura",
+        "Pantalla retroiluminada con retención de lectura y alarma"
+      ],
+      "pros": [
+        "No requiere taladrar ni clavar electrodos cerca de los tubos del suelo radiante",
+        "Permite mapear una vivienda entera en 15 minutos localizando zonas aún húmedas",
+        "Precio accesible frente a un higrómetro de carburo de calcio profesional"
+      ],
+      "cons": [
+        "Es un medidor indicativo: en obra nueva crítica sobre anhidrita conviene confirmar con test CM",
+        "Sensible a mallas metálicas muy próximas a la superficie"
+      ],
+      "analysis": "En una solera con suelo radiante, clavar sondas metálicas a ciegas es un riesgo inaceptable por los tubos de agua caliente empotrados. El Klein Tools ET140 permite escanear de forma no destructiva toda la superficie de cemento o anhidrita en busca de diferencias de humedad entre el centro del salón y las zonas junto a fachadas, asegurando que no cierras el pavimento antes de tiempo.",
+      "queryES": "Klein Tools ET140 medidor humedad sin pines",
+      "queryUS": "Klein Tools ET140 pinless moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-usa-anhidrita-en-suelo-radiante",
+      "heading": "Por qué las promotoras eligen anhidrita sobre suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "El mortero fluido de anhidrita (sulfato de calcio) envuelve los tubos de la calefacción radiante sin dejar burbujas de aire y con un espesor menor que el mortero de cemento tradicional, logrando una conductividad térmica hasta un 40 % superior. Eso permite que el suelo caliente más rápido y con menor temperatura de impulsión.",
+        "Sin embargo, su química es completamente distinta a la del cemento: es un material derivado del yeso, muy sensible a la humedad atrapada y con una capa superficial débil que debe tratarse antes de poner cualquier pavimento."
+      ]
+    },
+    {
+      "id": "lijado-obligatorio-de-la-pelicula-superficial",
+      "heading": "El lijado obligatorio de la costra superficial en anhidrita",
+      "level": 2,
+      "paragraphs": [
+        "Durante el fraguado de la anhidrita, los aditivos fluidificantes y las sales finas flotan hacia arriba formando una película brillante o polvorienta de pocos décimos de milímetro llamada lechada superficial. Si aplicas un autonivelante cementoso o pegas parquet directamente encima sin lijarla, la cola se desprenderá arrancando esa costra.",
+        "Es obligatorio pasar una lijadora rotativa monodisco con lija de carburo de silicio grano 16 a 24 entre los 7 y 14 días posteriores al vertido (y aspirar a fondo después) para abrir el poro y permitir además que la humedad interna evapore mucho más rápido."
+      ],
+      "bullets": [
+        "Lija y aspira completamente antes de aplicar imprimaciones o adhesivos.",
+        "Si vas a nivelar o reparar anhidrita, usa imprimación epoxi o acrílica barrera antes de verter mortero de cemento, ya que el cemento y el sulfato pueden reaccionar químicamente formando etringita."
+      ]
+    },
+    {
+      "id": "limites-de-humedad-y-protocolo-encendido",
+      "heading": "Límites de humedad (0,3 % CM) y protocolo de encendido previo",
+      "level": 2,
+      "paragraphs": [
+        "Mientras una solera de cemento admite tarima flotante con un 1,8-2,0 % de humedad medida por carburo (CM), la anhidrita retiene el agua de otra forma y exige bajar estrictamente por debajo del 0,5 % CM sin calefacción, o del 0,3 % CM cuando hay suelo radiante debajo.",
+        "Además, en ambos tipos de solera es obligatorio completar el protocolo de calentamiento previo (puesta en marcha progresiva de la caldera subiendo 5 °C al día hasta la temperatura máxima de diseño, manteniéndola 3-7 días y bajando de nuevo a 18 °C antes de instalar) para expulsar la humedad profunda y provocar las microfisuras de dilatación antes de colocar el suelo."
+      ],
+      "callout": {
+        "label": "Alerta de instalación",
+        "text": "Nunca enciendas el suelo radiante por primera vez después de haber instalado el parquet o el SPC: la expulsión súbita de vapor de la solera abombará el suelo en cuestión de días y anulará la garantía del fabricante."
+      }
+    },
+    {
+      "id": "barrera-vapor-y-eleccion-del-suelo",
+      "heading": "Barrera de vapor y cálculo del pavimento adecuado",
+      "level": 2,
+      "paragraphs": [
+        "Tanto sobre cemento como sobre anhidrita con suelo radiante, extiende siempre una lámina barrera de vapor (SD ≥ 75 m) bajo tarima laminada o parquet flotante, y elige una base aislante de baja resistencia térmica (R ≤ 0,01-0,05 m²K/W) para no desperdiciar energía. Una vez verificada la solera, calcula los paquetes exactos de tarima o SPC en nuestra Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "encolado-de-parquet-sobre-anhidrita",
+      "heading": "Qué adhesivo usar si vas a pegar parquet directamente sobre anhidrita",
+      "level": 2,
+      "paragraphs": [
+        "Si en lugar de tarima flotante vas a instalar parquet encolado sobre una solera de anhidrita, nunca utilices colas en dispersión acuosa porque rehidratan el sulfato cálcico y debilitan la superficie. Tras lijar y aspirar, aplica una imprimación de poliuretano o epoxi compatible y pega la madera exclusivamente con adhesivos de silano modificado (MS) o poliuretano bicomponente libres de agua."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé si mi suelo nuevo es de anhidrita o de mortero de cemento?",
+      "answer": "La anhidrita suele tener un color beige claro, gris muy pálido o blanquecino, es completamente lisa sin marcas de regla y al rayarla con un destornillador suelta un polvo fino parecido al yeso. El cemento es gris oscuro y mucho más áspero y granuloso."
+    },
+    {
+      "question": "¿Cuánto tarda en secar una solera de anhidrita para poder poner tarima?",
+      "answer": "Para un espesor estándar de 4-5 cm sobre suelo radiante, suele tardar entre 4 y 6 semanas en condiciones normales, aunque el tiempo real solo lo determina la medición de humedad (≤ 0,3 % CM) tras el protocolo de encendido."
+    },
+    {
+      "question": "¿Puedo fregar o mojar una solera de anhidrita antes de poner el suelo?",
+      "answer": "No. La anhidrita se ablanda y pierde cohesión superficial si se expone a agua estancada. Límpiala siempre en seco con aspirador industrial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

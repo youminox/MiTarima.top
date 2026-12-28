@@ -1,0 +1,208 @@
+{
+  "id": 243,
+  "slug": "quietwalk-plus-vs-roberts-airguard",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "bases-aislantes-acustica",
+  "title": "QuietWalk Plus vs Roberts AirGuard: Duelo de Underlayments",
+  "metaDescription": "Comparativa técnica entre los dos grandes superventas de Amazon.com: absorción acústica IIC/STC, barrera de vapor y facilidad de corte.",
+  "primaryKeyword": "quietwalk plus vs roberts airguard",
+  "secondaryKeywords": [
+    "fibra reciclada vs espuma canalizada",
+    "mejor underlayment amazon usa",
+    "comparativa quietwalk roberts"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre quietwalk plus vs roberts airguard",
+  "amazonBrandsModels": [
+    "QuietWalk Plus",
+    "Roberts AirGuard 5-in-1"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Underlayment acústico (Laminado / Madera / Flotante)",
+    "thicknessOrSpec": "3 mm Fibra Reciclada vs 2 mm Espuma Micro-Canales",
+    "useCase": "Aislamiento acústico IIC/STC y control de vapor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "QuietWalk Plus gana en absorción acústica real (IIC 71 / STC 66), firmeza bajo carga (hasta 250 kPa) y durabilidad gracias a su núcleo de fibra reciclada comprimida de 3 mm, siendo superior para pisos en altura y madera multicapa. Roberts AirGuard 5-in-1 (2 mm) vence en ligereza, facilidad de corte con cúter y precio por metro cuadrado para instalaciones rápidas de laminado estándar.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica directa: QuietWalk Plus vs Roberts AirGuard 5-in-1",
+    "headers": [
+      "Parámetro técnico",
+      "QuietWalk Plus",
+      "Roberts AirGuard 5-in-1"
+    ],
+    "rows": [
+      [
+        "Material principal",
+        "Fibras textiles recicladas + film DriWick",
+        "Espuma de polietileno micro-canalizada + film"
+      ],
+      [
+        "Espesor nominal",
+        "3,0 mm (1/8 pulgada)",
+        "2,0 mm (aprox. 5/64 pulgada)"
+      ],
+      [
+        "Aislamiento impacto (IIC)",
+        "71 IIC (sobre hormigón + losa)",
+        "67 IIC (según configuración)"
+      ],
+      [
+        "Aislamiento aéreo (STC)",
+        "66 STC",
+        "66 STC"
+      ],
+      [
+        "Resistencia compresión",
+        "Muy alta (sin aplastamiento permanente)",
+        "Media-alta (espuma de celda cerrada)"
+      ],
+      [
+        "Barrera de vapor",
+        "Integrada con solapa autoadhesiva",
+        "Integrada con solapa autoadhesiva"
+      ],
+      [
+        "Apto suelo radiante",
+        "Sí (R-value 0.58 / ~0,10 m²K/W)",
+        "Sí (R-value 0.36 / ~0,06 m²K/W)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "QuietWalk Plus",
+      "badge": "Ganador Acústico y Compresión",
+      "bestFor": "Apartamentos con vecinos abajo, tarima laminada gruesa y parquet flotante",
+      "priceRange": "55 € – 75 € (rollo 100 sq ft / ~9,3 m²)",
+      "keySpecs": [
+        "Espesor: 3 mm de fibra reciclada densa",
+        "Clasificación acústica: IIC 71 / STC 66 / Delta IIC 21",
+        "Sistema DriWick que dispersa micro-humedad sin pudrirse"
+      ],
+      "pros": [
+        "Elimina el sonido hueco metálico de las tarimas laminadas mejor que cualquier espuma",
+        "No se aplasta con el paso de los años bajo camas o sofás pesados",
+        "Apto también para instalación encolada doble (double-glue down) en madera"
+      ],
+      "cons": [
+        "Rollo pesado y algo más trabajoso de cortar que una espuma fina",
+        "Coste por metro cuadrado aproximadamente un 30-40 % superior a Roberts"
+      ],
+      "analysis": "QuietWalk Plus de MP Global es el referente indiscutible en el mercado norteamericano cuando se busca un silencio real al caminar. A diferencia de las espumas sintéticas que tienden a compactarse con el tiempo, su matriz de fibras recicladas mantiene el espesor de 3 mm bajo cargas puntuales muy altas, protegiendo las juntas de clic del suelo laminado y de la tarima multicapa de madera. Su film superior incorpora una solapa autoadhesiva de 7,5 cm (3 pulgadas) que agiliza el sellado entre tiras. Además, su tecnología DriWick permite que pequeñas condensaciones en soleras de hormigón se disipen sin generar moho, convirtiéndolo en la elección predilecta para sótanos y plantas bajas.",
+      "queryES": "QuietWalk Plus base aislante tarima",
+      "queryUS": "QuietWalk Plus underlayment 100 sq ft"
+    },
+    {
+      "name": "Roberts AirGuard 5-in-1",
+      "badge": "Mejor Ligereza y Precio",
+      "bestFor": "Reformas rápidas DIY de suelo laminado estándar sobre hormigón o madera",
+      "priceRange": "38 € – 52 € (rollo 100 sq ft / ~9,3 m²)",
+      "keySpecs": [
+        "Espesor: 2 mm con tecnología micro-pumping AirGuard",
+        "Clasificación acústica: IIC 67 / STC 66",
+        "Incluye regla impresa y solapa adhesiva integrada"
+      ],
+      "pros": [
+        "Se corta limpio en una sola pasada con tijeras o cúter doméstico",
+        "Canales inferiores de ventilación que ayudan a disipar vapor en la solera",
+        "Precio más contenido para cubrir viviendas enteras con presupuesto ajustado"
+      ],
+      "cons": [
+        "Menor capacidad para disimular pequeñas irregularidades del soporte (solo 2 mm)",
+        "Mayor sonoridad en frecuencias graves comparado con la fibra densa de QuietWalk"
+      ],
+      "analysis": "Roberts AirGuard 5-in-1 apuesta por una espuma de polietileno de celda cerrada de alta densidad con microcanales moldeados en la cara inferior. Esa geometría busca dos objetivos: crear una cámara de aire milimétrica que evite que la humedad quede estancada contra el hormigón y ofrecer una barrera de vapor continua en la cara superior con cinta de sellado ya incorporada. Su gran ventaja en obra es la manejabilidad: un rollo de 9,3 m² pesa menos de 2 kg, se desenrolla sin apenas memoria de curvatura y permite hacer recortes alrededor de marcos de puerta y tuberías de radiador en segundos. Es una solución muy equilibrada para dormitorios y salones sobre soleras ya bien niveladas.",
+      "queryES": "Roberts AirGuard 5 in 1 base aislante",
+      "queryUS": "Roberts AirGuard 5 in 1 underlayment 100 sq ft"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-estructural-fibra-vs-espuma",
+      "heading": "Fibra reciclada comprimida vs espuma micro-canalizada",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia clave entre ambos productos está en su física ante el impacto. QuietWalk Plus emplea fibras textiles entrelazadas de alta densidad que absorben las vibraciones sonoras convirtiéndolas en micro-fricción interna entre fibras. Por eso el ruido de tacones o caída de objetos suena apagado y sólido, muy similar al parquet encolado.",
+        "Roberts AirGuard utiliza espuma de polietileno de 2 mm con canales de ventilación. Aunque ofrece una buena barrera de vapor y amortiguación inicial, las espumas de celda cerrada tienen una ligera resonancia elástica que transmite algo más los tonos graves de las pisadas en pasillos largos."
+      ]
+    },
+    {
+      "id": "rendimiento-acustico-iic-stc",
+      "heading": "Rendimiento acústico real: IIC 71 frente a IIC 67",
+      "level": 2,
+      "paragraphs": [
+        "En edificación residencial (especialmente comunidades de vecinos con normativas de ruido de impacto), cada punto en la escala IIC (Impact Insulation Class) cuenta. QuietWalk Plus alcanza un IIC 71 en ensayos sobre losa de hormigón con falso techo, situándose por encima del umbral de confort acústico exigido en edificios modernos.",
+        "Roberts AirGuard marca un IIC 67 y un STC 66 (ruido aéreo, voces y televisión). En la práctica diaria, esos 4 puntos de diferencia en IIC equivalen a percibir aproximadamente un 25-30 % menos de ruido de pisadas en el piso inferior."
+      ]
+    },
+    {
+      "id": "compresion-y-proteccion-del-clic",
+      "heading": "Resistencia a la compresión y vida útil del sistema clic",
+      "level": 2,
+      "paragraphs": [
+        "Las juntas de clic de un suelo laminado de 8 mm sufren cuando la base cede demasiado al pisar cerca de un mueble pesado. La fibra de QuietWalk Plus apenas sufre fluencia (creep) con los años, manteniendo un apoyo firme y uniforme bajo las lengüetas.",
+        "AirGuard cumple correctamente bajo laminados de 8 a 12 mm gracias a su grosor contenido de 2 mm, que limita el hundimiento máximo posible. Eso sí, ninguno de los dos modelos debe usarse bajo suelos vinílicos SPC finos de 4 mm sin consultar la ficha del fabricante, ya que los SPC exigen bases rígidas de 1 a 1,5 mm y ≥ 200-400 kPa."
+      ]
+    },
+    {
+      "id": "instalacion-corte-y-solapas",
+      "heading": "Experiencia de instalación en obra: corte y sellado",
+      "level": 2,
+      "paragraphs": [
+        "Quien instala solo un fin de semana nota enseguida la diferencia al cortar. Roberts AirGuard se corta sin esfuerzo con tijeras escolares o cúter de hoja estándar, y su peso pluma facilita subir los rollos por escaleras. QuietWalk Plus requiere cuchilla bien afilada (cambia la hoja cada 2 rollos) y unas tijeras robustas de electricista o cizalla para rematar esquinas.",
+        "En ambos casos el sellado longitudinal es idéntico de cómodo: traen solapa de polietileno con tira adhesiva integrada, por lo que solo necesitas cinta adicional en las uniones transversales de final de rollo."
+      ],
+      "callout": {
+        "label": "Consejo de montaje",
+        "text": "Si eliges QuietWalk Plus, utiliza una regla metálica pesada para presionar la fibra al pasar el cúter: evitarás que las fibras tiren de la cuchilla y desgarren el borde."
+      }
+    },
+    {
+      "id": "veredicto-perfil-comprador",
+      "heading": "Veredicto final: cuál comprar según tu vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Compra QuietWalk Plus si vives en un piso con vecinos debajo, si vas a instalar tarima multicapa de madera o laminado de gama alta (10-12 mm), o si el soporte es una solera de hormigón fría en planta baja. La inversión extra se amortiza desde el primer día en sensación de solidez bajo los pies.",
+        "Elige Roberts AirGuard 5-in-1 si vas a renovar dormitorios secundarios, una vivienda unifamiliar sin problemas de ruido de impacto hacia abajo, o si buscas un montaje rápido, limpio y económico sobre un subsuelo ya nivelado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de pedir tus rollos en Amazon",
+    "paragraphs": [
+      "Ambos productos se comercializan habitualmente en rollos de 100 pies cuadrados (9,29 m²) o formatos grandes de 360 sq ft (33,4 m²). Calcula tus metros cuadrados con un 5 % extra para recortes perimetrales usando la Calculadora de MiTarima.top.",
+      "Verifica también la compatibilidad si tu suelo tiene manta IXPE preadherida: si la lama ya lleva espuma pegada, no añadas ninguna de estas dos bases encima."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven QuietWalk Plus o Roberts AirGuard para suelo vinílico SPC?",
+      "answer": "En general no son la opción recomendada para SPC fino (4-5 mm) porque tienen 2-3 mm de espesor y pueden flexar el clic rígido. Para SPC usa bases minerales o de espuma de alta densidad específicas de 1 a 1,5 mm."
+    },
+    {
+      "question": "¿Necesito poner plástico debajo de estos underlayments?",
+      "answer": "No. Tanto QuietWalk Plus como Roberts AirGuard 5-in-1 integran su propia barrera de vapor y solapa adhesiva. Solo debes encintar las juntas transversales con cinta de polietileno o aluminio."
+    },
+    {
+      "question": "¿Cuál aísla mejor del frío en una planta baja sobre hormigón?",
+      "answer": "QuietWalk Plus tiene un valor R ligeramente superior (R-0.58 frente a R-0.36 de AirGuard) gracias a sus 3 mm de fibra densa, aportando una pisada algo más cálida en invierno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

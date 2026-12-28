@@ -1,0 +1,170 @@
+{
+  "id": 278,
+  "slug": "arreglar-abolladuras-madera-maciza-tecnica-vapor",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cómo Arreglar Abolladuras en Parquet Macizo con Vapor",
+  "metaDescription": "Cómo expandir fibras aplastadas de madera real con paño húmedo y plancha templada (y por qué jamás debes intentarlo en suelo laminado ni SPC).",
+  "primaryKeyword": "quitar abolladuras parquet madera con plancha vapor",
+  "secondaryKeywords": [
+    "levantar fibra madera golpeada",
+    "truco pano humedo plancha",
+    "cuando sirve en madera maciza"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder quitar abolladuras parquet madera con plancha vapor con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Picobello Kit Reparación Cera Dura Parquet y Madera"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Parquet Macizo y Tarima de Madera Real",
+    "thicknessOrSpec": "Expansión higroscópica con vapor (Solo madera natural)",
+    "useCase": "Recuperación de golpes de tacón, patas o caídas de objetos sin fibras rotas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 960,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La técnica del paño húmedo y plancha templada permite recuperar hasta un 80–90 % de la profundidad de una abolladura en parquet de madera maciza o multicapa con chapa gruesa, siempre que las fibras estén aplastadas pero no cortadas. El vapor rehidrata y expande las células de madera comprimidas. Sin embargo, jamás debe aplicarse en suelo laminado HDF ni vinílico SPC, ya que el calor y la humedad hinchan el tablero de forma irreversible o derriten el PVC.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de la técnica de vapor según el tipo de pavimento",
+    "headers": [
+      "Tipo de suelo",
+      "¿Sirve la técnica del vapor?",
+      "Qué ocurre al aplicar plancha y paño húmedo",
+      "Alternativa recomendada si hay golpe"
+    ],
+    "rows": [
+      [
+        "Parquet macizo / Madera aceitada",
+        "Sí (muy eficaz si no hay corte)",
+        "Las fibras comprimidas absorben vapor y recuperan su altura",
+        "Lijado suave localizado y aceite/barniz si queda marca"
+      ],
+      [
+        "Parquet multicapa barnizado",
+        "Parcial (solo si el barniz se microfisuró)",
+        "Si el barniz está sellado y sano, el vapor no penetra bien",
+        "Cera dura fundida si la madera está partida"
+      ],
+      [
+        "Suelo laminado HDF",
+        "NO (prohibido)",
+        "Hincha el tablero HDF creando un bulto permanente",
+        "Rellenar el cráter con kit de cera dura fundida"
+      ],
+      [
+        "Suelo vinílico SPC / LVT",
+        "NO (prohibido)",
+        "Deforma y quema la película decorativa de PVC",
+        "Cera dura o sustitución de la lama dañada"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picobello Kit de Reparación con Cera Dura para Parquet y Laminado",
+      "badge": "Solución cuando hay Rotura de Fibra",
+      "bestFor": "Rellenar golpes profundos donde la madera se ha astillado o reparar abolladuras en suelos laminados donde no se puede usar vapor",
+      "priceRange": "28 € – 38 €",
+      "keySpecs": [
+        "10–11 barras de cera dura termofusible de tonos madera mezclables",
+        "Soldador térmico a pilas incluido para fundir y nivelar",
+        "Espátula rascadora y esponja de matizado"
+      ],
+      "pros": [
+        "Resuelve golpes con rotura de fibra donde el vapor ya no puede levantar la madera",
+        "Apto tanto para parquet natural como para suelo laminado HDF y SPC"
+      ],
+      "cons": [
+        "Requiere mezclar dos tonos de cera para igualar exactamente el color de la veta"
+      ],
+      "analysis": "Cuando cae un objeto metálico afilado sobre el parquet y corta las fibras de la madera, o cuando el daño ocurre sobre un suelo laminado HDF, la plancha de vapor no sirve. En esos casos, el kit de cera dura fundida Picobello es la reparación profesional estándar: fundes la cera con el soldador, rellenas el hueco, enrasas con la espátula dentada y dibujas una veta fina con un rotulador de retoque antes de sellar. A diferencia de las masillas blandas, la cera dura resiste el fregado y el paso de sillas.",
+      "queryES": "Picobello kit reparacion cera dura parquet",
+      "queryUS": "Picobello wood laminate hard wax repair kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-funciona-y-cuando-no",
+      "heading": "Por qué funciona en madera real y cuándo no debes intentarlo",
+      "level": 2,
+      "paragraphs": [
+        "La madera maciza está formada por haces de fibras celulares huecas. Cuando cae un objeto romo (una botella, un tacón o la pata de una silla), esas fibras se aplastan como una esponja seca sin romperse. Al introducir humedad en forma de vapor caliente, la lignina se reblandece momentáneamente y las células recuperan su volumen original.",
+        "En cambio, si el golpe fue con el filo de un cuchillo o una herramienta pesada y las fibras están seccionadas, el vapor no podrá soldar la madera rota; en ese caso habrá que rellenar con cera dura."
+      ]
+    },
+    {
+      "id": "paso-a-paso-tecnica-vapor",
+      "heading": "Protocolo paso a paso sin quemar el barniz del parquet",
+      "level": 2,
+      "paragraphs": [
+        "Limpia bien la zona abollada. Si el parquet está sellado con una capa gruesa de barniz poliuretano intacto que impide que entre agua, la eficacia será menor; si el golpe agrietó el barniz o el suelo está aceitado, el vapor entrará sin problema.",
+        "Humedece un paño de algodón blanco limpio (sin tintes que puedan manchar la madera) con agua templada y escúrrelo hasta que no gotee. Colócalo doblado en dos capas sobre la abolladura y apoya la punta de una plancha doméstica a temperatura media-baja (sin activar el chorro de vapor continuo) haciendo pequeños movimientos circulares durante 10 a 15 segundos."
+      ],
+      "bullets": [
+        "Levanta el paño cada 15 segundos para comprobar cómo va subiendo la madera y evitar que el paño se seque y queme el acabado.",
+        "Repite el ciclo 2 o 3 veces si la abolladura era profunda, dejando enfriar la madera entre pasadas.",
+        "Una vez recuperada la altura, deja secar 24 horas y aplica una gota de aceite reparador o barniz mate si el poro quedó abierto."
+      ],
+      "callout": {
+        "label": "Advertencia crítica de temperatura",
+        "text": "Nunca apoyes la plancha directamente sobre el parquet ni la dejes quieta más de 15 segundos: podrías blanquear el barniz por choque térmico dejando un cerco lechoso difícil de quitar."
+      }
+    },
+    {
+      "id": "por-que-nunca-en-laminado-ni-spc",
+      "heading": "Por qué está prohibido en suelo laminado y vinílico SPC",
+      "level": 2,
+      "paragraphs": [
+        "Un suelo laminado no tiene fibras naturales en su superficie: lleva una fotografía impresa protegida por melamina sobre un tablero de fibras prensadas con resinas (HDF). Aplicar calor y humedad a través de una grieta hace que el HDF se hinche de golpe formando un volcán irreversible.",
+        "En vinílico SPC, el calor de la plancha ablanda y deforma el PVC al instante. Si alguna vez tienes que sustituir varias lamas dañadas en lugar de repararlas puntualmente, puedes calcular si te alcanza con las cajas de reserva en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "acabado-posterior-aceite-o-barniz",
+      "heading": "Cómo igualar el poro tras levantar la abolladura",
+      "level": 2,
+      "paragraphs": [
+        "Después de aplicar vapor y dejar secar la madera durante 24 horas, es habitual que la zona reparada quede ligeramente más áspera al tacto debido al hinchamiento de las fibras superficiales.",
+        "Pasa suavemente una lija muy fina de grano 240 o 320 en el sentido de la veta solo sobre el punto levantado, retira el polvo con un paño seco y aplica una gota de aceite de mantenimiento o barniz al agua mate con un pincel fino para sellar de nuevo la madera."
+      ]
+    },
+    {
+      "id": "prevencion-patas-sillas-y-muebles",
+      "heading": "Prevención de nuevas marcas con fieltros de alta densidad",
+      "level": 2,
+      "paragraphs": [
+        "El 70 % de las abolladuras en parquet macizo se producen por sillas de comedor sin protección o patas metálicas estrechas bajo sofás y camas. Sustituye los fieltros finos y desgastados cada seis meses por almohadillas de fieltro prensado de al menos 4–5 mm de espesor.",
+        "Bajo sillas de escritorio con ruedas, utiliza siempre ruedas blandas de poliuretano tipo W o una alfombrilla transparente protectora para evitar surcos continuos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El truco del vapor sirve en tarima flotante de madera multicapa?",
+      "answer": "Sí, siempre que la capa superior de madera noble tenga al menos 2,5–3 mm de espesor. En chapas ultrafinas de 0,6 mm (suelos chapados), el vapor podría despegar la lámina del soporte HDF."
+    },
+    {
+      "question": "¿Qué hago si el barniz se queda blanquecino después de pasar la plancha?",
+      "answer": "Ese cerco blanco significa que quedó humedad atrapada bajo la película de barniz por exceso de temperatura. Suele desaparecer pasando aire tibio con un secador de pelo a 20 cm de distancia durante unos minutos, o matizando ligeramente y rebarnizando la zona."
+    },
+    {
+      "question": "¿Puedo echar unas gotas de agua directamente en la abolladura antes de poner el paño?",
+      "answer": "Sí, una sola gota de agua en el centro del hundimiento ayuda en maderas muy densas como el roble o el jatoba, siempre que el resto del paño esté apenas húmedo y no encharque las juntas entre tablas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

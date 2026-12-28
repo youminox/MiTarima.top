@@ -1,0 +1,292 @@
+{
+  "id": 221,
+  "slug": "sierras-caladoras-cortar-tarima-sin-astillar",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "herramientas-corte-tarima",
+  "title": "Mejores Sierras Caladoras para Cortar Tarima sin Astillar",
+  "metaDescription": "Comparativa de sierras de calar precisas con control pendular desactivable para recortes en L, marcos y tubos de radiador en laminado.",
+  "primaryKeyword": "sierras caladoras cortar tarima laminado",
+  "secondaryKeywords": [
+    "caladora cortes curvos tuberias",
+    "bosch pst makita caladora",
+    "cortar suelo laminado caladora"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre sierras caladoras cortar tarima laminado",
+  "amazonBrandsModels": [
+    "Bosch PST 900 PEL",
+    "Makita 4351FCTJ",
+    "DeWalt DCS334N",
+    "Einhell TC-JS 80/1"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado HDF, SPC y Parquet Multicapa",
+    "thicknessOrSpec": "Control pendular 0-3 + Patín antiastillado",
+    "useCase": "Recortes en L, marcos de puerta y pasos de tubería"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cortar tarima laminada sin astillar la capa melamínica, necesitas una sierra de calar con acción pendular desactivable (posición 0), selector de velocidad variable y buena guía de hoja. La Bosch PST 900 PEL destaca por su visor CutControl y relación calidad-precio en reformas domésticas, mientras que la Makita 4351FCTJ y la DeWalt DCS334N ofrecen precisión profesional sin vibraciones en cortes curvos y recortes en L.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de sierras caladoras para tarima laminada y madera",
+    "headers": [
+      "Modelo",
+      "Alimentación y potencia",
+      "Posiciones pendulares",
+      "Inserción de hoja",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Bosch PST 900 PEL",
+        "Cable 620 W",
+        "4 niveles (0 a 3)",
+        "SDS sin herramientas",
+        "2,2 kg"
+      ],
+      [
+        "Makita 4351FCTJ",
+        "Cable 720 W",
+        "4 niveles (0 a 3)",
+        "Cambio rápido sin llave",
+        "2,5 kg"
+      ],
+      [
+        "DeWalt DCS334N",
+        "Batería 18V XR Brushless",
+        "4 niveles (0 a 3)",
+        "Palanca rápida sin llave",
+        "2,1 kg (sin batería)"
+      ],
+      [
+        "Einhell TC-JS 80/1",
+        "Cable 550 W",
+        "4 niveles (0 a 3)",
+        "Cambio rápido tipo T",
+        "1,9 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch PST 900 PEL",
+      "badge": "Ganador Calidad-Precio",
+      "bestFor": "Instaladores particulares y reformas completas de pisos en tarima AC4/AC5",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Motor de 620 W con sistema Low Vibration y peso equilibrado",
+        "Visor transparente CutControl desplegable para seguir líneas de lápiz",
+        "Incluye placa antiastillamiento y compartimento para 6 hojas"
+      ],
+      "pros": [
+        "El control electrónico en el gatillo permite arrancar despacio sobre la línea exacta",
+        "El soplado de viruta conmutable mantiene limpio el trazo alrededor de tubos",
+        "Muy fácil de controlar con una sola mano en recortes de jambas y pilares"
+      ],
+      "cons": [
+        "La base de acero estampado requiere cuidado si apoyas sobre lamas ya barnizadas",
+        "El maletín plástico ocupa algo más de espacio que un sistema apilable"
+      ],
+      "analysis": "La Bosch PST 900 PEL es probablemente la caladora doméstica más equilibrada para instalar suelo laminado en una vivienda completa. Su punto fuerte real en obra no es solo la potencia de 620 W —más que sobrada para tableros HDF de 8 a 12 mm—, sino la estabilidad del vástago gracias al rodillo guía y al equilibrado de masas Bosch Low Vibration. Al desactivar el movimiento pendular a 0 y montar una hoja de diente invertido tipo T101BR, el corte queda limpio sin necesidad de repasar con lija. El visor CutControl ayuda muchísimo cuando trazas ángulos de encuentro en pasillos irregulares o esquinas de pilares. Además, el soplado de polvo dirige el serrín fuera de la marca, evitando cortes desviados que luego no tapa el rodapié.",
+      "queryES": "Bosch PST 900 PEL sierra calar",
+      "queryUS": "Bosch jigsaw variable speed orbital"
+    },
+    {
+      "name": "Makita 4351FCTJ",
+      "badge": "Precisión Profesional",
+      "bestFor": "Carpinteros e instaladores intensivos que buscan cero desviación en cortes rectos y curvos",
+      "priceRange": "175 € – 220 €",
+      "keySpecs": [
+        "Motor de 720 W con arranque suave y velocidad constante bajo carga",
+        "Empuñadura tipo pomo (barril) para máximo control cerca de la pieza",
+        "Base de aluminio fundido con protector plástico antirrayaduras y luz LED"
+      ],
+      "pros": [
+        "El agarre tipo barril baja el centro de gravedad y evita que la hoja se incline",
+        "Casi nula vibración incluso cortando parquet multicapa de 14 mm",
+        "Se entrega en maletín Makpac apilable con placa protectora de aluminio"
+      ],
+      "cons": [
+        "Precio claramente superior al de las gamas de bricolaje",
+        "La empuñadura de pomo requiere un pequeño periodo de adaptación si vienes de asa superior"
+      ],
+      "analysis": "Cuando pasas de instalar una habitación al año a montar tarima o parquet todas las semanas, la Makita 4351FCTJ marca una diferencia inmediata. Su diseño de cuerpo cilíndrico sin asa superior te permite sujetar la herramienta justo encima de la línea de corte, lo que reduce drásticamente el cabeceo lateral de la hoja en curvas cerradas alrededor de tubos de radiador o desagües. Incorpora un patín de aluminio fundido que no flexa cuando empujas contra la lama, y un protector plástico acoplable para no marcar lamas oscuras o barnizadas si cortas por la cara vista. El arranque suave y la electrónica constante mantienen las carreras por minuto estables al atravesar nudos en madera maciza o tableros HDF de alta densidad, entregando un canto perpendicular sin rebabas.",
+      "queryES": "Makita 4351FCTJ sierra calar",
+      "queryUS": "Makita 4351FCTJ barrel grip jigsaw"
+    },
+    {
+      "name": "DeWalt DCS334N",
+      "badge": "Mejor a Batería",
+      "bestFor": "Instaladores que trabajan sin cables en pisos sin suministro eléctrico o en terrazas",
+      "priceRange": "160 € – 210 € (solo cuerpo)",
+      "keySpecs": [
+        "Motor sin escobillas 18V XR de hasta 3.200 cpm",
+        "Zapata biselable sin llave con funda protectora antiarañazos",
+        "Doble LED frontal y soplador de polvo integrado"
+      ],
+      "pros": [
+        "Libertad total de movimiento sin enganchar el cable en los caballetes o las lamas",
+        "Cambio de hoja rápido con palanca metálica muy robusta",
+        "Excelente visibilidad de la zona de corte gracias al doble foco LED"
+      ],
+      "cons": [
+        "Requiere batería y cargador DeWalt 18V XR si no los tienes ya",
+        "Con batería de 5,0 Ah supera los 2,7 kg de peso total"
+      ],
+      "analysis": "En una instalación real de suelo laminado, el cable de la caladora suele engancharse justo cuando estás haciendo un recorte en L sobre dos caballetes improvisados. La DeWalt DCS334N elimina ese problema con un motor brushless de 18 V que rinde al nivel de una máquina con cable de 700 W. Su gatillo progresivo y el dial de velocidad permiten ajustar el ritmo de avance según el material: velocidad alta sin péndulo para HDF melamínico, o velocidad media para suelo vinílico SPC sin fundir el núcleo plástico por fricción. La zapata incluye una cubierta plástica de serie que protege el desgaste superficial de las lamas, y su sistema de contrapeso reduce las vibraciones en muñeca tras decenas de recortes perimetrales.",
+      "queryES": "DeWalt DCS334N caladora 18V",
+      "queryUS": "DeWalt DCS334B 20V MAX jigsaw"
+    },
+    {
+      "name": "Einhell TC-JS 80/1",
+      "badge": "Opción Económica",
+      "bestFor": "Bricolaje puntual de una o dos habitaciones con presupuesto ajustado",
+      "priceRange": "42 € – 58 €",
+      "keySpecs": [
+        "Motor de 550 W con 4 posiciones pendulares (0-1-2-3)",
+        "Base inclinable hasta 45° para cortes a inglete puntuales",
+        "Adaptador de aspiración de polvo de 36 mm"
+      ],
+      "pros": [
+        "Precio muy accesible que se amortiza en la primera reforma de dormitorio",
+        "Ligera y manejable para hacer rebajes simples en armarios y esquinas",
+        "Admite hojas estándar de vástago en T de Bosch, Makita o Wolfcraft"
+      ],
+      "cons": [
+        "Mayor vibración y menor precisión que Bosch o Makita en curvas cerradas",
+        "No incluye placa antiastillado ni maletín rígido en la versión básica"
+      ],
+      "analysis": "Si ya tienes una guillotina manual para los cortes rectos de final de fila y solo necesitas la sierra caladora para cuatro recortes en L junto a los marcos de puerta y dos salidas de radiador, la Einhell TC-JS 80/1 cumple sin exigir una gran inversión. Con sus 550 W atraviesa laminado de 8 y 10 mm sin esfuerzo siempre que utilices una hoja nueva y mantengas el péndulo en posición 0. Su punto débil aparece cuando intentas forzar curvas muy cerradas o cortes largos a mano alzada: el rodillo guía tiene algo más de holgura que en gamas superiores, por lo que conviene dejar 2 o 3 mm de margen bajo el futuro rodapié y no apurar al límite donde el corte quede visto.",
+      "queryES": "Einhell TC-JS 80/1 sierra calar",
+      "queryUS": "Einhell jigsaw 550W"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-astilla-caladora",
+      "heading": "Por qué se astilla la tarima con una caladora y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "La capa superior de un suelo laminado está compuesta por papel decorativo impregnado en resinas melamínicas y óxido de aluminio prensado sobre un tablero HDF. Es extremadamente dura frente a la abrasión, pero quebradiza frente al impacto ascendente de los dientes de una sierra.",
+        "Cuando usas una hoja estándar con dientes orientados hacia arriba y activas el movimiento pendular, cada carrera ascendente arranca pequeñas lascas de melamina en la cara decorativa. Para evitarlo en obra, hay tres reglas que funcionan siempre: poner el péndulo en 0, sujetar bien la lama con sargentos para eliminar el rebote y elegir la hoja adecuada según la cara por la que cortes."
+      ],
+      "bullets": [
+        "Posición pendular 0: elimina el golpe hacia delante de la hoja y deja un corte recto y limpio.",
+        "Hoja de diente invertido (como Bosch T101BR): corta en la carrera descendente, evitando astillas en la cara vista.",
+        "Hoja de diente estándar fino (como T101B o T101AO): exige cortar con la lama boca abajo para que la posible rebaba quede oculta en la base.",
+        "Cinta de carrocero sobre la línea de corte: comprime las fibras superficiales y reduce el microastillado en tableros baratos."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Si vas a cortar lamas de vinilo SPC con caladora en lugar de cúter, baja las revoluciones al mínimo (nivel 2 o 3). A máxima velocidad, el roce calienta el PVC y vuelve a soldar el corte detrás de la hoja."
+      }
+    },
+    {
+      "id": "hojas-necesarias-tarima",
+      "heading": "Qué hojas de sierra en T comprar junto a tu caladora",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve invertir 180 euros en una Makita si montas la hoja basta para madera de palé que viene de regalo en algunas cajas. En tarima laminada AC4 o AC5, el óxido de aluminio de la capa superficial desafila el acero HCS convencional tras apenas 15 o 20 metros lineales de corte.",
+        "Para recortes en L, curvas de tuberías y ajustes en jambas, conviene llevar en la caja dos tipos de hoja de vástago en T: una hoja bimetálica (BIM) de diente invertido para cortes rectos vistos y una hoja estrecha para radios pequeños."
+      ],
+      "table": {
+        "caption": "Guía rápida de hojas de caladora para suelos",
+        "headers": [
+          "Referencia tipo",
+          "Material de la hoja",
+          "Orientación del diente",
+          "Aplicación recomendada"
+        ],
+        "rows": [
+          [
+            "T101BR / T101BRF",
+            "HCS o BIM (bimetálica)",
+            "Invertido (hacia abajo)",
+            "Cortes vistos rectos y en L por la cara buena"
+          ],
+          [
+            "T101AO",
+            "HCS",
+            "Estrecha paso fino",
+            "Curvas cerradas alrededor de tubos de radiador"
+          ],
+          [
+            "T118A / T127D",
+            "HSS o BIM",
+            "Paso muy fino ondulado",
+            "Suelo vinílico SPC y perfiles de aluminio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "guillotina-vs-caladora",
+      "heading": "Caladora frente a guillotina de tarima: cuándo usar cada una",
+      "level": 2,
+      "paragraphs": [
+        "Un error habitual en reformas domésticas es intentar hacer todos los cortes de la vivienda con sierra de calar. Aunque es posible, generarás muchísimo serrín fino de HDF en suspensión dentro de casa y tardarás el doble en cada fila.",
+        "La combinación ganadora en obra consiste en usar una guillotina manual para los cortes transversales rectos de inicio y final de hilera (silenciosa y sin polvo) y reservar la caladora exclusivamente para los cortes longitudinales de la última fila, los recortes en L de los marcos y los pasos circulares de fontanería."
+      ],
+      "bullets": [
+        "Cortes rectos a 90° de fin de fila: mejor guillotina manual sin polvo ni ruido.",
+        "Cortes en L, escuadras alrededor de pilares o cajas de paso: sierra de calar imprescindible.",
+        "Cortes largos a lo largo de la última hilera junto a la pared: caladora con guía paralela o sierra circular."
+      ]
+    },
+    {
+      "id": "caracteristicas-clave-compra",
+      "heading": "Cinco detalles técnicos que diferencian una buena caladora en obra",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los vatios anunciados en la caja, el comportamiento real sobre una lama de 8 mm depende de la rigidez mecánica de la herramienta. Una caladora ligera pero con holgura en el eje tiende a inclinar la hoja cuando giras, provocando que el corte sea más ancho abajo que arriba y choque contra el tubo de la calefacción.",
+        "También es determinante la ergonomía de la zapata. Al apoyar sobre tarimas recién instaladas o sobre una mesa de trabajo improvisada, una base metálica desnuda puede rayar la capa decorativa si hay granos de serrín atrapados debajo; por eso modelos como Bosch PST 900 PEL o Makita 4351FCTJ incluyen patín plástico protector."
+      ],
+      "bullets": [
+        "Selector de velocidad independiente del gatillo para trabajar con suavidad en SPC.",
+        "Soplado de polvo desconectable si conectas aspirador de obra.",
+        "Portahojas SDS o sin llave que no queme los dedos al cambiar de hoja.",
+        "Zapata rígida con protector plástico antiarañazos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu sierra caladora según el tamaño de la reforma",
+    "paragraphs": [
+      "Si vas a instalar entre 20 y 80 m² de suelo laminado en tu propia casa y quieres una máquina polivalente que te dure años para otros proyectos de carpintería, la Bosch PST 900 PEL ofrece el equilibrio más sensato entre control, baja vibración y precio en Amazon.",
+      "Para uso profesional frecuente, parquet multicapa de 14 mm o cortes continuos sin fatiga, la Makita 4351FCTJ con cuerpo tipo pomo aporta una precisión superior en mano alzada. Y si ya trabajas con baterías de 18V y quieres olvidarte de alargadores entre habitaciones, la DeWalt DCS334N es una inversión muy sólida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede cortar tarima laminada AC5 con una sierra de calar básica?",
+      "answer": "Sí, cualquier sierra caladora de 500 W en adelante corta laminado AC5 de 8 a 12 mm sin problema. El secreto para que no se astille ni pierda filo a mitad de la habitación es usar hojas bimetálicas (BIM) de diente fino o invertido y mantener el avance pendular en posición 0."
+    },
+    {
+      "question": "¿Por qué lado se corta la tarima con la sierra de calar?",
+      "answer": "Depende de la hoja montada. Con hojas estándar cuyos dientes apuntan hacia arriba, debes cortar con la lama boca abajo para que el astillado ocurra en la cara inferior oculta. Con hojas de diente invertido (tipo T101BR), puedes cortar directamente por la cara vista."
+    },
+    {
+      "question": "¿Qué velocidad usar para cortar suelo vinílico SPC con caladora?",
+      "answer": "Utiliza velocidad baja o media (entre el 30 % y el 50 % de la potencia máxima) y sin movimiento pendular. Si cortas el SPC a máximas revoluciones, la fricción derrite el polímero y deja rebabas fundidas difíciles de encajar."
+    },
+    {
+      "question": "¿Sirve la misma hoja para tarima laminada y parquet de madera maciza?",
+      "answer": "Una hoja bimetálica T101BRF funciona bien en ambos materiales, aunque en madera maciza gruesa de más de 18 mm conviene pasar a una hoja algo más larga y con paso de diente ligeramente mayor (como T101D) para evacuar mejor la viruta sin quemar la madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

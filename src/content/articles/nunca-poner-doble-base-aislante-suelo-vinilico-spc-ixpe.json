@@ -1,0 +1,172 @@
+{
+  "id": 47,
+  "slug": "nunca-poner-doble-base-aislante-suelo-vinilico-spc-ixpe",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Por Qué NUNCA Debes Poner Doble Base Bajo un Vinílico SPC",
+  "metaDescription": "Explicación mecánica de por qué una base blanda o duplicar una manta IXPE integrada fractura las pestañas del clic SPC en pocos meses.",
+  "primaryKeyword": "poner base aislante debajo spc con ixpe",
+  "secondaryKeywords": [
+    "doble manta rompe clic spc",
+    "compresion minima 200 400 kpa",
+    "error base xps 5mm en vinilico"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder poner base aislante debajo spc con ixpe con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Vinílico Rígido SPC + IXPE",
+    "thicknessOrSpec": "Compresión ≥ 200–400 kPa",
+    "useCase": "Protección mecánica del clic"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Nunca debes poner una base aislante adicional debajo de un suelo vinílico SPC que ya incorpora manta IXPE o EVA pegada de fábrica, ni colocar una base blanda de espuma o XPS de 3–5 mm bajo ningún SPC. El exceso de amortiguación provoca una deflexión vertical al pisar que supera el límite elástico de las finas pestañas del clic SPC, fracturándolas en pocos meses y anulando la garantía.",
+  "comparisonTable": {
+    "caption": "Combinación permitida y prohibida de bases aislantes bajo suelos vinílicos SPC",
+    "headers": [
+      "Tipo de suelo SPC",
+      "Base debajo permitida",
+      "Compresión mínima (CS)",
+      "Espesor máximo extra",
+      "Resultado en obra"
+    ],
+    "rows": [
+      [
+        "SPC con manta IXPE integrada",
+        "NINGUNA (solo film PE 0,2 mm si hay humedad)",
+        "Integrada en fábrica",
+        "0 mm",
+        "Estabilidad máxima y garantía intacta"
+      ],
+      [
+        "SPC sin manta integrada",
+        "Base específica SPC / PUM alta densidad",
+        "≥ 200 – 400 kPa",
+        "1,0 – 1,5 mm",
+        "Clic protegido y buen confort acústico"
+      ],
+      [
+        "SPC + XPS de 3 o 5 mm (PROHIBIDO)",
+        "No usar nunca",
+        "menos de 100 kPa (insuficiente)",
+        "Prohibido",
+        "Rotura de juntas en 3–12 meses"
+      ],
+      [
+        "SPC con IXPE + otra manta (PROHIBIDO)",
+        "No duplicar nunca",
+        "Efecto colchón doble",
+        "Prohibido",
+        "Desencaje de testas y grietas en clic"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec Vinyl Click 1.5 mm",
+      "badge": "Específica para SPC sin IXPE",
+      "bestFor": "Suelos vinílicos rígidos SPC o LVT clic que vienen SIN base integrada de fábrica",
+      "priceRange": "42 € – 56 € (rollo 6,25 m²)",
+      "keySpecs": [
+        "Espesor ultracompacto de 1,5 mm con altísima resistencia a la compresión (400 kPa)",
+        "Superficie antideslizante que evita el desplazamiento lateral de las lamas vinílicas",
+        "Apta para calefacción por suelo radiante (resistencia térmica 0,006 m²K/W)"
+      ],
+      "pros": [
+        "Protege el fino perfil clic del SPC frente a cargas pesadas y sillas con ruedas",
+        "Atenúa 16–18 dB de ruido de impacto sin generar efecto colchón"
+      ],
+      "cons": [
+        "NO debe usarse si tu SPC ya trae manta IXPE o EVA pegada en el reverso",
+        "Requiere una solera perfectamente nivelada (≤ 2 mm en 2 metros)"
+      ],
+      "analysis": "Cuando compras un vinílico SPC sin base integrada necesitas una manta diseñada específicamente para la mecánica de estos pavimentos delgados. Arbiton Multiprotec Vinyl Click ofrece una resistencia a la compresión extrema de 400 kPa en apenas 1,5 mm de grosor, manteniendo las uniones clic completamente rígidas bajo las pisadas y las patas de los muebles, algo imposible con las espumas convencionales de laminado.",
+      "queryES": "Arbiton Multiprotec Vinyl Click 1.5mm",
+      "queryUS": "Arbiton Multiprotec Vinyl Click underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanica-del-clic-spc-por-que-es-tan-sensible-al-hundimiento",
+      "heading": "La mecánica del clic SPC: por qué 1 mm de hundimiento rompe la junta",
+      "level": 2,
+      "paragraphs": [
+        "Un suelo laminado tradicional tiene 8 a 10 mm de espesor en tablero de fibra de madera (HDF), lo que permite mecanizar una lengüeta robusta y ligeramente flexible. En cambio, un suelo vinílico SPC mide entre 4 y 5,5 mm en total, y su núcleo de carbonato cálcico con PVC es muy rígido y quebradizo frente a la flexión.",
+        "Eso deja unas pestañas de clic de apenas 1,2 a 1,5 mm de grosor. Si colocas debajo una base blanda (como espuma PE de 2 mm, XPS de 3–5 mm o doble capa IXPE), cada vez que pisas justo encima de una junta la lama se hunde medio milímetro más de lo previsto. Tras miles de pisadas, esa fatiga mecánica fractura el labio inferior del clic."
+      ]
+    },
+    {
+      "id": "doble-base-cuando-el-spc-ya-trae-ixpe-integrado",
+      "heading": "Qué ocurre cuando pones otra manta bajo un SPC con IXPE integrado",
+      "level": 2,
+      "paragraphs": [
+        "Muchos usuarios compran lamas SPC que ya incorporan una lámina negra o azul de espuma IXPE de 1 mm pegada en el reverso, pero aun así deciden añadir otra base debajo «para aislar mejor del frío o del ruido del vecino». Es uno de los errores más destructivos en reformas actuales.",
+        "Al sumar dos capas compresibles una encima de otra, creas un efecto colchón inestable. Las testas cortas de las lamas empiezan a desencajarse formando pequeños escalones que tropiezan con el calzado, y en cuestión de semanas aparecen grietas en las esquinas de las tablas. Todos los fabricantes de SPC indican en la caja que instalar doble base anula la garantía de inmediato."
+      ],
+      "callout": {
+        "label": "Única capa permitida bajo IXPE",
+        "text": "Si instalas un SPC con manta IXPE integrada sobre un suelo de hormigón o planta baja con riesgo de humedad, lo único que sí puedes (y debes) poner debajo es un film de polietileno fino de 0,2 mm (200 micras), ya que es incompresible."
+      }
+    },
+    {
+      "id": "norma-mmfa-compresion-minima-200-400-kpa",
+      "heading": "Qué exige la norma MMFA: compresión mínima de 200 a 400 kPa",
+      "level": 2,
+      "paragraphs": [
+        "La Asociación de Fabricantes de Suelos Modulares Multicapa (MMFA) establece requisitos muy estrictos para las bases bajo suelos vinílicos rígidos sin manta integrada. El valor de resistencia a la compresión (CS) debe ser como mínimo de 200 kPa, aunque para uso comercial o viviendas con muebles pesados se recomiendan 400 kPa.",
+        "Asimismo, la resistencia a la carga dinámica (DL) debe superar los 100.000 ciclos y el espesor máximo de la base externa no debe pasar de 1,5 mm. Cualquier manta de 3 o 5 mm pensada para tarima laminada queda totalmente descartada."
+      ],
+      "bullets": [
+        "Comprueba en el reverso de tu muestra de SPC si ya lleva espuma IXPE o corcho pegado.",
+        "Si no lleva manta integrada, busca una base con sello específico «Suitable for LVT / SPC Click» y CS ≥ 200 kPa.",
+        "Calcula las cajas exactas de tu SPC en la Calculadora de MiTarima.top antes de pedir."
+      ]
+    },
+    {
+      "id": "alternativas-seguras-si-buscas-mas-aislamiento-termico-o-acustico",
+      "heading": "Alternativas seguras si buscas aislar más del frío o del ruido",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en una planta baja muy fría y te preocupa la temperatura del pavimento, no intentes solucionarlo metiendo una manta gruesa bajo el SPC. La solución correcta es elegir un SPC de mayor espesor total (5,5 a 6,5 mm con IXPE de 1,5 mm integrado) o instalar una tarima laminada hidrófuga de 8 mm sobre base XPS de 5 mm, que sí admite ese grosor de aislamiento.",
+        "Recuerda también que la sensación térmica del SPC ya es mucho más cálida que la de la cerámica o el terrazo, por lo que incluso con su única lámina IXPE de 1 mm notarás un cambio enorme al caminar descalzo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla de oro antes de comprar la base",
+    "paragraphs": [
+      "Mira la ficha técnica de tu suelo SPC: si pone «Base IXPE integrada» o «Acoustic backing», NO compres ninguna base aislante; solo un plástico barrera de vapor si vas sobre hormigón en planta baja.",
+      "Si tu SPC viene desnudo (solo PVC rígido por detrás), compra exclusivamente una base de alta densidad de 1 a 1,5 mm con al menos 200–400 kPa de resistencia a la compresión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner un plástico fino antihumedad debajo del SPC con IXPE?",
+      "answer": "Sí. Un film de polietileno de 0,2 mm (200 micras) no es compresible y no afecta al sistema clic; es recomendable sobre soleras minerales o plantas bajas."
+    },
+    {
+      "question": "¿Qué pasa si ya puse base XPS de 3 mm debajo de mi SPC?",
+      "answer": "Si notas que las juntas ceden ligeramente al pisar, conviene levantar el suelo cuanto antes y retirar la base XPS antes de que se partan las pestañas del clic de forma irreversible."
+    },
+    {
+      "question": "¿El corcho de 2 mm sirve debajo de un vinílico SPC sin manta?",
+      "answer": "Solo si es corcho técnico de altísima densidad certificado expresamente para SPC/LVT (más de 200 kPa); el corcho estándar blando de bricolaje no ofrece suficiente rigidez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

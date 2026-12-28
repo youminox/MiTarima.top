@@ -1,0 +1,189 @@
+{
+  "id": 42,
+  "slug": "cuantos-milimetros-junta-dilatacion-laminado-spc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cuántos Milímetros de Junta de Dilatación Dejar en Cada Piso",
+  "metaDescription": "Tabla exacta de juntas perimetrales obligatorias para suelo laminado (8–10 mm), parquet multicapa (10–12 mm), vinílico SPC (5–6 mm) y exterior.",
+  "primaryKeyword": "junta dilatacion tarima flotante milimetros",
+  "secondaryKeywords": [
+    "espacio pared suelo laminado spc",
+    "separacion perimetral dilatacion",
+    "por que dejar 8 10 mm"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder junta dilatacion tarima flotante milimetros con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado, SPC, Parquet y WPC",
+    "thicknessOrSpec": "5 mm a 15 mm según material",
+    "useCase": "Prevención de abombamientos"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La junta de dilatación perimetral obligatoria varía según el material del pavimento: deja entre 8 y 10 mm en suelos laminados HDF, de 10 a 12 mm en parquet multicapa de madera natural, entre 5 y 6 mm en suelos vinílicos rígidos SPC (subiendo a 8 mm frente a grandes ventanales soleados) y al menos 5–6 mm entre tablas en tarima exterior WPC o madera.",
+  "comparisonTable": {
+    "caption": "Junta de dilatación perimetral y longitud máxima continua según el tipo de pavimento",
+    "headers": [
+      "Tipo de suelo",
+      "Junta perimetral mínima",
+      "Longitud máxima sin perfil",
+      "Factor principal de movimiento",
+      "Grosor rodapié mínimo"
+    ],
+    "rows": [
+      [
+        "Suelo laminado (HDF)",
+        "8 – 10 mm",
+        "8 – 10 metros",
+        "Humedad ambiental relativa (RH %)",
+        "14 – 15 mm"
+      ],
+      [
+        "Parquet flotante multicapa",
+        "10 – 12 mm",
+        "8 metros",
+        "Humedad ambiental y estacionalidad",
+        "15 – 18 mm"
+      ],
+      [
+        "Vinílico rígido SPC clic",
+        "5 – 6 mm (8 mm al sol)",
+        "12 – 15 metros",
+        "Temperatura directa (ventanales)",
+        "12 – 15 mm"
+      ],
+      [
+        "Vinílico WPC / LVT clic",
+        "6 – 8 mm",
+        "10 – 12 metros",
+        "Temperatura y radiación solar",
+        "14 – 15 mm"
+      ],
+      [
+        "Tarima exterior WPC",
+        "5 – 6 mm entre lamas / 15 mm muro",
+        "Según perfil de 2,2–3 m",
+        "Amplitud térmica solar (hasta 65 °C)",
+        "No aplica (remate perimetral)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000 Kit con 30 Cuñas Separadoras de Dilatación",
+      "badge": "Separación Exacta",
+      "bestFor": "Mantener un hueco constante de 8–10 mm alrededor de todo el perímetro durante el montaje",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Cuñas dobles apilables de polipropileno rígido de alta resistencia",
+        "Permiten ajustar la separación exacta entre 5 mm y 12 mm según el pavimento",
+        "Incluye taco de impacto y palanca tiralamas para remates"
+      ],
+      "pros": [
+        "No se aplastan ni resbalan cuando golpeas con el taco para cerrar las filas",
+        "Reutilizables en toda la vivienda sin deformarse"
+      ],
+      "cons": [
+        "En estancias grandes se recomienda colocar cuñas cada 40–50 cm",
+        "Deben retirarse todas antes de colocar el rodapié"
+      ],
+      "analysis": "Colocar trozos sueltos de cartón o retales de tarima como separadores es una receta segura para perder la línea recta al golpear las filas. Las cuñas estriadas del kit Wolfcraft 6931000 permiten regular la separación perimetral desde 5 mm (para vinílicos SPC) hasta 10–12 mm (para laminado y parquet multicapa) combinándolas en pareja, manteniéndose firmes contra el tabique mientras encajas el sistema clic.",
+      "queryES": "Wolfcraft 6931000 cuñas separadoras tarima",
+      "queryUS": "Wolfcraft flooring spacers installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-dilata-un-suelo-flotante-madera-vs-spc",
+      "heading": "Por qué dilatan los suelos flotantes: humedad en laminado vs calor en SPC",
+      "level": 2,
+      "paragraphs": [
+        "Ningún pavimento flotante es dimensionalmente inerte. En los suelos laminados con núcleo de tablero de fibras de alta densidad (HDF) y en el parquet multicapa, el principal motor de movimiento es la humedad relativa del aire: en verano o días lluviosos la madera absorbe humedad y se expande entre 1 y 1,5 mm por cada metro lineal; en invierno con calefacción se contrae.",
+        "En los suelos vinílicos rígidos SPC (Stone Polymer Composite), compuestos por carbonato cálcico y PVC, la humedad apenas altera las dimensiones, pero sí lo hace la temperatura. Bajo un ventanal orientado al sur donde el sol calienta la superficie por encima de los 40 °C, el SPC dilata térmicamente y necesita su espacio libre para no curvarse."
+      ]
+    },
+    {
+      "id": "donde-dejar-junta-de-dilatacion-paredes-tubos-y-marcos",
+      "heading": "Todos los puntos donde es obligatorio dejar junta (no solo en las paredes)",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico consiste en respetar escrupulosamente los 10 mm contra los tabiques principales, pero dejar la tarima tocando a cero contra un punto fijo secundario. Basta un único punto bloqueado para que el suelo entero encuentre resistencia al expandirse y se abombe en el centro del salón.",
+        "Debes dejar la misma separación perimetral alrededor de cualquier elemento estructural o fijo que atraviese o limite el pavimento."
+      ],
+      "bullets": [
+        "Tubos de radiadores de calefacción: perfora un diámetro 16–20 mm mayor que el tubo y tápalo con embellecedores (rosetas).",
+        "Pilares, columnas, chimeneas y marcos metálicos de puertas de entrada o balconeras.",
+        "Patas fijas de islas de cocina o muebles pesados anclados al suelo (nunca atornilles la cocina encima de la tarima flotante).",
+        "Encuentros con otros pavimentos como platos de ducha o baldosas de baño."
+      ]
+    },
+    {
+      "id": "juntas-de-transicion-en-pasos-de-puerta-y-salones-largos",
+      "heading": "Cuándo dividir el suelo con perfiles de transición en pasos de puerta",
+      "level": 2,
+      "paragraphs": [
+        "Además de la junta perimetral, los fabricantes limitan la superficie continua máxima sin corte intermedio. En laminado HDF ese límite suele situarse entre 8 y 10 metros de largo o ancho; en vinílico SPC rígido puede alcanzar 12 a 15 metros en estancias rectangulares.",
+        "También debes colocar un perfil de dilatación (pletina en T) en los pasos de puerta cuando cambias de dirección de lamas, cuando conectas una habitación muy soleada con un pasillo interior fresco o cuando la vivienda tiene forma de L muy pronunciada que concentra tensiones en el estrechamiento."
+      ],
+      "callout": {
+        "label": "Regla de garantía",
+        "text": "Si instalas más de 10 metros continuos de laminado sin perfil de transición o apoyas muebles de cocina pesados de más de 150 kg sobre suelo flotante, el fabricante anula automáticamente la garantía ante abombamientos."
+      }
+    },
+    {
+      "id": "como-ocultar-la-junta-sin-bloquear-el-movimiento",
+      "heading": "Cómo tapar la junta perimetral sin bloquear el movimiento libre",
+      "level": 2,
+      "paragraphs": [
+        "Una vez retiradas todas las cuñas de plástico, la junta de 8–10 mm queda cubierta por el rodapié o zócalo, que debe tener un grosor mínimo de 14–15 mm para solapar con seguridad la holgura incluso si la pared presenta ligeras irregularidades. Recuerda fijar el rodapié siempre a la pared y nunca al suelo.",
+        "En zonas donde no cabe un rodapié —como frente a ventanales correderos a ras de suelo o bañeras—, utiliza un perfil de remate en L atornillado al soporte o rellena la junta de 6–8 mm con un cordón de silicona neutra elástica o polímero MS flexible que absorba la compresión sin despegarse."
+      ]
+    },
+    {
+      "id": "que-pasa-si-ya-dejaste-poca-junta-y-el-suelo-topa",
+      "heading": "Qué ocurre si dejas menos milímetros de los recomendados",
+      "level": 2,
+      "paragraphs": [
+        "Si en una habitación de 4 metros de ancho dejas solo 2 o 3 mm de separación en lugar de 10 mm, en el primer cambio de estación el laminado agotará ese margen, empujará contra el yeso de la pared y se levantará formando una ola hueca en mitad de la estancia o crujirá al pisar.",
+        "Antes de empezar tu obra, calcula bien los metros cuadrados y la longitud de rodapié necesaria usando la Calculadora de MiTarima.top para asegurarte de que tu zócalo tenga el grosor adecuado para cubrir la junta elegida."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico de medidas para llevar a obra",
+    "paragraphs": [
+      "Guarda esta referencia sencilla: 10 mm en laminado y parquet multicapa, 6 mm en vinílico SPC (8 mm frente a cristaleras soleadas) y 15 mm de grosor mínimo en el rodapié para cubrirlo todo limpiamente.",
+      "No olvides retirar hasta la última cuña separadora antes de empezar a pegar el zócalo; olvidar una sola cuña detrás de un armario equivale a anular toda la junta de ese lado."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo dejar 5 mm en lugar de 10 mm en suelo laminado si la habitación es pequeña?",
+      "answer": "En habitaciones muy pequeñas de menos de 2,5 metros puede funcionar en climas estables, pero no es recomendable: el rodapié de 15 mm cubre perfectamente 10 mm y te da el margen completo que exige la garantía."
+    },
+    {
+      "question": "¿Hay que rellenar la junta de dilatación con silicona debajo del rodapié?",
+      "answer": "No. La junta bajo el rodapié debe quedar completamente vacía y abierta para que el suelo pueda expandirse libremente sin chocar con ningún material sólido."
+    },
+    {
+      "question": "¿Cuánto espacio dejo alrededor de los tubos de la calefacción?",
+      "answer": "Alrededor de tuberías de radiadores deja un margen circular de 8 a 10 mm libres respecto al tubo y oculta el corte con embellecedores partidos del color de la madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

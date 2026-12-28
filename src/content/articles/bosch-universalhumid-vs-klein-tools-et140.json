@@ -1,0 +1,212 @@
+{
+  "id": 26,
+  "slug": "bosch-universalhumid-vs-klein-tools-et140",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Bosch UniversalHumid vs Klein Tools ET140: Pines o Inductivo",
+  "metaDescription": "Comparamos el medidor con pines Bosch UniversalHumid frente al inductivo Klein Tools ET140 para comprobar humedad en parquet, tarima y soleras.",
+  "primaryKeyword": "bosch universalhumid vs klein tools et140",
+  "secondaryKeywords": [
+    "medidor humedad pines vs sin pines",
+    "mejor higrometro madera y solera",
+    "klein et140 vs bosch universalhumid"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre bosch universalhumid vs klein tools et140",
+  "amazonBrandsModels": [
+    "Bosch UniversalHumid",
+    "Klein Tools ET140"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Madera natural y Solera de mortero",
+    "thicknessOrSpec": "Pines resistivos vs Inductivo 19 mm",
+    "useCase": "Comparativa de higrómetros de obra"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Bosch UniversalHumid y el Klein Tools ET140 usan tecnologías opuestas: el Bosch mide por pines resistivos únicamente en madera con dos grupos calibrados (A y B) y semáforo LED, ofreciendo gran exactitud en tablas sueltas si no te importa pinchar la cara trasera. El Klein Tools ET140 mide por inducción electromagnética sin agujas hasta 19 mm y sí incluye modo para soleras, yeso y mampostería, siendo mejor para inspeccionar suelos ya colocados o detectar humedades en mortero.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Bosch UniversalHumid vs Klein Tools ET140",
+    "headers": [
+      "Parámetro",
+      "Bosch UniversalHumid",
+      "Klein Tools ET140"
+    ],
+    "rows": [
+      [
+        "Tecnología de lectura",
+        "Pines resistivos (2 agujas)",
+        "Inductivo sin pines (sensor trasero)"
+      ],
+      [
+        "¿Deja marca en la madera?",
+        "Sí, 2 micropuntos de ~1 mm",
+        "No, totalmente no invasivo"
+      ],
+      [
+        "¿Mide soleras de cemento / yeso?",
+        "No (solo madera)",
+        "Sí (modos mampostería y panel yeso)"
+      ],
+      [
+        "Calibración por especie",
+        "2 grupos (A blandas / B duras)",
+        "2 modos (madera blanda / madera dura)"
+      ],
+      [
+        "Profundidad de medición",
+        "Según penetración de puntas (3–5 mm)",
+        "Hasta 19 mm (3/4 pulgada)"
+      ],
+      [
+        "Ayuda visual rápida",
+        "Semáforo LED verde/ámbar/rojo",
+        "Barra gráfica + alarma sonora"
+      ],
+      [
+        "Precio orientativo",
+        "42 € – 55 €",
+        "48 € – 65 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch UniversalHumid",
+      "badge": "Más Preciso en Madera Suelta",
+      "bestFor": "Carpinteros e instaladores que comprueban tarima maciza, parquet y rastreles antes de clavar o pegar",
+      "priceRange": "42 € – 55 €",
+      "keySpecs": [
+        "Medición resistiva directa con 2 pines reemplazables",
+        "Grupos de madera A y B con tabla de especies integrada",
+        "Autotest en la tapa y semáforo LED intuitivo"
+      ],
+      "pros": [
+        "La lectura no se altera por lo que haya debajo de la tabla",
+        "Diferencia con claridad si el núcleo tiene gradiente de humedad",
+        "Tapa con verificación de calibración rápida"
+      ],
+      "cons": [
+        "Inservible para medir soleras de hormigón, mortero o anhidrita",
+        "Deja dos diminutos orificios donde clavas los pines"
+      ],
+      "analysis": "El Bosch UniversalHumid juega en la liga de la precisión directa sobre madera sin montar. Al introducir sus dos agujas de acero en el envés de una lama de roble o en un rastrel de pino tratado, la corriente atraviesa exclusivamente la fibra de esa pieza, sin que influya si debajo hay una mesa metálica, una solera húmeda o un tablero hueco. Su sistema de dos grupos calibrados (A para coníferas y maderas ligeras, B para frondosas densas) reduce el error típico de los higrómetros baratos, y el semáforo LED permite revisar un palé entero de cajas en pocos minutos. Su única frontera es insalvable: no mide materiales minerales. Si tu problema principal es saber si la solera de mortero recién echada ha secado lo suficiente para pegar parquet o extender tarima laminada, el Bosch no te dará ese dato.",
+      "queryES": "Bosch UniversalHumid",
+      "queryUS": "Bosch UniversalHumid wood moisture meter"
+    },
+    {
+      "name": "Klein Tools ET140",
+      "badge": "Ganador en Polivalencia (Solera + Suelo Puesto)",
+      "bestFor": "Reformas integrales donde hay que revisar tanto la solera de cemento como tarimas ya instaladas",
+      "priceRange": "48 € – 65 €",
+      "keySpecs": [
+        "Sensor inductivo sin pines con alcance de 19 mm",
+        "Modos para madera dura, madera blanda, yeso y mampostería",
+        "Pantalla invertida de alto contraste con función Hold"
+      ],
+      "pros": [
+        "Cero marcas en suelos barnizados, aceitados o acabados",
+        "Localiza bolsas de humedad en soleras y paredes rápidamente",
+        "Permite escanear metros cuadrados enteros en segundos"
+      ],
+      "cons": [
+        "En tarimas muy finas (< 12 mm) apoyadas sobre suelo húmedo puede leer la humedad del soporte",
+        "Exige apoyar toda la placa trasera plana sobre superficie lisa"
+      ],
+      "analysis": "El Klein Tools ET140 es la herramienta que eliges cuando necesitas visión de conjunto sin dejar agujeros. Su placa trasera emite un campo electromagnético de baja frecuencia que penetra hasta 19 mm y calcula el porcentaje de humedad relativa sin pinchar la superficie. Eso lo hace imbatible en dos escenarios donde el Bosch queda bloqueado: primero, para barrer una solera de cemento o autonivelante buscando zonas todavía húmedas tras una fuga o una obra reciente; segundo, para diagnosticar un parquet ya instalado y barnizado donde el cliente jamás te dejaría clavar dos agujas cada medio metro. Eso sí, al medir tablas delgadas sueltas debes levantarlas en el aire o apoyarlas sobre un aislante seco para que el campo de 19 mm no lea el suelo que hay debajo.",
+      "queryES": "Klein Tools ET140",
+      "queryUS": "Klein Tools ET140 pinless moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pines-vs-induccion-como-miden",
+      "heading": "Medición por pines frente a inducción electromagnética: qué ocurre dentro del material",
+      "level": 2,
+      "paragraphs": [
+        "Un higrómetro de pines como el Bosch UniversalHumid mide la resistencia eléctrica entre dos electrodos clavados en la madera. Como el agua pura conduce poco pero la savia y las sales disueltas en la humedad de la madera sí conducen, mayor conductividad equivale a mayor porcentaje de humedad. Es una lectura localizada exactamente entre las puntas.",
+        "Por el contrario, el Klein Tools ET140 funciona como un escáner capacitivo/inductivo: apoya un sensor plano y mide cómo cambia la constante dieléctrica del volumen de material situado bajo la carcasa hasta unos 19 mm de profundidad. No perfora nada, pero promedia todo lo que entra en ese volumen."
+      ]
+    },
+    {
+      "id": "cuando-falla-el-inductivo-y-cuando-el-de-pines",
+      "heading": "Errores de lectura típicos en obra y cómo evitarlos en cada modelo",
+      "level": 2,
+      "paragraphs": [
+        "Con el Klein Tools ET140 el fallo más frecuente es medir una lama de tarima multicapa de 14 mm apoyada directamente sobre una solera de hormigón fría o sobre una mesa de trabajo metálica: el sensor atraviesa los 14 mm de madera y detecta parte de la humedad o conductividad de abajo, disparando la lectura.",
+        "Con el Bosch UniversalHumid el error típico ocurre cuando solo rozas la superficie de una tabla que acaba de secarse por fuera tras estar al sol o en una habitación con calefacción. Si no clavas las puntas al menos 3–4 mm en una zona sana sin nudos, subestimas la humedad del núcleo."
+      ],
+      "bullets": [
+        "Si usas el Klein ET140 en tablas sueltas, apoya la lama sobre dos listones de poliestireno seco para aislarla del suelo.",
+        "Si usas el Bosch UniversalHumid en parquet machihembrado, pincha en el dorso de la tabla para no dejar marca vista."
+      ],
+      "callout": {
+        "label": "Aclaración normativa en soleras",
+        "text": "En obra profesional, un medidor inductivo como el Klein ET140 sirve para localizar zonas húmedas y decidir si la solera está seca de forma orientativa, pero para certificar un porcentaje CM% exacto en mortero o anhidrita antes de pegar parquet sigue siendo obligatorio el ensayo con bomba de carburo cálcico."
+      }
+    },
+    {
+      "id": "medicion-soleras-mortero-yeso",
+      "heading": "Comprobación de soleras de cemento, autonivelantes y tabiques",
+      "level": 2,
+      "paragraphs": [
+        "Si tu reforma incluye nivelar con pasta autonivelante o tienes sospechas de humedad por capilaridad en una planta baja, el Bosch UniversalHumid queda descartado de raíz porque carece de escala para materiales minerales.",
+        "El Klein Tools ET140 incorpora modos dedicados para mampostería y placa de yeso laminado. Aunque su lectura en hormigón es relativa (orientativa para comparar zonas secas frente a zonas húmedas), te permite detectar en segundos una tubería que rezuma o un rincón que todavía no ha curado antes de extender la barrera de vapor."
+      ]
+    },
+    {
+      "id": "velocidad-escaneo-y-acabados-vistos",
+      "heading": "Velocidad de inspección en suelos ya instalados y tarimas barnizadas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el suelo ya está colocado y aparece una junta abierta o un ligero abarquillado, nadie quiere hacer diez pares de agujeros sobre un roble barnizado al agua. Aquí el Klein Tools ET140 gana por goleada: deslizas la base suavemente (o apoyas punto por punto) y trazas el mapa exacto de la mancha de humedad sin dañar el barniz.",
+        "En cambio, al recibir un camión de tarima maciza o rastreles en obra, el Bosch UniversalHumid permite comprobar la humedad real del interior de la madera en segundos gracias a su semáforo LED."
+      ]
+    },
+    {
+      "id": "veredicto-bosch-vs-klein",
+      "heading": "Veredicto: cuál comprar según tu trabajo habitual",
+      "level": 2,
+      "paragraphs": [
+        "Compra el Bosch UniversalHumid si trabajas exclusivamente con madera sin barnizar o en proceso de montaje (rastreles, tarima maciza, parquet multicapa por el envés) y buscas la máxima fiabilidad en madera por unos 45–50 €.",
+        "Compra el Klein Tools ET140 si necesitas comprobar soleras de cemento, tabiques y suelos ya colocados sin dejar marcas, asumiendo que en lamas finas sueltas deberás aislarlas por debajo al medir."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir tu medidor de humedad",
+    "paragraphs": [
+      "Define primero en qué fase de la obra estás: si verificas material que acaba de llegar del almacén, un medidor de pines es más directo; si evalúas un piso antes de empezar o revisas suelos terminados, un inductivo sin agujas te dará mucho más juego.",
+      "Y si vas a instalar tarima laminada o vinílica SPC sobre solera mineral, recuerda combinar siempre la comprobación previa con una barrera de vapor adecuada. Puedes calcular los metros cuadrados de base aislante y cajas de suelo en la Calculadora de MiTarima.top."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Klein Tools ET140 funciona a través de suelo laminado o vinilo SPC ya puesto?",
+      "answer": "Al penetrar hasta 19 mm, puede detectar acumulación de agua o humedad fuerte debajo de un laminado o vinilo, aunque la presencia de mantas aislantes con lámina de aluminio (barrera de vapor metalizada) bloquea o distorsiona la señal inductiva."
+    },
+    {
+      "question": "¿Puedo usar el Bosch UniversalHumid en tarima de exterior de ipé o teca?",
+      "answer": "Sí, seleccionando el Grupo B (maderas duras/frondosas). Ten en cuenta que en maderas tropicales muy densas conviene apretar con firmeza pero sin doblar las puntas; si cuesta clavarlas, basta con penetrar 2–3 mm en la cara oculta."
+    },
+    {
+      "question": "¿Cuál de los dos es más exacto en madera seca por debajo del 10 %?",
+      "answer": "El Bosch UniversalHumid suele ofrecer lecturas más consistentes por debajo del 10 % en madera suelta porque no depende de la planitud superficial ni del espesor de la tabla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "tolerancia-desnivel-solera-tarima-spc-regla-2-metros"
+  ]
+}

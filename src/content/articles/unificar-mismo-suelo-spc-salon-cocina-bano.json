@@ -1,0 +1,159 @@
+{
+  "id": 104,
+  "slug": "unificar-mismo-suelo-spc-salon-cocina-bano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Unificar el Mismo Suelo SPC en Salón, Cocina y Baño",
+  "metaDescription": "Cómo lograr una continuidad visual de revista en toda la vivienda usando vinílico rígido impermeable y dónde conviene mantener juntas ocultas.",
+  "primaryKeyword": "poner mismo suelo en toda la casa bano cocina",
+  "secondaryKeywords": [
+    "continuidad visual vivienda spc",
+    "ventajas suelo unico sin umbrales",
+    "sensacion amplitud piso"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder poner mismo suelo en toda la casa bano cocina con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Vinílico Rígido SPC Clic",
+    "thicknessOrSpec": "Núcleo mineral 5–6 mm · Capa uso ≥ 0,50 mm",
+    "useCase": "Continuidad total salón, cocina y baños"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-19",
+  "publishedAt": "2027-01-19",
+  "updatedAt": "2027-01-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí es posible unificar el mismo suelo SPC en salón, cocina y baño sin perfiles de transición visibles siempre que el paño continuo no supere los 10–12 metros lineales ni cambie bruscamente de temperatura entre estancias. El núcleo mineral rígido es 100 % impermeable, pero exige respetar juntas de dilatación perimetrales de 8–10 mm, sellar con silicona neutra el contorno de bañeras e inodoros y colocar juntas de partición ocultas bajo las puertas si hay suelo radiante por zonas.",
+  "comparisonTable": {
+    "caption": "Requisitos técnicos del suelo SPC para instalación continua en toda la vivienda",
+    "headers": [
+      "Parámetro técnico",
+      "Mínimo recomendado",
+      "Ideal para cocina + baño",
+      "Motivo constructivo"
+    ],
+    "rows": [
+      [
+        "Espesor total (núcleo + base)",
+        "4,5 mm",
+        "5,5 mm – 6,5 mm",
+        "Mayor resistencia del clic en zonas de muebles pesados"
+      ],
+      [
+        "Capa de desgaste superior",
+        "0,30 mm (Clase 31)",
+        "0,50 mm – 0,55 mm (Clase 33)",
+        "Soporta arrastre de sillas en cocina y tránsito intenso"
+      ],
+      [
+        "Paño máximo sin junta de dilatación",
+        "8 × 8 metros",
+        "10 × 10 m (según ficha técnica)",
+        "Evita abombamientos por dilatación térmica acumulada"
+      ],
+      [
+        "Junta perimetral bajo zócalo",
+        "6 mm",
+        "8 – 10 mm",
+        "Absorbe microexpansiones sin tocar tabiques ni muebles"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Perfil de Transición Aluminio Anodizado / Invisible SPC",
+      "badge": "Accesorio de Seguridad en Umbrales",
+      "bestFor": "Separar paños largos de pasillo o zonas con distinta exposición solar sin romper la estética",
+      "priceRange": "12 € – 22 € (unidad 90–100 cm)",
+      "keySpecs": [
+        "Altura compatible con suelos de 4 a 7 mm",
+        "Acabado roble natural, aluminio mate o negro anodizado",
+        "Permite la dilatación independiente de dos habitaciones"
+      ],
+      "pros": [
+        "Evita que la tensión de un salón soleado arrastre las juntas del baño",
+        "Instalación rápida alineada justo debajo de la hoja de la puerta cerrada"
+      ],
+      "cons": [
+        "Interrumpe mínimamente la continuidad visual pura al cruzar la puerta"
+      ],
+      "analysis": "Aunque el gran atractivo del SPC es su continuidad sin cortes, en viviendas de más de 70 u 80 m² o con grandes ventanales orientados al sur conviene instalar un perfil de dilatación estrecho justo bajo el eje de la puerta cerrada. De este modo, el perfil queda oculto desde la habitación cuando la puerta está cerrada y protege los clics frente a tensiones acumuladas en pasillos largos.",
+      "queryES": "perfil transicion suelo vinilico spc 5mm",
+      "queryUS": "SPC vinyl floor transition strip T-molding"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-spc-supera-al-laminado-en-suelo-unico",
+      "heading": "Por qué el SPC permite suelo único donde el laminado falla",
+      "level": 2,
+      "paragraphs": [
+        "Hasta hace pocos años, unificar salón, cocina y baño con el mismo suelo obligaba a elegir cerámica imitación madera, fría al tacto y costosa de instalar. Los suelos laminados tradicionales, incluso los etiquetados como hidrófugos, siguen teniendo un tablero de fibras de madera (HDF) que puede hincharse en los cantos si sufre una fuga prolongada bajo el lavavajillas o alrededor de la ducha.",
+        "El SPC (Stone Plastic Composite) sustituye la madera por un núcleo rígido compuesto de polvo mineral calizo y polímeros. Es totalmente inalterable frente al agua líquida y al vapor de la ducha, y además presenta una estabilidad dimensional muy superior, permitiendo cubrir superficies amplias con menos riesgo de movimientos."
+      ]
+    },
+    {
+      "id": "reglas-de-dilatacion-y-muebles-pesados-en-cocina",
+      "heading": "Juntas de dilatación, islas de cocina y muebles pesados",
+      "level": 2,
+      "paragraphs": [
+        "El principal enemigo de un suelo SPC continuo en toda la casa no es el agua, sino el bloqueo mecánico de la dilatación. Un suelo flotante necesita expandirse y contraerse libremente con los cambios de temperatura entre el día y la noche. Si colocas los muebles bajos de una cocina pesada o una isla con encimera de piedra encima del SPC, el peso clavará esas lamas al suelo.",
+        "Cuando el paño del salón se dilate con el sol de la tarde y choque contra la parte bloqueada de la cocina, la fuerza se concentrará en la unión intermedia y terminará abriendo o rompiendo el clic. La regla profesional es montar primero los muebles de cocina sobre patas regulables sobre el forjado y llevar el suelo SPC hasta 1 cm por detrás del zócalo desmontable de la cocina."
+      ],
+      "bullets": [
+        "No atornilles topes de puerta ni guías de armarios atravesando el SPC hasta el mortero.",
+        "Si el recorrido recto supera los 10–12 metros (por ejemplo, salón + pasillo largo), intercala junta bajo puerta.",
+        "Usa nuestra Calculadora de MiTarima.top para sumar el total de estancias con un 10 % de merma continua."
+      ]
+    },
+    {
+      "id": "sellado-perimetral-en-banos-y-sanitarios",
+      "heading": "Cómo rematar inodoros, platos de ducha y rodapiés en el baño",
+      "level": 2,
+      "paragraphs": [
+        "Que el SPC no se pudra con el agua no significa que puedas dejar huecos abiertos por donde el agua de una ducha o un desbordamiento se filtre debajo del suelo. Si el agua queda atrapada entre la cara inferior del SPC y la solera original, aparecerán olores a humedad y moho.",
+        "En baños, respeta la junta de 8 mm alrededor de paredes y del pie del inodoro, introduce un cordón de espuma de polietileno (fondo de junta) si el hueco es ancho y sella todo el perímetro con silicona neutra sanitaria flexible. Nunca atornilles el inodoro apretando el SPC contra el suelo sin holgura en los pernos; deja que el sanitario apoye sin bloquear el movimiento de la lama."
+      ],
+      "callout": {
+        "label": "Detalle técnico clave",
+        "text": "Si tu baño tiene un desnivel antiguo o una baldosa cerámica con relieve pronunciado, elige siempre un SPC de al menos 5 mm con base IXPE integrada o nivela previamente las juntas anchas para evitar que el clic trabaje en falso."
+      }
+    },
+    {
+      "id": "direccion-de-lamas-para-maximizar-amplitud",
+      "heading": "Dirección de las lamas para potenciar la continuidad visual",
+      "level": 2,
+      "paragraphs": [
+        "Al unificar varias estancias sin umbrales, el sentido de colocación manda sobre la percepción del espacio. La norma general es orientar las lamas en paralelo a la entrada principal de luz natural (ventanales del salón) o siguiendo el eje largo del pasillo distribuidor.",
+        "Si el pasillo es estrecho y perpendicular al salón, prioriza que las lamas corran a lo largo del pasillo o busca un compromiso diagonal si quieres evitar cientos de cortes transversales cortos en el distribuidor. Trabajar con una línea láser de 360° desde la primera fila del salón garantiza que las lamas entren perfectamente paralelas en la cocina y el baño."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede poner el mismo SPC continuo sin perfiles en una casa de 90 m²?",
+      "answer": "Depende de la geometría y del fabricante. La mayoría de marcas establecen un límite máximo de entre 10×10 m y 12×12 m sin junta de dilatación. En pisos alargados o con formas en L muy cerradas es obligatorio cortar el paño bajo al menos una o dos puertas."
+    },
+    {
+      "question": "¿Qué pasa si tengo suelo radiante con termostatos independientes por habitación?",
+      "answer": "Si el baño está a 25 °C y el pasillo apagado a 17 °C, se genera una diferencia térmica brusca justo en el umbral. En sistemas zonificados es obligatorio colocar una junta de dilatación con perfil bajo la puerta de cada estancia."
+    },
+    {
+      "question": "¿Debo poner barrera de vapor debajo del SPC en la cocina y el baño?",
+      "answer": "Si colocas el SPC sobre gres antiguo seco en un piso intermedio, no es imprescindible salvo que el fabricante lo exija para la garantía. En plantas bajas o soleras de mortero nuevas sí es obligatorio extender un film de polietileno de 0,2 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

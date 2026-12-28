@@ -1,0 +1,161 @@
+{
+  "id": 218,
+  "slug": "robots-aspiradores-friegasuelos-seguros-parquet-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Qué Robots Aspiradores y Friegasuelos Son Seguros en Parquet",
+  "metaDescription": "Requisitos obligatorios para usar robot en madera o laminado: bomba electrónica en nivel mínimo, bandeja impermeable bajo la base y cepillos de silicona.",
+  "primaryKeyword": "robot aspirador friegasuelos seguro parquet",
+  "secondaryKeywords": [
+    "control caudal agua minimo tarima",
+    "ruedas goma robot no rayar",
+    "evitar base carga humeda"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder robot aspirador friegasuelos seguro parquet con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Robots Aspiradores sobre Parquet, Laminado y SPC",
+    "thicknessOrSpec": "Bomba electrónica nivel 1 / Cepillo silicona / Base seca",
+    "useCase": "Limpieza diaria automatizada sin hinchar juntas ni rayar el barniz"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un robot aspirador friegasuelos es seguro para parquet y tarima laminada únicamente si cumple tres requisitos técnicos: bomba electrónica de agua regulable al nivel mínimo (nunca depósito por gravedad), rodillo principal de goma/silicona sin cerdas rígidas que arrastren arena, y una alfombrilla o bandeja impermeable bajo la base de carga para evitar que la mopa húmeda apoye directamente sobre la madera al terminar.",
+  "comparisonTable": {
+    "caption": "Requisitos del robot aspirador según el tipo de pavimento instalado",
+    "headers": [
+      "Componente del robot",
+      "Parquet madera barnizada",
+      "Laminado HDF (AC4/AC5)",
+      "Vinílico SPC impermeable"
+    ],
+    "rows": [
+      [
+        "Sistema de fregado",
+        "Bomba electrónica en nivel mínimo (1/3)",
+        "Bomba electrónica nivel mínimo-medio",
+        "Cualquier nivel (100 % impermeable)"
+      ],
+      [
+        "Cepillo central",
+        "Silicona/goma maciza (sin cerdas duras)",
+        "Silicona o mixto suave",
+        "Silicona o mixto"
+      ],
+      [
+        "Base de carga",
+        "Bandeja plástica impermeable obligatoria",
+        "Bandeja impermeable obligatoria",
+        "Recomendada para higiene"
+      ],
+      [
+        "Producto en depósito",
+        "Solo agua destilada o limpiador oficial neutro",
+        "Agua o pH neutro sin espuma",
+        "Agua o limpiador SPC sin ceras"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Roborock Qrevo / Serie S con Control Electrónico de Agua y Cepillo de Goma",
+      "badge": "Seguridad Parquet",
+      "bestFor": "Hogares con parquet natural o tarima flotante que quieren aspirado diario y mopa controlada",
+      "priceRange": "450 € – 690 €",
+      "keySpecs": [
+        "Rodillo central íntegramente de goma/silicona antirrayaduras",
+        "Control electrónico preciso del caudal de agua desde la app (niveles bajos)",
+        "Base con bandeja de plástico cerrada donde reposa el robot"
+      ],
+      "pros": [
+        "La mopa solo humedece ligeramente sin dejar charcos en las juntas",
+        "El cepillo de silicona no atrapa arenilla dura contra el barniz",
+        "La base de carga aísla la mopa húmeda del contacto con la madera"
+      ],
+      "cons": [
+        "Inversión superior a robots básicos por gravedad",
+        "Conviene revisar las ruedas motrices si tienes jardín o terraza cerca"
+      ],
+      "analysis": "A la hora de elegir un robot para suelos de madera o tarima, el factor diferencial no es la potencia de succión sino la gestión del agua y el contacto mecánico. Los robots con rodillo íntegramente de silicona (como la serie Qrevo o S de Roborock y los modelos equivalentes de iRobot) evitan las micro-rayas de las cerdas de nailon duro y, gracias a sus bombas electrónicas regulables y bases con bandeja cerrada, impiden el goteo accidental sobre las lamas.",
+      "queryES": "roborock qrevo robot aspirador cepillo goma",
+      "queryUS": "roborock qrevo robot vacuum rubber brush"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peligro-depositos-gravedad-y-bases-carga",
+      "heading": "El doble peligro: depósitos por gravedad y bases de carga sin bandeja",
+      "level": 2,
+      "paragraphs": [
+        "Muchos robots económicos de menos de 200 euros utilizan un depósito de agua por goteo simple (gravedad) sin bomba electrónica. Si el robot se queda atascado debajo de un sofá o contra un cable mientras tiene el depósito lleno, sigue soltando agua en exactamente el mismo punto durante horas, formando un charco que hincha las juntas de un laminado o mancha de negro un parquet de roble.",
+        "El segundo punto crítico es la base de carga. Si el robot regresa tras fregar y aparca con la mopa empapada directamente encima de la tarima sin una bandeja plástica impermeable debajo, esa humedad constante durante meses acabará abombando las dos lamas situadas frente al cargador."
+      ],
+      "bullets": [
+        "Exige bomba peristáltica o electrónica con al menos 3 niveles de caudal en la app.",
+        "Coloca siempre la base de carga sobre una alfombrilla de plástico rígido o dentro de su estación cerrada."
+      ]
+    },
+    {
+      "id": "cepillos-silicona-y-ruedas-goma",
+      "heading": "Cepillos de silicona y mantenimiento de ruedas para no rayar el barniz",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el robot no friegue, su cepillo central gira a cientos de revoluciones por minuto rozando el suelo. Los rodillos tradicionales con hileras de cerdas rígidas de nailon pueden dejar micro-velos mates sobre barnices brillantes o lacados si atrapan granos de arena de la calle.",
+        "Prioriza robots con rodillo de goma/silicona blanda y revisa cada dos semanas la rueda loca delantera (la pequeña rueda giratoria de plástico duro): si se llena de pelos, se bloquea y arrastra patinando sobre el parquet dejando una huella lineal."
+      ],
+      "callout": {
+        "label": "Limpieza de la rueda delantera",
+        "text": "Saca la rueda loca delantera tirando con los dedos una vez al mes para retirar los pelos enrollados en su eje metálico. Una rueda bloqueada raya más que cualquier cepillo."
+      }
+    },
+    {
+      "id": "que-echar-en-el-deposito-del-robot",
+      "heading": "Qué líquido echar en el depósito (y por qué nunca jabones normales)",
+      "level": 2,
+      "paragraphs": [
+        "Nunca viertas friegasuelos convencionales, lejía, vinagre o ceras dentro del depósito de un robot aspirador. Los tensioactivos espumosos atascan los micro-conductos de la bomba electrónica, anulan la garantía del robot y dejan residuos pegajosos en el parquet.",
+        "Utiliza exclusivamente agua destilada (para evitar cal en los inyectores) o, si quieres añadir limpiador, utiliza solo la solución concentrada oficial de la marca del robot diluida en la proporción exacta que indique el fabricante, asegurándote de que sea pH neutro."
+      ]
+    },
+    {
+      "id": "configuracion-optima-y-cuidado-juntas",
+      "heading": "Configuración recomendada en la app para suelos delicados",
+      "level": 2,
+      "paragraphs": [
+        "Configura el robot para que aspire en seco todos los días (succión media) y reserva el modo mopa húmeda para 1 o 2 veces por semana en nivel mínimo de agua. En parquets aceitados o encerados, desactiva por completo el fregado húmedo automático y úsalo solo en modo aspiración.",
+        "Si estás planificando cambiar el pavimento de casa por uno más resistente al trote diario y a robots friegasuelos (como un SPC impermeable), recuerda calcular las cajas con un 10 % de margen en la calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Los robots con mopas giratorias a presión dañan el parquet?",
+      "answer": "No si el caudal de agua está configurado al mínimo y las mopas de microfibra están limpias. De hecho, al girar a baja velocidad con presión uniforme limpian mejor las manchas secas sin necesidad de inundar el suelo."
+    },
+    {
+      "question": "¿Puedo usar un robot friegasuelos sobre tarima laminada AC4 normal no hidrófuga?",
+      "answer": "Puedes usarlo en modo aspiración siempre, y con mopa muy escurrida en el nivel mínimo de agua (1/3) de forma ocasional, verificando que el suelo quede seco en menos de 1–2 minutos tras el paso del robot."
+    },
+    {
+      "question": "¿El robot aspirador raya las esquinas de los rodapiés blancos?",
+      "answer": "Los modelos modernos con sensor LiDAR y sensores frontales de proximidad frenan antes de chocar, reduciendo muchísimo los golpes. Aun así, en rodapiés de MDF lacado muy delicados pueden aparecer roces leves en la parte baja si el parachoques golpea a diario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

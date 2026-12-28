@@ -1,0 +1,166 @@
+{
+  "id": 164,
+  "slug": "salvar-desnivel-entre-cocina-salon-reforma",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Qué Hacer si Hay Desnivel entre la Cocina y el Salón al Reformar",
+  "metaDescription": "Tres soluciones limpias según los milímetros de diferencia: jugar con el espesor de la base, crear rampa progresiva o instalar perfil reductor.",
+  "primaryKeyword": "desnivel entre cocina y salon tarima",
+  "secondaryKeywords": [
+    "igualar cota suelos distintos",
+    "rampa suave autonivelante",
+    "perfil desnivel hasta 15 mm"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder desnivel entre cocina y salon tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Transición entre Estancias",
+    "thicknessOrSpec": "Desniveles de 2 mm a 18 mm | Base, Rampa o Perfil",
+    "useCase": "Unión segura entre gres de cocina y tarima de salón"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para salvar el desnivel entre la cocina y el salón al instalar tarima o vinilo SPC, la solución depende de los milímetros de diferencia: entre 2 y 4 mm basta compensar con el espesor de la base aislante; entre 4 y 15 mm conviene instalar un perfil reductor de aluminio o crear una rampa progresiva con mortero autonivelante antes de colocar el suelo; y por encima de 15 mm es obligatorio recrecer la solera baja para evitar tropiezos.",
+  "comparisonTable": {
+    "caption": "Guía de decisión según el desnivel medido entre cocina y salón",
+    "headers": [
+      "Desnivel real",
+      "Solución recomendada",
+      "Complejidad de obra",
+      "Resultado visual"
+    ],
+    "rows": [
+      [
+        "1 – 3 mm",
+        "Ajustar espesor de base aislante (2 mm vs 5 mm XPS)",
+        "Muy baja (en seco)",
+        "Unión prácticamente enrasada"
+      ],
+      [
+        "4 – 12 mm",
+        "Perfil reductor atornillado o adhesivo",
+        "Baja (15 minutos)",
+        "Junta limpia con pendiente suave"
+      ],
+      [
+        "6 – 18 mm (sin escalón)",
+        "Rampa progresiva con pasta niveladora en 1-1,5 m",
+        "Media (requiere secado 24-48 h)",
+        "Continuidad total sin tropiezos"
+      ],
+      [
+        "> 18 mm",
+        "Recrecido completo con mortero o tablero OSB",
+        "Alta (obra húmeda o seca)",
+        "Cota única en toda la planta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cezar Perfil Transición Desnivel Aluminio 40 mm",
+      "badge": "Solución Rápida",
+      "bestFor": "Salvar diferencias de 4 a 15 mm entre tarima flotante y gres porcelánico",
+      "priceRange": "14 € – 24 € (tira 90-100 cm)",
+      "keySpecs": [
+        "Aleación de aluminio anodizado resistente al desgaste en zonas de paso",
+        "Ala asimétrica inclinada que absorbe desniveles de hasta 15 mm",
+        "Instalación oculta con tacos o adhesivo polímero MS"
+      ],
+      "pros": [
+        "Permite respetar la junta de dilatación obligatoria de la tarima",
+        "Montaje limpio en pocos minutos sin polvo de mortero"
+      ],
+      "cons": [
+        "Deja una pletina metálica visible en el umbral de la puerta"
+      ],
+      "analysis": "Cuando ya tienes instalado el porcelánico de la cocina y el laminado del salón queda por debajo o por encima entre 4 y 15 mm, un perfil reductor de aluminio anodizado como los de Cezar resuelve el escalón de forma segura y duradera. Su ala inclinada evita golpes en los dedos al caminar descalzo y protege el canto visto de la tarima frente a fregados o roces de calzado.",
+      "queryES": "perfil transicion desnivel aluminio tarima suelo",
+      "queryUS": "aluminum floor transition reducer strip 1/2 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medir-el-desnivel-real-antes-de-comprar",
+      "heading": "Cómo medir el desnivel real antes de elegir tarima o base",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir la solución, coloca una regla de aluminio de 2 metros apoyada sobre el suelo más alto (normalmente el porcelánico de la cocina) sobresaliendo hacia el salón, y mide con un flexómetro la distancia hasta la solera baja. Al resultado debes restarle el espesor total del nuevo pavimento que vas a instalar.",
+        "Por ejemplo, si el gres de la cocina está 14 mm por encima de la solera del salón y vas a poner un laminado de 8 mm más una manta de 2 mm (10 mm en total), el desnivel final será exactamente de 4 mm. Hacer este cálculo previo evita sorpresas al llegar al marco de la puerta."
+      ],
+      "bullets": [
+        "Mide en al menos tres puntos del vano (izquierda, centro y derecha).",
+        "Comprueba también la holgura inferior de la puerta de la cocina si existe hoja abatible."
+      ]
+    },
+    {
+      "id": "solucion-1-jugar-con-el-espesor-de-la-base",
+      "heading": "Solución 1: compensar de 2 a 4 mm jugando con la base aislante",
+      "level": 2,
+      "paragraphs": [
+        "Si la diferencia final es de apenas 2 o 3 mm y vas a instalar tarima laminada o parquet flotante, puedes igualar la cota sin obras húmedas eligiendo una base de planchas XPS de 5 mm en lugar de una manta de 2 mm. Así ganas 3 mm limpios en toda la habitación y logras un enrase casi perfecto junto a un perfil plano en T.",
+        "Precaución importante: este truco solo es válido para tarima laminada o parquet flotante. Si vas a instalar suelo vinílico SPC de 4-5 mm, nunca uses bases gruesas de 5 mm para ganar altura porque partirás los clics."
+      ]
+    },
+    {
+      "id": "solucion-2-rampa-progresiva-con-autonivelante",
+      "heading": "Solución 2: crear una rampa suave con mortero autonivelante o pasta tixotrópica",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas un suelo continuo sin escalones (por ejemplo, en cocinas abiertas al salón) y el desnivel es de 6 a 15 mm, la mejor técnica es crear una rampa progresiva en los últimos 1,2 a 1,5 metros del salón antes del encuentro. Una pendiente del 1 % (10 mm repartidos en 1 metro) resulta imperceptible al caminar y cumple la tolerancia de curvatura de la mayoría de clics.",
+        "Para ello, aplica una imprimación puente de unión sobre el soporte limpio, encofrando los laterales con cinta de espuma, y extiende una pasta niveladora de fraguado rápido con llana larga desde la cota alta hasta morir a cero en el salón. Deja secar según el fabricante (normalmente 24-48 h) y comprueba la humedad residual (< 2 % CM) antes de colocar la tarima."
+      ],
+      "callout": {
+        "label": "Consejo de obra",
+        "text": "En suelos vinílicos SPC o laminados, la transición de la rampa debe ser suave y sin quiebros bruscos en ángulo; si el cambio de plano supera los 2 mm en 30 cm, la junta transversal del clic quedará forzada."
+      }
+    },
+    {
+      "id": "solucion-3-perfil-reductor-de-desnivel",
+      "heading": "Solución 3: instalar un perfil reductor de desnivel (4 a 15 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Es la alternativa más rápida, económica y reversible cuando no quieres mezclar sacos de mortero ni esperar tiempos de secado. Los perfiles reductores (o de transición en desnivel) tienen una sección inclinada que apoya sobre el suelo alto y desciende hasta el suelo bajo.",
+        "Asegúrate de dejar siempre entre 8 y 10 mm de junta de dilatación entre la tarima y el borde del gres, oculta bajo el ala del perfil. No fijes nunca el perfil atornillando a través de las lamas flotantes; la guía inferior debe anclarse a la solera o pegarse solo al lado fijo (el gres) para que la tarima pueda expandirse libremente."
+      ]
+    },
+    {
+      "id": "calculo-material-y-remate-en-puertas",
+      "heading": "Remate en marcos de paso y cálculo de perfiles",
+      "level": 2,
+      "paragraphs": [
+        "En pasos estándar de 72,5 o 82,5 cm basta una pletina de 90 cm recortada a medida con sierra de arco para metal. Si tienes una cocina americana abierta de 2,5 o 3 metros de ancho, busca perfiles largos de 2,70 m para evitar empalmes visibles en mitad del salón. Recuerda también calcular los metros totales de tarima y zócalos con un 8-10 % de margen en la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner dos capas de manta de 3 mm para subir 6 mm el laminado?",
+      "answer": "No. Apilar dos mantas blandas genera un efecto colchón que rompe los clics y provoca crujidos en pocos meses. Si necesitas subir 6 mm en seco, utiliza tableros rígidos de madera contrachapada o fibra de madera de alta densidad fijados al suelo."
+    },
+    {
+      "question": "¿Qué perfil queda mejor si el desnivel es de 10 mm?",
+      "answer": "Un perfil reductor de aluminio anodizado en tono plata mate, negro o imitación roble similar a tu tarima. El aluminio resiste mucho mejor el roce de los pies y las fregonas que los perfiles de PVC recubiertos de papel decorativo."
+    },
+    {
+      "question": "¿Se puede pasar un suelo vinílico SPC continuo sin junta entre cocina y salón?",
+      "answer": "Sí, siempre que hayas nivelado previamente ambas estancias en un mismo plano continuo (tolerancia < 2 mm en 2 m) y la longitud total continua no supere los límites del fabricante (habitualmente 10-12 metros lineales)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

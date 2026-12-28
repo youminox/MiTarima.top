@@ -1,0 +1,163 @@
+{
+  "id": 226,
+  "slug": "fibra-madera-eco-vs-xps-base-aislante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Planchas de Fibra de Madera vs XPS: Ventajas y Desventajas",
+  "metaDescription": "Comparativa técnica en transpirabilidad, aislamiento térmico, resistencia a la humedad y facilidad de corte con cúter.",
+  "primaryKeyword": "base fibra madera vs xps tarima",
+  "secondaryKeywords": [
+    "planchas fibra madera verde 5 mm",
+    "aislante ecologico transpirable",
+    "comparativa fibra madera xps"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder base fibra madera vs xps tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado HDF y Parquet Flotante",
+    "thicknessOrSpec": "Planchas 5 mm Fibra de Madera vs XPS",
+    "useCase": "Aislamiento térmico, nivelación y acústica bajo tarima"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las planchas de fibra de madera (5 mm) destacan por su origen natural, mejor amortiguación de ruido de pisada en la estancia y transpirabilidad sobre madera antigua, pero absorben humedad y sueltan polvo al cortarlas. El XPS (poliestireno extruido) ofrece mayor resistencia térmica al frío de soleras bajas, es impermeable por naturaleza, se corta limpio con cúter y soporta mejor la compresión prolongada sin deformarse.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: planchas de fibra de madera (5 mm) frente a XPS (5 mm)",
+    "headers": [
+      "Parámetro técnico",
+      "Fibra de madera prensada (5 mm)",
+      "Poliestireno extruido XPS (5 mm)"
+    ],
+    "rows": [
+      [
+        "Resistencia térmica (R)",
+        "0,10 – 0,11 m²K/W",
+        "0,14 – 0,18 m²K/W (mayor aislante)"
+      ],
+      [
+        "Aislamiento ruido impacto (IS)",
+        "19 – 21 dB",
+        "19 – 22 dB"
+      ],
+      [
+        "Resistencia a la compresión (CS)",
+        "80 – 150 kPa (sensible a humedad)",
+        "90 – 120 kPa (estable en húmedo)"
+      ],
+      [
+        "Comportamiento ante humedad",
+        "Higroscópica (hincha si se moja)",
+        "Célula cerrada (no absorbe agua)"
+      ],
+      [
+        "Aptitud para suelo radiante",
+        "No recomendada (R demasiado alta)",
+        "No recomendada (R demasiado alta)"
+      ],
+      [
+        "Corte e instalación",
+        "Genera serrín / polvo fino",
+        "Corte limpio y rápido con cúter"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Alternativa XPS Premium",
+      "bestFor": "Aislar del frío y nivelar hasta 4 mm sobre soleras de hormigón sin suelo radiante",
+      "priceRange": "32 € – 45 € (pack 5,5 m²)",
+      "keySpecs": [
+        "Espesor 5 mm en formato acordeón desplegable con líneas de corte",
+        "Barrera de vapor integrada (SD > 75 m) y cinta autoadhesiva",
+        "Resistencia térmica R = 0,14 m²K/W y nivelación puntual de hasta 4 mm"
+      ],
+      "pros": [
+        "No absorbe humedad residual de la solera gracias a su barrera de vapor integrada",
+        "Se despliega mucho más rápido que las losetas sueltas de fibra de madera"
+      ],
+      "cons": [
+        "No apta para calefacción por suelo radiante (bloquea el paso del calor)"
+      ],
+      "analysis": "Si comparas las planchas verdes tradicionales de fibra de madera con un XPS moderno como el Arbiton Secura Extra Aquastop Smart de 5 mm, la ventaja práctica en obra es clara: el formato plegado en acordeón reduce juntas, incorpora su propia barrera antihumedad con solape adhesivo y se recorta en segundos con un cúter sin llenar la habitación de polvillo verde. Es la opción más limpia para plantas bajas o pisos fríos.",
+      "queryES": "Arbiton Secura Extra Aquastop Smart 5mm",
+      "queryUS": "5mm XPS laminate underlayment vapor barrier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "transpirabilidad-vs-barrera-vapor",
+      "heading": "Transpirabilidad en suelos de madera frente a soleras minerales",
+      "level": 2,
+      "paragraphs": [
+        "La principal razón técnica para seguir eligiendo planchas de fibra de madera prensada hoy en día aparece en rehabilitaciones de casas antiguas con forjado de viguetas de madera o parquet viejo debajo. Al ser un material abierto a la difusión de vapor, permite que la estructura inferior respire sin condensar humedad atrapada.",
+        "Por el contrario, sobre soleras de hormigón, terrazo o cerámica en plantas bajas, necesitas precisamente lo opuesto: bloquear el vapor ascendente. Aquí el XPS con barrera de vapor integrada protege la tarima laminada de hinchamientos, mientras que la fibra de madera absorbe esa humedad y acaba deshaciéndose si no añades un film de polietileno de 0,20 mm debajo."
+      ]
+    },
+    {
+      "id": "aislamiento-termico-acustico",
+      "heading": "Aislamiento térmico y sensación acústica al caminar",
+      "level": 2,
+      "paragraphs": [
+        "En capacidad aislante frente al frío que sube desde un garaje o una cámara sanitaria, el XPS de célula cerrada gana por conductividad térmica (lambda ~0,032 W/mK frente a ~0,048 W/mK de la fibra de madera). Con el mismo grosor de 5 mm, el XPS ofrece alrededor de un 35 % más de resistencia térmica.",
+        "Sin embargo, en acústica subjetiva dentro de la misma habitación (sonido reflejado de taconeo o pisadas), la estructura fibrosa más densa de la madera amortigua ligeramente mejor la resonancia aguda del laminado. Eso sí, ninguna de las dos planchas de 5 mm debe usarse sobre suelo radiante porque superan con creces el límite conjunto de 0,15 m²K/W."
+      ],
+      "callout": {
+        "label": "Advertencia para vinilo SPC",
+        "text": "Nunca instales ni fibra de madera de 5 mm ni XPS de 5 mm debajo de un suelo vinílico SPC clic. Ambos materiales son demasiado blandos para el clic fino del vinilo y provocarán roturas de lengüetas en pocos meses."
+      }
+    },
+    {
+      "id": "corte-limpieza-en-obra",
+      "heading": "Velocidad de montaje, corte y limpieza en piso habitado",
+      "level": 2,
+      "paragraphs": [
+        "Cualquiera que haya colocado 60 m² de planchas verdes de fibra de madera recuerda el polvo verdoso que queda en los rodapiés, en las manos y en el aire al cortar con cúter o sierra. Además, hay que colocarlas al tresbolillo en ángulo de 45° respecto a la dirección de las lamas y encintar decenas de uniones.",
+        "El XPS moderno en formato acordeón o rollo elimina esa carga de trabajo: se corta con una sola pasada de cuchilla sin soltar partículas, pesa mucho menos al subirlo por las escaleras y reduce a menos de la mitad el tiempo de preparación antes de empezar la primera fila de tarima. Si quieres calcular exactamente cuántos paquetes necesitas sin quedarte corto, introduce los metros de cada estancia en la Calculadora de MiTarima.top añadiendo un 5 % extra para recortes de base."
+      ]
+    },
+    {
+      "id": "cuando-elegir-cada-una",
+      "heading": "Cuándo conviene fibra de madera y cuándo elegir XPS",
+      "level": 2,
+      "paragraphs": [
+        "La decisión correcta depende del tipo de soporte sobre el que instalas y de tus prioridades ecológicas o de aislamiento térmico. Ambas cumplen la norma EN 16354 para tarima laminada flotante siempre que se respeten sus límites de humedad y carga."
+      ],
+      "bullets": [
+        "Elige fibra de madera eco si buscas material 100 % natural sin plásticos, instalas sobre un antiguo suelo de madera que debe transpirar o priorizas amortiguar el ruido seco del taconeo.",
+        "Elige XPS de 5 mm si instalas sobre hormigón, gres o terrazo frío, necesitas nivelar pequeñas irregularidades de hasta 3-4 mm y quieres montaje rápido sin polvo ni barrera aparte."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Puedo poner planchas de fibra de madera de 5 mm en un baño o cocina?",
+      "answer": "No es aconsejable. Si se produce una fuga de agua o una filtración por el borde, la fibra de madera se empapa como una esponja, se hincha y puede generar moho oculto bajo la tarima. En zonas con riesgo de agua usa XPS de célula cerrada o base PUM de alta densidad."
+    },
+    {
+      "question": "¿Las planchas de fibra de madera nivelan igual que el XPS?",
+      "answer": "Sí, ambas en espesor de 5 mm absorben irregularidades puntuales de entre 2,5 y 4 mm en la solera, aunque ninguna sustituye a un mortero autonivelante cuando hay desniveles largos superiores a 3 mm por cada 2 metros de regla."
+    },
+    {
+      "question": "¿Hay que poner plástico antihumedad debajo de la fibra de madera?",
+      "answer": "Sí, siempre que la instales sobre hormigón, mortero, cerámica o cualquier solera mineral. Solo se prescinde del film de polietileno de 0,20 mm cuando colocas la fibra sobre un forjado de madera seco y ventilado en planta alta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

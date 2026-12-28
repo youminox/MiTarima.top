@@ -1,0 +1,157 @@
+{
+  "id": 178,
+  "slug": "cuanto-desnivel-corrige-realmente-base-xps-5mm",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Cuánto Desnivel Corrige Realmente una Base XPS (Valor PC)",
+  "metaDescription": "Desmontando mitos: una base absorbe porosidades de 1 a 2.5 mm, pero jamás sustituye al mortero autonivelante en ondas largas.",
+  "primaryKeyword": "cuanto desnivel corrige base xps 5mm",
+  "secondaryKeywords": [
+    "valor pc nivelacion puntual base",
+    "mito nivelar suelo con manta gruesa",
+    "cuando hace falta pasta niveladora"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder cuanto desnivel corrige base xps 5mm con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Bases Aislantes XPS (Poliestireno Extruido)",
+    "thicknessOrSpec": "Valor PC 1.5 - 3 mm | Regla 2 m (< 3 mm) | Compresión CS",
+    "useCase": "Saber cuándo basta XPS de 5 mm y cuándo es obligatorio autonivelar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una base aislante XPS de 5 mm corrige únicamente irregularidades puntuales y locales (valor PC de la norma EN 16354) de entre 2 y 3 milímetros, como juntas de baldosas antiguas, gránulos de mortero o pequeñas rugosidades. Jamás corrige ondas largas, pendientes o hundimientos de 5 a 10 mm en 2 metros de distancia: en esos casos, la plancha de XPS copia la curva del suelo y obliga a usar pasta autonivelante.",
+  "comparisonTable": {
+    "caption": "Capacidad real de nivelación puntual (Valor PC) según espesor y tipo de base",
+    "headers": [
+      "Tipo de base aislante",
+      "Valor PC típico",
+      "Qué sí disimula",
+      "Qué NO corrige jamás"
+    ],
+    "rows": [
+      [
+        "Foam / PE estándar 2 mm",
+        "PC1 (< 1 mm)",
+        "Polvillo residual mínimo",
+        "Juntas anchas de gres ni baches"
+      ],
+      [
+        "Manta XPS 3 mm",
+        "PC2 (1,5 – 2 mm)",
+        "Juntas de baldosa y porosidad media",
+        "Hundimientos > 3 mm en regla de 2 m"
+      ],
+      [
+        "Planchas XPS 5 mm alta densidad",
+        "PC3 (2,2 – 3 mm)",
+        "Resaltes puntuales de hasta 2,5-3 mm",
+        "Pendientes generales o barriga de solera"
+      ],
+      [
+        "Base SPC mineral 1,5 mm",
+        "PC1 (< 1 mm)",
+        "Micro-asperezas de cemento liso",
+        "Cualquier desnivel > 2 mm en 2 m"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Máximo Valor PC en XPS",
+      "bestFor": "Tarima laminada sobre terrazo o gres con juntas profundas y frío inferior",
+      "priceRange": "38 € – 52 € (paquete 5,5 m²)",
+      "keySpecs": [
+        "Nivelación puntual certificada PC3 (hasta 3 mm en irregularidades locales)",
+        "Resistencia a la compresión CS 90 kPa apta para laminado de 8-12 mm",
+        "Barrera de vapor Aquastop integrada con solapa autoadhesiva"
+      ],
+      "pros": [
+        "Absorbe cómodamente juntas de gres antiguo de 4-5 mm de ancho",
+        "Aislamiento térmico sobresaliente en plantas bajas sin suelo radiante"
+      ],
+      "cons": [
+        "No sirve para vinilo SPC ni para calefacción por suelo radiante"
+      ],
+      "analysis": "Dentro de las bases de poliestireno extruido, la Arbiton Secura Extra Aquastop Smart de 5 mm ofrece una de las mejores relaciones entre absorción puntual (PC3) y rigidez suficiente para tarima laminada. Su formato plegable en acordeón agiliza la colocación y su lámina plateada integrada evita tener que extender un plástico independiente en soleras minerales.",
+      "queryES": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "queryUS": "5mm XPS extruded polystyrene floor underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-valor-pc-segun-en-16354",
+      "heading": "Qué significa el valor PC en las bases aislantes (y por qué confunde tanto)",
+      "level": 2,
+      "paragraphs": [
+        "La norma europea EN 16354 mide la capacidad de una base aislante para compensar irregularidades mediante el parámetro PC (Punctual Conformability). Un valor PC2 significa que la base puede absorber un bache o resalte puntual de unos 2 mm; un valor PC3 (habitual en planchas XPS de 5 mm) sube hasta unos 2,5-3 mm.",
+        "La confusión viene de creer que «absorbe 3 mm» equivale a «nivela una habitación torcida». El valor PC solo mide cómo se comprime localmente la espuma alrededor de un grano de arena, un borde de baldosa ligeramente levantado o una junta de mortero de pocos centímetros de diámetro."
+      ]
+    },
+    {
+      "id": "por-que-el-xps-copia-las-ondas-largas",
+      "heading": "Por qué una plancha XPS de 5 mm no arregla un suelo ondulado",
+      "level": 2,
+      "paragraphs": [
+        "Las planchas de poliestireno extruido tienen un espesor uniforme de 5 mm en toda su superficie. Si en el centro del salón tienes un hundimiento suave de 8 mm de profundidad a lo largo de un metro y medio, la plancha de XPS bajará esos mismos 8 mm acompañando la curva del suelo.",
+        "Cuando coloques la tarima encima, las lamas quedarán suspendidas en el aire haciendo puente sobre el hueco. Al caminar por esa zona, el suelo rebotará hacia abajo, producirá ruido a hueco y terminará partiendo las lengüetas del clic en pocos meses."
+      ],
+      "bullets": [
+        "Tolerancia máxima admitida por la norma EN 13329: máximo 2-3 mm de hueco bajo una regla de 2 metros.",
+        "Apilar dos planchas de XPS de 5 mm (10 mm en total) está prohibido: hunde los muebles y rompe las juntas."
+      ],
+      "callout": {
+        "label": "Prueba rápida de la regla",
+        "text": "Apoya un perfil recto o nivel de 2 metros en varias direcciones sobre la solera. Si cabe una moneda de 2 euros de canto (más de 3 mm) debajo de la regla, necesitas mortero autonivelante, no una manta más gruesa."
+      }
+    },
+    {
+      "id": "como-reparar-baches-puntuales-sin-nivelar-toda-la-casa",
+      "heading": "Alternativa intermedia: parcheo local antes de poner la base XPS",
+      "level": 2,
+      "paragraphs": [
+        "No siempre hace falta verter pasta autonivelante en todo el piso. Si la habitación está plana en un 90 % pero tiene dos hundimientos localizados de 5-6 mm (por ejemplo, donde antes había un tabique demolido), basta limpiar bien esas zonas, dar imprimación puente de unión y rellenar solo esos huecos con mortero de reparación o pasta niveladora tixotrópica enrasando con una regla.",
+        "Una vez seco, la base XPS de 5 mm se encargará de igualar las pequeñas porosidades restantes y las juntas de las baldosas antiguas."
+      ]
+    },
+    {
+      "id": "cuando-evitar-el-xps-de-5mm",
+      "heading": "Dos casos donde el XPS de 5 mm está contraindicado",
+      "level": 2,
+      "paragraphs": [
+        "Aunque su valor PC3 es muy tentador, no utilices XPS de 5 mm si vas a instalar suelo vinílico SPC de 4-5 mm (necesita bases rígidas de 1-1,5 mm con CS > 400 kPa) ni si tienes calefacción por suelo radiante (el XPS de 5 mm tiene una resistencia térmica R ≈ 0,14-0,18 m²K/W que bloquea el calor). Para calcular los paquetes exactos de base y lamas con su merma, usa la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo recortar un trozo extra de manta solo debajo de un bache para rellenarlo?",
+      "answer": "No es recomendable usar espuma blanda como relleno porque se comprime diferente al resto y crea un escalón elástico. Si quieres nivelar un bache puntual en seco de emergencia bajo laminado, usa láminas rígidas de cartón fieltro o pasta reparadora, nunca doble espuma."
+    },
+    {
+      "question": "¿La base XPS de 5 mm se aplasta con el peso de un armario o una cama?",
+      "answer": "Un XPS de buena calidad (resistencia CS ≥ 90 kPa, equivalente a 9 toneladas por m²) soporta perfectamente camas, sofás y armarios domésticos sin colapsar, siempre que la solera debajo esté plana."
+    },
+    {
+      "question": "¿Cuántos milímetros de junta de baldosa disimula el XPS de 5 mm?",
+      "answer": "Disimula sin problemas juntas cerámicas estándar de hasta 5-8 mm de ancho y 2-3 mm de profundidad sin que se marquen ni suenen huecas bajo tarima laminada de 8 mm o más."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

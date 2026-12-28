@@ -1,0 +1,244 @@
+{
+  "id": 217,
+  "slug": "rodapies-blancos-mdf-hidrofugo-lacado",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Rodapiés Blancos de MDF Hidrófugo Lacado: Guía de Compra",
+  "metaDescription": "Qué altura (7, 9 o 12 cm) y grosor (15-16 mm para tapar la junta de 10 mm) elegir en rodapiés de MDF hidrófugo frente a PVC o duropolímero.",
+  "primaryKeyword": "rodapies blancos mdf hidrofugo lacado",
+  "secondaryKeywords": [
+    "zocalo blanco lacado 9 cm",
+    "grosor 15 mm tapar junta dilatacion",
+    "rodapie hidrofugo frente humedad"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre rodapies blancos mdf hidrofugo lacado",
+  "amazonBrandsModels": [
+    "Rodapié MDF Hidrófugo Blanco 90x15 mm",
+    "Rodapié HDPS Duropolímero Impermeable",
+    "Cezar PVC Blanco"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Rodapiés Blancos Lacados (MDF Hidrófugo / HDPS / PVC)",
+    "thicknessOrSpec": "Alturas 70–120 mm / Grosor 15–16 mm (tapa junta 10 mm)",
+    "useCase": "Remate perimetral limpio en viviendas con tarima flotante y suelo vinílico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Al comprar rodapiés blancos de MDF hidrófugo lacado, el parámetro crítico es el grosor: exige 15 a 16 mm para cubrir con holgura la junta de dilatación obligatoria de 10 mm de la tarima flotante, además de elegir altura (7, 9 o 12 cm). En baños o zonas húmedas, opta por alternativas 100 % impermeables como duropolímero HDPS o PVC.",
+  "comparisonTable": {
+    "caption": "Comparativa de rodapiés blancos (MDF hidrófugo frente a alternativas impermeables) en Amazon",
+    "headers": [
+      "Modelo / Material",
+      "Medidas habituales",
+      "Grosor (cubre junta)",
+      "Resistencia al agua",
+      "Instalación y acabado"
+    ],
+    "rows": [
+      [
+        "Rodapié MDF Hidrófugo Lacado Blanco",
+        "70 / 90 / 120 mm alto",
+        "15 – 16 mm",
+        "Media-Alta (fregona húmeda)",
+        "Inglete a 45° + polímero MS / clavos"
+      ],
+      [
+        "DecoFloor / Orac Rodapié Duropolímero HDPS",
+        "80 / 100 / 120 mm alto",
+        "15 – 18 mm",
+        "100 % impermeable (no hincha)",
+        "Polímero MS; pintable y antigolpes"
+      ],
+      [
+        "Cezar Rodapié PVC Blanco Pasacables",
+        "60 / 80 mm alto",
+        "14 – 22 mm (con ala)",
+        "100 % impermeable",
+        "Sistema clic o atornillado con piezas esquina"
+      ],
+      [
+        "Döllken Cubo Flex Core HDF/Polímero",
+        "60 / 80 / 100 mm alto",
+        "13 – 15 mm",
+        "Alta (núcleo sellado)",
+        "Corte rápido con tijera especial sin ingletes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pack Rodapié MDF Hidrófugo Lacado Blanco 90 x 15 mm (Canto Recto)",
+      "badge": "Estándar Estético Salón",
+      "bestFor": "Salones, pasillos y dormitorios con puertas lacadas blancas y tarima flotante o parquet",
+      "priceRange": "42 € – 65 € (pack 10–12 m)",
+      "keySpecs": [
+        "Núcleo de tablero MDF hidrófugo de alta densidad (teñido verde interior)",
+        "Altura de 90 mm y grosor de 15 mm (tapa junta de 10 mm + rebabas)",
+        "Acabado lacado blanco satinado RAL 9003 / 9010 con pasacables trasero"
+      ],
+      "pros": [
+        "Tacto y brillo exactamente igual al de las puertas lacadas de carpintería",
+        "Los 15 mm de grosor cubren sin problema juntas de 8 a 12 mm",
+        "No se abolla con golpes moderados de escoba o aspirador"
+      ],
+      "cons": [
+        "No es sumergible: en baños o fugas de agua prolongadas puede hincharse por el corte inferior",
+        "Requiere corte preciso a inglete de 45° en esquinas y masilla blanca en juntas"
+      ],
+      "analysis": "El rodapié de MDF hidrófugo lacado de 90 x 15 mm es la opción predilecta en reformas de viviendas porque ofrece el acabado más elegante y arquitectónico: sus cantos rectos o ligeramente redondeados imitan la carpintería de madera maciza lacada sin mostrar la textura plástica del PVC económico. Gracias a su tratamiento hidrófugo en la masa del tablero, soporta perfectamente la limpieza semanal con mopa húmeda o fregona bien escurrida sin levantarse en las primeras semanas como ocurre con el MDF estándar crudo. Además, muchos modelos incorporan un pequeño canal trasero para ocultar un cable de red o antena.",
+      "queryES": "rodapie mdf hidrofugo blanco lacado 90x15",
+      "queryUS": "primed mdf baseboard molding 90mm white"
+    },
+    {
+      "name": "Rodapié Duropolímero HDPS Blanco Alta Densidad (80–100 x 15 mm)",
+      "badge": "Mejor Alternativa Impermeable",
+      "bestFor": "Cocinas, baños, entradas húmedas y viviendas con robots aspiradores que golpean zócalos",
+      "priceRange": "48 € – 75 € (pack 10–12 m)",
+      "keySpecs": [
+        "Poliestireno extruido de ultra alta densidad (HDPS ~ 400 kg/m³)",
+        "100 % resistente al agua, vapor y humedad capilar de paredes",
+        "Pre-imprimado en blanco mate listo para dejar así o pintar del color de la pared"
+      ],
+      "pros": [
+        "Cero hinchazón incluso si se inunda el baño o se friega con agua abundante",
+        "Resiste impactos de aspiradoras y patas de muebles mejor que el MDF lacado",
+        "Ligero y fácil de cortar con sierra de mano o ingletadora sin astillar laca"
+      ],
+      "cons": [
+        "El acabado de fábrica es mate imprimado (si quieres brillo lacado conviene pintar)",
+        "Precio por metro lineal algo superior al MDF hidrófugo"
+      ],
+      "analysis": "Si quieres la estética limpia de un rodapié recto de 9 o 10 cm pero tienes miedo de que la humedad de un baño, una pared exterior fría o los golpes del carrito de la compra estropeen el MDF, el duropolímero HDPS es la evolución lógica. A simple vista y al tacto parece madera lacada maciza, pero es completamente sintético e imputrescible. Se pega directamente con adhesivo de montaje polímero MS y sus uniones a 45° se disimulan con masilla acrílica pintable.",
+      "queryES": "rodapie duropolimero hdps blanco 100x15",
+      "queryUS": "high density polystyrene waterproof baseboard molding"
+    },
+    {
+      "name": "Cezar Rodapié PVC Blanco con Canal Pasacables (60 / 80 mm)",
+      "badge": "Más Fácil de Instalar",
+      "bestFor": "Bricolaje rápido sin ingletadora y pisos con paredes ligeramente curvas",
+      "priceRange": "28 € – 45 € (pack 10–12 m)",
+      "keySpecs": [
+        "PVC espumado/rígido con labios flexibles superior e inferior",
+        "Incluye accesorios a juego: esquinas interiores, exteriores y tapones",
+        "Canal central desmontable para ocultar varios cables gruesos"
+      ],
+      "pros": [
+        "No necesitas hacer cortes a 45° perfectos gracias a sus piezas de esquina",
+        "Sus bordes de goma blanda se adaptan a paredes con ligero desplome",
+        "100 % impermeable y lavable"
+      ],
+      "cons": [
+        "Estética más técnica/oficina por las piezas de unión plásticas visibles",
+        "Las esquinas de plástico pueden soltarse si reciben golpes laterales fuertes"
+      ],
+      "analysis": "Para quien instala su propia tarima un fin de semana sin tener sierra ingletadora eléctrica ni experiencia cortando ingletes a 45 grados en paredes que nunca están a 90 grados exactos, los rodapiés de PVC con sistema de accesorios de Cezar ahorran horas de trabajo. Su perfil oculta cables gruesos detrás de una tapa frontal y su labio inferior sella suavemente contra la tarima.",
+      "queryES": "cezar rodapie pvc blanco pasacables",
+      "queryUS": "cezar pvc white baseboard with cable channel"
+    },
+    {
+      "name": "Döllken Cubo Flex Core 80 / 100 mm Blanco",
+      "badge": "Sistema Profesional Sin Ingletes",
+      "bestFor": "Instaladores que buscan un acabado continuo sin piezas plásticas visibles",
+      "priceRange": "55 € – 80 € (pack 10 m)",
+      "keySpecs": [
+        "Núcleo HDF recubierto de polímero libre de cloro con labio elástico",
+        "Altura de 80 o 100 mm y grosor de 13–15 mm",
+        "Se troquela por detrás para doblar en esquinas de una sola pieza"
+      ],
+      "pros": [
+        "Esquinas exteriores e interiores continuas sin juntas abiertas",
+        "Sellado inferior flexible contra la humedad de la fregona",
+        "Muy resistente a rozaduras"
+      ],
+      "cons": [
+        "Exige la punzonadora Döllken o corte muy cuidadoso en ingletadora para aprovecharlo",
+        "Menor disponibilidad en packs pequeños para una sola habitación"
+      ],
+      "analysis": "Döllken es una referencia en Europa por su núcleo recubierto con polímero continuo y su sello flexible inferior. Permite lograr un acabado muy limpio y resistente a golpes en pasillos estrechos.",
+      "queryES": "dollken rodapie blanco 80mm",
+      "queryUS": "dollken white core baseboard molding"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-grosor-15mm",
+      "heading": "El detalle que nadie mira: por qué el grosor debe ser de 15 o 16 mm",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores buscan únicamente la altura del rodapié (7, 9 o 12 cm) y pasan por alto el grosor en la ficha técnica, comprando rodapiés delgados de 10 o 12 mm. El problema aparece el día de la instalación: la junta de dilatación obligatoria de la tarima flotante mide entre 8 y 10 mm, y si la pared tiene un ligero desplome de 2 o 3 mm en el encuentro con el suelo, un rodapié de 12 mm dejará rendijas visibles donde se verá el hueco negro del borde de las lamas.",
+        "Un grosor de 15 a 16 mm (y hasta 18 mm en molduras clásicas) garantiza que el rodapié cubra la junta perimetral completa con 4–5 mm de apoyo firme sobre la tarima en todo el perímetro."
+      ],
+      "callout": {
+        "label": "Regla de altura según techo",
+        "text": "En techos estándar de 2,50 m, los rodapiés de 7 a 9 cm mantienen la proporción clásica y moderna. Reserva los de 10 a 12 cm para techos altos de más de 2,80–3,00 metros."
+      }
+    },
+    {
+      "id": "diferencia-mdf-normal-vs-hidrofugo",
+      "heading": "MDF estándar frente a MDF hidrófugo: cómo reconocerlos antes de pegar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque por fuera ambos vienen lacados en blanco impecable, el MDF estándar tiene un núcleo marrón claro que absorbe agua como una esponja si se moja al fregar o si hay condensación en la pared: en pocos meses se hincha como un acordeón y revienta la laca blanca.",
+        "El MDF hidrófugo incorpora resinas repelentes a la humedad y casi siempre viene pigmentado de color verde en su cara trasera o en el corte interior. Aún así, recuerda que hidrófugo significa resistente a la humedad ambiental y fregado ligero, no sumergible: en cuartos de baño completos es mejor pasar a duropolímero HDPS o PVC."
+      ]
+    },
+    {
+      "id": "pegar-con-polimero-ms-o-clavar",
+      "heading": "Cómo instalar rodapié blanco sin marcas de clavos y con ingletes limpios",
+      "level": 2,
+      "paragraphs": [
+        "Olvida los clavos de acero sin cabeza si tus paredes son de ladrillo duro o placas de yeso laminado (pladur) donde los clavos no sujetan. La forma más limpia y duradera es pegar el rodapié a la pared con un adhesivo de montaje polímero MS de agarre inicial rápido (como Pattex SP101 o Sikaflex), aplicando cordones en zigzag por la cara trasera —nunca pegando el rodapié contra el suelo flotante—.",
+        "En las esquinas a 45°, aplica una gota de adhesivo cianocrilato con activador o cola blanca rápida entre los dos cortes del inglete para que la esquina no se abra con los cambios de estación, y remata el canto superior contra la pared pintada con un hilo fino de masilla acrílica blanca pintable."
+      ],
+      "bullets": [
+        "Nunca pegues el rodapié a la tarima: solo a la pared, para que el suelo siga dilatando por debajo.",
+        "Usa cinta de carrocero al cortar laca blanca con sierra para evitar micro-astillados en el borde."
+      ]
+    },
+    {
+      "id": "calculo-metros-lineales-desperdicio",
+      "heading": "Cómo calcular los metros de rodapié necesarios sin quedarte corto",
+      "level": 2,
+      "paragraphs": [
+        "Mide el perímetro completo de cada estancia sumando las longitudes de todas las paredes y resta únicamente los huecos de las puertas (aprox. 80–90 cm por puerta). A esa cifra neta añádele siempre un 10 % extra para cubrir los desperdicios de los cortes a inglete de 45 grados y posibles errores de medición."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen práctico para elegir tu rodapié blanco",
+    "paragraphs": [
+      "Elige MDF hidrófugo lacado de 90 x 15 mm si priorizas el acabado idéntico al de puertas lacadas de madera en salones y dormitorios secos. Elige duropolímero HDPS de 15 mm si buscas estética de lacado con impermeabilidad total en cocinas, baños o plantas bajas.",
+      "Y si no dispones de ingletadora ni quieres cortar ángulos a 45°, opta por PVC blanco con piezas de esquina encajables."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué blanco combina mejor con puertas lacadas estándar: RAL 9003 o RAL 9010?",
+      "answer": "En España la mayoría de puertas lacadas de fábrica modernas utilizan blanco puro RAL 9003 o blanco tráfico RAL 9016, mientras que el RAL 9010 es un blanco roto ligeramente cálido. Comprueba el tono exacto de tus marcos antes de pedir el lote completo."
+    },
+    {
+      "question": "¿Puedo poner rodapié blanco de MDF hidrófugo en un baño?",
+      "answer": "Solo en aseos de cortesía bien ventilados sin ducha directa cerca, y sellando la parte inferior con silicona neutra transparente. En baños con ducha o bañera, es mucho más seguro instalar duropolímero HDPS o PVC 100 % impermeable."
+    },
+    {
+      "question": "¿Cómo se tapan los pequeños huecos entre el rodapié y una pared torcida?",
+      "answer": "Mediante un cordón fino de masilla acrílica blanca pintable aplicado en el encuentro superior entre el rodapié y el tabique, alisado con el dedo húmedo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": 62,
+  "slug": "en-que-direccion-colocar-lamas-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "En Qué Dirección Colocar las Lamas del Suelo (Luz y Pasillos)",
+  "metaDescription": "Reglas ópticas y técnicas para orientar las lamas según la entrada de luz natural, pasillos estrechos y continuidad con estancias contiguas.",
+  "primaryKeyword": "en que direccion colocar tarima flotante",
+  "secondaryKeywords": [
+    "paralelo o perpendicular luz ventana",
+    "sentido lamas pasillos largos",
+    "orientacion tablas habitacion"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder en que direccion colocar tarima flotante con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado, Vinílico SPC y Multicapa",
+    "thicknessOrSpec": "Regla de luz + pasillos",
+    "useCase": "Planificación óptica y estructural"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La regla general recomienda colocar las lamas de tarima flotante en paralelo al haz de luz principal que entra por la ventana más grande de la estancia, ya que así se disimulan las juntas longitudinales y se evita el efecto escalón con bisel en V. En pasillos largos o distribuidores estrechos sin luz directa, colócalas siempre a lo largo (sentido longitudinal) para alargar visualmente el espacio y reducir los cortes transversales.",
+  "comparisonTable": {
+    "caption": "Criterios de decisión para orientar las lamas según la estancia y el pavimento",
+    "headers": [
+      "Escenario arquitectónico",
+      "Orientación recomendada",
+      "Efecto óptico y ventaja técnica",
+      "Excepción habitual"
+    ],
+    "rows": [
+      [
+        "Salón o dormitorio con ventanal",
+        "Paralela a la entrada de luz (perpendicular al muro de la ventana)",
+        "Minimiza sombras en las uniones y unifica la superficie",
+        "Si el pasillo contiguo obliga a girar en contra de la estética global"
+      ],
+      [
+        "Pasillo estrecho (< 1,20 m ancho)",
+        "Longitudinal a lo largo del pasillo",
+        "Sensación de continuidad y menos uniones cortas transversales",
+        "Pasillos muy cortos que actúan como simple vestíbulo de entrada"
+      ],
+      [
+        "Vivienda completa continua sin juntas",
+        "Siguiendo el eje dominante del salón y el pasillo principal",
+        "Evita cambios bruscos de sentido en pasos de puerta",
+        "Estancias independientes cerradas con perfil de dilatación"
+      ],
+      [
+        "Sobre tarima o madera maciza existente",
+        "Perpendicular (90°) a las tablas antiguas",
+        "Evita que las juntas nuevas coincidan sobre uniones viejas que ceden",
+        "Cuando el subsuelo antiguo está nivelado con tablero rígido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000 Kit de Instalación de Laminado",
+      "badge": "Kit Recomendado",
+      "bestFor": "Mantener la junta de dilatación perimetral exacta de 8–10 mm tras elegir la dirección de las lamas",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Incluye 30 cuñas separadoras, taco de golpeo y palanca tiralamas",
+        "Apto para laminado y vinílico SPC clic",
+        "Palanca metálica con fieltro protector para rematar contra la pared"
+      ],
+      "pros": [
+        "Garantiza la separación uniforme en las paredes de arranque y remate",
+        "Evita dañar el machihembrado al cerrar las juntas longitudinales"
+      ],
+      "cons": [
+        "Las 30 cuñas pueden quedarse justas en salones de más de 40 m²",
+        "No sustituye al martillo de goma o maza blanca"
+      ],
+      "analysis": "Una vez decidida la dirección de las tablas, el éxito del arranque depende de fijar una primera fila perfectamente alineada y separada entre 8 y 10 mm de la pared de referencia. El kit Wolfcraft 6931000 reúne las tres piezas esenciales para ejecutar ese replanteo sin improvisar: cuñas de polipropileno estables que no se aplastan al golpear, un taco de impacto que distribuye la fuerza sobre el perfil clic sin astillarlo y una palanca tiralamas metálica indispensable para cerrar la última tabla longitudinal junto al muro opuesto.",
+      "queryES": "Wolfcraft 6931000 kit colocacion laminado",
+      "queryUS": "Wolfcraft 6931000 laminate flooring installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-de-la-luz-natural-por-que-importa",
+      "heading": "La regla de la luz natural: por qué las juntas se notan menos en paralelo al haz",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la luz del sol entra rasante por un ventanal o balcón, proyecta microsombras sobre cualquier desnivel mínimo de décimas de milímetro entre dos tablas contiguas. Si las lamas están colocadas perpendiculares al rayo de luz (paralelas a la pared de la ventana), cada junta longitudinal larga queda iluminada de frente y genera líneas oscuras continuas que delatan cualquier imperfección del subsuelo o del bisel en V.",
+        "Al orientar las tablas en paralelo a la dirección en que entra la luz —es decir, apuntando hacia la ventana—, los rayos recorren la veta longitudinalmente. De este modo la superficie se percibe mucho más continua, las pequeñas tolerancias de planimetría del suelo base pasan desapercibidas y la habitación gana profundidad visual."
+      ]
+    },
+    {
+      "id": "pasillos-largos-y-habitaciones-estrechas",
+      "heading": "Cómo orientar las tablas en pasillos largos y habitaciones estrechas",
+      "level": 2,
+      "paragraphs": [
+        "En pasillos de 85 a 110 cm de anchura, la regla estructural y estética manda sobre cualquier otra consideración: coloca las lamas siempre en sentido longitudinal, siguiendo el recorrido del pasillo. Si las pusieras transversales (a lo ancho), tendrías que cortar cientos de piezas cortas de menos de un metro, multiplicarías el tiempo de instalación y el pasillo parecería visualmente fragmentado como una escalera.",
+        "Además, en un pasillo estrecho con lamas longitudinales de 192 mm de ancho apenas necesitas cinco o seis hileras paralelas para cubrirlo por completo, reduciendo drásticamente el número de juntas transversales cortas y mejorando la estabilidad del sistema clic frente al tráfico intenso de paso diario."
+      ],
+      "callout": {
+        "label": "Consejo de replanteo",
+        "text": "Si instalas un suelo laminado o vinílico continuo en toda la vivienda sin perfiles de transición, prioriza la orientación longitudinal del pasillo principal y del salón; el resto de dormitorios seguirán ese mismo eje para mantener coherencia visual."
+      }
+    },
+    {
+      "id": "continuidad-entre-estancias-y-juntas-de-dilatacion",
+      "heading": "Continuidad entre habitaciones o cambio de sentido con perfil de transición",
+      "level": 2,
+      "paragraphs": [
+        "Muchos propietarios buscan un suelo continuo sin pletinas en los marcos de las puertas. Aunque estéticamente resulta muy limpio, debes respetar los límites técnicos de dilatación del fabricante: en laminado HDF el máximo continuo suele situarse entre 8 y 10 metros de largo o ancho; en vinílico SPC rígido puede subir a 12–15 metros según la exposición solar directa.",
+        "Si un dormitorio tiene la ventana en orientación opuesta al eje del pasillo y deseas cambiar el sentido de las lamas dentro de esa habitación, la solución correcta es instalar un perfil de transición o junta de dilatación justo debajo de la hoja de la puerta cerrada. Así cada estancia adopta su orientación óptima respecto a la luz y se independizan los movimientos térmicos."
+      ]
+    },
+    {
+      "id": "instalacion-sobre-tarima-antigua-o-vigas",
+      "heading": "Qué hacer si instalas sobre un suelo de madera o tarima existente",
+      "level": 2,
+      "paragraphs": [
+        "Existe una excepción técnica importante cuando colocas tarima flotante sobre un parquet encolado antiguo, tarima rastrelada o tablones de madera clavados sobre vigas: las tablas nuevas deben ir perpendiculares (a 90 grados) respecto a las juntas de las tablas existentes.",
+        "El motivo es puramente mecánico. Si colocas las lamas nuevas en la misma dirección que las antiguas, es muy probable que una línea entera de clics coincida justo encima de una junta vieja que cede ligeramente al pisar, provocando crujidos y fatiga prematura en la lengüeta. Al cruzarlas a 90 grados, cada lama nueva puentea varias tablas antiguas a la vez y reparte la carga."
+      ]
+    },
+    {
+      "id": "efecto-de-la-orientacion-en-la-merma-de-cajas",
+      "heading": "Cómo afecta la dirección elegida al porcentaje de desperdicio y al replanteo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la orientación recta (paralela o perpendicular a las paredes) mantiene la merma en torno al 7–10 %, elegir la dirección equivocada en habitaciones con paredes irregulares puede complicar los remates. Antes de empezar, mide el ancho de la estancia en ambos extremos para detectar si las paredes están descuadradas y comprueba que la última fila no quede por debajo de 5 cm de ancho.",
+        "Si optas por una colocación en diagonal a 45 grados para disimular paredes muy torcidas en fincas antiguas, ten en cuenta que el desperdicio de material sube al 15 %. Puedes verificar cuántas cajas exactas necesitarás según el patrón elegido utilizando la Calculadora de MiTarima.top antes de realizar la compra."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Lista de comprobación antes de colocar la primera fila",
+    "paragraphs": [
+      "Antes de abrir los paquetes, presenta 4 o 5 lamas en seco sobre el suelo del salón y del pasillo para comprobar en persona cómo incide la luz de la tarde sobre el acabado mate o satinado elegido.",
+      "Una vez confirmado el sentido, marca una línea de referencia con tiralíneas (bota de trazar) descontando la junta de dilatación de 8–10 mm y verifica que ni la primera ni la última fila queden excesivamente estrechas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se ve más grande una habitación poniendo las lamas a lo largo o a lo ancho?",
+      "answer": "Colocar las lamas a lo largo de la dimensión mayor de la habitación acentúa su profundidad y la hace parecer más larga. Si una estancia es muy estrecha y alargada pero tiene un ventanal en la pared larga, orientarlas a lo ancho puede equilibrar visualmente las proporciones."
+    },
+    {
+      "question": "¿Qué pasa si tengo ventanas en dos paredes perpendiculares?",
+      "answer": "Prioriza siempre la ventana más grande o la que recibe luz solar directa durante más horas al día. Si ambas entradas de luz son similares, toma como referencia el eje de entrada desde la puerta principal o la continuidad con el pasillo."
+    },
+    {
+      "question": "¿La orientación de las lamas afecta a la garantía del suelo laminado?",
+      "answer": "El sentido norte-sur o este-oeste no anula la garantía, pero sí lo hace omitir las juntas de dilatación perimetrales (8–10 mm) o superar la longitud máxima continua sin perfil de transición que marca el fabricante en la caja."
+    },
+    {
+      "question": "¿Es más difícil colocar las lamas en diagonal a 45 grados?",
+      "answer": "Sí, requiere más precisión en los cortes iniciales y finales, genera alrededor de un 15 % de desperdicio en triángulos no reutilizables y exige una guillotina con tope angular fiable o una ingletadora para mantener exactamente los 45 grados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

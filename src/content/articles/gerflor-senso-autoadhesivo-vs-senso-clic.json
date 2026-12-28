@@ -1,0 +1,212 @@
+{
+  "id": 29,
+  "slug": "gerflor-senso-autoadhesivo-vs-senso-clic",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "suelos-vinilicos-spc",
+  "title": "Gerflor Senso Autoadhesivo vs Senso Clic: Cuál Comprar",
+  "metaDescription": "Diferencias técnicas entre Gerflor Senso Self-Adhesive (2 mm) y Senso Clic 30 (4 mm): preparación de base, capa de uso, resistencia y precio.",
+  "primaryKeyword": "gerflor senso autoadhesivo vs clic",
+  "secondaryKeywords": [
+    "diferencia gerflor senso adhesivo y clic",
+    "gerflor senso clic 30 opiniones",
+    "cual gerflor senso elegir"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre gerflor senso autoadhesivo vs clic",
+  "amazonBrandsModels": [
+    "Gerflor Senso Self-Adhesive",
+    "Gerflor Senso Clic 30"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Vinilo autoadhesivo vs Vinilo clic",
+    "thicknessOrSpec": "2,0 mm (0,20) vs 4,0 mm (0,30)",
+    "useCase": "Comparativa gama Gerflor Senso"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1360,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia entre Gerflor Senso Autoadhesivo y Senso Clic 30 va mucho más allá del sistema de montaje: el Autoadhesivo mide 2,0 mm con capa de uso de 0,20 mm (ideal para estancias de poco tránsito y suelos perfectamente lisos sin tocar puertas), mientras que el Senso Clic 30 sube a 4,0 mm con capa de 0,30 mm (Clase 23/31), admite juntas de baldosa sin telegrafiarlas y resiste mejor muebles, agua y uso intenso.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Gerflor Senso Self-Adhesive vs Gerflor Senso Clic 30",
+    "headers": [
+      "Parámetro",
+      "Gerflor Senso Self-Adhesive",
+      "Gerflor Senso Clic 30"
+    ],
+    "rows": [
+      [
+        "Sistema de instalación",
+        "Pegado directo (autoadhesivo)",
+        "Flotante machihembrado (clic)"
+      ],
+      [
+        "Espesor total",
+        "2,0 mm",
+        "4,0 mm"
+      ],
+      [
+        "Capa de desgaste (uso)",
+        "0,20 mm (Clase 22)",
+        "0,30 mm (Clase 23 / 31)"
+      ],
+      [
+        "Tolerancia a juntas de gres",
+        "Mala (hay que emplastecer juntas)",
+        "Buena (puentea juntas finas sin marcar)"
+      ],
+      [
+        "¿Obliga a cepillar puertas?",
+        "Casi nunca (solo 2 mm)",
+        "A veces sí (4 mm + posible base)"
+      ],
+      [
+        "Retirada futura / piso alquiler",
+        "Deja restos de cola en el suelo",
+        "Desmontable sin dañar el soporte"
+      ],
+      [
+        "Precio orientativo / m²",
+        "18 € – 25 € / m²",
+        "28 € – 36 € / m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gerflor Senso Self-Adhesive",
+      "badge": "Más Económico y Fino",
+      "bestFor": "Dormitorios, vestidores o despachos con suelo base ya liso donde no quieres cepillar puertas",
+      "priceRange": "18 € – 25 € / m²",
+      "keySpecs": [
+        "Espesor mínimo de 2,0 mm y capa de uso de 0,20 mm",
+        "Montaje directo pelando el papel trasero",
+        "Corte limpio con cúter sin herramientas eléctricas"
+      ],
+      "pros": [
+        "Cuesta entre 8 y 12 € menos por m² que el formato clic",
+        "Sus 2 mm pasan por debajo de casi cualquier puerta sin rebajar",
+        "Cero ruido de pisada hueca al quedar pegado al soporte"
+      ],
+      "cons": [
+        "Exige preparar e imprimar soportes porosos o con juntas de baldosa",
+        "Menor resistencia al desgaste continuo (0,20 mm)"
+      ],
+      "analysis": "Gerflor Senso Self-Adhesive es la puerta de entrada más práctica para renovar una habitación en una tarde sin sacar la cepilladora ni alquilar una guillotina. Al ir adherido directamente sobre el suelo existente, no suena hueco al caminar y mantiene la cota prácticamente intacta (2 mm). Eso sí, su gran debilidad es la exigencia previa: cualquier junta de baldosa de 3 mm, grano de cemento o grieta acaba calcándose en la superficie de PVC, y en soleras porosas requiere imprimación previa para que las esquinas no se levanten al cambiar la estación. Además, su capa de desgaste de 0,20 mm cumple en dormitorios, pero se queda justa para entradas, cocinas muy vividas o salones con mucho arrastre de sillas.",
+      "queryES": "Gerflor Senso Self-Adhesive",
+      "queryUS": "Gerflor Senso self adhesive vinyl"
+    },
+    {
+      "name": "Gerflor Senso Clic 30",
+      "badge": "Ganador en Durabilidad y Uso Mixto",
+      "bestFor": "Salones, pasillos, cocinas, baños y viviendas completas con niños o mascotas",
+      "priceRange": "28 € – 36 € / m²",
+      "keySpecs": [
+        "Espesor de 4,0 mm con sistema clic vertical",
+        "Capa de desgaste de 0,30 mm (Clase 23 doméstico intenso / 31 comercial)",
+        "Puentea pequeñas juntas de baldosa sin emplastecer"
+      ],
+      "pros": [
+        "Un 50 % más de capa de uso que el modelo autoadhesivo",
+        "No deja cola en el soporte y se puede levantar si te mudas",
+        "Mucha mayor estanqueidad frente a humedad en cocina y baño"
+      ],
+      "cons": [
+        "Precio por m² notablemente superior",
+        "Sus 4 mm pueden obligar a cepillar puertas muy ajustadas"
+      ],
+      "analysis": "Gerflor Senso Clic 30 es un pavimento flotante mucho más serio para reformas duraderas. Al duplicar el grosor total hasta los 4,0 mm y subir la capa de uso a 0,30 mm, pasa de una clasificación doméstica moderada (22) a doméstica intensa y comercial ligera (23/31). En obra real eso aporta dos ventajas inmediatas: primero, puedes instalarlo directamente sobre gres o terrazo antiguo con juntas normales sin tener que enlucir todo el suelo con pasta niveladora; segundo, al no depender de un adhesivo sensible al polvo o a la humedad residual, ofrece mucha más tranquilidad en cocinas, baños y pisos de alquiler donde algún día quieras retirarlo sin destrozar el suelo original. También se corta con cúter aplicando algo más de presión (o con guillotina tipo VLC 800 para ir rápido en viviendas enteras).",
+      "queryES": "Gerflor Senso Clic 30",
+      "queryUS": "Gerflor Senso Clic vinyl flooring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-suelo-real",
+      "heading": "Preparación del suelo existente: el coste oculto del autoadhesivo",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista el Gerflor Senso Self-Adhesive parece mucho más barato que el Senso Clic 30, pero conviene hacer números completos. Si tu suelo actual es cerámica con juntas de 3–4 mm, para poner el autoadhesivo necesitas comprar pasta niveladora de juntas e imprimación acrílica, además de invertir medio día en aplicarla y dejarla secar.",
+        "Con el Senso Clic 30, mientras el suelo esté plano (desniveles menores de 2 mm en 2 metros) y las juntas de la baldosa sean normales (< 4–5 mm de ancho y < 2 mm de profundidad), puedes colocarlo directamente encima sin emplastecer."
+      ]
+    },
+    {
+      "id": "capa-de-uso-020-vs-030",
+      "heading": "Capa de uso de 0,20 mm frente a 0,30 mm: cuántos años dura cada uno",
+      "level": 2,
+      "paragraphs": [
+        "En suelos vinílicos, la resistencia a arañazos, tacones y desgaste diario no la define el grosor total de la lama, sino el espesor de la película transparente superior (capa de uso). Pasar de 0,20 mm a 0,30 mm supone un incremento del 50 % en material protector.",
+        "Para un dormitorio secundario o un despacho tranquilo, 0,20 mm aguantan varios años sin problema. Para un salón-comedor con uso diario, pasillo de entrada o cocina familiar, los 0,30 mm del Senso Clic 30 marcan la diferencia entre un suelo que envejece con dignidad y uno que pierde el mate en las zonas de paso al tercer año."
+      ],
+      "bullets": [
+        "Senso Self-Adhesive (0,20 mm / Clase 22): dormitorios, vestidores, habitaciones de invitados.",
+        "Senso Clic 30 (0,30 mm / Clase 23-31): salones, pasillos, cocinas, baños y oficinas pequeñas."
+      ]
+    },
+    {
+      "id": "altura-puertas-y-desmontaje",
+      "heading": "Altura bajo las puertas y posibilidad de desmontarlo en pisos de alquiler",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes una puerta blindada de entrada con apenas 3 mm de holgura respecto al suelo y no quieres desmontarla para cepillarla, los 2 mm del Gerflor Senso Autoadhesivo son un salvavidas técnico.",
+        "Por otro lado, si vives de alquiler y has pactado dejar el piso tal como estaba al irte, el Senso Clic 30 gana sin discusión: al ser flotante, puedes desmontar las lamas al terminar el contrato sin dejar ni una gota de pegamento sobre el terrazo o parquet del propietario."
+      ],
+      "callout": {
+        "label": "Dato importante sobre bases en Senso Clic",
+        "text": "Si instalas Gerflor Senso Clic 30 sobre una manta aislante, usa exclusivamente una base de alta compresión específica para vinilo clic (400 kPa y máx. 1,5 mm); una espuma blanda normal rompería las lengüetas del clic."
+      }
+    },
+    {
+      "id": "comportamiento-humedad-banos-cocinas",
+      "heading": "Resistencia al agua en baños y cocinas: pegado vs machihembrado",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos están fabricados en PVC impermeable, pero se comportan distinto cuando cae agua de verdad. En el autoadhesivo, si el agua se cuela por una junta mal apretada y llega al pegamento, la esquina puede levantarse con el tiempo.",
+        "En el Senso Clic 30, las juntas machihembradas cierran con mucha más tensión mecánica y, si sellas el perímetro junto a la bañera o el zócalo de cocina con silicona neutra elástica, soporta perfectamente la humedad cotidiana de un cuarto de baño."
+      ]
+    },
+    {
+      "id": "veredicto-senso-autoadhesivo-vs-clic",
+      "heading": "Cuál comprar según tu vivienda y presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Elige Gerflor Senso Self-Adhesive si vas a renovar una habitación de poco uso sobre una base ya lisa (como otro vinilo, hormigón pulido o suelo porcelánico rectificado casi sin junta) y quieres gastar lo mínimo.",
+        "Elige Gerflor Senso Clic 30 si buscas un suelo para muchos años, vas a cubrir cerámica con juntas normales, instalas en cocina/baño o quieres un sistema flotante desmontable."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Pasos previos antes de pedir tus cajas de Gerflor Senso",
+    "paragraphs": [
+      "Mide la holgura inferior de todas las puertas de la estancia con un trozo de cartón de 4 mm: si pasa sin rozar, puedes optar por el Senso Clic 30 sin cepillar hojas. Revisa también si hay juntas de baldosa profundas que te obligarían a emplastecer en caso de elegir el autoadhesivo.",
+      "Introduce los metros cuadrados de tu estancia en la Calculadora de MiTarima.top añadiendo un 8 % de merma para obtener el número exacto de cajas y zócalo necesario."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Gerflor Senso Clic 30 necesita base aislante obligatoria debajo?",
+      "answer": "No es obligatoria sobre soportes perfectamente lisos, aunque usar una base específica para vinilo de 1,5 mm y 400 kPa mejora la atenuación acústica y suaviza pequeñas imperfecciones del suelo base."
+    },
+    {
+      "question": "¿Se cortan ambos modelos con cúter?",
+      "answer": "Sí, los dos pueden cortarse marcando la cara superior con cúter y regla metálica y doblando para partir. En el Clic 30 de 4 mm conviene dar dos o tres pasadas firmes (o usar una guillotina tipo Wolfcraft VLC 800 si haces muchos metros)."
+    },
+    {
+      "question": "¿Cuál resiste mejor las sillas de escritorio con ruedas?",
+      "answer": "El Gerflor Senso Clic 30 gracias a su capa de uso de 0,30 mm y su mayor rigidez estructural, aunque en ambos casos es recomendable poner una alfombrilla protectora de policarbonato bajo sillas de uso diario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "tendencias-suelos-laminados-vinilicos-roble-ultramate"
+  ]
+}

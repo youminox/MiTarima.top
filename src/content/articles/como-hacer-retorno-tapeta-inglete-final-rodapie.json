@@ -1,0 +1,162 @@
+{
+  "id": 236,
+  "slug": "como-hacer-retorno-tapeta-inglete-final-rodapie",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Cómo Hacer un Retorno a Inglete cuando un Rodapié Termina Libre",
+  "metaDescription": "Truco de carpintero con dos cortes a 45° para cerrar el canto crudo de un rodapié cuando acaba junto a un ventanal o media pared.",
+  "primaryKeyword": "como hacer retorno final rodapie inglete",
+  "secondaryKeywords": [
+    "rematar zocalo termina media pared",
+    "corte 45 retorno carpinteria",
+    "acabado profesional canto"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como hacer retorno final rodapie inglete con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Rodapiés MDF, Madera Maciza y PVC",
+    "thicknessOrSpec": "Doble corte 45° + Tapeta triangular encolada",
+    "useCase": "Cerrar cantos vistos junto a ventanales, armarios o peldaños"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-26",
+  "publishedAt": "2027-03-26",
+  "updatedAt": "2027-03-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para no dejar visto el canto crudo de MDF o madera cuando un rodapié termina libre junto a un ventanal, un armario o una media pared, haz un retorno a inglete: corta el extremo del rodapié a 45° hacia atrás (creando un bisel oculto), corta una pequeña tapeta triangular a 45° del sobrante con la cara decorativa hacia fuera y pégala con cola blanca o cianoacrilato. Así el perfil gira 90° contra la pared con acabado de fábrica.",
+  "comparisonTable": {
+    "caption": "Formas de rematar un rodapié que termina libre y cuál ofrece mejor acabado",
+    "headers": [
+      "Tipo de remate final",
+      "Aspecto visual",
+      "Dificultad y herramienta",
+      "Durabilidad frente a golpes"
+    ],
+    "rows": [
+      [
+        "Retorno a inglete 45° (tapeta cerrada)",
+        "Excelente: continúa el lacado y la moldura hasta la pared",
+        "Media: ingletadora o caja de ingletes + cola",
+        "Muy alta si se encola bien la arista"
+      ],
+      [
+        "Corte recto a 90° pintado a mano",
+        "Mediocre: se nota el poro del MDF o madera cortada",
+        "Muy baja: cualquier sierra",
+        "Media (absorbe humedad si se friega)"
+      ],
+      [
+        "Tapón terminal plástico de fabricante",
+        "Correcto en rodapiés PVC",
+        "Muy baja: encaja a presión",
+        "Alta (solo disponible en ciertos modelos PVC)"
+      ],
+      [
+        "Corte chaflán 45° hacia la pared (sin tapeta)",
+        "Aceptable solo en perfiles muy finos (< 10 mm)",
+        "Baja: un solo corte a 45°",
+        "Alta, pero deja junta abierta si no se sella"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pattex SP101 Polímero MS",
+      "badge": "Fijación sin Clavos",
+      "bestFor": "Pegar el rodapié a la pared y sellar discretamente el encuentro del retorno contra el tabique",
+      "priceRange": "9 € – 14 € (cartucho 280 ml)",
+      "keySpecs": [
+        "Adhesivo elástico de polímero MS con alto agarre inicial",
+        "Pintable y resistente a la humedad en encuentros con ventanales",
+        "Disponible en blanco puro y otros colores para disimular juntas"
+      ],
+      "pros": [
+        "Sujeta el rodapié con firmeza sin tener que clavar ni tapar agujeros",
+        "Permite rellenar mínimas holguras contra paredes ligeramente desplomadas"
+      ],
+      "cons": [
+        "Para unir las dos caras del inglete de 45° es más limpio usar cianoacrilato con activador o cola blanca"
+      ],
+      "analysis": "Cuando ejecutas un retorno a inglete junto a un ventanal o una puerta corredera, la pieza final del rodapié queda muy expuesta a golpes de aspiradora o calzado. Pegar todo ese tramo final de rodapié con Pattex SP101 garantiza que la pieza no ceda ni se despegue con los cambios térmicos del ventanal, y su versión en blanco permite rematar limpiamente cualquier milímetro de irregularidad entre el retorno y la pared.",
+      "queryES": "Pattex SP101 adhesivo montaje blanco",
+      "queryUS": "MS polymer construction adhesive white"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-dejar-canto-crudo",
+      "heading": "Por qué nunca debes dejar el canto cortado de MDF a la vista",
+      "level": 2,
+      "paragraphs": [
+        "Los rodapiés modernos suelen estar fabricados en MDF hidrófugo recubierto de papel melamínico o laca blanca. Cuando haces un corte recto de 90° al final de un muro o junto a una cristalera fija, queda expuesto el interior marrón del tablero de fibras.",
+        "Aunque intentes pintarlo con pincel y esmalte blanco, el canto poroso del MDF absorbe la pintura de forma distinta a la cara frontal, dejando una marca mate y rugosa que delata una instalación chapucera. Además, ese poro abierto es el primer punto por donde entra humedad si pasa la fregona."
+      ]
+    },
+    {
+      "id": "paso-a-paso-retorno-45",
+      "heading": "Paso a paso: cómo cortar y pegar el retorno a inglete perfecto",
+      "level": 2,
+      "paragraphs": [
+        "La técnica del retorno consiste en engañar al ojo cerrando el canto con un trocito de la misma cara lacada del rodapié. Para hacerlo con seguridad sin acercar demasiado los dedos al disco de la ingletadora, corta siempre la pieza pequeña a partir de un sobrante largo antes de separarla.",
+        "Sigue esta secuencia exacta de carpintero:"
+      ],
+      "bullets": [
+        "1. Mide el rodapié principal desde la esquina anterior hasta el punto exacto donde debe terminar y marca la cara vista.",
+        "2. Realiza un corte vertical a 45° hacia atrás (de forma que la cara vista quede más larga que la trasera apoyada en la pared).",
+        "3. Toma un retal sobrante de rodapié (de al menos 30 cm para sujetarlo con seguridad) y córtale el extremo a 45° en el sentido complementario (formando una esquina exterior).",
+        "4. Desde esa punta, corta recto a 90° a una distancia igual al grosor del rodapié (normalmente 12 a 15 mm) para obtener la tapeta triangular.",
+        "5. Aplica cianoacrilato con activador o cola rápida en el inglete, alinea perfectamente el borde superior lacado y sujeta 15 segundos con cinta de carrocero."
+      ],
+      "callout": {
+        "label": "Truco de seguridad con la sierra",
+        "text": "Nunca sujetes con la mano una pieza de 15 mm dentro de una ingletadora eléctrica para hacer el segundo corte. Usa una caja de ingletes manual o un listón empujador de madera para mantener los dedos lejos del disco."
+      }
+    },
+    {
+      "id": "cuando-usar-chaflan-simple",
+      "heading": "Alternativa rápida: el corte en chaflán invertido",
+      "level": 2,
+      "paragraphs": [
+        "Si el rodapié termina justo contra una jamba de puerta más fina que el propio zócalo (un caso muy habitual cuando pones rodapiés de 15 mm de grosor y el tapajuntas de la puerta mide 10 mm), un retorno completo puede quedar demasiado voluminoso.",
+        "En ese caso concreto se recurre al corte en chaflán o bisel de 45° hacia fuera o hacia atrás, lijando suavemente la arista y sellando con masilla acrílica pintable del mismo color antes de dar un retoque de laca."
+      ]
+    },
+    {
+      "id": "calculo-material-sobrante",
+      "heading": "Reserva material extra para retornos y esquinas",
+      "level": 2,
+      "paragraphs": [
+        "Cada retorno a inglete consume un pequeño tramo adicional por el ancho de la hoja de sierra y el doble corte a 45°. Aunque parezca poco, en pisos con varios ventanales, pilares y armarios empotrados conviene sumar un 10 % extra sobre el perímetro neto.",
+        "Antes de comprar las tiras de rodapié y las cajas de tarima, puedes verificar tus metros lineales y superficies totales en la Calculadora de MiTarima.top para no quedarte a falta de una sola tira para el último remate."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede hacer un retorno a inglete con rodapié de PVC?",
+      "answer": "Sí, exactamente igual. En rodapiés de PVC blanco macizo o espumado, el retorno queda impecable pegándolo con cianoacrilato (pegamento instantáneo en gel) o adhesivo específico para PVC rígido."
+    },
+    {
+      "question": "¿Qué hago si mi rodapié tiene moldura curva en la parte superior?",
+      "answer": "El retorno a inglete es precisamente la mejor solución para rodapiés con moldura superior (pecho paloma, biselado o fresado), porque la tapeta de 45° reproduce exactamente la curva de la moldura girando hacia la pared."
+    },
+    {
+      "question": "¿Con qué masilla disimulo la línea fina del inglete si queda un milímetro abierto?",
+      "answer": "Usa masilla acrílica pintable blanca o cera blanda del tono del rodapié (en madera o roble). Aplícala con el dedo húmedo y retira el exceso al instante antes de que seque."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

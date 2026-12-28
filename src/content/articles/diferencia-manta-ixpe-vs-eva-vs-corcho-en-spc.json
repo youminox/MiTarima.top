@@ -1,0 +1,174 @@
+{
+  "id": 162,
+  "slug": "diferencia-manta-ixpe-vs-eva-vs-corcho-en-spc",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Base Integrada IXPE vs EVA vs Corcho en Suelos Vinílicos SPC",
+  "metaDescription": "Diferencias de celda cerrada, resistencia al agua, absorción acústica y recuperación tras peso entre las tres bases pegadas de fábrica.",
+  "primaryKeyword": "manta ixpe vs eva suelo vinilico spc",
+  "secondaryKeywords": [
+    "ventajas base ixpe integrada",
+    "por que falla eva barata",
+    "corcho integrado en vinilo"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder manta ixpe vs eva suelo vinilico spc con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Suelos Vinílicos SPC con Base Integrada",
+    "thicknessOrSpec": "IXPE 1-1.5 mm | EVA baja densidad | Corcho 1-1.5 mm",
+    "useCase": "Aislamiento acústico y protección de clics sin manta extra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En suelos vinílicos SPC con base adherida de fábrica, la espuma IXPE (polietileno reticulado irradiado) es la opción técnica más equilibrada: su estructura de celda cerrada no absorbe agua, resiste compresiones superiores a 250-400 kPa sin aplastarse y reduce entre 18 y 21 dB el ruido de impacto. La EVA económica tiende a perder memoria elástica con el peso de muebles y la humedad, mientras que el corcho destaca en aislamiento térmico pero exige barrera de vapor en soleras húmedas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las tres bases integradas más habituales en lamas SPC",
+    "headers": [
+      "Parámetro técnico",
+      "Espuma IXPE (1-1.5 mm)",
+      "Espuma EVA estándar (1-1.5 mm)",
+      "Corcho natural integrado (1-1.5 mm)"
+    ],
+    "rows": [
+      [
+        "Estructura celular",
+        "Celda cerrada reticulada",
+        "Celda semicerrada / variable",
+        "Células vegetales suberinas"
+      ],
+      [
+        "Resistencia al agua / moho",
+        "100 % impermeable (no pudre)",
+        "Baja-media (puede degradarse)",
+        "Sensible a humedad continua"
+      ],
+      [
+        "Reducción ruido impacto (ΔLw)",
+        "18 – 21 dB",
+        "14 – 17 dB",
+        "16 – 19 dB"
+      ],
+      [
+        "Recuperación tras peso",
+        "Muy alta (sin hundimiento)",
+        "Media-baja (se comprime)",
+        "Alta en alta densidad"
+      ],
+      [
+        "Apta suelo radiante",
+        "Sí (R ≈ 0,02-0,03 m²K/W)",
+        "Sí, pero envejece antes",
+        "Sí (R ≈ 0,03-0,04 m²K/W)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec Vinyl Click 1.5 mm",
+      "badge": "Si tu SPC viene sin base",
+      "bestFor": "Suelos vinílicos SPC sin manta pegada que requieren alta resistencia a compresión",
+      "priceRange": "55 € – 75 € (rollo 8 m²)",
+      "keySpecs": [
+        "Resistencia a compresión CS > 400 kPa para proteger clics de SPC",
+        "Atenuación acústica de hasta 21 dB y conductividad óptima para suelo radiante",
+        "Espesor calibrado de 1,5 mm sin efecto esponja"
+      ],
+      "pros": [
+        "Evita roturas de lengüetas en suelos SPC de 4-5 mm",
+        "Baja resistencia térmica (0,004 m²K/W), ideal para calefacción radiante"
+      ],
+      "cons": [
+        "No debe colocarse nunca debajo de un SPC que ya traiga IXPE, EVA o corcho pegado"
+      ],
+      "analysis": "Si compras lamas SPC desnudas (sin base integrada en el reverso), necesitas una manta independiente de ultra alta densidad como la Arbiton Multiprotec Vinyl Click de 1,5 mm. Su núcleo mineral de poliuretano alcanza más de 400 kPa de resistencia a la compresión, un requisito indispensable para que el sistema de clic del vinilo rígido no flexe ni se parta al pisar cerca de las juntas o apoyar muebles pesados.",
+      "queryES": "Arbiton Multiprotec Vinyl Click 1.5 mm",
+      "queryUS": "underlayment for luxury vinyl plank rigid core"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-ixpe-y-por-que-domina-el-mercado",
+      "heading": "Qué es la base IXPE y por qué domina en los SPC de gama media-alta",
+      "level": 2,
+      "paragraphs": [
+        "El IXPE (Irradiated Cross-Linked Polyethylene) es una espuma de polietileno reticulado mediante radiación electrónica. Este proceso crea una red de microceldas completamente cerradas, uniformes y con una piel superficial lisa. A diferencia de las espumas convencionales de embalaje, el IXPE mantiene su espesor original de 1 o 1,5 mm tras años soportando sofás, islas de cocina o sillas de oficina.",
+        "Al ser de celda cerrada e hidrófugo, no absorbe ni una gota de agua si ocurre una fuga en el lavavajillas o en el plato de ducha. Esto resulta determinante en baños y cocinas: incluso si se filtra agua por una junta perimetral sin sellar, la base IXPE no se hincha, no genera mal olor ni sirve de sustrato para hongos bajo las lamas."
+      ],
+      "bullets": [
+        "Densidad habitual entre 85 y 100 kg/m³, suficiente para sostener clics finos de 4-5 mm.",
+        "Atenuación acústica certificada entre 18 y 21 dB según norma ISO 10140.",
+        "Estabilidad dimensional intacta frente a ciclos térmicos de suelo radiante (hasta 27 °C en superficie)."
+      ]
+    },
+    {
+      "id": "por-que-falla-la-eva-barata",
+      "heading": "Por qué falla la espuma EVA barata con el paso de los meses",
+      "level": 2,
+      "paragraphs": [
+        "La espuma EVA (etileno-acetato de vinilo) de bajo coste se utiliza todavía en muchos suelos SPC promocionales para abaratar el metro cuadrado. Visualmente se parece al IXPE, aunque suele tener un poro más abierto, tacto ligeramente más gomoso y menor densidad real. Su principal problema técnico es la pérdida de memoria elástica bajo carga estática.",
+        "Cuando colocas una librería pesada o un frigorífico sobre un SPC con EVA blanda, la base cede unas décimas de milímetro de forma permanente. Alrededor de las patas, las lamas quedan trabajando en voladizo y el mecanismo de clic (especialmente en juntas cortas de 4 mm) acaba fatigándose y abriendo microfisuras o crujidos al caminar cerca."
+      ],
+      "callout": {
+        "label": "Prueba rápida en tienda",
+        "text": "Presiona con fuerza la uña sobre la base trasera de la muestra: en el IXPE de alta densidad la marca recupera casi al instante; en la EVA blanda queda un surco hundido durante varios segundos."
+      }
+    },
+    {
+      "id": "corcho-integrado-ventajas-y-cuidados",
+      "heading": "Corcho natural integrado: confort térmico frente a riesgo de humedad",
+      "level": 2,
+      "paragraphs": [
+        "Algunos fabricantes europeos apuestan por laminar una capa de corcho portugués de 1 a 1,5 mm en el reverso del SPC. Como material natural renovable, el corcho ofrece una sensación acústica muy cálida (menos sonido hueco) y una resistencia a la compresión notable si el aglomerado supera los 200 kg/m³.",
+        "No obstante, el corcho es un material orgánico poroso. Si instalas un SPC con corcho integrado directamente sobre una solera de cemento en planta baja o en un baño sin lámina barrera de vapor previa (film de polietileno de 0,2 mm), la humedad capilar ascendente puede oscurecer el corcho y provocar abombamientos o olor a humedad."
+      ]
+    },
+    {
+      "id": "regla-de-oro-nunca-duplicar-manta",
+      "heading": "Por qué nunca debes poner otra manta debajo de un SPC con base integrada",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más costosos en obra es comprar un suelo SPC con base IXPE pegada y añadir debajo una manta de foam o XPS pensando que aislará el doble. En realidad ocurre justo lo contrario: al sumar dos capas elásticas, el suelo adquiere un efecto colchón excesivo que permite que las juntas de clic flexen más de 0,5 mm en cada pisada.",
+        "Todos los fabricantes anulan la garantía si detectan doble base bajo el SPC. Si te preocupa el ruido o la humedad de la solera en planta baja, lo único permitido bajo un SPC con base integrada es un film plástico barrera de vapor ultrafino (0,15-0,20 mm), sin espesor compresible. Y antes de pedir material, recuerda calcular exactamente tus metros más un 8-10 % de merma con la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "como-elegir-segun-estancia",
+      "heading": "Qué base integrada elegir según el tipo de vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Para baños, cocinas, locales comerciales o viviendas con mascotas, la base IXPE integrada de 1 a 1,5 mm es la elección más segura por su impermeabilidad total y estabilidad mecánica. En dormitorios y salones secos sobre forjados altos sin problemas de humedad, tanto el IXPE como el corcho de alta densidad ofrecen un confort excelente.",
+        "Evita en lo posible las ofertas de SPC con base EVA sin especificar densidad o ensayo de compresión (valor CS ≥ 250 kPa), especialmente si el tablero rígido tiene menos de 4,5 mm de núcleo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede despegar la base IXPE de una lama SPC para cambiarla?",
+      "answer": "No es recomendable ni práctico. Viene termofusionada o encolada industrialmente con adhesivo de alta cohesión; intentar arrancarla deja restos irregulares que impedirían que la lama asiente plana sobre el soporte."
+    },
+    {
+      "question": "¿Cuántos decibelios reduce realmente el IXPE de 1,5 mm en un piso?",
+      "answer": "En ensayos de laboratorio sobre forjado de hormigón, un SPC de 5 mm con IXPE de 1,5 mm suele certificar entre 18 y 21 dB de reducción de ruido de impacto (ΔLw), suficiente para cumplir la normativa acústica habitual en comunidades de vecinos."
+    },
+    {
+      "question": "¿Puedo instalar SPC con base de corcho en un cuarto de baño?",
+      "answer": "Solo si el fabricante lo autoriza expresamente en su ficha técnica y sellas todo el perímetro con silicona neutra antifúngica. En baños con duchas a ras de suelo o riesgo de fugas frecuentes, el IXPE sigue siendo mucho más seguro que el corcho."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

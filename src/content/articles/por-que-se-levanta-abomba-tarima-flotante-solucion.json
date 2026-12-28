@@ -1,0 +1,166 @@
+{
+  "id": 58,
+  "slug": "por-que-se-levanta-abomba-tarima-flotante-solucion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Por Qué se Levanta o Abomba la Tarima y Cómo Arreglarlo",
+  "metaDescription": "Cómo distinguir si el abombamiento es por tope contra la pared (solucionable cortando 10 mm bajo el rodapié) o por fuga de agua oculta.",
+  "primaryKeyword": "por que se levanta tarima flotante solucion",
+  "secondaryKeywords": [
+    "arreglar tarima abombada sin desmontar",
+    "falta junta dilatacion pared",
+    "cortar borde con multiherramienta"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder por que se levanta tarima flotante solucion con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Diagnóstico de Tarima Abombada",
+    "thicknessOrSpec": "Tope mecánico vs Fuga de agua",
+    "useCase": "Reparación sin desmontar todo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tarima flotante se levanta o abomba por dos causas principales: falta de junta de dilatación perimetral (topa contra una pared, tubo o marco y forma una ola hueca en el centro) o una fuga de agua oculta que hincha el tablero HDF por los cantos. Si es por tope mecánico, puedes solucionarlo sin desmontar el suelo retirando el rodapié y recortando 10 mm del borde con una multiherramienta oscilante.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido para distinguir un abombamiento por dilatación frente a humedad",
+    "headers": [
+      "Síntoma observable",
+      "Causa: Falta de dilatación (tope)",
+      "Causa: Agua / Fuga / Humedad solera",
+      "Solución técnica"
+    ],
+    "rows": [
+      [
+        "Aspecto de las juntas",
+        "Juntas cerradas a presión; ola ancha hueca",
+        "Cantos de las lamas hinchados y abiertos en V",
+        "Tope: liberar 10 mm / Agua: secar y sustituir"
+      ],
+      [
+        "Temperatura / Olor / Manchas",
+        "Tablero seco, sin manchas oscuras ni moho",
+        "Bordes oscurecidos, olor húmedo o zócalo bufado",
+        "Revisar tuberías, radiador o terraza contigua"
+      ],
+      [
+        "Ubicación típica",
+        "Centro del salón, pasillos largos o pasos de puerta",
+        "Junto a baño, cocina, nevera, radiador o balcón",
+        "Medir humedad con higrómetro de pines"
+      ],
+      [
+        "¿Se puede salvar la tarima?",
+        "Sí, en el 90 % de los casos sin desmontar",
+        "Solo si se seca rápido y el HDF no se deformó",
+        "Cortar borde bajo rodapié o cambiar lamas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch PMF 220 CE Multiherramienta Oscilante + Hoja Inmersión",
+      "badge": "Reparación sin Desmontar",
+      "bestFor": "Recortar por inmersión 10 mm de la tarima que choca contra la pared debajo del rodapié",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Corte por inmersión recto y controlado pegado a la pared",
+        "Control de profundidad para no dañar la base aislante ni cables bajos",
+        "Hoja bimetálica resistente a tableros HDF de alta densidad y clics"
+      ],
+      "pros": [
+        "Permite liberar un suelo abombado por dilatación en menos de 1 hora sin sacar muebles",
+        "Sirve también para rebajar el propio paso de puerta si ahí está el bloqueo"
+      ],
+      "cons": [
+        "Requiere retirar previamente el rodapié de la pared afectada con cuidado",
+        "Si hay tubos de agua debajo del borde hay que ajustar el tope de profundidad"
+      ],
+      "analysis": "Cuando una tarima se levanta formando una burbuja en mitad del salón por haber topado contra el tabique, desmontar media casa es el último recurso. Con una multiherramienta oscilante como la Bosch PMF 220 CE equipada con hoja de corte por inmersión, basta retirar el rodapié del lado afectado y recortar una tira de 10 mm a lo largo del borde bloqueado para que todo el paño libere la tensión y vuelva a asentarse plano sobre la solera.",
+      "queryES": "Bosch PMF 220 CE multiherramienta oscilante",
+      "queryUS": "Bosch oscillating plunge cut multi-tool"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-como-saber-si-es-por-dilatacion-o-por-agua",
+      "heading": "Diagnóstico en 2 minutos: ¿es por falta de dilatación o por una fuga?",
+      "level": 2,
+      "paragraphs": [
+        "Antes de levantar nada, observa el estado exacto de las uniones en la zona levantada. Cuando el problema es mecánico (falta de junta de dilatación, un mueble demasiado pesado clavando el suelo o un paso de puerta bloqueado), las tablas se levantan en bloque formando una loma suave que cede ligeramente al pisarla, pero los cantos del laminado siguen lisos y secos.",
+        "En cambio, si el abombamiento se debe a agua derramada, condensación o una fuga lenta bajo el suelo (lavavajillas, manguito de radiador, plato de ducha), verás que los bordes de las juntas se hinchan hacia arriba creando aristas afiladas (efecto «tejado»), el papel decorativo puede oscurecerse y la zona está fría o húmeda al tacto."
+      ]
+    },
+    {
+      "id": "como-arreglar-tarima-abombada-por-tope-sin-desmontar",
+      "heading": "Cómo arreglar una tarima abombada por tope sin desmontar el suelo",
+      "level": 2,
+      "paragraphs": [
+        "Si confirmaste que el suelo está seco y se ha levantado por compresión, retira con una espátula ancha los rodapiés de las paredes perpendiculares a la dirección de la ola. Inspecciona el hueco perimetral: casi siempre descubrirás un tramo donde la lama está apretada a cero contra el yeso, una cuña olvidada o un tubo de radiador.",
+        "Con una multiherramienta oscilante (ajustada a la profundidad exacta del espesor de la lama para no cortar la barrera de vapor), recorta una franja de 10 mm paralela a la pared en todo el tramo que hace tope. En suelos muy grandes, revisa también debajo de las puertas de paso: a menudo hace falta cortar una junta transversal con la multiherramienta e instalar un perfil de transición en T para dividir dos estancias."
+      ],
+      "callout": {
+        "label": "Ayuda para que baje la ola",
+        "text": "Una vez liberado el borde de 10 mm, coloca algo de peso repartido (cajas de libros o garrafas sobre un cartón) encima de la zona abombada durante 24–48 horas para ayudar a que las lamas recuperen su asiento plano."
+      }
+    },
+    {
+      "id": "que-hacer-si-el-abombamiento-es-por-humedad-o-fuga",
+      "heading": "Qué hacer si el problema es humedad ascendente o fuga de agua",
+      "level": 2,
+      "paragraphs": [
+        "Si los cantos del laminado HDF están hinchados y deformados por agua, recortar el borde contra la pared no lo solucionará porque la fibra de madera ya ha roto su estructura interna al absorber humedad. Lo primero es localizar y reparar la fuga, o comprobar si falta la barrera de vapor de 200 micras sobre una solera húmeda.",
+        "Desmonta las filas afectadas hasta llegar a la zona seca, deja ventilar y secar la solera con deshumidificador hasta que la humedad baje del 2,0 % CM, y sustituye las tablas dañadas por piezas nuevas de tus cajas de repuesto. Si no te quedan cajas de reserva, revisa cuánto material extra necesitas en la Calculadora de MiTarima.top."
+      ],
+      "bullets": [
+        "Revisa también si un armario empotrado pesado o una isla de cocina están atornillados encima del suelo flotante.",
+        "Comprueba que el rodapié no haya sido pegado o clavado a la tarima en lugar de a la pared.",
+        "En vinílico SPC abombado bajo un ventanal, revisa si el sol directo superó los 45 °C y amplía la junta a 8 mm."
+      ]
+    },
+    {
+      "id": "como-prevenir-que-vuelva-a-levantarse-en-el-futuro",
+      "heading": "Cómo evitar que vuelva a abombarse tras la reparación",
+      "level": 2,
+      "paragraphs": [
+        "Tras liberar el perímetro, vuelve a fijar los rodapiés exclusivamente a la pared vertical sin dejar caer adhesivo sobre la tarima. Mantén la humedad relativa de la vivienda entre el 40 % y el 65 % durante todo el año y respeta siempre los límites continuos de 8–10 metros con perfiles de dilatación en pasos de puerta."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Orden lógico de actuación ante un suelo levantado",
+    "paragraphs": [
+      "Primero toca y observa las juntas (¿cantos hinchados o solo ola seca?); segundo retira el rodapié de las paredes opuestas a la ola para buscar dónde choca; tercero libera 10 mm con multiherramienta o instala un perfil de transición si el paño supera los 8–10 metros.",
+      "Solo desmonta el suelo si hay agua debajo o si las pestañas del clic han partido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Si pongo peso encima de la tarima abombada volverá a su sitio sin cortar nada?",
+      "answer": "No. Mientras el perímetro siga haciendo tope contra la pared o un tubo, la fuerza de expansión es enorme y el suelo volverá a levantarse en cuanto retires el peso."
+    },
+    {
+      "question": "¿Puedo cortar el borde de la tarima con una sierra circular pegada a la pared?",
+      "answer": "La sierra circular normal no llega a los últimos 3–4 cm junto al tabique. Para cortar a ras bajo el rodapié necesitas una multiherramienta oscilante o una sierra de calar de mano en zonas abiertas."
+    },
+    {
+      "question": "¿Un suelo vinílico SPC también se puede abombar?",
+      "answer": "Sí, si se instala sin junta perimetral (mínimo 5–6 mm) y recibe sol directo intenso que dilata las lamas por calor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

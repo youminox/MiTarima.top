@@ -1,0 +1,245 @@
+{
+  "id": 283,
+  "slug": "rotuladores-masillas-aranazos-suelo-laminado",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Rotuladores y Masillas para Arañazos Superficiales en Tarima",
+  "metaDescription": "Cuándo basta un rotulador de retoque o una masilla blanda frente a cuándo necesitas cera dura fundida con calor para reparar tu piso.",
+  "primaryKeyword": "rotuladores masillas aranazos suelo laminado",
+  "secondaryKeywords": [
+    "quitar rayones superficiales tarima",
+    "marcadores cera blanda madera",
+    "edding 8900 ceys"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre rotuladores masillas aranazos suelo laminado",
+  "amazonBrandsModels": [
+    "Edding 8900 Marcador Madera",
+    "Ceys Masilla Reparadora Madera",
+    "Liberon Cera Blanda"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Suelo Laminado, Parquet Barnizado y Vinílico",
+    "thicknessOrSpec": "Tinta pigmentada / Cera blanda / Masilla acrílica",
+    "useCase": "Disimular rayones superficiales y pequeños desconchados sin obras"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1320,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para arañazos superficiales donde solo se ha perdido el color sin hundimiento físico, un rotulador de retoque como el Edding 8900 oculta la marca en segundos. Si el rayón tiene surco ligero (0,5 a 1 mm) en una zona de bajo tránsito, la cera blanda Liberon rellena el hueco en frío. En cambio, para golpes profundos en suelo laminado con tablero HDF a la vista, necesitas masilla reparadora o cera dura fundida con calor.",
+  "comparisonTable": {
+    "caption": "Comparativa de soluciones rápidas para arañazos y marcas en tarima y parquet",
+    "headers": [
+      "Producto",
+      "Formato",
+      "Profundidad de daño ideal",
+      "Resistencia al fregado / paso",
+      "Dificultad de uso"
+    ],
+    "rows": [
+      [
+        "Edding 8900 Marcador Madera",
+        "Rotulador laca pigmentada",
+        "Arañazos superficiales sin surco (< 0,2 mm)",
+        "Alta (tinta resistente al agua y roce)",
+        "Muy fácil (aplicar y limpiar exceso)"
+      ],
+      [
+        "Liberon Cera Blanda (Bâton)",
+        "Barra de cera moldeable en frío",
+        "Surcos y grietas leves (0,3 – 1,5 mm)",
+        "Media (puede ablandarse con calor o fregado intenso)",
+        "Fácil (frotar y retirar sobrante)"
+      ],
+      [
+        "Ceys Masilla Reparadora Madera",
+        "Pasta acrílica en tubo",
+        "Desconchados y huecos > 1,5 mm",
+        "Alta tras secado (lijable y barnizable)",
+        "Media (requiere espátula y secado)"
+      ],
+      [
+        "Kit Reparación Cera Dura (Edding 8902 / Picobello)",
+        "Cera dura fundida con soldador",
+        "Golpes profundos y bordes levantados",
+        "Muy alta (equivalente al suelo original)",
+        "Media-Alta (exige fundidor térmico)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Edding 8900 Marcador para Madera",
+      "badge": "Mejor para Rayones Leves",
+      "bestFor": "Disimular rayones blancos en laminados oscuros, roces de sillas y juntas desgastadas sin hundimiento",
+      "priceRange": "5 € – 8 € (unidad) / 28 € – 38 € (pack colores)",
+      "keySpecs": [
+        "Tinta lacada opaca resistente al agua y a productos de limpieza neutros",
+        "Punta redonda de 1,5 a 2 mm para trazar vetas finas con precisión",
+        "Disponible en más de 12 tonos de madera (roble, haya, nogal, cerezo, wengué)"
+      ],
+      "pros": [
+        "Aplicación instantánea sin tiempo de espera ni herramientas adicionales",
+        "No se borra al pasar la mopa húmeda una vez seco (3 minutos)",
+        "Permite dibujar líneas finas imitando la veta natural de la lama"
+      ],
+      "cons": [
+        "No rellena volumen: si el arañazo es profundo seguirá viéndose la hendidura a contraluz",
+        "Sobre laminados muy brillantes puede quedar un trazo ligeramente más mate"
+      ],
+      "analysis": "El Edding 8900 es el recurso más rápido cuando una silla sin fieltro deja un trazo blanquecino sobre un laminado color roble o nogal. A diferencia de los rotuladores escolares o permanentes convencionales que amarillean o desaparecen al primer fregado, su tinta está formulada como una laca pigmentada cubriente. El truco de instalador para que no se note el retoque consiste en elegir un tono ligeramente más claro que la base de la lama, trazar el arañazo y pasar inmediatamente un paño seco por encima para difuminar los bordes. Si el suelo tiene veta marcada, puedes combinar dos tonos para replicar las aguas de la madera.",
+      "queryES": "Edding 8900 marcador madera suelos",
+      "queryUS": "Edding 8900 furniture marker wood"
+    },
+    {
+      "name": "Liberon Cera Blanda en Barra",
+      "badge": "Mejor Relleno en Frío",
+      "bestFor": "Rellenar pequeños surcos de uñas de perro, marcas de tacón o uniones ligeramente abiertas en parquet y rodapiés",
+      "priceRange": "7 € – 11 € (barra) / 18 € – 25 € (set)",
+      "keySpecs": [
+        "Cera natural y mineral moldeable a temperatura ambiente con los dedos o espátula",
+        "No merma ni se agrieta tras la aplicación",
+        "Compatible con acabados encerados, aceitados y barnizados"
+      ],
+      "pros": [
+        "Rellena el surco físico sin necesitar fundidor eléctrico ni calor",
+        "Se pueden mezclar dos barras amasándolas con los dedos para sacar el color exacto",
+        "Muy útil también para tapar cabezas de clavos en rodapiés de madera"
+      ],
+      "cons": [
+        "En zonas de mucho roce (pasillos o sillas de oficina) termina desgastándose con los meses",
+        "Atrae ligeramente el polvo si no se pule bien el sobrante con un trapo seco"
+      ],
+      "analysis": "Cuando un arañazo ya tiene profundidad suficiente como para engancharse la uña, el rotulador se queda corto porque la luz sigue delatando el surco. La cera blanda de Liberon soluciona ese punto intermedio sin tener que sacar un soldador de cera dura. Basta con frotar la barra perpendicularmente al rayón para embutir la cera, apretar con una espátula de plástico y retirar el exceso con un paño de algodón frotando en círculo para dar lustre. Es especialmente agradecida en parquet natural aceitado o encerado y en esquinas de rodapiés donde un golpe ha dejado una muesca limpia.",
+      "queryES": "Liberon cera blanda reparadora madera",
+      "queryUS": "Liberon wax filler stick wood"
+    },
+    {
+      "name": "Ceys Masilla Reparadora Madera",
+      "badge": "Mejor para Huecos Profundos",
+      "bestFor": "Reparar desconchados profundos donde asoma el tablero HDF, astillados en bordes o grietas en parquet",
+      "priceRange": "6 € – 10 € (tubo 125 g)",
+      "keySpecs": [
+        "Pasta acrílica al agua con serrín de madera y resinas de alta adherencia",
+        "Secado rápido al tacto en 1–2 horas (lijable a las 4–6 horas)",
+        "Admite tinte, barniz, cera o rotulador de retoque encima"
+      ],
+      "pros": [
+        "Dureza muy superior a la cera blanda una vez curada por completo",
+        "No se ablanda con el calor de la calefacción ni con el sol directo en ventanales",
+        "Excelente agarre en esquinas rotas de lamas o marcos de puerta"
+      ],
+      "cons": [
+        "Al secar puede oscurecer o aclarar un punto respecto al color húmedo; requiere prueba previa",
+        "Si se lija en un suelo laminado sin cuidado se puede dañar la capa decorativa alrededor"
+      ],
+      "analysis": "La Masilla Reparadora de Ceys juega en otra liga: es una pasta estructural pensada para reconstruir material perdido. En suelos de parquet macizo o multicapa, funciona de maravilla para tapar grietas entre tablillas o golpes profundos antes de aplicar una mano de barniz local. En suelo laminado también sirve si un objeto pesado ha arrancado un trozo de melamina dejando el HDF marrón al descubierto, aunque exige aplicar cinta de carrocero pegada al borde del golpe para no manchar ni lijar la superficie intacta del laminado alrededor.",
+      "queryES": "Ceys masilla reparadora madera colores",
+      "queryUS": "wood filler putty tube scratch repair"
+    },
+    {
+      "name": "Kits Mixtos de Rotuladores + Barras de Cera (12–17 piezas)",
+      "badge": "Mejor Pack Doméstico",
+      "bestFor": "Viviendas con distintos tonos de madera (suelo, puertas, muebles y rodapiés) que buscan una solución económica todo en uno",
+      "priceRange": "12 € – 18 € (kit completo)",
+      "keySpecs": [
+        "Incluye habitualmente 6–8 rotuladores de retoque y 6–8 barras de cera blanda + sacapuntas",
+        "Cubre gama completa desde arce y pino claro hasta roble, cerezo, caoba y negro",
+        "Aplicación inmediata en frío sin cables ni pilas"
+      ],
+      "pros": [
+        "Permite igualar casi cualquier tono de tarima mezclando trazos o ceras",
+        "Precio muy reducido por pieza frente a comprar barras sueltas"
+      ],
+      "cons": [
+        "La dureza de la cera incluida es inferior a kits profesionales de cera fundida",
+        "La resistencia al agua de los rotuladores genéricos es menor que la de Edding 8900"
+      ],
+      "analysis": "Los estuches mixtos con rotuladores y ceras blandas son una opción práctica para tener en el cajón de casa cuando conviven suelos de roble claro, puertas de haya y muebles oscuros. Aunque su tinta no alcanza la resistencia química de un Edding profesional ni su cera iguala la dureza de una resina termofusible, resuelven el 80 % de los roces cotidianos provocados por mudanzas, juguetes o patas de muebles en pocos minutos.",
+      "queryES": "kit rotuladores cera reparar arañazos suelo madera",
+      "queryUS": "wood floor scratch repair kit markers wax sticks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diagnostico-segun-profundidad-aranazo",
+      "heading": "Cómo diagnosticar el arañazo antes de comprar el reparador",
+      "level": 2,
+      "paragraphs": [
+        "No todos los rayones en una tarima requieren el mismo producto. El error más común es intentar tapar un golpe profundo con un rotulador (el hueco sigue viéndose a contraluz) o aplicar masilla densa sobre un simple roce superficial (creando un pegote difícil de limpiar).",
+        "Pasa la yema del dedo y la uña perpendicularmente sobre la marca. Si no notas escalón, el daño solo afecta a la capa protectora o al tinte superficial y un rotulador basta. Si la uña se engancha, necesitas un producto de relleno como cera blanda, masilla o cera dura fundida."
+      ],
+      "bullets": [
+        "Nivel 1 (Micro-rayón blanco en barniz o melamina): rotulador Edding 8900 o aceite restaurador.",
+        "Nivel 2 (Surco fino sin rotura del tablero): cera blanda Liberon en frío.",
+        "Nivel 3 (Desconchado profundo con HDF visible): masilla Ceys o kit de cera dura fundida con calor."
+      ],
+      "callout": {
+        "label": "Truco con nueces y aceites: por qué evitarlo",
+        "text": "Frotar una nuez sobre un suelo laminado solo engrasa temporalmente el arañazo; a los tres días el polvo se pega a la grasa y la raya se vuelve negra."
+      }
+    },
+    {
+      "id": "paso-a-paso-reparacion-invisible-rotulador-cera",
+      "heading": "Paso a paso para disimular rayones sin dejar manchas",
+      "level": 2,
+      "paragraphs": [
+        "Antes de aplicar cualquier producto, limpia el arañazo con un paño ligeramente humedecido en limpiador neutro para tarimas y deja secar por completo. Si quedan hilillos de melamina levantados en los bordes, rebájalos suavemente presionando con el lomo de una cuchara de metal o una espátula plástica.",
+        "Si utilizas rotulador, aplica siempre en el sentido de la veta y retira de inmediato el exceso de tinta alrededor con papel absorbente seco. Si rellenas con cera blanda o masilla, nivela siempre con una tarjeta rígida o espátula de goma en ángulo de 45 grados para no vaciar el centro del surco."
+      ]
+    },
+    {
+      "id": "cuando-saltar-a-cera-dura-fundida-calor",
+      "heading": "Cuándo los rotuladores no bastan y necesitas cera dura fundida",
+      "level": 2,
+      "paragraphs": [
+        "En pasillos, cocinas o debajo de la mesa del comedor, una cera blanda aplicada en frío acabará hundiéndose o desapareciendo tras varios pases de fregona y sillas. Tampoco sirve en esquinas de lamas rotas por la caída de un sartén o una herramienta.",
+        "En esos casos concretos es obligatorio pasar a un kit de cera dura termofusible (con fundidor eléctrico a 120–140 °C), que al enfriarse alcanza una dureza similar al plástico duro y soporta perfectamente el tránsito diario y el agua del fregado."
+      ]
+    },
+    {
+      "id": "prevencion-basica-evitar-nuevos-rayones",
+      "heading": "Tres medidas baratas para evitar que vuelvan a aparecer rayones",
+      "level": 2,
+      "paragraphs": [
+        "Reparar un suelo es sencillo, pero evitar que se repita el problema ahorra horas de trabajo. El 70 % de los arañazos en viviendas particulares provienen de tres fuentes evitables: fieltros desgastados que acumulan arenilla, ruedas de plástico duro en sillas de escritorio y felpudos insuficientes en la entrada.",
+        "Sustituye los fieltros de las sillas de comedor cada 6 meses por modelos gruesos de lana prensada (4–5 mm) y cambia las ruedas de plástico negro de tu silla de oficina por ruedas blandas de poliuretano tipo patín."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué producto elegir según tu tipo de suelo",
+    "paragraphs": [
+      "En suelos laminados y vinílicos SPC con rayones superficiales, un rotulador de laca tipo Edding 8900 en el tono más cercano a la veta base ofrece el resultado más limpio y duradero sin complicarse con espátulas.",
+      "Si tienes parquet de madera natural barnizado o aceitado con pequeños surcos o juntas levemente abiertas, combina una barra de cera blanda Liberon para rayones finos y reserva la masilla acrílica Ceys para desconchados profundos que vayan a lijarse y barnizarse después."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Funcionan los rotuladores para madera en suelos vinílicos SPC?",
+      "answer": "Sí, especialmente los de tinta lacada resistente al agua como Edding 8900. Al no absorber tinta el PVC como la madera, conviene aplicar el trazo exacto dentro del arañazo, esperar 10 segundos y retirar el sobrante de la superficie lisa con un paño seco."
+    },
+    {
+      "question": "¿Cómo elijo el color correcto si mi tarima tiene varios tonos en la veta?",
+      "answer": "Elige siempre el tono medio o ligeramente más claro que el fondo de la lama. Un reparador demasiado oscuro resalta mucho más a la vista que uno un punto más claro; si quieres precisión total, aplica primero el tono claro y dibuja dos líneas finas encima con un tono más oscuro."
+    },
+    {
+      "question": "¿La cera blanda se derrite con el suelo radiante?",
+      "answer": "No se derrite porque el suelo radiante trabaja entre 25 y 29 °C en superficie, muy por debajo del punto de fusión de la cera blanda (alrededor de 55–65 °C). Sin embargo, bajo luz solar directa intensa tras un ventanal sí puede ablandarse ligeramente, por lo que ahí es mejor usar masilla o cera dura."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

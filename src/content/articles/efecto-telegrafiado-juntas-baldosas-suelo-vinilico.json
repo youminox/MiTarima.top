@@ -1,0 +1,165 @@
+{
+  "id": 68,
+  "slug": "efecto-telegrafiado-juntas-baldosas-suelo-vinilico",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Efecto Telegrafiado: Por Qué se Marcan las Juntas en el Vinilo",
+  "metaDescription": "Cómo evitar que las líneas del azulejo antiguo aparezcan meses después sobre losetas vinílicas autoadhesivas o lamas flexibles LVT.",
+  "primaryKeyword": "juntas baldosas se marcan suelo vinilico",
+  "secondaryKeywords": [
+    "efecto telegrafiado telegraphing vinilo",
+    "alisar juntas gres antes adhesivo",
+    "ancho maximo junta spc"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder juntas baldosas se marcan suelo vinilico con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Mapei Ultraplan Renovation"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Vinílico Autoadhesivo, LVT y SPC",
+    "thicknessOrSpec": "Juntas > 3–4 mm o cejas > 1 mm",
+    "useCase": "Prevención de marcas en reformas sin demolición"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El efecto telegrafiado ocurre cuando un suelo vinílico flexible (autoadhesivo o LVT en rollo/lama blanda) copia con el tiempo la cuadrícula hundida de las juntas de la baldosa inferior. Sucede porque el PVC se asienta y cede bajo el peso de muebles y pisadas sobre los huecos de la lechada. Para evitarlo en vinilos pegados es obligatorio alisar las juntas previamente con masilla de nivelación o pasta autonivelante; si usas SPC rígido en clic, tolera juntas de hasta 4–5 mm sin marcarse.",
+  "comparisonTable": {
+    "caption": "Tolerancia máxima a juntas de baldosa según el tipo de suelo vinílico",
+    "headers": [
+      "Tipo de suelo vinílico",
+      "Ancho máx. de junta sin alisar",
+      "Profundidad máx. de junta",
+      "Riesgo de telegrafiado"
+    ],
+    "rows": [
+      [
+        "Loseta vinílica autoadhesiva (1,5–2,5 mm)",
+        "0 mm (requiere alisado total)",
+        "0 mm",
+        "Muy alto (a los 2–6 meses)"
+      ],
+      [
+        "Lama LVT flexible clic (4 mm sin núcleo mineral)",
+        "2 mm",
+        "1 mm",
+        "Medio-alto con sol directo"
+      ],
+      [
+        "Lama SPC núcleo rígido mineral (4,5–6 mm)",
+        "4 – 5 mm",
+        "2 mm",
+        "Muy bajo (salvo cejas > 1,5 mm)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Mortero Alisador / Pasta Niveladora Rápida para Soportes Cerámicos",
+      "badge": "Solución Definitiva Juntas",
+      "bestFor": "Rellenar juntas de gres rústico y nivelar azulejos antes de pegar losetas vinílicas",
+      "priceRange": "22 € – 38 € (saco 20–25 kg)",
+      "keySpecs": [
+        "Aplicable en capa fina de 1 a 10 mm sobre cerámica imprimada",
+        "Secado rápido transitable en 3–4 horas",
+        "Alta adherencia sobre superficies poco porosas (con puente de unión)"
+      ],
+      "pros": [
+        "Elimina al 100 % el relieve de la cuadrícula de baldosas",
+        "Aumenta drásticamente la fuerza de agarre del adhesivo de las losetas"
+      ],
+      "cons": [
+        "Exige limpiar a fondo la grasa y aplicar imprimación puente de adherencia antes",
+        "Añade un día de preparación a la reforma"
+      ],
+      "analysis": "Intentar tapar juntas anchas de gres rústico únicamente con una base autoadhesiva fina es garantía de fracaso estético a medio plazo. Aplicar una mano fina de pasta niveladora polimérica o mortero de reparación rápida sobre imprimación para superficies no absorbentes (tipo Mapei Eco Prim Grip o equivalente) deja un lienzo continuo y liso en menos de 24 horas. Es el paso que separa una reforma de aspecto profesional de un suelo lleno de líneas marcadas al trasluz.",
+      "queryES": "pasta niveladora suelo baldosas vinilo",
+      "queryUS": "floor patch leveler over ceramic tile vinyl"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-efecto-telegrafiado",
+      "heading": "Qué es exactamente el efecto telegrafiado en suelos de PVC",
+      "level": 2,
+      "paragraphs": [
+        "En arquitectura e instalación de pavimentos se llama efecto telegrafiado (telegraphing) a la aparición visual de la textura, juntas o imperfecciones del soporte antiguo a través de la superficie del pavimento nuevo. Al principio, recién pegadas las losetas vinílicas, el suelo parece perfectamente liso porque el PVC está frío y tenso.",
+        "Con el paso de los meses, la combinación de tráfico peatonal, patas de sillas y el calor ambiental ablanda ligeramente el vinilo termoplástico. El material acaba hundiéndose décimas de milímetro justo encima de cada junta de mortero del azulejo inferior, dibujando una cuadrícula fantasma visible especialmente a contraluz frente a ventanas."
+      ]
+    },
+    {
+      "id": "factores-que-lo-aceleran",
+      "heading": "Por qué aparece más rápido en unas habitaciones que en otras",
+      "level": 2,
+      "paragraphs": [
+        "El primer acelerante es la radiación solar directa a través de balcones o ventanales: cuando el vinilo alcanza 35 o 40 °C bajo el sol, pierde rigidez y copia al instante cualquier relieve oculto debajo.",
+        "El segundo factor es la geometría de la baldosa antigua. Un gres porcelánico rectificado con junta de 1,5 mm apenas marca relieve, pero un suelo rústico de barro o terraza con juntas de 6 a 10 mm y bordes biselados genera puentes vacíos demasiado anchos para que una lámina de 2 mm los soporte sin ceder."
+      ],
+      "bullets": [
+        "Losetas finas de 1,5–2 mm: copian incluso granos de arena de 0,5 mm atrapados debajo",
+        "Diferencia de altura entre baldosas ('cejas'): provocan desgaste prematuro en el borde elevado",
+        "Suelo radiante: los ciclos de calor multiplican la plasticidad del PVC flexible"
+      ]
+    },
+    {
+      "id": "como-evitarlo-en-vinilo-autoadhesivo",
+      "heading": "Cómo preparar un suelo de gres antes de pegar losetas autoadhesivas",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a colocar losetas vinílicas autoadhesivas (como Gerflor Senso Self-Adhesive o similares) sobre cerámica existente, desengrasa primero el suelo con un limpiador alcalino o agua con amoníaco y aclara bien.",
+        "Si las juntas tienen más de 2 mm de ancho o 1 mm de profundidad, rellénalas con masilla niveladora para juntas usando una llana ancha de acero, o bien aplica una capa fina de pasta autonivelante de 2–3 mm sobre imprimación puente de adherencia. Una vez seco y lijado el exceso, el adhesivo acrílico de las losetas agarrará de forma uniforme."
+      ],
+      "callout": {
+        "label": "Error a evitar",
+        "text": "Nunca intentes 'ahorrar' tiempo colocando una manta de espuma blanda debajo de un vinilo autoadhesivo: el pegamento no agarra sobre espuma y el suelo se despegará y marcará las pisadas."
+      }
+    },
+    {
+      "id": "comportamiento-del-spc-rigido",
+      "heading": "La alternativa sin obra: por qué el núcleo SPC frena el telegrafiado",
+      "level": 2,
+      "paragraphs": [
+        "Si no quieres aplicar pasta niveladora en toda la vivienda, la solución técnica más directa es cambiar el tipo de producto hacia un suelo vinílico SPC (Stone Plastic Composite) con sistema clic.",
+        "Al mezclar PVC con un 60–70 % de polvo de piedra caliza, la lama adquiere una rigidez estructural similar a la de un tablero sólido. Un buen SPC de 4,5 a 5,5 mm puede puentear juntas de baldosa de hasta 4–5 mm de ancho y 2 mm de profundidad sin telegrafiarlas jamás, siempre que no existan desniveles bruscos superiores a 2 mm en 2 metros."
+      ]
+    },
+    {
+      "id": "calculo-de-material-y-soluciones-si-ya-ocurrio",
+      "heading": "Qué hacer si las juntas ya se han marcado en un suelo instalado",
+      "level": 2,
+      "paragraphs": [
+        "Lamentablemente, una vez que una loseta autoadhesiva se ha deformado plásticamente sobre la junta del azulejo, no vuelve a su forma plana original aunque la calientes con un secador.",
+        "Si solo ocurre en dos o tres baldosas aisladas, puedes levantarlas aplicando calor suave, rellenar la junta inferior con masilla rápida y pegar losetas de repuesto nuevas. Por eso conviene guardar siempre un 8–10 % de material sobrante al hacer la compra inicial ayudándote de la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Una base subsuelo adhesiva tipo Smartfix evita el efecto telegrafiado?",
+      "answer": "Ayuda en juntas pequeñas de hasta 2–3 mm porque aporta una capa intermedia semirrígida de 1,5 mm, pero en suelos rústicos con juntas profundas de 5–8 mm sigue siendo imprescindible rellenar primero con pasta niveladora."
+    },
+    {
+      "question": "¿Puedo lijar las juntas de las baldosas en lugar de rellenarlas?",
+      "answer": "No sirve de nada lijar la lechada porque ya está hundida respecto al esmalte de la baldosa; lo que necesitas es subir el nivel de la junta hasta igualarlo con la cara de la cerámica."
+    },
+    {
+      "question": "¿El suelo laminado flotante sufre efecto telegrafiado?",
+      "answer": "No. Al tener un tablero HDF rígido de 7 a 12 mm y apoyarse sobre una manta aislante, el laminado nunca copia las juntas de las baldosas inferiores."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

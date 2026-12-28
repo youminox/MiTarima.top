@@ -1,0 +1,227 @@
+{
+  "id": 36,
+  "slug": "wolfcraft-6945000",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "kits-instalacion-montaje",
+  "title": "Wolfcraft 6945000: Análisis del Set Profesional de Tarima",
+  "metaDescription": "Revisión completa del set avanzado Wolfcraft 6945000: incluye martillo-tirador, medidor de contornos, falsa escuadra y cuñas ajustables.",
+  "primaryKeyword": "wolfcraft 6945000 set instalacion",
+  "secondaryKeywords": [
+    "kit profesional laminado wolfcraft",
+    "falsa escuadra y tirador wolfcraft",
+    "wolfcraft 6945000 opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre wolfcraft 6945000 set instalacion",
+  "amazonBrandsModels": [
+    "Wolfcraft 6945000",
+    "Wolfcraft 6931000",
+    "Roberts 10-55"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado, Multicapa y Vinilo clic",
+    "thicknessOrSpec": "Tirador + Escuadra + Contornos + 30 cuñas",
+    "useCase": "Reformas completas y zonas complejas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Wolfcraft 6945000 es el set más completo para instalar tarima flotante en viviendas enteras sin golpear paredes ni perder horas midiendo esquinas raras. Sustituye el mazo y el taco tradicionales por un martillo-tirador de inercia, añade 30 cuñas universales encajables e incluye una falsa escuadra y un peine medidor de contornos con bloqueo. Cuesta unos 50 €, pero ahorra mucho tiempo a partir de 40 m².",
+  "comparisonTable": {
+    "caption": "Wolfcraft 6945000 frente a otros kits de colocación de tarima en Amazon",
+    "headers": [
+      "Kit de montaje",
+      "Herramienta de impacto",
+      "Cuñas",
+      "Útiles de medición",
+      "Superficie ideal",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Wolfcraft 6945000",
+        "Martillo-tirador de inercia",
+        "30 cuñas universales con clip",
+        "Falsa escuadra + peine contornos",
+        "40–120 m² (piso completo)",
+        "45 € – 60 €"
+      ],
+      [
+        "Wolfcraft 6931000",
+        "Taco haya + barra con fieltro",
+        "20 cuñas estándar",
+        "Ninguno",
+        "15–35 m² (1–2 estancias)",
+        "14 € – 20 €"
+      ],
+      [
+        "Roberts 10-55",
+        "Mazo goma + taco + barra acero",
+        "30 cuñas dobles",
+        "Ninguno",
+        "20–60 m²",
+        "28 € – 38 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6945000",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Instaladores particulares que reforman una vivienda completa con pasillos, puertas y tubos",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Martillo-tirador ergonómico de tracción y empuje sin mazo",
+        "Medidor de contornos con palanca de bloqueo para tubos y jambas",
+        "Falsa escuadra para ángulos y 30 cuñas espaciadoras encajables"
+      ],
+      "pros": [
+        "El tirador de inercia elimina el riesgo de golpear tabiques o rodapiés con un martillo",
+        "Las herramientas de medición resuelven paredes descuadradas y radiadores en segundos",
+        "Las 30 cuñas se traban entre sí para no caerse al ajustar filas"
+      ],
+      "cons": [
+        "Inversión triple respecto al kit básico 6931000",
+        "No incluye mazo de goma para clics verticales tipo drop-lock"
+      ],
+      "analysis": "El Wolfcraft 6945000 está pensado con mentalidad de obra real: en lugar de limitarse a meter un taco y una barra básica, reúne las cuatro soluciones que más tiempo roban en un piso completo. La pieza protagonista es el martillo-tirador de inercia: engancha su uña protegida en el borde de la lama y permite cerrar la junta deslizando el contrapeso cilíndrico hacia atrás o hacia delante. En la última fila pegada al tabique o debajo de un radiador, trabajar en paralelo al suelo evita rozar la pared recién pintada y transmite la fuerza justo en el plano de la tabla. A eso se suman dos herramientas que suelen comprarse aparte: el peine medidor de contornos (imprescindible para copiar la silueta exacta de tuberías de calefacción o jambas de piedra) y la falsa escuadra con tope de traslado para cortar las piezas de cierre en pasillos que no están a 90°. Por último, sus 30 cuñas universales se encajan entre sí para ajustar holguras de dilatación sin desplazarse.",
+      "queryES": "Wolfcraft 6945000",
+      "queryUS": "Wolfcraft 6945000 professional laminate installation set"
+    },
+    {
+      "name": "Wolfcraft 6931000",
+      "badge": "Alternativa Básica Económica",
+      "bestFor": "Habitaciones sueltas y presupuestos ajustados donde ya se tiene mazo y escuadra",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Taco de golpeo de haya maciza",
+        "Barra de tracción metálica con fieltros protectores",
+        "20 cuñas espaciadoras simples"
+      ],
+      "pros": [
+        "Cuesta menos de 20 €",
+        "Muy compacto y sencillo de usar"
+      ],
+      "cons": [
+        "Sin peine de contornos ni falsa escuadra",
+        "Solo 20 cuñas y requiere mazo de goma aparte"
+      ],
+      "analysis": "El Wolfcraft 6931000 es la alternativa lógica si vas a colocar laminado únicamente en un dormitorio cuadrado sin complicaciones. Hace el trabajo esencial por una fracción del precio, aunque en reformas grandes echas en falta las herramientas de copiado y las cuñas extra del 6945000.",
+      "queryES": "Wolfcraft 6931000",
+      "queryUS": "Wolfcraft 6931000 laminate kit"
+    },
+    {
+      "name": "Roberts 10-55",
+      "badge": "Alternativa con Mazo de Goma",
+      "bestFor": "Quien prefiere el sistema tradicional de mazo + taco + barra en un solo paquete",
+      "priceRange": "28 € – 38 €",
+      "keySpecs": [
+        "Mazo de doble cara goma/nylon incluido",
+        "30 cuñas de doble grosor",
+        "Barra de tracción de 31 cm y taco de polímero"
+      ],
+      "pros": [
+        "Trae mazo de goma listo para usar",
+        "30 cuñas muy prácticas para distintas holguras"
+      ],
+      "cons": [
+        "Sin medidor de contornos ni falsa escuadra",
+        "Exige espacio para balancear el mazo cerca de las paredes"
+      ],
+      "analysis": "El Roberts 10-55 se sitúa a medio camino en precio. Incluye un mazo de doble cara muy útil para sistemas clic verticales, pero no aporta las herramientas de medición de ángulos y tuberías que convierten al Wolfcraft 6945000 en un set de instalación integral.",
+      "queryES": "Roberts 10-55 kit instalacion",
+      "queryUS": "Roberts 10-55 laminate installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "martillo-tirador-inercia-funcionamiento",
+      "heading": "El martillo-tirador de inercia: cómo sustituye al taco y la barra tradicional",
+      "level": 2,
+      "paragraphs": [
+        "La pieza más diferencial del Wolfcraft 6945000 es su martillo-tirador. Su funcionamiento se basa en un yunque metálico deslizante sobre una barra guía: apoyas la uña con base protegida en el canto de la lama (por el lado de la pared o en el testal) y lanzas el peso hacia ti con un golpe seco de muñeca.",
+        "Al trabajar paralelo al plano del suelo, no necesitas espacio para levantar un mazo ni corres el riesgo de abollar el pladur o descascarillar la pintura del tabique en la última fila. Además, la parte trasera permite usar el mismo principio en sentido contrario para empujar juntas rebeldes sin dañar la lengüeta."
+      ]
+    },
+    {
+      "id": "medidor-contornos-y-falsa-escuadra",
+      "heading": "Medidor de contornos y falsa escuadra: adiós a las plantillas de cartón",
+      "level": 2,
+      "paragraphs": [
+        "En una vivienda real rara vez hay cuatro paredes a 90° perfectos. Cuando llegas al final de un pasillo o a una esquina con pilar, medir con metro suele acabar en un corte torcido que queda visto o demasiado justo.",
+        "La falsa escuadra del set copia el ángulo real de la esquina y lo traslada directamente a la lama para marcar la línea de corte. Por su parte, el peine medidor de contornos con palanca de bloqueo copia en un segundo la curva de tubos de radiador o molduras de puertas antiguas, evitando recortar plantillas de cartón a base de prueba y error."
+      ],
+      "callout": {
+        "label": "Truco con el peine de contornos",
+        "text": "Al copiar tuberías de radiador que salen del suelo, marca el contorno con el peine dejando siempre 8–10 mm de holgura extra alrededor del tubo para dilatación; luego cubrirás ese hueco con embellecedores partidos (rosetas)."
+      }
+    },
+    {
+      "id": "cunas-universales-encajables",
+      "heading": "Las 30 cuñas universales: ajuste milimétrico de la junta de dilatación",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de las cuñas lisas baratas que resbalan en cuanto golpeas la tercera fila, las 30 cuñas del 6945000 tienen un dentado lateral que permite encajarlas entre sí o apoyarlas en dos posiciones para regular la separación contra la pared.",
+        "Con 30 unidades tienes margen suficiente para bloquear todo el perímetro de un salón grande o conectar pasillo y dormitorio manteniendo una junta de dilatación uniforme de 8 a 12 mm."
+      ],
+      "bullets": [
+        "Úsalas de una en una para juntas estándar de 8–10 mm.",
+        "Encájalas por parejas si necesitas absorber un desplome grande del rodapié antiguo.",
+        "Reutilizables al 100 % en futuras obras."
+      ]
+    },
+    {
+      "id": "compatibilidad-tarimas-y-herramientas-extra",
+      "heading": "Compatibilidad con laminado, vinilo SPC y parquet multicapa",
+      "level": 2,
+      "paragraphs": [
+        "El set funciona de maravilla en suelos laminados de 7 a 12 mm y en parquet flotante multicapa de 14 mm, donde la masa del tirador ayuda a cerrar juntas largas con limpieza.",
+        "En suelos vinílicos SPC de 4 a 5,5 mm, conviene controlar la fuerza del tirador de inercia (golpes cortos y suaves) para no doblar la fina pestaña del machihembrado en la última fila. Recuerda que el kit no incluye herramientas de corte (guillotina o caladora) ni mazo de goma para clics verticales."
+      ]
+    },
+    {
+      "id": "veredicto-wolfcraft-6945000",
+      "heading": "Para quién sí merece la pena el Wolfcraft 6945000",
+      "level": 2,
+      "paragraphs": [
+        "Compensa claramente si vas a instalar tarima en más de 40 m², si tu piso tiene varias puertas, radiadores o paredes descuadradas, o si partes sin herramientas de medición previas en casa.",
+        "Si solo vas a cambiar el suelo de una habitación cuadrada de 12 m² y ya tienes mazo y escuadra, el kit básico Wolfcraft 6931000 te hará el mismo servicio por mucho menos dinero."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué añadir al carrito junto al Wolfcraft 6945000",
+    "paragraphs": [
+      "Para tener el equipo completo desde el primer minuto, combina este set con unas rodilleras de gel cómodas, un mazo de goma blanca si tu tarima lleva clic vertical drop-lock y una herramienta de corte acorde al material (guillotina manual o sierra de calar).",
+      "Antes de empezar a cortar, verifica el despiece total de cajas, manta aislante y metros de rodapié en la Calculadora de MiTarima.top."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El martillo-tirador del Wolfcraft 6945000 puede rayar el suelo?",
+      "answer": "La base de la uña lleva protección para no marcar la superficie de la lama, pero es fundamental mantener el suelo limpio de serrín o arena antes de apoyar el tirador."
+    },
+    {
+      "question": "¿Sirve el medidor de contornos también para poner rodapiés o azulejos?",
+      "answer": "Sí, tanto el peine de contornos como la falsa escuadra son herramientas reutilizables en cualquier trabajo de carpintería, montaje de zócalos o alicatado."
+    },
+    {
+      "question": "¿Cuántos metros cuadrados cubren las 30 cuñas incluidas?",
+      "answer": "Permiten instalar estancias de hasta 35–40 m² de una sola tirada; en viviendas más grandes vas retirando las cuñas de las habitaciones terminadas conforme avanzas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

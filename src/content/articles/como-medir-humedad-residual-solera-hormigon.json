@@ -1,0 +1,180 @@
+{
+  "id": 84,
+  "slug": "como-medir-humedad-residual-solera-hormigon",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Cómo Medir la Humedad de una Solera de Hormigón antes de Parquet",
+  "metaDescription": "Valores límite en cemento (< 2% CM) y anhidrita (< 0.5% CM), método casero del plástico sellado 48h y lectura correcta con higrómetro digital.",
+  "primaryKeyword": "medir humedad solera hormigon antes parquet",
+  "secondaryKeywords": [
+    "limite 2 por ciento cm hormigon",
+    "prueba plastico pegado suelo",
+    "higrometro contrapiso nuevo"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder medir humedad solera hormigon antes parquet con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Solera cemento, Anhidrita y Pasta niveladora",
+    "thicknessOrSpec": "Límite < 2,0 % CM · < 0,5 % CM",
+    "useCase": "Control de secado previo a instalar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de instalar parquet, laminado o vinílico, la humedad residual máxima de una solera de cemento debe ser inferior al 2,0 % CM (1,8 % CM con suelo radiante) y en anhidrita inferior al 0,5 % CM (0,3 % CM con radiante). En obra nueva puedes comprobarlo con el método de carburo (CM), un higrómetro dieléctrico de orientación o la prueba casera de la lámina de plástico sellada durante 48 horas según norma ASTM D4263.",
+  "comparisonTable": {
+    "caption": "Valores límite de humedad residual en soleras según tipo de soporte y calefacción",
+    "headers": [
+      "Tipo de solera / mortero",
+      "Límite sin suelo radiante",
+      "Límite con suelo radiante",
+      "Tiempo de secado orientativo"
+    ],
+    "rows": [
+      [
+        "Mortero de cemento tradicional",
+        "Inferior a 2,0 % CM",
+        "Inferior a 1,8 % CM",
+        "~1 semana por cm (hasta 4 cm) + 2 semanas/cm extra"
+      ],
+      [
+        "Solera autonivelante de anhidrita (sulfato cálcico)",
+        "Inferior a 0,5 % CM",
+        "Inferior a 0,3 % CM",
+        "3 a 6 semanas según ventilación y espesor"
+      ],
+      [
+        "Hormigón con barrera de vapor epoxi (para SPC/laminado)",
+        "Hasta 3,5–4,0 % CM (según ficha)",
+        "Consultar ficha del epoxi",
+        "24–48 h curado de resina bicomponente"
+      ],
+      [
+        "Pasta autonivelante cementosa (3–10 mm)",
+        "Inferior a 2,0 % CM (o seca al tacto según ficha)",
+        "Inferior a 1,8 % CM",
+        "24 a 72 horas según espesor y absorción"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Klein Tools ET140",
+      "badge": "Escáner Rápido Recomendado",
+      "bestFor": "Detectar zonas húmedas en soleras y contrastar áreas secas frente a puntos fríos antes de instalar",
+      "priceRange": "48 € – 65 €",
+      "keySpecs": [
+        "Sensor inductivo sin pines hasta 19 mm con modo específico Masonry",
+        "Escala relativa 0–100 % para localizar focos de humedad oculta",
+        "Alarma sonora y función Hold para medir en esquinas"
+      ],
+      "pros": [
+        "Permite escanear 50 m² de solera en menos de cinco minutos sin perforar",
+        "Útil también para verificar las propias lamas de parquet antes de abrir paquetes"
+      ],
+      "cons": [
+        "En mampostería da lectura relativa, no valor certificado % CM",
+        "Sensible a mallazos metálicos o tubos muy superficiales"
+      ],
+      "analysis": "Para particulares y reformistas que necesitan evaluar rápido si una solera recién nivelada o un piso antiguo presenta humedad oculta, el Klein Tools ET140 es una herramienta muy práctica. En su modo Masonry realiza un barrido no destructivo hasta 19 mm de profundidad que permite detectar inmediatamente qué habitaciones conservan humedad residual junto a ventanales, baños o tabiques exteriores, señalando exactamente dónde realizar una prueba de plástico sellado o una medición destructiva de carburo.",
+      "queryES": "Klein Tools ET140 medidor humedad",
+      "queryUS": "Klein Tools ET140 pinless moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-humedad-solera-arruina-suelo",
+      "heading": "Por qué una solera aparentemente seca por fuera puede levantar tu suelo en semanas",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro al reformar una vivienda nueva es guiarse por el color gris claro de la superficie del mortero. Una losa de cemento de 6 o 7 cm pierde primero el agua de los primeros 5 milímetros en contacto con el aire, mostrando un aspecto seco y polvoriento mientras el núcleo inferior sigue saturado de humedad.",
+        "En cuanto instalas encima un suelo laminado, parquet o vinílico junto con su barrera de vapor, bloqueas la evaporación natural hacia la habitación. La presión de vapor empuja hacia arriba, se condensa bajo las lamas y provoca abombamientos en las juntas de la madera, hinchazón del tablero HDF, despegue de adhesivos o aparición de moho negro bajo el pavimento."
+      ]
+    },
+    {
+      "id": "metodo-carburo-cm-frente-higrometros-digitales",
+      "heading": "Método de carburo (CM) vs higrómetros digitales de bolsillo",
+      "level": 2,
+      "paragraphs": [
+        "En el sector profesional, la única medición con validez contractual y cobertura de garantía de fabricantes como Quick-Step, Pergo o Bona es el método del carburo de calcio (expresado en % CM). Consiste en picar una muestra de mortero del tercio inferior de la solera —no de la capa superficial—, triturarla dentro de una botella metálica sellada junto a una ampolla de carburo y leer la presión del gas acetileno generado en el manómetro.",
+        "Los medidores electrónicos capacitivos o inductivos (como el Klein Tools ET140 o el Tramex CME5) no miden presión química, sino la conductividad o constante dieléctrica del hormigón. Son excelentes para localizar contrastes y zonas problemáticas sin romper nada, pero recuerda que sus cifras en hormigón deben interpretarse como orientativas salvo equipos calibrados con sonda en perforación."
+      ],
+      "bullets": [
+        "Límite universal en solera de cemento: ≤ 2,0 % CM (bajar a ≤ 1,8 % CM con suelo radiante)",
+        "Límite estricto en solera de anhidrita: ≤ 0,5 % CM (≤ 0,3 % CM con suelo radiante)",
+        "Nunca tomes la muestra para medir en la superficie: pica hasta alcanzar el centro del espesor de la capa"
+      ]
+    },
+    {
+      "id": "prueba-casera-plastico-sellado-48-horas",
+      "heading": "Cómo hacer la prueba casera del plástico sellado (ASTM D4263) paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Si estás haciendo una reforma particular y no dispones de un equipo profesional de carburo, la prueba cualitativa más fiable y económica es el test de la lámina de polietileno sellada durante 48 horas. Aunque no da un porcentaje exacto, detecta de forma infalible si la solera sigue emitiendo vapor de agua activo.",
+        "Corta un cuadrado de plástico transparente grueso de 50 × 50 cm (mínimo 150–200 micras, como una bolsa de obra resistente) y pégalo al suelo limpio en el centro de la estancia sellando los cuatro bordes herméticamente con cinta americana ancha. Repite la prueba en al menos dos puntos por habitación, preferiblemente en la zona más fría y alejada de las ventanas. Tras esperar 48 horas exactas (mejor 72 horas en invierno), observa la cara inferior del plástico antes de levantarlo: si aparecen gotitas de condensación o el hormigón bajo el plástico se ha oscurecido notablemente respecto al entorno, la solera sigue húmeda y está prohibido instalar tarima."
+      ],
+      "callout": {
+        "label": "Precaución antes de pegar el plástico",
+        "text": "Evita hacer esta prueba bajo la luz directa del sol a través de un ventanal, ya que el efecto invernadero falsearía la condensación. Hazla siempre a temperatura interior estable (18–22 °C)."
+      }
+    },
+    {
+      "id": "tiempos-secado-y-suelo-radiante",
+      "heading": "Tiempos reales de secado y protocolo en soleras con suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "Una regla práctica en obra indica que un mortero de cemento tradicional tarda aproximadamente una semana por cada centímetro de espesor hasta los 4 cm, y dos semanas adicionales por cada centímetro extra por encima de 4 cm en condiciones normales de ventilación (20 °C y 50–60 % de humedad relativa). Así, una capa de 6 cm necesita fácilmente entre 8 y 10 semanas antes de recibir parquet.",
+        "Si la vivienda tiene calefacción por suelo radiante, es obligatorio ejecutar el protocolo de puesta en marcha y enfriamiento progresivo antes de medir la humedad y colocar el suelo. Enciende la caldera subiendo 5 °C al día hasta la temperatura máxima de diseño, mantenla varios días y vuelve a bajarla gradualmente hasta dejar el soporte entre 15 °C y 18 °C. Ese ciclo expulsa el agua atrapada en el mortero y evita que la solera fisure después de poner la tarima."
+      ]
+    },
+    {
+      "id": "que-hacer-si-solera-supera-limite",
+      "heading": "Qué hacer si la solera supera el 2 % CM y tienes prisa por instalar",
+      "level": 2,
+      "paragraphs": [
+        "Si el plazo de obra apremia y la medición sigue entre el 2,2 % y el 3,5 % CM, nunca intentes acelerarlo cerrando ventanas con estufas de gas (generan más vapor de agua) ni pongas un plástico fino pensando que bastará. Para instalaciones flotantes de laminado o SPC sobre cemento ligeramente húmedo, utiliza una barrera de vapor certificada con valor SD ≥ 75 m sellada en todas las juntas y subida por el perímetro.",
+        "Si vas a encolar parquet o la humedad alcanza niveles de capilaridad en planta baja, la solución profesional es aplicar dos manos cruzadas de imprimación bicomponente epoxi o poliuretano barrera de vapor tras lijar la lechada superficial, bloqueando la salida de agua antes de extender el adhesivo o montar el suelo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen de comprobaciones antes de abrir las cajas de tarima",
+    "paragraphs": [
+      "Anota las mediciones de humedad de cada estancia y haz fotografías de la prueba de plástico sellado antes de empezar el montaje. En caso de reclamación futura con el constructor o fabricante, esa documentación demuestra que el soporte cumplía las condiciones previas.",
+      "Una vez confirmada la sequedad de la solera, recuerda medir los metros cuadrados reales con la Calculadora de MiTarima.top incluyendo el porcentaje de merma adecuado antes de realizar el pedido definitivo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un medidor de humedad de madera de 2 agujas para medir el hormigón?",
+      "answer": "No con precisión fiable. Los medidores de pines están calibrados para la resistencia eléctrica de la fibra de madera y sus puntas se doblan o rompen en cemento. Para soleras necesitas un escáner dieléctrico sin pines en modo mampostería, la prueba del plástico sellado o un equipo de carburo CM."
+    },
+    {
+      "question": "¿Cuántos días tarda en secar una pasta autonivelante de 5 mm para poner vinilo o laminado?",
+      "answer": "Una pasta autonivelante cementosa estándar de 3 a 5 mm suele admitir suelo flotante a las 24–48 horas con buena ventilación, y entre 48 y 72 horas para encolado directo. Si aplicaste 10 mm o hace frío y humedad ambiental alta, espera al menos 5 a 7 días y verifica con medidor."
+    },
+    {
+      "question": "¿Puedo poner suelo vinílico SPC si la solera tiene 2,5 % de humedad?",
+      "answer": "Aunque el núcleo mineral del SPC no se hincha con el agua, una humedad superior al límite sin barrera de vapor genera presión osmótica, malos olores y moho en el reverso. Coloca siempre un film de polietileno de 200 micras (SD > 75 m) debajo incluso cuando el fabricante diga que el SPC es impermeable."
+    },
+    {
+      "question": "¿Por qué la anhidrita exige menos de 0,5 % CM frente al 2 % del cemento?",
+      "answer": "Porque la anhidrita es un ligante a base de sulfato cálcico mucho más sensible a la rehidratación y pérdida de resistencia mecánica que el cemento Portland. Por encima del 0,5 % CM puede ablandarse y desprenderse bajo adhesivos o tarimas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

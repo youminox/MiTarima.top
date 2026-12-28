@@ -1,0 +1,179 @@
+{
+  "id": 92,
+  "slug": "como-pegar-rodapies-paredes-gotele-irregulares",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Cómo Pegar Rodapiés en Paredes con Gotelé o Curvas sin Clavos",
+  "metaDescription": "Técnica de cordones gruesos de polímero MS High Tack, apuntalado temporal y remate superior con acrílico pintable para que jamás se despeguen.",
+  "primaryKeyword": "como pegar rodapies en paredes con gotele",
+  "secondaryKeywords": [
+    "adhesivo polimero ms cordones verticales",
+    "sujetar zocalo pared curva",
+    "rellenar hueco superior masilla"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como pegar rodapies en paredes con gotele con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Rodapié MDF lacado, PVC y Madera",
+    "thicknessOrSpec": "Polímero MS High Tack · Cordón grueso",
+    "useCase": "Fijación sin clavos en paredes irregulares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-13",
+  "publishedAt": "2027-01-13",
+  "updatedAt": "2027-01-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pegar rodapiés en paredes con gotelé o panzas sin usar clavos, aplica cordones verticales gruesos (8–10 mm de grosor cada 15–20 cm) de adhesivo polímero MS High Tack, nunca cola de montaje acrílica rígida. Presiona con fuerza, apunta con pesas o cuñas en las zonas curvas durante 12 horas y remata la rendija superior con masilla acrílica pintable flexible para disimular las gotas de pintura.",
+  "comparisonTable": {
+    "caption": "Elección de adhesivo y método según tipo de pared y material del rodapié",
+    "headers": [
+      "Estado de la pared",
+      "Tipo de rodapié",
+      "Adhesivo recomendado",
+      "Técnica de aplicación y sujeción"
+    ],
+    "rows": [
+      [
+        "Gotelé fino / medio en pintura firme",
+        "MDF lacado (7–10 cm) o PVC",
+        "Polímero MS High Tack",
+        "Cordones gruesos verticales; presión fuerte 10 seg"
+      ],
+      [
+        "Pared muy curva / panza > 4 mm",
+        "MDF rígido o madera maciza",
+        "Polímero MS High Tack + apuntalado",
+        "Apuntalar con cajas de agua o listones en diagonal 12 h"
+      ],
+      [
+        "Gotelé viejo sobre temple (se deshace)",
+        "Cualquiera",
+        "Raspar franja o fijar con taco/clip",
+        "Lijar/raspar la altura del zócalo antes de pegar"
+      ],
+      [
+        "Pared lisa recién pintada",
+        "PVC o MDF",
+        "Polímero MS estándar o High Tack",
+        "Cordón en zigzag continuo + presión uniforme"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Soudal Fix All High Tack",
+      "badge": "Adhesivo Recomendado",
+      "bestFor": "Pegar rodapiés pesados en paredes con gotelé o ligeras curvas sin que se caigan antes de secar",
+      "priceRange": "10 € – 14 €",
+      "keySpecs": [
+        "Polímero híbrido MS con agarre inicial extremo (> 320 kg/m²)",
+        "Capacidad de relleno para puentear los granos del gotelé",
+        "Elasticidad permanente que no agrieta cuando la pared dilata"
+      ],
+      "pros": [
+        "Sostiene el rodapié al instante sin necesidad de clavar puntas de acero",
+        "Mantiene cierta flexibilidad para absorber vibraciones y cambios térmicos"
+      ],
+      "cons": [
+        "Es muy denso: conviene usar una pistola aplicadora metálica robusta",
+        "Un cartucho rinde menos metros cuando se aplica en cordones gruesos sobre gotelé"
+      ],
+      "analysis": "En paredes con gotelé, el adhesivo no toca el 100 % de la superficie del zócalo sino únicamente las crestas de la textura. Por eso necesitas un polímero MS High Tack como el Soudal Fix All High Tack: su altísima viscosidad permite formar cordones altos de 8–10 mm que no se descuelgan al presionar, rellenan el hueco entre gotas de pintura y ofrecen un agarre inicial inmediato capaz de sujetar tiras de 2,40 metros de MDF.",
+      "queryES": "Soudal Fix All High Tack",
+      "queryUS": "Soudal Fix All High Tack"
+    }
+  ],
+  "sections": [
+    {
+      "id": "el-peligro-oculto-del-gotele-al-temple",
+      "heading": "Comprueba primero si tu gotelé es pintura plástica o temple",
+      "level": 2,
+      "paragraphs": [
+        "Antes de vaciar cinco cartuchos de adhesivo, haz una prueba crítica de diez segundos: pasa un trapo húmedo frotando la parte baja de la pared donde irá el rodapié. Si la pintura se ablanda, mancha el trapo de blanco o se desprende en escamas, tu gotelé está dado al temple.",
+        "Ningún adhesivo del mundo —por caro que sea— aguantará un rodapié pegado sobre temple o pintura mal adherida, porque arrancará la capa de pintura por su propio peso. En ese caso, o bien raspas con espátula la franja inferior de 8–10 cm hasta llegar al yeso firme e imprimes, o bien combinas el adhesivo con tacos de golpeo ocultos o rodapiés de PVC con clip atornillado a la pared."
+      ]
+    },
+    {
+      "id": "por-que-polimero-ms-high-tack-y-no-cola-acrilica",
+      "heading": "Por qué falla la cola de montaje acrílica barata en paredes irregulares",
+      "level": 2,
+      "paragraphs": [
+        "Las colas de montaje blancas al agua («sin clavos» económicas de base acrílica) curan por evaporación de agua y sufren una merma de volumen importante al secar. En una pared lisa funcionan aceptablemente, pero sobre gotelé o en huecos de 3 a 5 mm se encogen, se vuelven quebradizas como tiza y acaban soltando el rodapié al primer golpe de aspirador.",
+        "El polímero MS (Modified Silane) High Tack cura por humedad ambiental sin apenas merma de volumen, conserva elasticidad permanente y rellena huecos de hasta 8–10 mm sin perder resistencia mecánica. Además, su pegajosidad inicial instantánea evita que el zócalo resbale hacia abajo sobre la tarima mientras fragua."
+      ],
+      "bullets": [
+        "Aplica cordones verticales gruesos (8–10 mm de diámetro) separados cada 15–20 cm, nunca un hilo fino.",
+        "Si la pared tiene una panza cóncava, dobla el grosor del cordón en ese tramo o coloca pequeños tacos de cartón/madera detrás para calzar."
+      ]
+    },
+    {
+      "id": "tecnica-apuntalado-en-curvas-y-pilares",
+      "heading": "Cómo domar paredes con panzas pronunciadas sin usar clavos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una pared hace curva hacia afuera (panza convexa), el rodapié rígido de MDF tiende a despegarse en las puntas. A la inversa, si hace curva hacia adentro, queda separado en el centro. Para obligar al rodapié a copiar el contorno mientras el polímero MS cura, utiliza el método del apuntalado temporal.",
+        "Coloca objetos pesados (garrafas de agua de 5–8 litros, cajas de tarima sobrantes o paquetes de libros) empujando contra el rodapié, o bien apoya listones de madera en diagonal desde el suelo hacia el zócalo protegiendo siempre la tarima con un cartón o fieltro para no rayarla. Déjalo inmovilizado entre 12 y 24 horas. En casos extremos de MDF muy grueso (15 mm), haz dos cortes traseros parciales en el dorso del rodapié sin llegar a la cara vista para darle flexibilidad en la curva."
+      ],
+      "callout": {
+        "label": "Ahorra tiempo con rodapié de PVC flexible",
+        "text": "Si tu vivienda tiene paredes muy alabeadas o columnas redondeadas, los rodapiés de PVC espumado con labio superior blando se adaptan a las curvas muchísimo mejor que el MDF rígido."
+      }
+    },
+    {
+      "id": "remate-superior-masilla-acrilica-pintable",
+      "heading": "El toque maestro: sellar la rendija superior con masilla acrílica",
+      "level": 2,
+      "paragraphs": [
+        "Incluso pegando perfectamente el rodapié, el relieve del gotelé dejará una pequeña línea de sombra irregular entre el canto superior del zócalo y la pared. Ese hueco acumula polvo y afea la reforma.",
+        "Una vez curado el adhesivo del rodapié, aplica un cordón fino de sellador acrílico pintable blanco (masilla de pintor flexible) a lo largo de todo el borde superior. Alísalo con el dedo humedecido en agua limpia formando un chaflán mínimo que abrace el gotelé. Al día siguiente, si el rodapié es blanco, apenas se nota; si tu pared es de color, repasa con un pincel fino la línea de masilla con la pintura de la pared para lograr un encuentro hermético."
+      ]
+    },
+    {
+      "id": "calculo-cartuchos-y-metros-rodapie",
+      "heading": "Cuántos cartuchos y metros lineales de rodapié necesitas",
+      "level": 2,
+      "paragraphs": [
+        "Sobre pared lisa un cartucho de 290 ml rinde entre 10 y 12 metros lineales de rodapié. Sin embargo, sobre gotelé grueso o paredes irregulares donde los cordones deben ser más generosos, calcula un rendimiento realista de 6 a 8 metros lineales por cartucho para no quedarte a medias.",
+        "Para calcular los metros exactos de zócalo descontando puertas y sumando la merma de ingletes, apóyate en la Calculadora de MiTarima.top antes de hacer tu pedido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de pegar los rodapiés",
+    "paragraphs": [
+      "Aspira el polvo de la parte baja de la pared y limpia el dorso del rodapié con un paño seco. Recuerda no apoyar el rodapié apretando con fuerza hacia abajo contra la tarima flotante: deja una mínima holgura visual o usa un separador de 1 mm si buscas desacoplar vibraciones.",
+      "Corta siempre las esquinas a inglete (45° interiores y exteriores) y refuerza la unión de las esquinas pegando ambos ingletes entre sí con un punto de adhesivo rápido."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuántos metros de rodapié pega un bote de polímero MS en pared con gotelé?",
+      "answer": "Al necesitar cordones más gruesos de 8–10 mm para salvar el relieve, un cartucho estándar de 290 ml suele rendir entre 6 y 8 metros lineales (unas 2,5 a 3 tiras de 2,40 m)."
+    },
+    {
+      "question": "¿Puedo usar cinta de doble cara extrafuerte en lugar de adhesivo?",
+      "answer": "No sobre gotelé. La cinta de doble cara solo contactaría con las puntas más altas del gotelé y se despegaría en pocos días. Solo funciona en paredes completamente lisas y con zócalos muy ligeros."
+    },
+    {
+      "question": "¿Qué hago si el rodapié tiene demasiada tensión en una esquina exterior y se abre el inglete?",
+      "answer": "Pega primero el inglete entre las dos piezas con cianoacrilato y activador (o cola rápida para madera), deja que forme una L rígida en 30 segundos y después pégala a la pared con polímero MS."
+    },
+    {
+      "question": "¿Sirve la silicona normal para rematar la parte superior del rodapié?",
+      "answer": "No es recomendable si piensas pintar la pared en el futuro, porque la pintura no agarra sobre la silicona. Usa siempre masilla acrílica pintable flexible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": 237,
+  "slug": "ingletadoras-telescopicas-lamas-anchas-rodapies",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "herramientas-corte-tarima",
+  "title": "Ingletadoras Telescópicas para Lamas Anchas y Rodapiés Altos",
+  "metaDescription": "Qué ingletadora telescópica elegir en Amazon para cortar lamas XXL de hasta 300 mm de ancho y zócalos de 10-12 cm con precisión milimétrica.",
+  "primaryKeyword": "ingletadoras telescopicas tarima y rodapies",
+  "secondaryKeywords": [
+    "sierra ingletadora cortar zocalos",
+    "corte 45 grados rodapie alto",
+    "ingletadora lamas xxl"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre ingletadoras telescopicas tarima y rodapies",
+  "amazonBrandsModels": [
+    "Einhell TC-SM 2131/1 Dual",
+    "Bosch PCM 8 S",
+    "Bosch GCM 8 SJL",
+    "Makita LS1018LN"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Lamas XXL (240-300 mm) y Rodapiés Altos (8-12 cm)",
+    "thicknessOrSpec": "Brazo telescópico >= 280 mm + Disco 216-260 mm",
+    "useCase": "Cortes rápidos a 90° y 45° sin astillado en obra"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una ingletadora fija convencional no alcanza a cortar lamas anchas de 240-300 mm ni rodapiés de 10-12 cm en vertical. Necesitas una ingletadora telescópica con al menos 280-310 mm de ancho de corte a 90° y disco de 216 o 254 mm. La Einhell TC-SM 2131/1 Dual es la opción más económica para bricolaje; la Bosch PCM 8 S ofrece el mejor equilibrio doméstico; la Bosch GCM 8 SJL y la Makita LS1018LN son las referencias profesionales por precisión de ángulo y aspiración.",
+  "comparisonTable": {
+    "caption": "Comparativa de ingletadoras telescópicas para lamas anchas y zócalos altos",
+    "headers": [
+      "Modelo",
+      "Diámetro de disco",
+      "Capacidad de corte (90° / 45°)",
+      "Altura máxima de corte",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Einhell TC-SM 2131/1 Dual",
+        "210 mm",
+        "310 × 62 mm (90°) / 210 × 62 mm (45°)",
+        "62 mm (rodapié tumbado hasta 310 mm)",
+        "11,0 kg"
+      ],
+      [
+        "Bosch PCM 8 S",
+        "216 mm",
+        "282 × 70 mm (90°) / 200 × 70 mm (45°)",
+        "70 mm (tumbado hasta 282 mm)",
+        "15,5 kg"
+      ],
+      [
+        "Bosch GCM 8 SJL",
+        "216 mm",
+        "312 × 70 mm (90°) / 214 × 70 mm (45°)",
+        "70 mm (tumbado hasta 312 mm)",
+        "17,3 kg"
+      ],
+      [
+        "Makita LS1018LN",
+        "260 mm",
+        "310 × 91 mm (90°) / 220 × 91 mm (45°)",
+        "91 mm (permite zócalo de 9 cm vertical)",
+        "19,9 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch PCM 8 S",
+      "badge": "Mejor Doméstica",
+      "bestFor": "Reformas completas de pisos con lamas de hasta 28 cm y rodapiés de 10-12 cm",
+      "priceRange": "240 € – 310 €",
+      "keySpecs": [
+        "Motor de 1.200 W con disco Optiline Wood de 216 mm y 48 dientes",
+        "Ancho de corte telescópico de 282 mm y profundidad de 70 mm",
+        "Láser de línea integrado y extensiones laterales extraíbles para lamas largas"
+      ],
+      "pros": [
+        "Guías telescópicas muy suaves sin holguras que estropeen los ingletes a 45°",
+        "Soportes laterales integrados con tope para cortar varias lamas a la misma medida",
+        "Incluye pinza de sujeción rápida para inmovilizar rodapiés con seguridad"
+      ],
+      "cons": [
+        "Los 282 mm quedan justos si trabajas con lamas XXL de 300 mm de ancho",
+        "La bolsa recogepolvo estándar capta poco sin conectar un aspirador"
+      ],
+      "analysis": "La Bosch PCM 8 S es la ingletadora telescópica más equilibrada para el usuario exigente que quiere instalar tarima laminada, parquet multicapa y rodapiés altos en su vivienda con acabados de carpintero. Frente a las máquinas económicas sin marca, destaca por la precisión de sus topes de ángulo (0°, 15°, 22,5°, 31,6°, 45°) y la suavidad del carro deslizante: las juntas de los rodapiés en las esquinas cierran sin necesidad de rellenar huecos con masilla. Aunque su altura de corte vertical es de 70 mm, como tiene inclinación de cabezal a 45° puedes cortar rodapiés de 10, 12 o incluso 15 cm tumbados en plano sobre la mesa con total exactitud.",
+      "queryES": "Bosch PCM 8 S ingletadora telescopica",
+      "queryUS": "Bosch 8-1/2 inch sliding miter saw"
+    },
+    {
+      "name": "Bosch GCM 8 SJL",
+      "badge": "Estándar Profesional",
+      "bestFor": "Instaladores profesionales de tarima XXL, parquet macizo y rodapiés altos",
+      "priceRange": "360 € – 440 €",
+      "keySpecs": [
+        "Motor potente de 1.600 W con arranque suave para no saltar magnetotérmicos",
+        "Capacidad horizontal de 312 mm (corta lamas XXL de 30 cm de una pasada)",
+        "Doble conducto de aspiración optimizado para trabajar dentro de viviendas"
+      ],
+      "pros": [
+        "Sus 312 mm de recorrido cubren prácticamente cualquier lama ancha del mercado",
+        "El arranque suave evita el tirón brusco en la mano y protege el circuito eléctrico",
+        "Sistema de aspiración en dos puntos que reduce drásticamente el serrín en suspensión"
+      ],
+      "cons": [
+        "Pesa 17,3 kg, conviene combinarla con un banco plegable con ruedas",
+        "Inversión alta si solo vas a instalar un dormitorio"
+      ],
+      "analysis": "La Bosch Professional GCM 8 SJL (la famosa máquina azul de 216 mm) es un estándar absoluto en cuadrillas de instaladores de tarima y carpinteros de obra. Sus 312 mm de capacidad horizontal permiten seccionar lamas extra-anchas de 280 o 300 mm sin tener que dar la vuelta a la pieza, y su doble sistema de aspiración mantiene el piso habitable cuando la conectas a un aspirador de taller. El brazo telescópico mantiene una rigidez sobresaliente incluso al final del recorrido, garantizando que los ingletes en rodapiés altos de 12 cm queden escuadrados al milímetro de arriba a abajo.",
+      "queryES": "Bosch Professional GCM 8 SJL ingletadora",
+      "queryUS": "Bosch GCM 8 SJL sliding miter saw"
+    },
+    {
+      "name": "Makita LS1018LN",
+      "badge": "Mayor Capacidad Vertical",
+      "bestFor": "Cortar rodapiés de 9 cm en posición vertical y madera maciza gruesa",
+      "priceRange": "380 € – 470 €",
+      "keySpecs": [
+        "Disco grande de 260 mm con motor de 1.430 W y freno eléctrico",
+        "Capacidad de corte de 310 × 91 mm a 90°",
+        "Doble bisel izquierdo y derecho (45° ambos lados) sin voltear el zócalo"
+      ],
+      "pros": [
+        "Permite cortar rodapiés de hasta 9 cm apoyados en vertical contra la guía trasera",
+        "Doble inclinación lateral que agiliza enormemente los ingletes compuestos",
+        "Freno motor rápido que detiene el disco en pocos segundos tras soltar el gatillo"
+      ],
+      "cons": [
+        "Casi 20 kg de peso y tamaño voluminoso para subir por escaleras sin ascensor",
+        "Los discos de repuesto de 260 mm con 60-80 dientes son algo más caros"
+      ],
+      "analysis": "Cuando trabajas con zócalos altos o tarima maciza de 20-22 mm, el disco de 260 mm de la Makita LS1018LN marca una diferencia muy cómoda: permite cortar rodapiés de hasta 91 mm en posición vertical apoyados contra la guía, lo que hace mucho más intuitivo visualizar las esquinas interiores y exteriores sin confundir el lado del bisel. Además, al ser inclinable hacia ambos lados (izquierda y derecha), no necesitas girar la tira de rodapié de 2,40 m en pasillos estrechos para cambiar de ángulo. Es una máquina pesada pensada para trabajar sobre caballete firme.",
+      "queryES": "Makita LS1018LN ingletadora telescopica",
+      "queryUS": "Makita LS1018L 10 inch sliding miter saw"
+    },
+    {
+      "name": "Einhell TC-SM 2131/1 Dual",
+      "badge": "Mejor Precio",
+      "bestFor": "Particulares que quieren una ingletadora telescópica económica para su reforma",
+      "priceRange": "125 € – 165 €",
+      "keySpecs": [
+        "Motor de 1.800 W con disco de 210 mm (48 dientes) y láser guía",
+        "Ancho de corte telescópico de 310 mm a 90°",
+        "Cabezal inclinable hacia izquierda y derecha hasta 45°"
+      ],
+      "pros": [
+        "Precio imbatible para tener 310 mm de recorrido telescópico real",
+        "Corta lamas XXL de 280-300 mm sin problemas de alcance",
+        "Ligera (11 kg) para transportarla fácilmente entre habitaciones"
+      ],
+      "cons": [
+        "El disco de serie es básico; conviene montar uno de 60-80 dientes para laminado",
+        "Requiere comprobar y calibrar la escuadra a 90°/45° antes de empezar"
+      ],
+      "analysis": "La Einhell TC-SM 2131/1 Dual demuestra que no hace falta gastar 400 euros para cortar lamas anchas de suelo laminado y rodapiés de 10-12 cm con comodidad. Con sus 310 mm de deslizamiento horizontal supera incluso a la Bosch PCM 8 S en anchura máxima, y su cabezal basculante hacia ambos lados facilita los cortes tumbados de zócalos altos. Su punto mejorable frente a Bosch o Makita está en los ajustes de fábrica y la rigidez del carro: dedica diez minutos antes de empezar la obra a verificar el 90° y el 45° con una escuadra metálica sobre un retal, y cambia el disco de serie por uno de 60-80 dientes si cortas tarima melamínica lacada.",
+      "queryES": "Einhell TC-SM 2131 1 Dual ingletadora",
+      "queryUS": "Einhell sliding miter saw 10 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-telescopica-para-tarima",
+      "heading": "Por qué una ingletadora fija no sirve para lamas XXL ni rodapiés de 10 cm",
+      "level": 2,
+      "paragraphs": [
+        "Una ingletadora básica sin guías telescópicas con disco de 210 mm apenas corta unos 120 mm de ancho. Aunque eso bastaba para el parquet estrecho de hace veinte años, hoy las tarimas laminadas y suelos SPC estándar miden entre 190 y 245 mm de ancho, y las lamas XXL alcanzan los 280-300 mm.",
+        "Lo mismo ocurre con los rodapiés: la tendencia actual son zócalos blancos de 10 o 12 cm de altura. En una ingletadora fija no caben ni de pie ni tumbados; en una telescópica de 280-312 mm de recorrido los cortas tumbados en plano con una sola pasada limpia."
+      ],
+      "callout": {
+        "label": "Regla de corte tumbado para rodapiés",
+        "text": "Si tu rodapié mide 10 o 12 cm de alto y tu ingletadora tiene 70 mm de corte vertical, apoya el rodapié plano sobre la base e inclina el cabezal de la sierra a 45° lateralmente (corte en bisel) para hacer las esquinas sin errores."
+      }
+    },
+    {
+      "id": "disco-necesario-no-astillar",
+      "heading": "El disco importa tanto como la máquina: 60 a 80 dientes ATB o TCG",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de ingletadoras vienen de fábrica con un disco de 24 o 48 dientes pensado para vigas y carpintería general. Si cortas un rodapié lacado blanco o una tarima laminada AC5 con un disco de 24 dientes, desportillarás la laca en el borde de salida.",
+        "Monta un disco específico de carburo de tungsteno (HM) de 60 a 80 dientes con geometría ATB (diente alterno) o TCG (trapezoidal plano, ideal para laminado y aluminio/PVC). Además, deja que el disco alcance velocidad máxima antes de bajarlo suavemente sin forzar el avance."
+      ],
+      "table": {
+        "caption": "Elección de disco de ingletadora según el material del suelo",
+        "headers": [
+          "Material a cortar",
+          "Número de dientes (disco 216 mm)",
+          "Geometría recomendada"
+        ],
+        "rows": [
+          [
+            "Tarima laminada AC4/AC5 y rodapié MDF lacado",
+            "60 a 80 dientes",
+            "ATB fino o TCG (negativo/positivo bajo)"
+          ],
+          [
+            "Parquet multicapa / madera maciza",
+            "48 a 60 dientes",
+            "ATB (corte transversal limpio)"
+          ],
+          [
+            "Perfiles de aluminio y rodapiés PVC",
+            "60 a 80 dientes",
+            "TCG ángulo negativo (-5°)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "seguridad-polvo-en-vivienda",
+      "heading": "Control del polvo y seguridad al cortar dentro de un piso",
+      "level": 2,
+      "paragraphs": [
+        "Una ingletadora eléctrica genera mucho polvo fino de HDF o MDF en suspensión. Si trabajas dentro de la vivienda, conecta siempre la toma trasera a un aspirador de taller (con adaptador si hace falta) o sitúa la máquina en el balcón o terraza.",
+        "Recuerda también usar gafas de protección, protección auditiva y nunca cruzar los brazos sobre la línea del disco ni cortar piezas menores de 15 cm sujetándolas con los dedos sin mordaza."
+      ]
+    },
+    {
+      "id": "calibracion-rapida-antes-empezar",
+      "heading": "Comprobación rápida de los 90° y 45° antes del primer rodapié",
+      "level": 2,
+      "paragraphs": [
+        "Incluso las máquinas de marca pueden sufrir un pequeño desajuste en el transporte. Antes de cortar el primer rodapié definitivo, realiza dos cortes a 45° en retales de prueba y júntalos formando una esquina de 90° contra una escuadra metálica.",
+        "Si ves una pequeña rendija abierta arriba o abajo, ajusta el tornillo tope del bisel o de la mesa giratoria hasta que la unión cierre hermética en toda la altura del zócalo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué ingletadora telescópica elegir según tu perfil",
+    "paragraphs": [
+      "Si eres particular y vas a instalar tarima y rodapiés en tu piso, la Bosch PCM 8 S ofrece la mejor combinación de precisión, láser fiable y durabilidad sin irse a precios industriales; si tu presupuesto es más ajustado pero necesitas cortar lamas de 30 cm, la Einhell TC-SM 2131/1 Dual cumple cambiando el disco por uno de 60 dientes.",
+      "Para uso profesional continuo o máxima limpieza con aspiración en obra, la Bosch GCM 8 SJL (216 mm) y la Makita LS1018LN (260 mm para zócalos en vertical) son las apuestas más seguras."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede cortar suelo vinílico SPC con una ingletadora telescópica?",
+      "answer": "Sí, aunque el polvo mineral del SPC desafila los dientes más rápido y conviene usar mascarilla FFP2 y disco TCG de 60-80 dientes bajando despacio para no calentar el PVC. Para cortes rectos rápidos en SPC sigue siendo más limpia una guillotina manual."
+    },
+    {
+      "question": "¿Es mejor disco de 216 mm o de 254/260 mm para tarima y rodapiés?",
+      "answer": "Para tarima laminada y parquet de hasta 22 mm, el disco de 216 mm es más ligero, económico y suficiente. El disco de 254-260 mm solo aporta ventaja real si quieres cortar rodapiés de 9 cm en posición vertical sin tumbarlos."
+    },
+    {
+      "question": "¿Hace falta mesa o soporte para la ingletadora?",
+      "answer": "No es obligatorio para empezar, pero trabajar con lamas de 1,30 m o rodapiés de 2,40 m en el suelo resulta incómodo y poco preciso. Un caballete específico para ingletadora con brazos extensibles multiplica la velocidad y la exactitud del corte."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": 28,
+  "slug": "gerflor-senso-self-adhesive",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "suelos-vinilicos-spc",
+  "title": "Gerflor Senso Self-Adhesive: Análisis de Lamas Autoadhesivas",
+  "metaDescription": "Evaluamos las lamas vinílicas autoadhesivas Gerflor Senso Self-Adhesive: espesor de 2 mm, capa de uso, preparación de solera y durabilidad real.",
+  "primaryKeyword": "gerflor senso autoadhesivo opiniones",
+  "secondaryKeywords": [
+    "gerflor senso self adhesive",
+    "lamas vinilicas autoadhesivas gerflor",
+    "suelo vinilico adhesivo baño cocina"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre gerflor senso autoadhesivo opiniones",
+  "amazonBrandsModels": [
+    "Gerflor Senso Self-Adhesive",
+    "d-c-fix Floor Tiles",
+    "Art3d Lamas Vinílicas"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Vinilo PVC autoadhesivo",
+    "thicknessOrSpec": "2,0 mm · Capa uso 0,20 mm · Uso 22",
+    "useCase": "Reforma rápida sin obras ni altura"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las lamas Gerflor Senso Self-Adhesive son una solución rápida y limpia para renovar suelos lisos sin levantar puertas: miden apenas 2 mm de espesor, se cortan con cúter y llevan adhesivo integrado. Funcionan muy bien en dormitorios, vestidores o pisos de alquiler con base perfectamente lisa y seca, pero exigen imprimación en soportes porosos y no son recomendables sobre juntas de baldosa profundas sin emplastecer.",
+  "comparisonTable": {
+    "caption": "Gerflor Senso Self-Adhesive frente a otras opciones de vinilo autoadhesivo",
+    "headers": [
+      "Modelo",
+      "Espesor total",
+      "Capa de uso",
+      "Formato habitual",
+      "Uso recomendado",
+      "Precio orientativo / m²"
+    ],
+    "rows": [
+      [
+        "Gerflor Senso Self-Adhesive",
+        "2,0 mm",
+        "0,20 mm (Clase 22)",
+        "Lamas ~91,4 × 15,2 cm",
+        "Dormitorios, salones uso moderado",
+        "18 € – 25 € / m²"
+      ],
+      [
+        "d-c-fix Floor Tiles",
+        "1,2 – 1,5 mm",
+        "0,10–0,15 mm",
+        "Losetas 30,5 × 30,5 cm",
+        "Uso ligero, trasteros, alquiler temporal",
+        "13 € – 18 € / m²"
+      ],
+      [
+        "Art3d Lamas Vinílicas",
+        "1,5 – 2,0 mm",
+        "0,15–0,20 mm",
+        "Lamas 91,4 × 15,2 cm",
+        "Bricolaje rápido en estancias secas",
+        "15 € – 22 € / m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gerflor Senso Self-Adhesive",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Renovaciones exprés sin cepillar puertas sobre soleras lisas o suelos antiguos perfectamente nivelados",
+      "priceRange": "18 € – 25 € / m²",
+      "keySpecs": [
+        "Espesor total de 2,0 mm con capa de desgaste de 0,20 mm",
+        "Clasificación europea 22 (uso doméstico moderado)",
+        "Instalación por pelado y pegado sin herramientas eléctricas"
+      ],
+      "pros": [
+        "No añade altura prácticamente (2 mm), evitando recortar puertas",
+        "Textura superficial ligeramente estructurada con aspecto mate realista",
+        "Corte limpio con un simple cúter y escuadra metálica"
+      ],
+      "cons": [
+        "Calca cualquier imperfección o junta profunda del suelo antiguo",
+        "Su capa de uso de 0,20 mm es justa para sillas con ruedas o mascotas grandes"
+      ],
+      "analysis": "Gerflor Senso Self-Adhesive ocupa un lugar muy claro en reformas ligeras: ofrece un acabado estético muy superior al de los rollos vinílicos baratos sin obligarte a usar guillotina ni a cepillar puertas blindadas o de paso. Cada lama mide unos 91,4 × 15,2 cm y tiene 2,0 mm de grosor con una capa de desgaste transparente de 0,20 mm, suficiente para dormitorios, estudios o cuartos de invitados. Su adhesivo acrílico agarra con fuerza en cuanto presionas con un rodillo o trapo firme, siempre que el soporte esté impoluto, seco y liso. Ahí está precisamente el mayor malentendido con este producto: mucha gente intenta pegarlo directamente sobre gres con juntas de 4 mm y al cabo de dos meses el vinilo «telegrafía» todas las líneas de la cerámica. Si preparas la base con una fina mano de pasta niveladora e imprimación, el resultado queda sólido y sin holguras; si la base está polvorienta o húmeda, las puntas acabarán despegándose.",
+      "queryES": "Gerflor Senso Self-Adhesive",
+      "queryUS": "Gerflor Senso self adhesive vinyl planks"
+    },
+    {
+      "name": "d-c-fix Floor Tiles",
+      "badge": "Alternativa Económica Losetas",
+      "bestFor": "Presupuestos muy ajustados, lavaderos o pisos de alquiler a corto plazo",
+      "priceRange": "13 € – 18 € / m²",
+      "keySpecs": [
+        "Losetas cuadradas de 30,5 × 30,5 cm",
+        "Espesor reducido de ~1,2–1,5 mm",
+        "Diseños hidráulicos, piedra y pizarra"
+      ],
+      "pros": [
+        "Precio por m² muy contenido",
+        "Fácil de cuadrar en baños pequeños o aseos"
+      ],
+      "cons": [
+        "Más fino que el Gerflor Senso y más propenso a marcar irregularidades",
+        "Menor resistencia al rayado por arrastre de muebles"
+      ],
+      "analysis": "Las losetas d-c-fix Floor Tiles son una alternativa popular cuando buscas estética de baldosa hidráulica o pizarra en lugar de lama efecto madera. Son más delgadas que las Gerflor Senso, por lo que perdonan todavía menos los suelos irregulares y requieren un soporte completamente liso.",
+      "queryES": "d-c-fix losetas suelo autoadhesivas",
+      "queryUS": "d-c-fix self adhesive floor tiles"
+    },
+    {
+      "name": "Art3d Lamas Vinílicas",
+      "badge": "Alternativa en Pack Grande",
+      "bestFor": "Proyectos DIY rápidos en trasteros, despachos o habitaciones secundarias",
+      "priceRange": "15 € – 22 € / m²",
+      "keySpecs": [
+        "Packs de 36 lamas (~5 m² por caja)",
+        "Espesor entre 1,5 y 2,0 mm según acabado",
+        "Superficie PVC impermeable"
+      ],
+      "pros": [
+        "Fácil disponibilidad en cajas de 5 m²",
+        "Instalación rápida con cúter"
+      ],
+      "cons": [
+        "Control dimensional entre lotes algo menos estricto que Gerflor",
+        "Adhesivo sensible a bajas temperaturas durante el montaje"
+      ],
+      "analysis": "Las lamas autoadhesivas de Art3d compiten en precio directo frente a Gerflor Senso. Cumplen bien en estancias de poco tránsito si aclimatas las cajas 48 horas antes de pegar y aplicas imprimación en suelos porosos, aunque la estabilidad dimensional de Gerflor sigue siendo un punto más fiable.",
+      "queryES": "Art3d lamas vinilicas autoadhesivas",
+      "queryUS": "Art3d peel and stick vinyl floor planks"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-soporte-clave-adherencia",
+      "heading": "Preparación del soporte: por qué el 80 % del éxito depende del suelo de abajo",
+      "level": 2,
+      "paragraphs": [
+        "Un vinilo autoadhesivo de 2 mm es flexible y se adapta al contorno exacto de lo que tiene debajo. Si hay un grano de arena, un pegote de pintura o juntas de gres hundidas 3 mm, al cabo de unas semanas el relieve quedará dibujado en la superficie.",
+        "Además, sobre hormigón, mortero o terrazo muy poroso, el polvo superficial impide que el adhesivo acrílico muerda bien. En esos casos es obligatorio aspirar a conciencia y aplicar una imprimación acrílica tapaporos (o usar una capa fina de masilla de alisado) 24 horas antes de empezar a pegar."
+      ],
+      "bullets": [
+        "Gres o cerámica con juntas > 2 mm: rellenar juntas con pasta niveladora de secado rápido.",
+        "Mortero u hormigón: aplicar imprimación fijadora para eliminar polvo residual.",
+        "Parquet antiguo o tarima de madera: no recomendado pegar encima si tiene juntas vivas o movimiento."
+      ]
+    },
+    {
+      "id": "corte-con-cuter-y-montaje",
+      "heading": "Montaje paso a paso con cúter y temperatura óptima de trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Instalar Gerflor Senso Self-Adhesive no requiere sierra ni guillotina: marcas la medida con lápiz, apoyas una regla metálica gruesa, pasas el cúter dos veces marcando la capa superior y doblas la lama para partirla de forma limpia.",
+        "Trabaja siempre a una temperatura ambiente de entre 18 °C y 25 °C. Si hace frío (por debajo de 15 °C), el adhesivo pierde mordiente inicial y el PVC se vuelve más rígido, dificultando que las esquinas queden pegadas a ras."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Una vez colocadas las lamas, pasa un rodillo de presión (o haz fuerza firme con un taco envuelto en un trapo limpio) insistiendo especialmente en las cuatro esquinas y los testales cortos durante las primeras 2 horas."
+      }
+    },
+    {
+      "id": "resistencia-agua-banos-cocinas",
+      "heading": "Comportamiento frente al agua, baños, cocinas y limpieza diaria",
+      "level": 2,
+      "paragraphs": [
+        "El cuerpo de PVC de Gerflor Senso es impermeable, pero las uniones entre lamas no son estancas por soldadura térmica. En cocinas o aseos de cortesía aguanta perfectamente salpicaduras habituales si las juntas están bien apretadas a tope.",
+        "Sin embargo, evita instalarlo en zonas de ducha a ras de suelo o baños con charcos frecuentes de agua caliente, ya que el agua filtrada por las rendijas puede acabar reblandeciendo el adhesivo con el paso del tiempo. Para fregar, usa fregona bien escurrida y detergente neutro."
+      ]
+    },
+    {
+      "id": "capa-uso-020mm-desgaste-real",
+      "heading": "Qué esperar de una capa de uso de 0,20 mm en el día a día",
+      "level": 2,
+      "paragraphs": [
+        "La capa de desgaste de 0,20 mm sitúa a este producto en Clase 22 (uso doméstico normal). En dormitorios, vestidores o salones tranquilos puede durar entre 5 y 8 años en buen estado.",
+        "Si tienes perros grandes que derrapan al correr, sillas de oficina con ruedas duras sin alfombrilla protectora o un pasillo principal con entrada directa desde la calle, esa capa de 0,20 mm se marcará mucho antes que un vinilo SPC de 0,40 o 0,55 mm."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-no-gerflor-senso",
+      "heading": "Para quién sí es Gerflor Senso Self-Adhesive y cuándo saltar a SPC clic",
+      "level": 2,
+      "paragraphs": [
+        "Es la compra acertada si buscas una reforma rápida de fin de semana, sin polvo, sin herramientas caras y sin tocar la altura de las puertas sobre un suelo ya liso.",
+        "Si el suelo base es baldosa con relieve muy marcado, no quieres emplastecer juntas o necesitas resistencia comercial/doméstica intensa para toda la vivienda, te conviene pasar a un sistema clic como Gerflor Senso Clic 30 o un SPC rígido de 5 mm."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Criterios antes de comprar lamas autoadhesivas",
+    "paragraphs": [
+      "Toca tu suelo actual y pasa una regla: si notas desniveles o juntas anchas, añade al presupuesto el coste de una pasta niveladora o valora si un SPC clic te ahorra trabajo de preparación.",
+      "Calcula siempre un 8–10 % de desperdicio para cortes perimetrales y contrapeado de juntas usando la Calculadora de MiTarima.top, y recuerda aclimatar las cajas en horizontal 24–48 horas antes de despegar el papel protector."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede pegar Gerflor Senso Self-Adhesive encima de azulejos o gres?",
+      "answer": "Sí, pero solo si desengrasas bien la cerámica y rellenas primero las juntas de los azulejos con masilla o pasta niveladora para que queden al mismo ras. Si las pegas sobre juntas hundidas, acabarán marcándose en el vinilo."
+    },
+    {
+      "question": "¿Es compatible con calefacción por suelo radiante?",
+      "answer": "Sí, siempre que el suelo radiante no supere los 27–28 °C en superficie y se apague 48 horas antes y después de la instalación para que el adhesivo cure sin burbujas."
+    },
+    {
+      "question": "¿Se puede quitar después en un piso de alquiler sin estropear el suelo original?",
+      "answer": "Aunque se puede retirar aplicando calor suave con pistola de aire o secador, el adhesivo deja restos pegajosos sobre el soporte que requieren disolvente o limpieza intensiva. No es un suelo «de quita y pon» sin rastro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-autoadhesivo-vs-senso-clic",
+    "tendencias-suelos-laminados-vinilicos-roble-ultramate"
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "id": 115,
+  "slug": "cezar-base-aislante-xps-5mm",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Cezar Base Aislante XPS 5 mm: Análisis para Suelos Fríos",
+  "metaDescription": "Probamos las planchas Cezar XPS de 5 mm en viviendas con solera fría o pequeñas irregularidades de hasta 3 mm. Pros, contras y alternativas.",
+  "primaryKeyword": "cezar base aislante xps 5 mm",
+  "secondaryKeywords": [
+    "planchas poliestireno extruido tarima",
+    "aislante termico suelo frio",
+    "cezar xps opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre cezar base aislante xps 5 mm",
+  "amazonBrandsModels": [
+    "Cezar XPS 5 mm",
+    "Arbiton Secura Extra Aquastop Smart 5 mm",
+    "Corcho Natural 4 mm"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Base Aislante Térmica para Laminado / Multicapa",
+    "thicknessOrSpec": "XPS 5 mm · Planchas rígidas",
+    "useCase": "Aislamiento térmico en plantas bajas y soleras frías"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La base aislante Cezar XPS de 5 mm en planchas de poliestireno extruido es una excelente opción económica para cortar el frío que sube desde garajes, sótanos o soleras mal aisladas bajo suelo laminado o parquet flotante, además de absorber pequeñas irregularidades del soporte de hasta 2,5–3 mm. No debe usarse sobre suelo radiante (bloquea el calor) ni debajo de suelos vinílicos SPC finos porque su compresión puede dañar el clic.",
+  "comparisonTable": {
+    "caption": "Cezar XPS 5 mm frente a Arbiton Secura Extra 5 mm y Corcho Natural 4 mm",
+    "headers": [
+      "Modelo / Material",
+      "Espesor",
+      "Aislamiento térmico (R)",
+      "Apto suelo radiante",
+      "Apto vinílico SPC",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Cezar XPS 5 mm (planchas)",
+        "5,0 mm",
+        "Alto (~0,16 m²K/W)",
+        "No (aislante térmico)",
+        "No recomendado",
+        "2,5 € – 3,8 € / m²"
+      ],
+      [
+        "Arbiton Secura Extra Aquastop Smart 5 mm",
+        "5,0 mm",
+        "Alto (~0,18 m²K/W) + barrera vapor",
+        "No",
+        "No (solo laminado/madera)",
+        "3,5 € – 5,0 € / m²"
+      ],
+      [
+        "Corcho Natural en rollo 4 mm",
+        "4,0 mm",
+        "Medio-alto (~0,09 m²K/W)",
+        "Límite según tarima",
+        "Solo 2 mm alta densidad",
+        "5,5 € – 8,0 € / m²"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cezar Base Aislante XPS 5 mm (Planchas)",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Plantas bajas, pisos sobre garajes sin aislar y suelos laminados HDF de 8 a 12 mm sobre soportes fríos",
+      "priceRange": "2,5 € – 3,8 € / m² (packs de 5–10 m²)",
+      "keySpecs": [
+        "Poliestireno extruido (XPS) de 5 mm de espesor en planchas fáciles de cortar",
+        "Compensación de microirregularidades puntuales de hasta 2,5–3 mm",
+        "Reducción acústica al impacto aproximada de 19–20 dB"
+      ],
+      "pros": [
+        "Notable barrera térmica frente a losas frías de hormigón o cámara sanitaria",
+        "Formato en planchas que no se enrolla ni levanta en las esquinas al colocar",
+        "Precio muy económico por metro cuadrado frente a bases minerales o corcho"
+      ],
+      "cons": [
+        "No incluye film barrera de vapor integrado: sobre solera mineral exige añadir plástico PE debajo",
+        "Prohibido sobre calefacción por suelo radiante y demasiado blando para vinilo SPC"
+      ],
+      "analysis": "Las planchas Cezar XPS de 5 mm son un clásico de las reformas por una razón práctica muy clara: cuando vives en un primer piso encima de un portal abierto o un garaje comunitario, poner una espuma blanca de 2 mm deja el suelo helado en invierno. El poliestireno extruido de 5 mm crea una cámara de aislamiento térmico real que eleva la sensación de confort al pisar descalzo y absorbe pequeños baches de hasta 3 mm del terrazo antiguo sin necesidad de verter pasta autonivelante. A nivel de montaje, trabajar con planchas rectangulares de 100×50 cm o 120×50 cm es muy cómodo porque quedan totalmente planas en el suelo sin el molesto efecto muelle de los rollos. Basta con colocarlas a matajunta (en diagonal respecto a las lamas) y unirlas con cinta adhesiva de aluminio o cinta americana para que no se abran huecos.",
+      "queryES": "Cezar base aislante XPS 5mm tarima",
+      "queryUS": "5mm XPS underlayment laminate flooring"
+    },
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Alternativa 3 en 1 con Barrera Vapor",
+      "bestFor": "Soleras de hormigón o plantas bajas donde necesitas barrera de vapor integrada en un solo paso",
+      "priceRange": "3,5 € – 5,0 € / m²",
+      "keySpecs": [
+        "XPS de 5 mm en formato acordeón plegable",
+        "Lámina Aquastop integrada (SD > 75 m) con solape autoadhesivo",
+        "Alta resistencia a la compresión (~90 kPa)"
+      ],
+      "pros": [
+        "Ahorra tiempo al llevar la barrera de vapor y la cinta incorporadas",
+        "Formato acordeón rapidísimo de desplegar"
+      ],
+      "cons": [
+        "Precio por metro cuadrado ligeramente superior al Cezar básico"
+      ],
+      "analysis": "Arbiton Secura Extra ofrece las mismas ventajas térmicas del XPS de 5 mm pero suma la comodidad del plegado en acordeón y la barrera antihumedad integrada, evitando tener que extender un plástico de polietileno aparte.",
+      "queryES": "Arbiton Secura Extra Aquastop 5mm",
+      "queryUS": "Arbiton Secura Extra 5mm underlay"
+    },
+    {
+      "name": "Rollo de Corcho Natural 4 mm",
+      "badge": "Alternativa Ecológica y Silenciosa",
+      "bestFor": "Quien busca aislamiento acústico natural sin derivados plásticos",
+      "priceRange": "5,5 € – 8,0 € / m²",
+      "keySpecs": [
+        "100 % corcho natural aglomerado de alta densidad",
+        "Excelente amortiguación del sonido de pisadas dentro de la habitación",
+        "Material transpirable y estable en el tiempo"
+      ],
+      "pros": [
+        "No pierde espesor por fatiga tras años de pisadas ni muebles pesados",
+        "Mayor amortiguación acústica natural que el XPS básico"
+      ],
+      "cons": [
+        "Cuesta el doble por metro cuadrado y absorbe menos desnivel que un XPS de 5 mm"
+      ],
+      "analysis": "Si tu prioridad es eliminar el ruido a hueco dentro de la estancia más que aislar un suelo muy frío, el corcho natural ofrece una pisada más sólida y duradera que el poliestireno extruido, aunque a un coste notablemente superior.",
+      "queryES": "base aislante corcho natural 4mm tarima",
+      "queryUS": "4mm natural cork underlayment roll"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-usar-5mm-y-cuando-es-demasiado",
+      "heading": "Cuándo conviene el grosor de 5 mm y cuándo supone un problema",
+      "level": 2,
+      "paragraphs": [
+        "Pasar de una base estándar de 2 mm a una plancha Cezar XPS de 5 mm aporta dos beneficios claros: duplica el aislamiento térmico frente a soleras frías y permite absorber desniveles localizados de hasta 2,5 o 3 mm sin que la tarima bascule. Sin embargo, sumar 5 mm de base más 8–10 mm de suelo laminado eleva la cota final entre 13 y 15 mm.",
+        "Antes de pedir los paquetes, mide la holgura inferior de todas las puertas interiores y especialmente de la puerta blindada de entrada. Si la puerta principal apenas tiene 10 mm de luz respecto al suelo actual, una base de 5 mm te obligará a cepillar o ajustar la hoja."
+      ],
+      "bullets": [
+        "Apto únicamente para suelos laminados HDF (7–12 mm) y tarimas flotantes de madera.",
+        "No instalar nunca bajo suelos vinílicos SPC ni LVT clic: el espesor blando de 5 mm hace que el clic del vinilo flexe y se parta."
+      ]
+    },
+    {
+      "id": "regla-del-suelo-radiante-con-xps-5mm",
+      "heading": "Por qué está prohibido usar XPS de 5 mm sobre suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "La misma propiedad que hace excelente al Cezar XPS de 5 mm para aislar del frío de un garaje lo convierte en un obstáculo térmico si tienes calefacción por suelo radiante. Con una resistencia térmica en torno a 0,16 m²K/W, solo la base ya supera el límite total recomendado de 0,15 m²K/W.",
+        "Si la instalas sobre suelo radiante, el calor se quedará retenido debajo, la caldera consumirá mucho más gas o electricidad y la habitación tardará horas en templarse."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Sobre soleras de hormigón, terrazo en planta baja o suelos minerales, extiende siempre primero un film de polietileno de 0,2 mm (barrera de vapor) solapado 20 cm y encintado antes de apoyar las planchas Cezar XPS, para impedir que la humedad capilar ascienda hasta la tarima."
+      }
+    },
+    {
+      "id": "instalacion-correcta-a-matajunta-y-cinta",
+      "heading": "Cómo colocar las planchas Cezar XPS paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Coloca las planchas a tope entre sí sin montar unas sobre otras y, muy importante, oriéntalas en perpendicular o en diagonal de 45° respecto a la dirección de las lamas de la tarima. De este modo evitas que la junta entre dos planchas de XPS coincida exactamente debajo de la junta longitudinal de una lama.",
+        "Une las planchas con cinta adhesiva ancha (cinta americana o cinta de aluminio) para que no se separen al caminar encima durante el montaje, y recorta los bordes contra la pared con un cúter dejando unos 5 mm de margen."
+      ],
+      "table": {
+        "caption": "Guía de compatibilidad de Cezar XPS 5 mm según soporte y suelo",
+        "headers": [
+          "Combinación en obra",
+          "¿Compatible?",
+          "Barrera vapor extra",
+          "Motivo técnico"
+        ],
+        "rows": [
+          [
+            "Laminado 8–12 mm sobre terrazo frío (piso sin radiante)",
+            "Sí (Ideal)",
+            "Recomendada en planta baja",
+            "Máximo confort térmico y compensa 3 mm"
+          ],
+          [
+            "Laminado 8 mm sobre suelo radiante",
+            "No",
+            "—",
+            "Bloquea la transmisión de calor"
+          ],
+          [
+            "Vinílico SPC clic 4–6 mm",
+            "No",
+            "—",
+            "Demasiado compresible; rompe el clic del SPC"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calculo-de-paquetes-y-merma",
+      "heading": "Cálculo de paquetes de base aislante sin desperdicio",
+      "level": 2,
+      "paragraphs": [
+        "Al cortarse limpiamente con cúter y poder aprovechar los recortes en las filas siguientes, la base aislante genera muy poca merma (en torno al 5 %). Calcula tus metros cuadrados reales y verifica el rendimiento por paquete en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "¿Para quién sí es la base Cezar XPS 5 mm?",
+      "level": 2,
+      "paragraphs": [
+        "Es la compra más inteligente si vas a instalar suelo laminado o parquet flotante en una vivienda fría, sobre un sótano o garaje, o sobre un gres antiguo con pequeñas cejas donde una base fina de 2 mm se quedaría corta.",
+        "Descartala sin dudarlo si tienes suelo radiante o si vas a instalar vinílico SPC rígido (para SPC usa siempre bases específicas de ≤ 1,5 mm y alta densidad > 400 kPa)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar Cezar XPS 5 mm",
+    "paragraphs": [
+      "Verifica cuántos metros cuadrados trae exactamente el paquete que estás añadiendo al carrito en Amazon (suelen venderse en packs de 5 m², 7,5 m² o 10 m²) y añade un rollo de cinta de aluminio o cinta americana ancha para sellar las uniones.",
+      "Mide la altura libre bajo tus puertas antes de decidirte por 5 mm frente a 3 mm para evitar sorpresas al cerrar las hojas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner dos capas de XPS de 5 mm para ganar 10 mm de altura?",
+      "answer": "No. Apilar dos capas de base aislante blanda suma demasiada compresión bajo el peso de las pisadas y los muebles, haciendo que las juntas de clic del suelo laminado se rompan y crujan en pocos meses."
+    },
+    {
+      "question": "¿La base Cezar XPS 5 mm sirve para aislar del ruido a los vecinos de abajo?",
+      "answer": "Reduce el ruido de impacto transmitido al piso inferior en unos 19–20 dB (cumpliendo el estándar habitual), aunque para reducir el ruido de pisada dentro de la propia habitación (efecto tambor) las bases minerales pesadas o el corcho son ligeramente más silenciosas."
+    },
+    {
+      "question": "¿Necesito poner plástico debajo si la pongo sobre gres antiguo en un tercer piso?",
+      "answer": "En pisos intermedios secos sobre cerámica antigua seca no suele ser obligatorio, pero en plantas bajas, sótanos o soleras de cemento de menos de 2 años es imprescindible colocar un film barrera de vapor debajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

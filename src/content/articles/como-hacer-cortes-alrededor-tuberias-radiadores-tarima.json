@@ -1,0 +1,152 @@
+{
+  "id": 112,
+  "slug": "como-hacer-cortes-alrededor-tuberias-radiadores-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Cómo Hacer Cortes Perfectos Alrededor de Tuberías de Radiador",
+  "metaDescription": "Paso a paso con broca de pala y corte inclinado trasero para rodear tubos de calefacción dejando junta de dilatación oculta bajo rosetones.",
+  "primaryKeyword": "como cortar tarima alrededor tuberias radiador",
+  "secondaryKeywords": [
+    "recorte tubos calefaccion laminado",
+    "rosetones embellecedores madera",
+    "dejar junta dilatacion tubos"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como cortar tarima alrededor tuberias radiador con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado, SPC y Parquet Flotante",
+    "thicknessOrSpec": "Holgura +16 mm · Corte 45° trasero",
+    "useCase": "Remate oculto en tubos de calefacción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cortar tarima alrededor de tuberías de radiador que salen del suelo, mide el centro exacto de cada tubo sumando la junta de dilatación de la pared, perfora con una broca de pala o corona entre 16 y 20 mm más ancha que el diámetro del tubo (dejando 8–10 mm libres alrededor) y sierra la pieza por la mitad hacia el borde trasero en ángulo de 45° para volver a pegarla detrás del tubo y cubrir el hueco con rosetones.",
+  "comparisonTable": {
+    "caption": "Diámetro de broca recomendado según el grosor del tubo de calefacción",
+    "headers": [
+      "Diámetro exterior del tubo",
+      "Junta de dilatación radial",
+      "Diámetro de broca / corona",
+      "Rosetón embellecedor recomendado"
+    ],
+    "rows": [
+      [
+        "12 mm (cobre fino / multicapa)",
+        "8 – 10 mm por lado",
+        "28 mm – 32 mm",
+        "Rosetón interior 12–14 mm, exterior ≥ 45 mm"
+      ],
+      [
+        "15 mm – 16 mm (estándar radiador)",
+        "8 – 10 mm por lado",
+        "32 mm – 35 mm",
+        "Rosetón interior 15–16 mm, exterior ≥ 50 mm"
+      ],
+      [
+        "20 mm – 22 mm (montante principal)",
+        "9 – 10 mm por lado",
+        "38 mm – 42 mm",
+        "Rosetón interior 22 mm, exterior ≥ 55 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rosetones Embellecedores Dobles / Simples para Radiador (Pack 4–10 uds)",
+      "badge": "Acabado Limpio Imprescindible",
+      "bestFor": "Tapar la junta de dilatación obligatoria de 10 mm alrededor de tubos de cobre o multicapa",
+      "priceRange": "8 € – 15 € (pack)",
+      "keySpecs": [
+        "Sistema en dos mitades con clic para colocar sin desmontar el radiador",
+        "Disponibles en plástico ABS blanco, cromado, roble o madera maciza",
+        "Diámetro exterior de 45 a 55 mm que cubre holgadamente brocas de 35 mm"
+      ],
+      "pros": [
+        "Permiten que la tarima dilate libremente por debajo sin quedar a la vista",
+        "Instalación en 10 segundos alrededor de tubos ya existentes"
+      ],
+      "cons": [
+        "Si los dos tubos están muy juntos (< 40 mm entre ejes) necesitas un rosetón doble específico"
+      ],
+      "analysis": "Un error clásico de principiante es intentar ajustar el agujero justo al milímetro del tubo para que no se vea hueco. Si haces eso, el tubo bloqueará la dilatación del suelo y la lama se abombará. La solución profesional es perforar con holgura de 8–10 mm alrededor y cubrir el círculo perfectamente con un rosetón partido por la mitad a juego con el rodapié o el color del suelo.",
+      "queryES": "rosetones embellecedores tuberias radiador tarima",
+      "queryUS": "radiator pipe collars wood floor covers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medicion-exacta-del-centro-del-tubo",
+      "heading": "Cómo medir el centro de los tubos sin equivocarte",
+      "level": 2,
+      "paragraphs": [
+        "Presenta la lama en la misma orientación en la que irá encajada, pero apoyada encima de la fila anterior (o exactamente al lado) para transferir la posición longitudinal del tubo con una escuadra de carpintero.",
+        "Para la distancia desde la pared, mide desde el muro hasta el centro del tubo y resta la junta de dilatación de 8–10 mm que estás dejando en el perímetro (o mide directamente desde el canto de la fila ya instalada). Marca el cruce exacto con un punzón para que la punta de la broca no patine sobre la superficie dura del laminado o SPC."
+      ],
+      "bullets": [
+        "Si hay dos tubos paralelos (ida y retorno), comprueba si caen dentro de la misma lama o en dos distintas.",
+        "Nunca olvides descontar los 8–10 mm de dilatación perimetral al trasladar la medida desde la pared."
+      ]
+    },
+    {
+      "id": "perforacion-y-corte-inclinado-trasero",
+      "heading": "Perforación con broca de pala y técnica del corte en cuña trasera",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la lama sobre un mártir de madera vieja para no astillar la cara inferior al salir la broca. Perfora con broca de pala o sierra de corona de 32–35 mm (para tubos estándar de 15–16 mm), de modo que queden unos 8–10 mm de aire alrededor de todo el metal.",
+        "Ahora necesitas abrir paso desde el agujero hasta el canto trasero de la lama (el que queda pegado a la pared). En lugar de hacer dos cortes rectos a 90° que dejan una pieza trasera fácil de desencajar, realiza dos cortes convergentes hacia atrás o un corte en ángulo de 45° hacia el borde posterior usando una caladora o sierra japonesa."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Aplica dos gotas de cola blanca D3 (en laminado) o adhesivo de cianocrilato/PVC (en SPC) en los cantos de la pequeña cuña trasera recortada. Encaja la lama principal delante de los tubos, desliza la cuña por detrás y presiónala para que quede soldada en su sitio."
+      }
+    },
+    {
+      "id": "que-hacer-cuando-el-tubo-coincide-en-una-junta",
+      "heading": "Qué hacer si el tubo coincide justo en la unión entre dos lamas",
+      "level": 2,
+      "paragraphs": [
+        "A veces la suerte hace que el tubo de calefacción caiga exactamente sobre la línea de unión corta (testa) entre dos tablas. En realidad, este es el escenario más cómodo: solo tienes que encajar provisionalmente las dos piezas sobre un retal, perforar el círculo justo en la junta compartida y luego montar cada mitad por separado rodeando el tubo.",
+        "En ese caso no hace falta cortar la cuña trasera; simplemente encaja ambas lamas alrededor de la tubería y asegúrate de que el rosetón cubra la unión."
+      ]
+    },
+    {
+      "id": "tuberias-de-calefaccion-y-dilatacion-termica",
+      "heading": "Por qué es obligatorio dejar 10 mm alrededor de tubos calientes",
+      "level": 2,
+      "paragraphs": [
+        "Los tubos de ida de un radiador convencional alcanzan fácilmente los 60 °C a 70 °C en invierno. Si la tarima o el vinílico SPC toca directamente el cobre caliente, ese punto sufrirá una dilatación local extrema y además actuará como un clavo que impide moverse a toda la fila.",
+        "Dejando entre 8 y 10 mm de holgura radial garantizas ventilación alrededor del tubo y libertad de movimiento. Calcula siempre tus cajas incluyendo este tipo de recortes especiales en la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede cortar tarima alrededor de tubos sin broca de pala, solo con caladora?",
+      "answer": "Sí, aunque el acabado es algo más tosco. Puedes hacer un taladro piloto de 8 mm dentro del círculo marcado y recortar el contorno circular con una hoja estrecha de caladora para curvas antes de abrir el corte trasero."
+    },
+    {
+      "question": "¿Cómo tapo el hueco si los dos tubos del radiador están separados solo 35 mm?",
+      "answer": "En lugar de dos rosetones redondos individuales que chocarían entre sí, compra un rosetón doble rectangular o alargado (específico para distancia entre ejes de 35 a 50 mm), o recorta ligeramente el borde interior de dos rosetones de PVC hasta unirlos a tope."
+    },
+    {
+      "question": "¿Debo rellenar el hueco alrededor del tubo con silicona?",
+      "answer": "Solo si estás en un cuarto de baño o cocina con riesgo de agua en el suelo; en ese caso rellena con masilla o silicona neutra muy flexible. En dormitorios y salones basta con dejar el hueco libre tapado por el rosetón."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

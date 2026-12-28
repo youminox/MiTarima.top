@@ -1,0 +1,191 @@
+{
+  "id": 194,
+  "slug": "base-aislante-folio-radiante-electrico-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Base Aislante para Folio Radiante Eléctrico bajo Tarima",
+  "metaDescription": "Orden exacto de capas (aislante inferior reflector + folio radiante + film PE + tarima) para que el calor suba hacia la estancia y no se pierda abajo.",
+  "primaryKeyword": "base aislante folio radiante electrico laminado",
+  "secondaryKeywords": [
+    "instalar calefaccion electrica bajo tarima",
+    "planchas aislantes reflectantes",
+    "sensor suelo 27 grados"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder base aislante folio radiante electrico laminado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Arbiton Secura Thermo Aquastop Smart"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Folio Radiante Eléctrico bajo Tarima Flotante",
+    "thicknessOrSpec": "Aislante inferior 5–6 mm (> 90 kPa) + Film PE 0,2 mm",
+    "useCase": "Calefacción eléctrica en seco bajo laminado HDF o parquet flotante"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "A diferencia del suelo radiante por agua (que exige una base conductora de mínima resistencia térmica), el folio radiante eléctrico bajo tarima requiere una base aislante térmica debajo del folio (planchas XPS o fibra de 5 a 6 mm con cara reflectante y resistencia a compresión > 90 kPa) para impedir que el calor se escape hacia el forjado. Encima del folio se coloca un film de polietileno de 0,2 mm y directamente la tarima laminada, limitando la sonda de suelo a 27 °C.",
+  "comparisonTable": {
+    "caption": "Orden exacto de capas en folio radiante eléctrico frente a suelo radiante por agua",
+    "headers": [
+      "Capa (de abajo hacia arriba)",
+      "Folio radiante eléctrico (en seco)",
+      "Suelo radiante por agua (en solera)",
+      "Función térmica y mecánica"
+    ],
+    "rows": [
+      [
+        "1. Sobre el soporte",
+        "Barrera vapor PE (si es hormigón)",
+        "Barrera vapor PE (sobre cemento)",
+        "Frenar humedad ascendente"
+      ],
+      [
+        "2. Base aislante",
+        "Plancha XPS 5–6 mm alta densidad",
+        "Base PUM 1,5 mm (R < 0,01 m²K/W)",
+        "Folio: aislar abajo / Agua: dejar subir"
+      ],
+      [
+        "3. Elemento calefactor",
+        "Folio radiante carbono + sonda NTC",
+        "Ya embutido dentro del mortero",
+        "Generación de calor uniforme"
+      ],
+      [
+        "4. Protección superior",
+        "Film PE 0,2 mm (200 galgas)",
+        "No necesario (ya va en capa 1)",
+        "Protección eléctrica y deslizamiento"
+      ],
+      [
+        "5. Pavimento final",
+        "Laminado HDF (R ≤ 0,10) o parquet",
+        "Laminado, parquet o vinílico SPC",
+        "Difusión térmica máx. 27 °C"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra / Thermo Aquastop (Planchas XPS Alta Densidad)",
+      "badge": "Base Inferior Recomendada",
+      "bestFor": "Colocar debajo del folio radiante eléctrico para reflejar el calor hacia arriba y alojar cables",
+      "priceRange": "24 € – 36 € (pack 5–6 m²)",
+      "keySpecs": [
+        "Espuma de poliestireno extruido (XPS) en planchas rígidas de 5–6 mm",
+        "Alta resistencia térmica (R ≈ 0,14–0,18 m²K/W) que bloquea pérdidas hacia el forjado",
+        "Resistencia a compresión CS ≥ 90–100 kPa para no hundir el clic de la tarima"
+      ],
+      "pros": [
+        "Permite recortar fácilmente canales con cúter para embutir la sonda y los cables de conexión",
+        "Aumenta la eficiencia del folio radiante reduciendo el consumo eléctrico"
+      ],
+      "cons": [
+        "Prohibida encima del folio o sobre suelo radiante hidráulico (bloquearía el calor)"
+      ],
+      "analysis": "Muchos instaladores cometen el error de comprar una base conductora de 1,5 mm (tipo Multiprotec 1000) para un folio radiante eléctrico. Con el folio eléctrico la lógica se invierte por completo: el calor se genera encima de la base aislante, por lo que necesitas una plancha aislante rígida de 5 o 6 mm debajo del folio para frenar la fuga de calor hacia el piso inferior y poder rebajar en ella el grosor de las regletas de conexión y de la sonda térmica.",
+      "queryES": "Arbiton Secura XPS 5mm planchas aislantes",
+      "queryUS": "XPS underlayment boards electric radiant heating laminate"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-invertir-logica-agua-vs-electrico",
+      "heading": "Por qué el folio eléctrico necesita justo la base contraria al radiante de agua",
+      "level": 2,
+      "paragraphs": [
+        "En una calefacción por suelo radiante de agua, los tubos están enterrados dentro de la solera de mortero. La base aislante va encima de la fuente de calor, así que debe ser lo más fina y conductora posible (R < 0,015 m²K/W) para dejar pasar los vatios hacia la habitación.",
+        "En el folio radiante eléctrico ocurre lo opuesto: la lámina de carbono se extiende por encima de la base aislante y justo debajo de la tarima. Si pones una base fina sin aislamiento térmico debajo del folio sobre un suelo de gres o cemento frío, hasta un 40 % del calor se perderá calentando la losa de hormigón en lugar de calentar la estancia."
+      ],
+      "bullets": [
+        "Aislante inferior: busca planchas de XPS o espuma densa de 5–6 mm (R ≥ 0,14 m²K/W).",
+        "Resistencia a compresión: exige mínimo 90 kPa (ideal > 100 kPa) para que la tarima no ceda al pisar."
+      ]
+    },
+    {
+      "id": "orden-exacto-de-las-capas",
+      "heading": "Orden exacto de montaje capa por capa sin fallos eléctricos ni acústicos",
+      "level": 2,
+      "paragraphs": [
+        "Respeta escrupulosamente esta secuencia de abajo hacia arriba: 1) Solera limpia y nivelada (si es hormigón o planta baja, extiende primero un film antihumedad PE de 0,2 mm); 2) Planchas aislantes de 5–6 mm bien unidas y fijadas con cinta; 3) Tiras de folio radiante eléctrico (80–130 W/m²) dejando pasillos libres bajo muebles fijos sin patas.",
+        "4) Sobre el folio ya cableado, extiende una segunda lámina continua de polietileno (film PE de 0,15–0,20 mm) solapada y encintada como barrera mecánica y eléctrica frente a posibles derrames de agua desde arriba; 5) Instala finalmente la tarima laminada o parquet flotante compatible."
+      ],
+      "callout": {
+        "label": "Seguridad eléctrica y sonda",
+        "text": "Recorta un pequeño canal en la plancha aislante XPS para alojar la sonda NTC del termostato y las clemas de conexión del folio. Así el conjunto queda totalmente plano y la tarima no apoya sobre bultos duros."
+      }
+    },
+    {
+      "id": "limite-27-grados-y-suelos-compatibles",
+      "heading": "Límite obligatorio de 27 °C y qué suelos puedes poner encima",
+      "level": 2,
+      "paragraphs": [
+        "El termostato de un folio radiante eléctrico bajo tarima debe trabajar siempre con sonda limitadora en el suelo programada a un máximo de 27 °C (nunca solo por temperatura ambiente). Si la tarima supera los 28–30 °C de forma continua, las juntas del laminado se abren y la madera natural puede resecarse y agrietarse.",
+        "En cuanto a pavimentos, funciona muy bien con laminados HDF de 8 a 10 mm y parquets multicapa estables. Si quieres poner suelo vinílico SPC encima de un folio radiante eléctrico, verifica antes la ficha técnica del fabricante del SPC: muchos exigen interponer un tablero HDF fino (3–5 mm) de reparto térmico para evitar puntos calientes directos sobre el clic del vinilo."
+      ]
+    },
+    {
+      "id": "calculo-zona-calefactable-y-merma",
+      "heading": "Cómo calcular los metros de aislante frente a los metros de folio",
+      "level": 2,
+      "paragraphs": [
+        "La base aislante de 5–6 mm debe cubrir el 100 % de la superficie de la habitación (igual que la tarima) para mantener el mismo nivel en todo el suelo. En cambio, el folio radiante eléctrico solo se instala en las zonas pisables libres, descontando armarios empotrados, sofás pegados al suelo, islas de cocina y muebles de baño sin patas, donde el calor quedaría atrapado sin poder disiparse.",
+        "Para calcular con exactitud los metros cuadrados de tarima, base aislante y film de polietileno superior incluyendo un 10 % de merma, utiliza la Calculadora de MiTarima.top antes de hacer tu pedido."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-montaje-folio-tarima",
+      "heading": "Cinco errores frecuentes que dañan el folio eléctrico o la tarima",
+      "level": 2,
+      "paragraphs": [
+        "Nunca superpongas dos tiras de folio radiante ni las pises con patas metálicas finas sin repartir la carga sobre planchas rígidas de alta densidad. Tampoco claves ni atornilles perfiles de transición de aluminio atravesando las zonas donde pasan las bandas de carbono o los cables de alimentación.",
+        "Por último, no coloques alfombras gruesas de pelo largo ni pufs sin patas encima de las áreas calefactadas con folio eléctrico: el efecto aislante de la alfombra retiene el calor bajo la tarima, dispara la temperatura puntual por encima de los 30 °C y puede provocar el abarquillamiento de las juntas del laminado o el salto térmico del sistema."
+      ],
+      "bullets": [
+        "Prohibido cruzar perfiles atornillados sobre el folio: usa perfiles autoadhesivos o de polímero MS.",
+        "Deja al menos 15 cm de margen libre desde las paredes y los muebles fijos sin patas.",
+        "Prueba con polímetro la resistencia óhmica de cada tira antes y después de colocar la tarima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen rápido para instalar folio radiante bajo tarima",
+    "paragraphs": [
+      "Compra planchas aislantes rígidas de XPS de 5–6 mm (con CS ≥ 90 kPa) para toda la superficie de la habitación, el folio radiante de 80–110 W/m² solo para las zonas libres de muebles fijos, un termostato con sonda de suelo limitada a 27 °C y un rollo de film PE de 0,2 mm para proteger por encima del folio.",
+      "Evita bases blandas de polietileno expandido barato que se aplastan con los muebles y dejarían el folio radiante sin apoyo uniforme."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner folio radiante eléctrico directamente debajo de suelo vinílico SPC?",
+      "answer": "Muchos fabricantes de SPC prohíben el contacto directo del vinilo con resistencias eléctricas porque pueden generar picos localizados de más de 27–28 °C que deforman el PVC. Consulta siempre la garantía del suelo o añade una capa intermedia repartidora si lo exige."
+    },
+    {
+      "question": "¿La base aislante debajo del folio debe llevar aluminio hacia arriba?",
+      "answer": "Sí, muchas planchas térmicas específicas llevan lámina metalizada orientada hacia arriba para reflejar la radiación infrarroja hacia la tarima, siempre garantizando que las conexiones eléctricas queden perfectamente aisladas con cinta butílica y film PE superior."
+    },
+    {
+      "question": "¿Qué potencia por m² es la recomendable bajo tarima de madera?",
+      "answer": "Para tarima laminada o parquet flotante se recomienda entre 80 W/m² y 110 W/m² como máximo. Las láminas de 150–220 W/m² están pensadas para soleras cerámicas y calientan demasiado rápido la madera."
+    },
+    {
+      "question": "¿Se puede cortar el folio radiante por cualquier sitio?",
+      "answer": "Solo por las líneas transversales discontinuas marcadas por el fabricante entre bandas de carbono (generalmente cada 25 cm), y nunca longitudinalmente atravesando las pletinas de cobre laterales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

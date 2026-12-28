@@ -1,0 +1,164 @@
+{
+  "id": 274,
+  "slug": "normativa-cte-ruido-impacto-reformas-suelos-espana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Normativa de Ruido de Impacto en Reformas de Vivienda (CTE)",
+  "metaDescription": "Qué exigencias de aislamiento acústico a ruido de impacto conviene cumplir al sustituir cerámica por tarima en comunidades de vecinos.",
+  "primaryKeyword": "normativa ruido impacto suelos reforma espana",
+  "secondaryKeywords": [
+    "codigo tecnico cte db hr pisadas",
+    "aislamiento obligatorio vecinos",
+    "certificado acustico manta"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder normativa ruido impacto suelos reforma espana con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Arbiton Multiprotec 1000 Base Aislante Acústica"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Bases Acústicas para Tarima, Laminado y SPC",
+    "thicknessOrSpec": "CTE DB-HR (L'nT,w <= 65 dB) / Atenuación IS >= 18–20 dB",
+    "useCase": "Aislamiento acústico a ruido de impacto en comunidades de vecinos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-14",
+  "publishedAt": "2027-04-14",
+  "updatedAt": "2027-04-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, el Código Técnico de la Edificación (CTE DB-HR) fija un nivel máximo de presión de ruido de impacto entre viviendas de L'nT,w <= 65 dB. Aunque cambiar el suelo sin obra mayor no siempre exige proyecto acústico, nunca debes empeorar el aislamiento previo del edificio: instalar tarima flotante sobre espuma fina de mala calidad dispara el taconeo hacia el vecino de abajo, por lo que conviene usar bases de alta densidad con atenuación certificada >= 18–20 dB (ΔLw) y banda perimetral.",
+  "comparisonTable": {
+    "caption": "Comportamiento acústico frente a ruido de impacto según el tipo de base aislante",
+    "headers": [
+      "Tipo de base bajo tarima",
+      "Atenuación impacto (IS / ΔLw)",
+      "Reducción ruido reflejado sala (RWS)",
+      "Idoneidad para cumplir confort vecinal"
+    ],
+    "rows": [
+      [
+        "Espuma PE económica 2 mm",
+        "14 – 16 dB (pierde eficacia al aplastarse)",
+        "Baja (< 8 %)",
+        "Insuficiente en pisos con vecinos debajo"
+      ],
+      [
+        "XPS poliestireno extruido 3–5 mm",
+        "19 – 22 dB",
+        "Media (10 – 12 %)",
+        "Buena frente a impactos, algo ruidosa en sala"
+      ],
+      [
+        "Poliuretano mineral (PUM) 1,5–2 mm",
+        "16 – 19 dB (estable a largo plazo)",
+        "Muy alta (22 – 26 %)",
+        "Excelente equilibrio para pisos habitados y radiante"
+      ],
+      [
+        "Caucho reciclado / Corcho-caucho 3–4 mm",
+        "20 – 24 dB",
+        "Alta (18 – 22 %)",
+        "Máximo aislamiento en comunidades exigentes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec 1000 Base Aislante PUM (1,5 mm)",
+      "badge": "Equilibrio Acústico y Térmico",
+      "bestFor": "Viviendas en edificios de vecinos donde se busca reducir tanto el ruido hacia el piso inferior como el eco interior",
+      "priceRange": "38 € – 52 € (rollo 8 m²)",
+      "keySpecs": [
+        "Poliuretano mineral de alta densidad (1,5 mm)",
+        "Reducción de ruido de impacto (IS): 16 dB / Ruido reflejado (RWS): 22 %",
+        "Resistencia a compresión de 310 kPa (no se hunde con el paso de los años)"
+      ],
+      "pros": [
+        "Mantiene su capacidad acústica sin aplastarse como la espuma blanca convencional",
+        "Compatible al 100 % con calefacción por suelo radiante (R = 0,006 m²K/W)"
+      ],
+      "cons": [
+        "No corrige desniveles profundos mayores de 1 mm en la solera"
+      ],
+      "analysis": "Muchos conflictos con vecinos tras poner tarima se deben a que la manta aislante barata se aplasta en dos años bajo el peso de los muebles y las pisadas, transmitiendo cada paso directamente al forjado. Arbiton Multiprotec 1000 utiliza una matriz pesada de poliuretano mineral que soporta 310 kPa sin perder espesor, amortiguando tanto las vibraciones que bajan al vecino como el molesto 'clic-clac' de tacones dentro de la propia estancia.",
+      "queryES": "Arbiton Multiprotec 1000 base aislante",
+      "queryUS": "Arbiton Multiprotec acoustic underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-exige-cte-db-hr",
+      "heading": "Qué dice exactamente el CTE DB-HR sobre el ruido de impacto",
+      "level": 2,
+      "paragraphs": [
+        "El Documento Básico de Protección frente al Ruido (DB-HR) del Código Técnico de la Edificación establece que el nivel global de presión de ruido de impactos estándar (L'nT,w) en un dormitorio o salón colindante con otra vivienda no puede superar los 65 dB.",
+        "En obras nuevas o rehabilitaciones integrales sujetas a licencia mayor, este valor se verifica mediante ensayo acústico in situ. En reformas interiores menores (cambio de pavimento sin modificar estructura ni distribución), aunque no suele exigirse ensayo obligatorio, rige el principio legal de no empeorar las condiciones acústicas originales ni generar molestias por inmisión de ruido según las ordenanzas municipales."
+      ]
+    },
+    {
+      "id": "diferencia-ruido-impacto-vs-reflejado",
+      "heading": "No confundas dB de impacto (IS) con sonido reflejado (RWS)",
+      "level": 2,
+      "paragraphs": [
+        "Al leer la ficha técnica de una manta aislante en Amazon verás dos siglas clave: IS (Impact Sound, o ΔLw) mide cuántos decibelios se reducen hacia el techo del vecino de abajo; RWS (Reflected Walking Sound) mide cuánto disminuye el ruido dentro de tu propia habitación.",
+        "Una base gruesa de XPS de 5 mm aísla bien hacia abajo (20–22 dB IS), pero suena ligeramente a tambor dentro de casa. Una base mineral pesada (PUM) o de caucho ofrece un sonido mucho más sordo y macizo al pisar."
+      ],
+      "callout": {
+        "label": "El detalle olvidado: el rodapié",
+        "text": "De nada sirve poner una base acústica de 22 dB si luego pegas el rodapié apoyado a presión sobre la tarima y con cola rígida contra la pared: creas un puente acústico que transmite el golpe directo al tabique."
+      }
+    },
+    {
+      "id": "puentes-acusticos-en-instalacion",
+      "heading": "Cómo evitar puentes acústicos en el perímetro y marcos",
+      "level": 2,
+      "paragraphs": [
+        "Para que la tarima funcione como un sistema masa-muelle real, ninguna lama puede tocar los tabiques, pilares ni tubos de calefacción. Respeta siempre una junta perimetral de 8 a 10 mm y sella el encuentro inferior del rodapié con un cordón fino de silicona o sellador elástico si buscas máximo aislamiento.",
+        "Si vas a cubrir varios dormitorios y el salón, calcula los rollos exactos de base aislante y metros de cinta de unión necesarios usando la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "suelos-antiguos-sobre-ceramica",
+      "heading": "Instalar tarima encima de gres o terrazo existente",
+      "level": 2,
+      "paragraphs": [
+        "Si en lugar de picar el terrazo o el gres antiguo instalas tarima flotante o vinílico SPC encima con una buena base acústica certificada, mejoras notablemente el aislamiento a ruido de impacto respecto a la cerámica desnuda, evitando que la caída de una silla o el taconeo retumbe en el piso inferior."
+      ]
+    },
+    {
+      "id": "documentacion-certificado-acustico-comunidad",
+      "heading": "Qué ficha técnica guardar por si la comunidad pide justificante",
+      "level": 2,
+      "paragraphs": [
+        "Aunque una reforma interior sin licencia mayor no exige visado acústico, en comunidades de vecinos estrictas puede resultar muy útil conservar la ficha técnica oficial de la manta aislante instalada junto con la factura de compra.",
+        "En esa ficha debe figurar el ensayo de reducción del nivel de ruido de impacto (ΔLw o IS en decibelios conforme a la norma UNE-EN ISO 10140-3), acreditando que la solución colocada aporta una mejora real respecto al pavimento anterior."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puede denunciarme el vecino de abajo si pongo tarima flotante sin manta acústica?",
+      "answer": "Si el cambio de suelo supera los límites de inmisión acústica de la ordenanza municipal de ruidos de tu ayuntamiento, un vecino afectado puede solicitar una medición sonométrica. Instalar siempre una base certificada con al menos 18–20 dB de reducción evita este problema."
+    },
+    {
+      "question": "¿El suelo vinílico SPC con manta IXPE integrada de 1 mm cumple bien en pisos?",
+      "answer": "Las mantas integradas de 1 mm suelen ofrecer alrededor de 18–19 dB de atenuación de impacto según ensayo ISO 10140, suficiente para uso residencial estándar, aunque nunca igualan el aislamiento de una lámina desolidarizante gruesa de caucho bajo cerámica."
+    },
+    {
+      "question": "¿Es legal poner dos mantas aislantes una encima de otra para aislar el doble?",
+      "answer": "No. Colocar doble base bajo tarima flotante o SPC provoca exceso de hundimiento, rompe las pestañas del clic por flexión y anula la garantía del fabricante del suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "id": 197,
+  "slug": "rollos-suelo-vinilico-pvc-continuo-sin-juntas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Rollos de Suelo Vinílico PVC Continuo sin Juntas: Guía",
+  "metaDescription": "Ventajas e inconvenientes del pavimento vinílico en rollo continuo frente a losetas: máxima estanqueidad en cocinas, caravanas y alquileres.",
+  "primaryKeyword": "suelo vinilico en rollo pvc continuo",
+  "secondaryKeywords": [
+    "pvc suelo por metros impermeable",
+    "suelo vinilo rollo barato cocina",
+    "tarima sintetica rollo"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre suelo vinilico en rollo pvc continuo",
+  "amazonBrandsModels": [
+    "Gerflor Texline Rollo",
+    "Tarkett Essential Rollo",
+    "Alpha-Tex PVC Suelo"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Pavimento Vinílico PVC en Rollo Continuo",
+    "thicknessOrSpec": "2,0 – 2,9 mm / Capa uso 0,25 – 0,35 mm / Anchos 2–4 m",
+    "useCase": "Estanqueidad sin juntas en cocinas, baños, caravanas, campers y alquileres"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El suelo vinílico en rollo de PVC continuo es la opción más económica y estanca del mercado para cocinas, baños, furgonetas camper y pisos de alquiler: al instalarse en una sola pieza de 2, 3 o 4 metros de ancho, elimina por completo las juntas por donde podría filtrarse el agua. Modelos con reverso textil como el Gerflor Texline (2,9 mm) disimulan juntas de baldosas antiguas sin usar adhesivos, mientras que Tarkett Essential y Alpha-Tex ofrecen la mejor relación coste-durabilidad por metro cuadrado.",
+  "comparisonTable": {
+    "caption": "Comparativa de suelos vinílicos en rollo continuo disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Espesor total",
+      "Capa de desgaste",
+      "Reverso / Instalación",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Gerflor Texline Rollo (HQR / Nature)",
+        "2,9 mm",
+        "0,30 mm (Clase 23/31)",
+        "Textil GFT (instalación suelta hasta 35 m²)",
+        "Sobre cerámica o madera con juntas leves"
+      ],
+      [
+        "Tarkett Essential / Iconik 260 Rollo",
+        "2,6 mm",
+        "0,25 mm (Clase 22+)",
+        "Espuma acústica (cinta doble cara)",
+        "Cocinas, dormitorios y pisos de alquiler"
+      ],
+      [
+        "Alpha-Tex PVC Suelo (Por Metros)",
+        "2,0 – 2,8 mm",
+        "0,20 – 0,30 mm",
+        "Espuma compacta PVC (cinta o cola)",
+        "Campers, trasteros, lavaderos y bajos"
+      ],
+      [
+        "Beauflor / Forbo PVC Antideslizante R10",
+        "2,2 mm",
+        "0,35 – 0,50 mm",
+        "Base compacta (encolado total)",
+        "Cocinas intensivas, locales y caravanas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Gerflor Texline (Rollo Vinílico con Reverso Textil 2,9 mm)",
+      "badge": "Mejor Sobre Baldosa Antigua",
+      "bestFor": "Renovar cocinas o salones sobre gres con juntas sin aplicar pasta niveladora ni pegamento",
+      "priceRange": "18 € – 26 € / m² (anchos de 2, 3 o 4 m)",
+      "keySpecs": [
+        "Espesor total de 2,9 mm con capa de uso de 0,30 mm y barniz protector Pureclean",
+        "Reverso patentado de fibra textil reciclada (GFT) que absorbe irregularidades",
+        "Instalación libre (sin pegamento) en estancias de hasta 35 m²"
+      ],
+      "pros": [
+        "Puentea juntas de azulejo de hasta 3–4 mm sin marcar el dibujo al cabo de meses",
+        "No requiere encolar toda la superficie: basta un cordón de cinta o dejarlo suelto bajo rodapié",
+        "Sensación térmica muy cálida y absorción acústica de 16 dB al impacto"
+      ],
+      "cons": [
+        "Algo más caro por metro cuadrado que los rollos de espuma PVC básicos",
+        "El corte curvo alrededor de inodoros exige cúter bien afilado por la densidad del fieltro"
+      ],
+      "analysis": "El Gerflor Texline resuelve los dos grandes defectos históricos del sintasol barato en rollo: que se marque cada llaga de la baldosa inferior y que se encoja o forme bolsas con el calor. Su soporte textil posterior aporta estabilidad dimensional y una amortiguación muy agradable al caminar descalzo. En cocinas o baños de hasta 20–30 m² puedes presentarlo, recortar el perímetro con un margen de 2 mm y sellar los bordes con silicona neutra o taparlos con el rodapié sin necesidad de pringar el suelo original con cola.",
+      "queryES": "Gerflor Texline suelo vinilico rollo",
+      "queryUS": "Gerflor Texline sheet vinyl flooring roll"
+    },
+    {
+      "name": "Tarkett Essential / Iconik 260 (Rollo PVC Espumado)",
+      "badge": "Mejor Calidad-Precio",
+      "bestFor": "Reformas rápidas en viviendas de alquiler, dormitorios y cocinas con presupuesto contenido",
+      "priceRange": "12 € – 17 € / m²",
+      "keySpecs": [
+        "Espesor de 2,6 mm con base de espuma confort y capa de uso de 0,25 mm",
+        "Tratamiento superficial Extreme Protection que facilita la limpieza de manchas",
+        "Clasificación antideslizante R10 y apto para suelo radiante hasta 27 °C"
+      ],
+      "pros": [
+        "Excelente equilibrio entre confort al pisar, variedad de diseños y precio por m²",
+        "Fácil de cortar con cúter estándar y regla metálica",
+        "Compatible con cinta de doble cara perimetral en habitaciones pequeñas"
+      ],
+      "cons": [
+        "Sobre baldosas con juntas muy profundas puede telegrafiar la cuadrícula con el tiempo",
+        "Sensible a patas muy finas de muebles pesados o tacones de aguja sin protectores"
+      ],
+      "analysis": "La serie Essential / Iconik de Tarkett es un valor seguro cuando buscas un pavimento continuo fiable sin irte a gamas comerciales caras. Con 2,6 mm de grosor ofrece una pisada más mullida que las losetas adhesivas de 1,5 mm y permite cubrir una cocina de 10 m² de una sola pieza en menos de dos horas. Para fijarlo sin dañar un suelo original en pisos de alquiler, aplica cinta de doble cara especial para PVC en el perímetro y delante de la puerta de entrada.",
+      "queryES": "Tarkett suelo vinilico rollo PVC",
+      "queryUS": "Tarkett sheet vinyl flooring roll"
+    },
+    {
+      "name": "Alpha-Tex Suelo PVC en Rollo (Corte por Metros)",
+      "badge": "Más Versátil Por Medidas",
+      "bestFor": "Furgonetas camper, caravanas, cuartos de lavado, trasteros y habitaciones irregulares",
+      "priceRange": "9 € – 15 € / m² (múltiples anchos)",
+      "keySpecs": [
+        "Disponible en anchos de 2, 3 y 4 metros y largos a medida para evitar desperdicios",
+        "Espesor según diseño entre 2,0 y 2,8 mm con superficie impermeable lavable",
+        "Clasificación antideslizante R10 en la mayoría de acabados madera y cemento"
+      ],
+      "pros": [
+        "Gran catálogo de cortes a medida exacta que evita comprar rollos enteros sobrantes",
+        "Muy ligero y fácil de manipular para forrar suelos de autocaravanas y campers",
+        "Precio muy competitivo para espacios secundarios o renovaciones temporales"
+      ],
+      "cons": [
+        "Al llegar enrollado en tubo requiere extenderlo 24 h en plano para perder la memoria de giro",
+        "Capa de uso de 0,20 mm en modelos básicos: cuidar el arrastre de muebles metálicos"
+      ],
+      "analysis": "Alpha-Tex destaca en Amazon por la comodidad de pedir exactamente el paño rectangular que necesitas (por ejemplo 2 x 3 metros o 3 x 4 metros) en diseños de roble claro, hormigón o baldosa hidráulica. Es uno de los materiales favoritos en camperización de furgonetas porque pesa poco, se corta con precisión alrededor de pasos de rueda y se limpia con una bayeta húmeda tras volver de la montaña o la playa. En viviendas habituales conviene pegarlo con cinta doble cara en todo el contorno para evitar ondulaciones al empujar sillas.",
+      "queryES": "Alpha-Tex suelo pvc rollo por metros",
+      "queryUS": "sheet vinyl flooring roll wood look cut to size"
+    },
+    {
+      "name": "Beauflor / PVC Comercial Antideslizante R10 (Capa Uso 0,35–0,50 mm)",
+      "badge": "Máxima Durabilidad",
+      "bestFor": "Cocinas de uso intenso, estudios profesionales, pasillos con sillas de ruedas y mascotas",
+      "priceRange": "19 € – 28 € / m²",
+      "keySpecs": [
+        "Capa de desgaste reforzada de 0,35 a 0,50 mm con tratamiento poliuretano mate",
+        "Núcleo compacto de baja indentación residual (< 0,10 mm)",
+        "Resistencia al deslizamiento R10 y compatibilidad con sillas de oficina"
+      ],
+      "pros": [
+        "No se hunde con las patas de la nevera ni se marca con uñas de perros grandes",
+        "Superficie casi indestructible frente a fregados frecuentes con productos neutros"
+      ],
+      "cons": [
+        "Más rígido y pesado de manejar al meterlo por escaleras o pasillos estrechos",
+        "Para tráfico intenso recomienda encolado total con adhesivo acrílico"
+      ],
+      "analysis": "Si te preocupa que un rollo de PVC blando acabe con agujeros debajo de las patas de las sillas de comedor o marcado por las ruedas del frigorífico, la solución está en pasar a un rollo con capa de uso de 0,35–0,50 mm y núcleo más compacto. Sacrifica algo de suavidad esponjosa al tacto, pero gana una resistencia al punzonamiento muy superior que aguanta años de uso familiar duro sin rasgarse.",
+      "queryES": "suelo vinilico rollo capa uso 0.35 0.50 mm",
+      "queryUS": "commercial sheet vinyl flooring 20 mil wear layer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rollo-continuo-vs-losetas-o-spc",
+      "heading": "Rollo PVC continuo frente a losetas autoadhesivas y lamas SPC: ventajas reales",
+      "level": 2,
+      "paragraphs": [
+        "La gran baza del suelo vinílico en rollo frente a cualquier sistema modular (losetas pegadas o lamas clic) es la ausencia total de juntas en toda la superficie de una habitación estándar. Si se cae un cubo de agua o se sale la manguera de la lavadora, el líquido no tiene ni una sola rendija por la que colarse hacia el forjado.",
+        "Además, su coste por metro cuadrado suele ser entre un 35 % y un 50 % inferior al de un buen suelo vinílico SPC en clic. A cambio, exige mucha más maña para transportarlo en ascensores (los rollos de 4 metros de ancho no caben en todos los rellanos) y es vulnerable a rasgaduras puntuales si arrastras un electrodoméstico pesado sin tableros deslizantes."
+      ],
+      "bullets": [
+        "Estanqueidad: máxima (0 juntas intermedias en habitaciones de hasta 4 m de ancho).",
+        "Reparabilidad: baja (si se quema o raja en el centro, no puedes cambiar una sola lama como en clic).",
+        "Altura total: apenas 2 a 3 mm, ideal para no tener que cepillar puertas."
+      ],
+      "callout": {
+        "label": "Mide antes el ascensor y la escalera",
+        "text": "Un rollo de 4 metros de ancho es un tubo rígido de 4 metros de largo. Comprueba si puedes subirlo por la escalera o el balcón antes de pedirlo; si no cabe, elige ancho de 2 o 3 metros y sella la junta con soldadura fría."
+      }
+    },
+    {
+      "id": "como-cortar-e-instalar-sin-arrugas",
+      "heading": "Cómo presentar, cortar y fijar un rollo de PVC sin que queden bolsas",
+      "level": 2,
+      "paragraphs": [
+        "Desenrolla el vinilo dentro de la habitación y déjalo reposar en plano durante al menos 24 horas a temperatura ambiente (18–22 °C) para que pierda la curvatura del tubo. Empuja el paño hacia la pared más recta dejando que suba unos centímetros por las demás paredes.",
+        "Con una espátula ancha de empapelar, marca bien el ángulo recto entre suelo y pared y corta con un cúter de hoja de gancho o trapezoidal bien afilado dejando 2 mm de holgura perimetral. Fija el contorno con cinta de doble cara especial para PVC (libre de plastificantes que amarilleen) o coloca el rodapié encima sin aprisionar en exceso."
+      ]
+    },
+    {
+      "id": "que-hacer-cuando-hay-una-junta",
+      "heading": "Qué hacer si la habitación mide más de 4 metros y necesitas empalmar dos rollos",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la estancia supera los 4 metros en ambos sentidos, tendrás que unir dos paños. Coloca ambos bordes superpuestos 3 cm (respetando la dirección del patrón), apoya una regla metálica pesada y corta las dos capas de una sola pasada con el cúter completamente vertical para lograr un encuentro milimétrico.",
+        "Después, pega ambos bordes sobre cinta de doble cara ancha y aplica líquido de soldadura en frío para PVC (tipo Werner Müller) a lo largo de toda la unión usando cinta de carrocero protectora encima para que la junta quede sellada al agua de por vida."
+      ]
+    },
+    {
+      "id": "proteccion-bajo-electrodomesticos-y-muebles",
+      "heading": "Cómo evitar marcas permanentes de neveras, lavadoras y sillas",
+      "level": 2,
+      "paragraphs": [
+        "Los rollos espumados de 2,6–2,9 mm son cómodos bajo los pies pero ceden bajo cargas puntuales extremas. Nunca deslices la lavadora o el frigorífico directamente sobre el PVC: coloca debajo dos tiras de cartón duro o tableros finos para moverlos y usa fieltros gruesos en todas las patas de sillas y mesas.",
+        "Para calcular los metros lineales exactos según el ancho de rollo disponible (2, 3 o 4 m) y evitar cortes cortos, comprueba tus medidas con la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué rollo de PVC elegir según tu espacio",
+    "paragraphs": [
+      "Si vas a cubrir directamente unas baldosas de cocina o baño sin querer aplicar pasta niveladora, elige Gerflor Texline (2,9 mm) con reverso textil para evitar que se marquen las juntas inferiores.",
+      "Si el soporte ya es liso (cemento fino, tablero o gres rectificado) y buscas ahorrar al máximo en un piso de alquiler, una camper o un lavadero, Tarkett Essential o Alpha-Tex cortado a medida resuelven el suelo en una tarde."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Hace falta pegar siempre el suelo vinílico en rollo con cola?",
+      "answer": "En habitaciones pequeñas de menos de 20 m² basta con fijarlo en el perímetro y en la entrada con cinta de doble cara especial para PVC (o suelto en el caso de Gerflor Texline). En pasillos largos, locales o zonas con sillas de ruedas sí conviene encolar toda la superficie."
+    },
+    {
+      "question": "¿Se puede poner rollo de PVC encima de tarima o parquet viejo?",
+      "answer": "No es recomendable sobre madera maciza o tarima flotante si hay riesgo de humedad inferior, ya que el PVC sella la transpiración y podría pudrir la madera vieja. Solo se admite sobre tableros secos bien ventilados por debajo."
+    },
+    {
+      "question": "¿Aguanta el calor de una furgoneta camper cerrada en verano?",
+      "answer": "Sí, siempre que esté bien adherido en toda la superficie con adhesivo resistente a altas temperaturas (hasta 60–70 °C) para evitar que se dilate y forme ondas al sol."
+    },
+    {
+      "question": "¿Cómo se quitan las marcas de goma negra de un rollo vinílico?",
+      "answer": "Frota suavemente con una goma de borrar blanca o un paño humedecido con limpiador neutro de vinilo; evita disolventes fuertes como acetona porque disuelven la capa superior de PVC."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

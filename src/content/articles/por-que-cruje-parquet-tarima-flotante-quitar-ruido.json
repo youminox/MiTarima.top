@@ -1,0 +1,166 @@
+{
+  "id": 74,
+  "slug": "por-que-cruje-parquet-tarima-flotante-quitar-ruido",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Por Qué Cruje el Parquet o la Tarima al Pisar y Soluciones",
+  "metaDescription": "Causas reales de los crujidos (desnivel puntual, roce por dilatación bloqueada o arena bajo el clic) y remedios eficaces sin dañar el suelo.",
+  "primaryKeyword": "por que cruje la tarima flotante solucion",
+  "secondaryKeywords": [
+    "quitar chirrido suelo laminado",
+    "polvos talco juntas parquet error",
+    "solucion desnivel solera crujido"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder por que cruje la tarima flotante solucion con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Bona Kit Reparación / Lubricante Juntas o Cera"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Parquet Encolado, Tarima Flotante y SPC",
+    "thicknessOrSpec": "Desnivel > 2 mm/2m o junta < 8 mm",
+    "useCase": "Diagnóstico y eliminación de chirridos al caminar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un suelo de tarima flotante o parquet cruje por tres causas principales: un bache en la solera superior a 2 mm que deja la lama en el aire (efecto puente), falta de junta de dilatación perimetral que bloquea el suelo contra paredes o marcos, o fricción seca entre lengüetas con polvo o barniz. La solución definitiva pasa por liberar el perímetro atascado o nivelar la solera; trucos caseros como echar polvos de talco solo funcionan de forma temporal en parquet tradicional clavado, nunca en laminados clic.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido según el sonido y el comportamiento del crujido",
+    "headers": [
+      "Síntoma al pisar",
+      "Causa más probable",
+      "Solución recomendada"
+    ],
+    "rows": [
+      [
+        "La lama cede hacia abajo y hace 'clac' seco",
+        "Hundimiento o bache en la solera (> 3 mm)",
+        "Desmontar hasta la zona y nivelar o inyectar resina"
+      ],
+      [
+        "Crujido general que empeora en verano/humedad",
+        "Tarima tocando pared, marco o tubo (sin dilatación)",
+        "Recortar borde con multiherramienta para dar 8–10 mm"
+      ],
+      [
+        "Chirrido agudo localizado entre dos tablas",
+        "Roce de lengüeta/clic con arena o barniz seco",
+        "Aspirar junta y aplicar lubricante seco o cera líquida"
+      ],
+      [
+        "Crujido en parquet antiguo sobre rastreles",
+        "Holgura de clavos o movimiento estacional madera",
+        "Fijación discreta con tornillo/adhesivo inyectado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cera / Masilla Reparadora y Lubricante para Juntas de Parquet y Laminado",
+      "badge": "Mantenimiento Juntas",
+      "bestFor": "Tratar rozamientos secos entre tablillas de madera y sellar pequeñas grietas superficiales",
+      "priceRange": "15 € – 24 €",
+      "keySpecs": [
+        "Formato kit con aplicador para juntas finas",
+        "Compatible con suelos barnizados y aceitados",
+        "No mancha la madera ni deja cerco grasiento"
+      ],
+      "pros": [
+        "Reduce la fricción madera-contra-madera en parquets antiguos",
+        "Permite disimular microfisuras estacionales sin levantar tablas"
+      ],
+      "cons": [
+        "No corrige problemas estructurales de desnivel en la solera",
+        "Inútil si la tarima está presionada contra el tabique por falta de dilatación"
+      ],
+      "analysis": "Cuando el diagnóstico descarta un problema de dilatación bloqueada o baches en el hormigón y el ruido procede únicamente del roce seco entre dos tablillas de parquet de madera natural, aplicar un producto específico para juntas de madera (o una gota de lubricante seco sin silicona) reduce el chirrido sin ensuciar el barniz. Es una solución limpia frente a los remedios domésticos que acaban atrayendo suciedad.",
+      "queryES": "reparador juntas parquet madera crujidos",
+      "queryUS": "hardwood floor squeak repair lubricant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causa-1-dilatacion-bloqueada",
+      "heading": "Causa 1: Tarima atrapada contra la pared, un marco o un mueble pesado",
+      "level": 2,
+      "paragraphs": [
+        "La tarima flotante y el parquet multicapa se expanden varios milímetros cuando sube la humedad ambiental. Si el instalador dejó la lama pegada al tabique, olvidó quitar una cuña separadora bajo el rodapié o atornilló un tope de puerta atravesando la tarima hasta el hormigón, el suelo queda bloqueado.",
+        "Al no poder deslizar libremente, las lamas arquean ligeramente hacia arriba y rozan con tensión en cada pisada. Basta retirar el rodapié de la zona afectada o pasar una multiherramienta oscilante con hoja plana para devolver los 8–10 mm de holgura perimetral y el crujido desaparece al instante."
+      ],
+      "bullets": [
+        "Revisa primero los marcos de puertas y tuberías de radiadores: suelen ser los puntos olvidados",
+        "Comprueba si hay muebles de cocina o islas pesadas ancladas encima de la tarima flotante",
+        "Verifica que los perfiles de transición en pasillos tengan holgura para el movimiento"
+      ]
+    },
+    {
+      "id": "causa-2-desnivel-de-solera",
+      "heading": "Causa 2: Baches en la solera o manta aislante demasiado blanda",
+      "level": 2,
+      "paragraphs": [
+        "Todas las normativas de suelo laminado y SPC exigen una planimetria máxima de 2 mm de desnivel bajo una regla de 2 metros. Si hay un hundimiento de 4 o 5 mm en el centro de la habitación, cada vez que pisas esa zona el sistema clic flexa en el aire y golpea contra la manta.",
+        "En este caso no existe ningún líquido milagroso que quite el ruido desde arriba. Si el suelo es flotante, la única reparación seria consiste en desmontar hasta esa fila, rellenar el bache con pasta niveladora rápida y volver a montar las lamas. En parquet encolado antiguo donde una tablilla suena hueca, un profesional puede taladrar un microorificio de 2 mm e inyectar espuma/resina expansiva de poliuretano bajo la madera."
+      ]
+    },
+    {
+      "id": "causa-3-suciedad-y-friccion-en-clic",
+      "heading": "Causa 3: Restos de serrín, arena o barniz seco dentro del machihembrado",
+      "level": 2,
+      "paragraphs": [
+        "Durante el montaje en obra es fácil que caiga polvo de mortero o serrín dentro de la ranura del clic. Con las pisadas, esas partículas minerales arañan el HDF o el PVC provocando un chasquido agudo en cada paso.",
+        "En parquets de madera maciza barnizados, a veces el propio barniz se filtró entre las juntas al acuchillar y al romperse con los años deja bordes ásperos que chirrían al frotar."
+      ]
+    },
+    {
+      "id": "el-mito-de-los-polvos-de-talco",
+      "heading": "Por qué echar polvos de talco o grafito suele ser un error en laminados",
+      "level": 2,
+      "paragraphs": [
+        "En internet abunda el consejo de espolvorear polvos de talco o grafito por las juntas del suelo para quitar crujidos. Este truco solo tiene cierto sentido en tarimas tradicionales clavadas sobre rastreles donde hay holgura visible entre tablas de madera maciza.",
+        "En un suelo laminado moderno o SPC con juntas selladas al micrón, el talco no penetra dentro del clic: se queda pegado en el microbisel acumulando humedad del fregado y formando una pasta grisácea muy difícil de limpiar."
+      ],
+      "callout": {
+        "label": "Precaución",
+        "text": "Nunca eches aceite de cocina, WD-40 ni siliconas líquidas en las juntas de un laminado: mancharán el papel decorativo de forma irreversible y pueden hinchar el tablero HDF."
+      }
+    },
+    {
+      "id": "como-prevenir-crujidos-en-una-obra-nueva",
+      "heading": "Cómo evitar que tu próximo suelo cruja desde el primer día",
+      "level": 2,
+      "paragraphs": [
+        "La prevención es infinitamente más barata que la reparación: barre y aspira la solera dos veces antes de extender la base aislante, comprueba la planimetría con una regla de 2 metros y respeta los 48 horas de aclimatación de las cajas cerradas.",
+        "Recuerda también calcular bien las juntas de dilatación en estancias largas (>8–10 metros) y añadir un 8–10 % de material extra en la Calculadora de MiTarima.top para guardar lamas de repuesto del mismo lote por si alguna vez necesitas sustituir una pieza dañada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es normal que una tarima recién puesta cruja los primeros días?",
+      "answer": "Un leve ajuste durante las primeras 48–72 horas tras el montaje puede ocurrir mientras el suelo se asienta sobre la base aislante. Si el ruido persiste pasado una semana o va a más, hay un punto de tensión o desnivel."
+    },
+    {
+      "question": "¿El suelo vinílico SPC cruje menos que el laminado?",
+      "answer": "Al ser de PVC con carga mineral no absorbe humedad ambiental ni hincha, por lo que no chirría por roce de madera; sin embargo, si lo pones sobre una solera con baches de más de 3 mm, también hará ruido hueco y puede acabar partiendo el clic."
+    },
+    {
+      "question": "¿Puedo atornillar desde arriba un parquet encolado que cruje?",
+      "answer": "No es recomendable atornillar un parquet macizo encolado a la vista porque romperías la estética. La técnica profesional limpia es inyectar resina de poliuretano de baja expansión a través de un taladro de 2 mm que luego se tapa con cera del mismo tono."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

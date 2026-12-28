@@ -1,0 +1,218 @@
+{
+  "id": 189,
+  "slug": "hojas-bosch-t101br-clean-for-wood",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-corte-tarima",
+  "title": "Bosch T101BR Clean for Wood: Hojas Anti-Astillado Laminado",
+  "metaDescription": "Por qué las hojas de dentado inverso Bosch T101BR evitan desportillar la cara vista del suelo laminado al cortar con sierra de calar.",
+  "primaryKeyword": "bosch t101br hojas caladora laminado",
+  "secondaryKeywords": [
+    "hoja dentado inverso tarima",
+    "cortar laminado sin astillar",
+    "bosch clean for wood"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre bosch t101br hojas caladora laminado",
+  "amazonBrandsModels": [
+    "Bosch T101BR",
+    "Bosch T101BIF",
+    "Bosch Expert T128BHM"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Hojas de Sierra de Calar Vástago en T",
+    "thicknessOrSpec": "Dentado inverso 2,5 mm / Longitud 100 mm / HCS",
+    "useCase": "Cortes curvos, marcos y pasos de tubería sin astillar la cara superior del laminado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La hoja Bosch T101BR Clean for Wood utiliza un dentado inverso (los dientes apuntan hacia abajo) que corta en la carrera descendente de la sierra de calar, dejando la cara vista superior del suelo laminado o encimera completamente libre de astillas. Es la opción más económica y limpia para cortes puntuales de marcos, radiadores y recortes longitudinales en tarimas HDF de 7 a 12 mm sin movimiento pendular.",
+  "comparisonTable": {
+    "caption": "Comparativa de hojas Bosch para cortar suelo laminado, parquet y SPC con caladora",
+    "headers": [
+      "Modelo Bosch",
+      "Material hoja",
+      "Tipo de dentado",
+      "Duración en laminado AC4/AC5",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Bosch T101BR Clean for Wood",
+        "Acero al carbono (HCS)",
+        "Inverso, paso 2,5 mm",
+        "10 – 15 cortes (tablero abrasivo)",
+        "Cortes limpios por cara vista (1–2 habitaciones)"
+      ],
+      [
+        "Bosch T101BIF Special for Laminate",
+        "Bimetal (BIM)",
+        "Fino 1,7 mm (corte ascendente)",
+        "35 – 50 cortes",
+        "Pisos completos de laminado AC4/AC5"
+      ],
+      [
+        "Bosch Expert T128BHM",
+        "Carburo de tungsteno (HM)",
+        "Bifilado muy resistente",
+        "150+ cortes",
+        "Uso intensivo en laminado AC5 y vinílico SPC"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch T101BR Clean for Wood (Pack 5 / 10 hojas)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Instaladores ocasionales que necesitan hacer cortes curvos o longitudinales limpios por la cara superior",
+      "priceRange": "7 € – 12 € (pack de 5 unidades)",
+      "keySpecs": [
+        "Vástago universal en T compatible con Bosch, Makita, DeWalt, Metabo y Einhell",
+        "Longitud total de 100 mm con paso de diente rectificado de 2,5 mm",
+        "Dentado inverso de acero HCS para espesores de 3 a 30 mm sin astillado superior"
+      ],
+      "pros": [
+        "Deja la superficie melamínica de la tarima impecable sin tener que cortar boca abajo",
+        "Precio muy económico por unidad para reformas de una o dos estancias",
+        "Corte rápido y recto en madera maciza blanda, contrachapado y tableros melaminados"
+      ],
+      "cons": [
+        "Al ser acero HCS, el corindón de los laminados AC4/AC5 desgasta el filo rápido",
+        "Requiere sujetar firme la pieza porque el dentado inverso empuja la lama hacia arriba"
+      ],
+      "analysis": "La gran ventaja de la Bosch T101BR frente a cualquier hoja estándar de caladora reside en la dirección de sus dientes. Una hoja normal corta al subir, arrancando hacia arriba la fina capa decorativa de papel impregnado en resina de melamina del suelo laminado. La T101BR invierte ese ángulo: corta al bajar, presionando la capa vista contra el núcleo HDF y logrando bordes limpios como hechos con disco. Eso sí, hay que conocer dos trucos de taller: primero, desactiva por completo el movimiento pendular de la sierra de calar (pon el selector en 0); segundo, sujeta la lama con sargentos o con la mano libre porque el corte descendente tiende a hacer rebotar la máquina hacia arriba. Su único límite es la vida útil del filo en tarimas de alta abrasión AC5: en un piso grande necesitarás cambiar de hoja cada pocos metros lineales.",
+      "queryES": "Bosch T101BR hojas sierra calar",
+      "queryUS": "Bosch T101BR jigsaw blades reverse tooth"
+    },
+    {
+      "name": "Bosch T101BIF Special for Laminate (Bimetal)",
+      "badge": "Mejor Para Pisos Completos",
+      "bestFor": "Reformas de viviendas enteras (60–100 m²) en suelo laminado AC4 o AC5",
+      "priceRange": "12 € – 18 € (pack de 5 unidades)",
+      "keySpecs": [
+        "Construcción bimetal (cuerpo flexible HSS + dientes endurecidos) de 83 mm",
+        "Paso de diente muy fino de 1,7 mm diseñado específicamente para laminados",
+        "Vástago en T apto para espesores de tablero de 1,5 a 15 mm"
+      ],
+      "pros": [
+        "Dura entre 3 y 4 veces más que una hoja HCS estándar frente al óxido de aluminio del AC5",
+        "Diente muy fino de 1,7 mm que apenas vibra en tarimas delgadas de 7–8 mm"
+      ],
+      "cons": [
+        "Su dentado es ascendente: para cero astillas conviene cortar con la lama boca abajo",
+        "Ligero sobrecoste respecto a las T101BR básicas"
+      ],
+      "analysis": "Si vas a cortar únicamente marcos de puerta y un par de tubos de radiador, la T101BR cumple de sobra. Pero si vas a recortar a lo largo diez lamas de pasillo en un laminado AC5 duro, notarás que la hoja de acero al carbono pierde el filo y empieza a quemar el HDF. Ahí brilla la Bosch T101BIF bimetal: sus dientes de acero rápido soportan la abrasión de la melamina durante toda una reforma doméstica. Como sus dientes apuntan hacia arriba, basta con marcar y cortar la tarima por el reverso para obtener un canto igual de limpio.",
+      "queryES": "Bosch T101BIF hojas caladora laminado",
+      "queryUS": "Bosch T101BIF laminate jigsaw blades"
+    },
+    {
+      "name": "Bosch Expert T128BHM (Carburo de Tungsteno)",
+      "badge": "Máxima Durabilidad",
+      "bestFor": "Profesionales y cortes continuos en vinílico SPC mineral, WPC y laminados extremos",
+      "priceRange": "18 € – 26 € (pack de 3 unidades)",
+      "keySpecs": [
+        "Tira de dientes soldados de carburo de tungsteno (Carbide Technology)",
+        "Doble geometría de corte limpio por ambas caras (arriba y abajo)",
+        "Válida para suelos laminados, vinílicos SPC con carga cálcica y HPL"
+      ],
+      "pros": [
+        "Vida útil hasta 10 veces superior a las hojas bimetal en materiales abrasivos",
+        "Corta por ambas caras sin astillar gracias a su dentado alterno rectificado"
+      ],
+      "cons": [
+        "Precio por hoja notablemente más alto",
+        "Algo más lenta en avance que una hoja gruesa de madera pura"
+      ],
+      "analysis": "El carburo de tungsteno de la gama Bosch Expert T128BHM resuelve el talón de Aquiles de las sierras de calar cuando se trabaja con suelos SPC (que contienen hasta un 70 % de piedra caliza molida) o laminados comerciales AC5/AC6. Mientras una hoja HCS se queda lisa en dos metros de corte sobre SPC, la T128BHM mantiene el mordiente limpio durante toda la obra y además reduce el desportillado tanto en la cara superior como en la inferior.",
+      "queryES": "Bosch Expert T128BHM hojas caladora",
+      "queryUS": "Bosch Expert T128BHM carbide jigsaw blade"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-dentado-inverso",
+      "heading": "Por qué el dentado inverso evita astillar la cara vista del laminado",
+      "level": 2,
+      "paragraphs": [
+        "Una sierra de calar convencional corta en el movimiento ascendente del vástago. Cuando apoyas el patín de la máquina sobre la cara bonita de la tarima, los dientes suben a gran velocidad y tiran hacia arriba de la película superficial de melamina justo en el borde del corte, arrancando pequeñas esquirlas blancas.",
+        "La Bosch T101BR invierte el ángulo de ataque de cada diente para que corte únicamente cuando la hoja baja. De este modo, el propio patín de la sierra y el núcleo HDF de la lama respaldan la capa decorativa, dejando un borde limpio incluso cuando necesitas trazar curvas alrededor de marcos o columnas mirando desde arriba."
+      ],
+      "bullets": [
+        "Posición de péndulo: siempre en 0 (sin avance orbital) para evitar golpes bruscos.",
+        "Velocidad de corte: media-alta (nivel 4 de 6) con avance suave sin forzar la hoja.",
+        "Protección del patín: pega cinta de carrocero en la base metálica de la caladora para no rayar el suelo."
+      ],
+      "callout": {
+        "label": "Truco de taller",
+        "text": "Como la T101BR empuja la tarima hacia arriba al cortar hacia abajo, sujeta siempre la lama firmemente sobre dos caballetes o con un sargento rápido; de lo contrario la tabla vibrará y el corte saldrá ondulado."
+      }
+    },
+    {
+      "id": "cuando-usar-hcs-vs-bimetal-vs-carburo",
+      "heading": "HCS, Bimetal o Carburo: cuál compensa según los metros de tu obra",
+      "level": 2,
+      "paragraphs": [
+        "El papel superior de los suelos laminados incorpora partículas microscópicas de óxido de aluminio (corindón) para resistir arañazos de muebles y calzado. Ese mismo corindón actúa como una lija extrema sobre los dientes de acero al carbono (HCS) de la T101BR.",
+        "Si solo vas a instalar una habitación de 15 m² con un par de recortes alrededor de la puerta y el radiador, un pack de T101BR es más que suficiente. Si vas a reformar un piso entero de 80 m² con muchos cortes longitudinales en pasillos o trabajas con SPC mineral, amortizarás enseguida una hoja bimetal (T101BIF) o de carburo (T128BHM)."
+      ]
+    },
+    {
+      "id": "caladora-vs-guillotina-en-obra",
+      "heading": "Caladora con T101BR frente a guillotina manual: dónde usar cada una",
+      "level": 2,
+      "paragraphs": [
+        "La sierra de calar con hoja T101BR no sustituye a la guillotina de tarima para los cortes rectos transversales de cada fila (donde la guillotina corta en 2 segundos sin polvo ni ruido), sino que la complementa en todo aquello que la cuchilla recta no puede hacer.",
+        "Reserva la caladora con T101BR para recortes en L alrededor de jambas, agujeros para tubos de calefacción, cortes longitudinales estrechos de la última fila junto a la pared y encuentros oblicuos."
+      ]
+    },
+    {
+      "id": "como-cortar-pasos-de-radiador",
+      "heading": "Paso a paso para recortar tubos de radiador sin que se note la junta",
+      "level": 2,
+      "paragraphs": [
+        "Para salvar dos tuberías de cobre que salen del suelo, marca el centro exacto de cada tubo sobre la cara vista de la lama añadiendo 8 mm de holgura por dilatación. Taladra ambos círculos con una broca de pala o corona ligeramente mayor que el diámetro del tubo.",
+        "Después, utiliza la hoja Bosch T101BR para cortar en ángulo limpio desde el borde trasero de la lama hasta los dos agujeros. Al cortar por la cara vista sin astillar, la pieza trasera recortada vuelve a encajar detrás de los tubos con un adhesivo de cola blanca y queda prácticamente invisible bajo los embellecedores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué pack de hojas Bosch añadir a tu carrito",
+    "paragraphs": [
+      "Si ya tienes una guillotina o ingletadora para los cortes rectos y solo necesitas hacer remates puntuales en 1 o 2 habitaciones, un blister de 5 hojas Bosch T101BR es la compra más práctica y económica.",
+      "Para pisos completos de tarima AC5 o si vas a cortar vinílico SPC con caladora, combina un pack de T101BR (para curvas delicadas por la cara vista) con un juego de Bosch Expert T128BHM de carburo para cortes largos sin pérdida de filo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Bosch T101BR para cortar suelo vinílico SPC?",
+      "answer": "Puede hacer un par de cortes de emergencia, pero la carga mineral de piedra caliza del SPC desafila el acero HCS muy rápido y el calor puede fundir ligeramente el PVC. Para SPC es mucho mejor usar la Bosch Expert T128BHM de carburo."
+    },
+    {
+      "question": "¿En qué dirección tengo que poner la tabla al cortar con la T101BR?",
+      "answer": "Siempre con la cara decorativa hacia arriba (mirando el dibujo de la madera). Al tener dentado inverso, la hoja corta limpia por la cara superior y saca las pequeñas astillas por el reverso oculto."
+    },
+    {
+      "question": "¿Encaja el vástago en T en una sierra de calar antigua?",
+      "answer": "Todas las sierras de calar modernas de Bosch, Makita, DeWalt, Ryobi, Einhell, Parkside o Black+Decker usan vástago en T. Solo algunas máquinas muy antiguas de los años 90 utilizaban vástago en U."
+    },
+    {
+      "question": "¿Por qué se quema la madera o sale humo al cortar laminado con la T101BR?",
+      "answer": "Ocurre cuando los dientes ya han perdido el filo por la abrasión de la melamina o cuando se avanza demasiado lento con la velocidad al máximo. Cambia de hoja en cuanto notes que te obliga a empujar la máquina."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

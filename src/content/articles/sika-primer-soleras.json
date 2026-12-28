@@ -1,0 +1,212 @@
+{
+  "id": 177,
+  "slug": "sika-primer-soleras",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "SikaLevel-01 Primer: Imprimación para Soleras y Autonivelante",
+  "metaDescription": "Cuándo y cómo aplicar SikaLevel-01 Primer para consolidar cemento poroso o baldosas antiguas antes de verter pasta niveladora o pegar vinilo.",
+  "primaryKeyword": "sika primer puente union autonivelante",
+  "secondaryKeywords": [
+    "sikalevel-01 primer opiniones",
+    "imprimacion adherente solera cemento",
+    "preparar baldosa antes autonivelante"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre sika primer puente union autonivelante",
+  "amazonBrandsModels": [
+    "SikaLevel-01 Primer",
+    "Mapei Eco Prim Grip",
+    "Weber.prim TP05"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Imprimación Puente de Unión y Consolidante",
+    "thicknessOrSpec": "Resina acrílica concentrada | Rendimiento 50-100 m²/5L | Secado 1-3 h",
+    "useCase": "Consolidar morteros porosos antes de verter autonivelante o pegar vinilo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "SikaLevel-01 Primer es la imprimación acrílica concentrada de referencia para sellar soleras de cemento porosas, anhidrita y morteros absorbentes antes de verter pasta autonivelante o aplicar adhesivos de parquet y vinilo. Evita que el soporte absorba de golpe el agua del autonivelante —previniendo burbujas, fisuras y descuelgues—, fija el polvo residual y ofrece un rendimiento altísimo al poder diluirse con agua según la absorción del suelo; sin embargo, sobre gres esmaltado no absorbente conviene usar un puente de unión con árido como Mapei Eco Prim Grip.",
+  "comparisonTable": {
+    "caption": "SikaLevel-01 Primer frente a otras imprimaciones de referencia para soleras",
+    "headers": [
+      "Modelo",
+      "Base química",
+      "Soportes ideales",
+      "Dilución en agua",
+      "Tiempo de espera antes de nivelar"
+    ],
+    "rows": [
+      [
+        "SikaLevel-01 Primer",
+        "Dispersión acrílica concentrada",
+        "Hormigón, mortero poroso, anhidrita",
+        "1:1 a 1:3 según porosidad",
+        "1 a 3 horas (al tacto seco)"
+      ],
+      [
+        "Mapei Eco Prim Grip",
+        "Resina acrílica con árido silíceo",
+        "Gres esmaltado, terrazo pulido, cerámica",
+        "Listo al uso (sin diluir)",
+        "30 a 60 minutos"
+      ],
+      [
+        "Weber.prim TP05",
+        "Resina sintética en dispersión",
+        "Morteros, hormigón y recrecidos",
+        "Listo al uso o 1:1 en porosos",
+        "1 a 2 horas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SikaLevel-01 Primer",
+      "badge": "Estándar en Soleras Porosas",
+      "bestFor": "Soleras de hormigón, morteros de cemento arenosos y recrecidos absorbentes",
+      "priceRange": "32 € – 48 € (garrafa 5 kg)",
+      "keySpecs": [
+        "Dispersión acrílica concentrada libre de disolventes (bajas emisiones VOC)",
+        "Regula la absorción capilar de la solera y fija el polvo superficial",
+        "Rendimiento de 100 a 200 g/m² diluido (hasta 60-100 m² por garrafa de 5 L)"
+      ],
+      "pros": [
+        "Frena la aparición de cráteres y burbujas de aire al verter pasta autonivelante",
+        "Al ser concentrado, cunde muchísimo en viviendas grandes",
+        "Secado rápido en 1-3 horas para poder nivelar en el mismo día"
+      ],
+      "cons": [
+        "No crea rugosidad mecánica con arena sobre cerámica muy vitrificada y brillante",
+        "No actúa como barrera de vapor frente a humedad ascendente grave"
+      ],
+      "analysis": "Verter mortero autonivelante directamente sobre una solera de cemento seca y porosa sin imprimar es la receta segura para que la pasta pierda fluidez a los dos minutos, aparezcan cientos de burbujas en superficie y acabe despegándose en láminas al secar. SikaLevel-01 Primer resuelve ese problema penetrando en los poros del mortero, consolidando el polvo fino superficial y sellando la capilaridad para que el autonivelante conserve su agua de hidratación durante todo el fraguado. Su gran ventaja práctica frente a imprimaciones listas al uso es que viene concentrado: sobre un hormigón normal se diluye 1:2 o 1:3 con agua limpia (1 parte de primer por 2 o 3 de agua), mientras que en anhidrita o morteros muy absorbentes se aplica 1:1. Se extiende facilísimo con rodillo de pelo medio o brocha ancha sin dejar charcos, y en apenas un par de horas forma una película ligeramente pegajosa al tacto lista para recibir el nivelador.",
+      "queryES": "SikaLevel-01 Primer imprimacion solera",
+      "queryUS": "SikaLevel-01 Primer acrylic concrete primer"
+    },
+    {
+      "name": "Mapei Eco Prim Grip",
+      "badge": "Mejor sobre Azulejo y Terrazo",
+      "bestFor": "Aplicar autonivelante encima de gres porcelánico, baldosa esmaltada o terrazo antiguo",
+      "priceRange": "38 € – 52 € (cubo 5 kg)",
+      "keySpecs": [
+        "Resina acrílica formulada con árido silíceo integrado (acabado tipo lija)",
+        "Producto listo al uso sin necesidad de diluir",
+        "Secado ultrarrápido de 30 a 60 minutos antes de nivelar"
+      ],
+      "pros": [
+        "Agarre mecánico excepcional sobre superficies lisas cero absorbentes",
+        "No requiere lijar ni picar el gres antiguo antes de echar pasta niveladora"
+      ],
+      "cons": [
+        "Menor rendimiento por kilo que el SikaLevel-01 diluido (unos 15-25 m² por cubo de 5 kg)",
+        "Hay que removerlo bien antes y durante la aplicación para que la arena no se pose en el fondo"
+      ],
+      "analysis": "Cuando tu soporte no es cemento poroso sino un suelo antiguo de gres brillante o terrazo pulido donde el agua ni siquiera penetra, necesitas un puente de unión con carga mineral como Mapei Eco Prim Grip. Al secar, deja una textura áspera llena de micro-granos de cuarzo donde el mortero autonivelante se agarra mecánicamente sin resbalar. Es el complemento perfecto allí donde SikaLevel-01 Primer no está en su terreno óptimo.",
+      "queryES": "Mapei Eco Prim Grip puente union 5 kg",
+      "queryUS": "Mapei Eco Prim Grip bond promoting primer"
+    },
+    {
+      "name": "Weber.prim TP05",
+      "badge": "Alternativa Directa",
+      "bestFor": "Soportes mixtos de mortero y soleras de cemento estándar antes de nivelar",
+      "priceRange": "28 € – 42 € (garrafa 5 L)",
+      "keySpecs": [
+        "Imprimación reguladora de porosidad a base de resinas sintéticas",
+        "Compatible con toda la gama de morteros autonivelantes cementosos",
+        "Aplicación sencilla con rodillo o sulfatadora de baja presión"
+      ],
+      "pros": [
+        "Buen equilibrio precio-rendimiento para obras residenciales",
+        "Secado rápido y bajo olor en interiores"
+      ],
+      "cons": [
+        "Menor concentración en soportes extremadamente arenosos frente a SikaLevel-01"
+      ],
+      "analysis": "Weber.prim TP05 es una alternativa muy solvente si ya estás trabajando con sacos de pasta autonivelante de la misma marca y buscas un sistema homogéneo. Cumple bien su función regulando la absorción del mortero y fijando el polvo residual, aunque SikaLevel-01 Primer ofrece mayor flexibilidad de dilución en garrafas grandes.",
+      "queryES": "Weber prim TP05 imprimacion autonivelante",
+      "queryUS": "Weber concrete floor primer leveling"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-obligatorio-imprimar-antes-de-nivelar",
+      "heading": "Qué pasa si viertes autonivelante o pegas vinilo sin imprimar antes",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico en reformas es barrer la solera de cemento y verter directamente el mortero autonivelante. El hormigón seco actúa como una esponja: succiona en segundos el agua de la pasta, impidiendo que se autonivele correctamente y provocando fisuras por retracción rápida.",
+        "Además, el aire atrapado dentro de los poros del cemento sale hacia arriba atravesando la pasta fresca y dejando pequeños volcanes o cráteres en la superficie. Aplicar SikaLevel-01 Primer sella esos capilares, consolida el polvo superficial y garantiza la adherencia química entre la solera vieja y la nueva capa."
+      ],
+      "bullets": [
+        "Evita el fenómeno de «piel muerta» o polvillo que hace que los adhesivos de vinilo autoadhesivo se despeguen.",
+        "Reduce hasta un 80 % las burbujas superficiales en pastas autonivelantes de 3 a 10 mm."
+      ]
+    },
+    {
+      "id": "como-aplicar-sikalevel-01-primer-sin-errores",
+      "heading": "Dilución exacta y aplicación paso a paso en obra",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la garrafa, aspira a conciencia toda la habitación con aspirador industrial (barrer solo mueve el polvo fino). Si hay restos de yeso, pintura plástica o grasa de obra, ráscalos con espátula o lijadora porque la imprimación no fija sobre pintura suelta.",
+        "Agita bien el envase de SikaLevel-01 Primer y prepara la dilución en un cubo limpio según la prueba de la gota de agua: si el suelo absorbe una gota en menos de 1 minuto (solera muy porosa o arenosa), diluye 1:1 o 1:2 con agua y da incluso dos manos cruzadas; si absorbe lento, diluye 1:3. Extiende con rodillo de pelo medio evitando formar charcos en los rincones."
+      ],
+      "callout": {
+        "label": "Regla de tiempos en obra",
+        "text": "Vierte el autonivelante cuando la imprimación esté seca al tacto pero aún reciente (entre 1 y 4 horas después); si dejas pasar varios días y entra polvo de obra encima, tendrás que volver a aspirar e imprimar."
+      }
+    },
+    {
+      "id": "limites-humedad-residual-y-soportes-no-porosos",
+      "heading": "Cuándo NO basta SikaLevel-01 Primer (humedad > 2 % CM o gres brillante)",
+      "level": 2,
+      "paragraphs": [
+        "Es fundamental no confundir una imprimación acrílica reguladora de porosidad con una barrera epoxi antihumedad. Si tu solera tiene humedad residual superior al 2 % CM (o 75 % HR) por capilaridad desde el terreno, SikaLevel-01 Primer no bloqueará ese vapor: necesitarás una resina epoxi bicomponente específica.",
+        "Asimismo, si vas a nivelar encima de un suelo de gres porcelánico brillante o cerámica esmaltada, el líquido de SikaLevel-01 resbalaría sin anclar; en esos casos cambia a Mapei Eco Prim Grip con árido silíceo."
+      ]
+    },
+    {
+      "id": "compatibilidad-con-autonivelantes-y-adhesivos",
+      "heading": "Compatibilidad con morteros autonivelantes y colas de parquet",
+      "level": 2,
+      "paragraphs": [
+        "SikaLevel-01 Primer es compatible tanto con pastas autonivelantes cementosas estándar y de fraguado rápido (como SikaLevel-30 o equivalentes) como con morteros base anhidrita/sulfato cálcico, donde resulta obligatorio sellar el yeso para evitar reacciones químicas expansivas con el cemento.",
+        "También funciona como imprimación consolidante previa cuando vas a pegar parquet multicapa o vinilo en rollo/loseta con adhesivos acrílicos o polímeros MS sobre soleras ligeramente polvorientas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo calcular cuántas garrafas de imprimación necesitas",
+    "paragraphs": [
+      "Una garrafa de 5 kg de SikaLevel-01 Primer diluida en proporción estándar (1:2) genera 15 litros de mezcla útil, suficientes para cubrir entre 75 y 100 m² en una mano sobre solera de porosidad media. Para pisos estándar de 50-70 m², una sola garrafa de 5 kg suele sobrar incluso dando dos manos en las zonas más arenosas.",
+      "Mide siempre la superficie exacta de tus estancias con la Calculadora de MiTarima.top para ajustar tanto la imprimación como los sacos de mortero autonivelante y las cajas de tarima finales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar SikaLevel-01 Primer directamente debajo de suelo vinílico autoadhesivo sin echar autonivelante?",
+      "answer": "Sí, si la solera de cemento ya está plana pero suelta algo de polvillo superficial. Una mano diluida consolidará el soporte y mejorará muchísimo el agarre de las lamas autoadhesivas."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para pisar y echar la pasta niveladora?",
+      "answer": "En condiciones normales (20 °C y buena ventilación), seca en 1 a 3 horas. Sabrás que está listo cuando al tocarlo con la mano no manche y haya cambiado de tono lechoso a película transparente ligeramente adherente."
+    },
+    {
+      "question": "¿Sirve sobre suelo radiante de agua?",
+      "answer": "Sí, es totalmente compatible con morteros sobre calefacción por suelo radiante, siempre que el sistema esté apagado 48 horas antes de imprimar y nivelar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

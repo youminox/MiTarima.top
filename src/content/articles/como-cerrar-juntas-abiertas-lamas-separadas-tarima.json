@@ -1,0 +1,152 @@
+{
+  "id": 106,
+  "slug": "como-cerrar-juntas-abiertas-lamas-separadas-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cómo Cerrar Juntas Abiertas en Tarima sin Quitar el Rodapié",
+  "metaDescription": "Método de ventosa de vacío o bloque con cinta de doble cara para deslizar lamas separadas de vuelta a su sitio y sellar el enganche.",
+  "primaryKeyword": "como cerrar juntas abiertas suelo laminado",
+  "secondaryKeywords": [
+    "truco ventosa cinta doble cara tarima",
+    "lamas separadas invierno",
+    "pegar junta clic abierta"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como cerrar juntas abiertas suelo laminado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Suelo Laminado y Vinílico SPC",
+    "thicknessOrSpec": "Juntas 1–4 mm · Reparación sin obra",
+    "useCase": "Cierre de testas separadas por contracción"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cerrar juntas abiertas en los extremos cortos (testas) de una tarima flotante sin desmontar el rodapié, limpia primero la ranura con un aspirador y un cúter fino, fija una ventosa de vacío o un taco de madera con cinta de doble cara resistente sobre la lama desplazada y golpea suavemente hacia la junta con un mazo de goma. Antes de encajarla del todo, aplica dos gotas de cola blanca D3 o cianocrilato en el machihembrado para evitar que vuelva a abrirse.",
+  "comparisonTable": {
+    "caption": "Métodos para cerrar lamas separadas según tipo de junta y superficie",
+    "headers": [
+      "Técnica de tracción",
+      "Tipo de suelo compatible",
+      "Ventaja principal",
+      "Precaución técnica"
+    ],
+    "rows": [
+      [
+        "Ventosa de vacío simple/doble",
+        "Laminado liso y vinílico SPC sin relieve profundo",
+        "No deja restos de adhesivo y permite repetir golpes",
+        "Pierde vacío sobre vetas muy porosas o texturizadas"
+      ],
+      [
+        "Taco de madera + cinta doble cara extrafuerte",
+        "Laminado rugoso, parquet barnizado y SPC texturizado",
+        "Agarra en cualquier relieve donde la ventosa falla",
+        "Usar cinta de moqueta/montaje de calidad para no arrancar barniz"
+      ],
+      [
+        "Tirador metálico en Z (palanca)",
+        "Cualquier tarima flotante si está junto a pared",
+        "Tracción directa desde el borde bajo el zócalo",
+        "Requiere retirar momentáneamente el rodapié de ese tramo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bessey / Draper Ventosa de Vacío Doble Profesional",
+      "badge": "Herramienta Limpia para Cerrar Lamas",
+      "bestFor": "Deslizar lamas de suelo laminado satinado o vinílico SPC sin desmontar rodapiés",
+      "priceRange": "14 € – 24 €",
+      "keySpecs": [
+        "Capacidad de tracción lateral de hasta 50–70 kg en superficies lisas",
+        "Goma blanda que no mancha ni raya el barniz o la capa melamínica",
+        "Cuerpo de aluminio o ABS rígido para golpear con mazo de goma"
+      ],
+      "pros": [
+        "Cero riesgo de levantar el recubrimiento decorativo al despegar",
+        "Reutilizable también para mover losetas de cerámica, cristales o electrodomésticos"
+      ],
+      "cons": [
+        "No hace vacío sobre tarimas con bisel marcado bajo la goma o poro abierto profundo"
+      ],
+      "analysis": "Una ventosa de vacío de buena calidad es la forma más rápida y limpia de recuperar un milímetro o dos de desplazamiento en las juntas cortas de un pasillo o salón. Se adhiere sobre la lama que se ha deslizado hacia atrás y permite dar pequeños golpes secos con un mazo de goma paralelo al suelo hasta cerrar por completo la rendija.",
+      "queryES": "ventosa doble aluminio para suelos laminados",
+      "queryUS": "heavy duty suction cup floor gap fixer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-abren-las-juntas-en-tarima",
+      "heading": "Por qué se separan las lamas en invierno o tras fregar",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de juntas abiertas aparecen en los cantos cortos (testas) de las lamas, sobre todo en sistemas de clic antiguos de caída libre (drop-lock) o cuando durante el montaje no se golpeó con taco hasta cerrar completamente el enganche. En invierno, al encender la calefacción, la humedad relativa interior cae por debajo del 35–40 % y el tablero HDF se contrae ligeramente, abriendo una rendija de 1 a 3 mm.",
+        "También ocurre con frecuencia en zonas de giro de sillas de oficina o pasillos muy transitados donde el empuje repetido del calzado va desplazando una lama entera a lo largo de su guía longitudinal hasta topar con la pared."
+      ],
+      "bullets": [
+        "Humedad relativa recomendada en vivienda con tarima: entre 40 % y 60 %.",
+        "Si la junta abierta supera los 4 mm o afecta a varias filas en abanico, revisa si un mueble pesado está bloqueando la dilatación."
+      ]
+    },
+    {
+      "id": "metodo-ventosa-y-taco-con-cinta-paso-a-paso",
+      "heading": "Paso a paso con ventosa o taco y cinta de doble cara",
+      "level": 2,
+      "paragraphs": [
+        "Empieza limpiando a conciencia la rendija abierta. Si ha entrado arena, migas o pelo dentro del canal del clic, por mucho que golpees la lama no cerrará nunca y acabarás machacando el macho. Pasa la boquilla fina del aspirador y desliza con cuidado la punta de un cúter o una tarjeta plástica para vaciar cualquier resto.",
+        "Si tu tarima es lisa, humedece ligeramente el labio de goma de la ventosa, fíjala a unos 15 cm de la junta sobre la lama que quieres mover y golpea el cuerpo de la ventosa paralelo al suelo con un mazo de goma blanco. Si la superficie es muy rugosa y la ventosa pierde succión, pega un taco de madera liso de unos 15 cm sobre la lama usando dos tiras de cinta de doble cara resistente (tipo cinta de moqueta) y golpea el taco lateralmente con el martillo."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de cerrar",
+        "text": "Antes de dar los últimos golpes para cerrar la junta, aplica una línea fina de cola blanca D3 para madera (en laminado) o adhesivo de PVC/cianocrilato en gel (en SPC) dentro de la ranura. Así bloquearás ese canto corto para que no vuelva a deslizarse el próximo invierno."
+      }
+    },
+    {
+      "id": "que-hacer-si-la-lama-no-se-mueve",
+      "heading": "Qué hacer si la lama está atascada o el clic está roto",
+      "level": 2,
+      "paragraphs": [
+        "Si tras cinco o seis golpes firmes la lama no avanza ni medio milímetro, detente antes de astillar la melanina. Es probable que la pieza esté haciendo tope contra el muro opuesto (sin junta de dilatación) o que una pestaña del clic esté partida y montada fuera de su carril.",
+        "En el caso de una junta de 1 mm imposible de deslizar porque toda la fila está bloqueada, la solución estética limpia es rellenar la hendidura con masilla acrílica flexible del tono exacto de la madera o cera dura de reparación (kit de cera fundida), retirando el exceso con espátula plástica."
+      ]
+    },
+    {
+      "id": "prevencion-y-control-de-humedad",
+      "heading": "Cómo evitar que vuelvan a abrirse las juntas",
+      "level": 2,
+      "paragraphs": [
+        "Si el problema se repite cada invierno en varias estancias, mide la humedad ambiente con un higrómetro digital. Por debajo del 35 % de humedad relativa, la madera y los tableros HDF pierden agua y merman; colocar un humidificador en las semanas más secas de calefacción estabiliza todo el pavimento.",
+        "Además, coloca ruedas de goma blanda (poliuretano) en sillas de escritorio y fieltros gruesos bajo sofás y mesas para evitar empujes horizontales sobre las lamas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La cinta de doble cara puede arrancar la capa decorativa del suelo laminado?",
+      "answer": "En suelos laminados de calidad (AC4 o AC5) con superficie intacta, la cinta de doble cara estándar no arranca el overlay melamínico. Evita usarla únicamente sobre parquets barnizados muy viejos con barniz cuarteado o sobre vinilos de papel decorativo muy fino; retírala siempre tirando despacio a ras del suelo."
+    },
+    {
+      "question": "¿Puedo pegar el clic con cola blanca si mi suelo es flotante?",
+      "answer": "Sí, pero solo de forma puntual en la junta corta (testa) de la lama que se abre. Pegar dos o tres testas sueltas convierte dos lamas en una sola pieza un poco más larga, sin comprometer la flotabilidad general de la habitación ni su dilatación perimetral."
+    },
+    {
+      "question": "¿Cuándo es obligatorio desmontar el rodapié en lugar de usar ventosa?",
+      "answer": "Cuando la junta abierta está en una unión longitudinal (lado largo de la lama) o cuando toda una fila de varias lamas se ha desplazado hacia la pared dejando un hueco junto al zócalo que requiere usar un tirador metálico en Z."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

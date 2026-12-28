@@ -1,0 +1,164 @@
+{
+  "id": 130,
+  "slug": "en-que-sentido-colocar-base-aislante-respecto-lamas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "En Qué Dirección Colocar la Base Aislante Respecto a las Lamas",
+  "metaDescription": "Por qué extender las planchas o rollos en perpendicular al sentido de las tablas evita que las juntas coincidan y refuerza el apoyo del clic.",
+  "primaryKeyword": "direccion colocar manta aislante tarima",
+  "secondaryKeywords": [
+    "perpendicular a las tablas laminado",
+    "evitar coincidir juntas base y lama",
+    "pegar uniones xps"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder direccion colocar manta aislante tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Arbiton Secura Extra Aquastop Smart 5 mm"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Mantas foam, XPS, IXPE y poliuretano mineral",
+    "thicknessOrSpec": "Sentido perpendicular (90°) o diagonal (45°)",
+    "useCase": "Protección mecánica de las juntas clic"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La base aislante (en rollo o en placas) debe colocarse siempre en dirección perpendicular (90 grados) o diagonal (45 grados) respecto al sentido en que van instaladas las lamas de tarima o suelo SPC. Colocarla paralela aumenta el riesgo de que la unión longitudinal entre dos tiras de manta coincida justo debajo de la junta clic de una fila entera, debilitando el apoyo y provocando roturas del machihembrado.",
+  "comparisonTable": {
+    "caption": "Impacto técnico de la orientación de la base aislante bajo el suelo flotante",
+    "headers": [
+      "Orientación de la manta / placas",
+      "Riesgo de coincidir con junta clic",
+      "Estabilidad al caminar",
+      "Recomendación en obra"
+    ],
+    "rows": [
+      [
+        "Perpendicular (90° respecto a las lamas)",
+        "Mínimo (solo cruza puntos aislados)",
+        "Muy alta; las lamas puentean la unión",
+        "Estándar obligatorio en la mayoría de fabricantes"
+      ],
+      [
+        "Diagonal (45° o contrapeado tipo ladrillo)",
+        "Casi nulo incluso en placas XPS",
+        "Excelente reparto de cargas",
+        "Muy útil en placas rígidas de 3–5 mm"
+      ],
+      [
+        "Paralela (misma dirección que las lamas)",
+        "Alto (puede coincidir toda una fila de clic)",
+        "Riesgo de hundimiento lineal y crujidos",
+        "Evitar siempre salvo imposibilidad física"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Secura Extra Aquastop Smart 5 mm",
+      "badge": "Base en placas 3 en 1",
+      "bestFor": "Suelos laminados sobre soleras frías con pequeñas irregularidades",
+      "priceRange": "32 € – 42 € (paquete 5,5 m²)",
+      "keySpecs": [
+        "Formato acordeón con solapa barrera de vapor integrada",
+        "Resistencia a la compresión CS > 90 kPa",
+        "Líneas de corte impresas y cinta autoadhesiva en solapa"
+      ],
+      "pros": [
+        "Al venir en formato plegado no se enrolla ni levanta en los bordes",
+        "Incluye película antihumedad SD > 75 m y tira adhesiva para sellar uniones",
+        "Fácil de colocar en perpendicular sin que se mueva al pisar"
+      ],
+      "cons": [
+        "No apta para calefacción por suelo radiante (por su grosor aislante)",
+        "No recomendada bajo suelos vinílicos SPC finos (usar máximo 1,5 mm)"
+      ],
+      "analysis": "Colocar correctamente las uniones de la base es mucho más sencillo cuando trabajas con planchas plegadas tipo acordeón como la Arbiton Secura Extra Aquastop Smart. A diferencia de los rollos ligeros de espuma que tienden a arquearse y solaparse solos al desenrollar en perpendicular, estas placas quedan totalmente planas desde el primer segundo. Además, su solapa integrada con cinta autoadhesiva permite unir cada paño a tope sin montarlo encima del anterior, garantizando un apoyo continuo de más de 90 kPa para que el sistema clic nunca ceda.",
+      "queryES": "arbiton secura aquastop smart 5mm",
+      "queryUS": "arbiton flooring underlayment moisture barrier"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-sentido-perpendicular",
+      "heading": "Por qué cruzar la manta a 90 grados protege el sistema clic",
+      "level": 2,
+      "paragraphs": [
+        "La unión longitudinal entre dos tiras de manta aislante o entre dos placas de poliestireno extruido (XPS) siempre representa una pequeña discontinuidad mecánica en la base. Incluso cuando se unen a tope y se sellan con cinta, existe un milímetro de tolerancia sin soporte continuo.",
+        "Si extiendes el rollo en el mismo sentido que las lamas, es cuestión de estadística que una de esas uniones de manta quede exactamente debajo de la ranura clic entre dos filas de tarima. Cada vez que pises esa fila, la lengüeta flexará hacia ese milímetro hueco y terminará fatigándose o generando un chasquido molesto. Al colocar la manta perpendicular a las tablas, cada lama cruza la unión de la base como un puente firme."
+      ]
+    },
+    {
+      "id": "reglas-para-placas-xps-y-rollos",
+      "heading": "Cómo colocar placas rígidas XPS vs rollos de polietileno o caucho",
+      "level": 2,
+      "paragraphs": [
+        "Cuando trabajas con planchas rígidas de XPS (de 3 a 5 mm), además de orientarlas en perpendicular o a 45 grados respecto a la tarima, conviene instalarlas a matajunta (contrapeadas como los ladrillos de una pared). De este modo nunca coinciden cuatro esquinas de placas en un mismo punto.",
+        "En rollos pesados de caucho, corcho o poliuretano mineral (como los recomendados para suelo radiante o vinílico SPC), extiende una única tira perpendicular justo delante de la zona donde vas a trabajar, o cubre la estancia entera solo si puedes evitar pisar en exceso las uniones antes de montar el suelo."
+      ],
+      "bullets": [
+        "Coloca siempre las tiras a tope, nunca montadas o solapadas una encima de otra.",
+        "Sella todas las uniones entre paños con cinta adhesiva de aluminio antihumedad (especialmente si lleva barrera de vapor).",
+        "Deja unos 5 mm de holgura respecto a la pared o sube la solapa plástica 2 cm por el tabique antes de recortar tras poner el rodapié."
+      ]
+    },
+    {
+      "id": "cara-hacia-arriba-y-barrera-vapor",
+      "heading": "Qué cara va hacia arriba y qué lado mira al suelo",
+      "level": 2,
+      "paragraphs": [
+        "Otro fallo habitual ocurre al desplegar mantas compuestas (foam + film metalizado o PE + aluminio). Salvo que la ficha técnica del fabricante indique lo contrario, la cara metalizada o plastificada (barrera de vapor) debe quedar hacia arriba en contacto con la tarima o siguiendo las instrucciones impresas en el propio rollo, mientras que la cara de espuma o ranurada absorbe las microirregularidades de la solera.",
+        "En mantas de fibra de madera o placas XPS con ranuras de ventilación en una cara, las ranuras suelen orientarse hacia abajo sobre el soporte mineral para facilitar la microcirculación y el asiento. Lee siempre el pictograma impreso en el paquete antes de empezar a cortar."
+      ],
+      "callout": {
+        "label": "Regla de cálculo rápido",
+        "text": "Calcula los metros cuadrados netos de tu base en la calculadora de MiTarima.top y suma únicamente un 5 % extra para recortes en esquinas, ya que la manta tiene mucho menos desperdicio que las lamas."
+      }
+    },
+    {
+      "id": "errores-que-anulan-la-garantia",
+      "heading": "Tres errores con la base que anulan la garantía del fabricante",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es colocar doble capa de manta aislante pensando que así aislarás el doble del frío o del ruido. Duplicar el espesor de espuma blanda convierte el suelo en un colchón elástico que parte las lengüetas del clic en pocos meses.",
+        "El segundo error es olvidar sellar las uniones de la barrera de vapor sobre soleras de planta baja o cemento: la humedad ascendente se concentra precisamente en esas rendijas sin cinta y hincha los cantos de las lamas justo encima. El tercero es usar cinta de carrocero de papel en lugar de cinta de aluminio o cinta impermeable específica; la cinta de papel se despega con la humedad residual."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de extender el primer rollo",
+    "paragraphs": [
+      "Barre y aspira a fondo la solera antes de poner la base: un grano de arena de mortero olvidado debajo de una manta fina se nota al pisar y puede perforar el film antihumedad.",
+      "Verifica la orientación definitiva de tus lamas (normalmente paralelas a la entrada principal de luz natural de la ventana) y extiende la manta exactamente a 90 grados de esa línea."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner la manta paralela en un pasillo estrecho para no hacer tantos cortes?",
+      "answer": "En pasillos estrechos de 90 cm donde la lama entra entera a lo largo, si colocas un rollo de 1 m de ancho centrado, la tira de manta no tiene uniones en medio del pasillo y no pasa nada por ponerla a lo largo. El problema existe cuando hay juntas de manta paralelas debajo del paso."
+    },
+    {
+      "question": "¿Hace falta pegar la base aislante al suelo con cola?",
+      "answer": "No, en instalaciones flotantes la base se apoya suelta sobre la solera y se unen únicamente los paños entre sí con cinta adhesiva de aluminio o cinta impermeable. Solo se encola la base en sistemas especiales de parquet encolado."
+    },
+    {
+      "question": "¿Qué pasa si mi suelo vinílico SPC ya trae base IXPE integrada?",
+      "answer": "No debes añadir otra manta acolchada debajo porque romperías el clic por exceso de flexión. Sobre solera de cemento solo se permite, si el fabricante lo pide, un film plástico fino de barrera de vapor de 0,2 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

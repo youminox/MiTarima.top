@@ -1,0 +1,172 @@
+{
+  "id": 48,
+  "slug": "compatibilidad-tarima-spc-parquet-suelo-radiante",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Tarima, SPC y Parquet sobre Suelo Radiante y Refrescante",
+  "metaDescription": "Cómo sumar la resistencia térmica (R) del suelo más la base aislante para no superar 0,15 m²K/W y lograr máxima eficiencia energética.",
+  "primaryKeyword": "tarima flotante suelo radiante resistencia termica",
+  "secondaryKeywords": [
+    "limite 0.15 m2kw suelo radiante",
+    "mejor piso calefaccion radiante",
+    "suelo refrescante condensacion"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder tarima flotante suelo radiante resistencia termica con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Suelo Radiante / Refrescante",
+    "thicknessOrSpec": "R total ≤ 0,15 m²K/W",
+    "useCase": "Eficiencia térmica y confort"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1070,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes instalar tarima laminada, vinílico SPC o parquet multicapa sobre suelo radiante de agua siempre que la suma de la resistencia térmica (R) del pavimento más su base aislante no supere los 0,15 m²K/W (y nunca exceda 0,10 m²K/W en suelo refrescante). El vinílico SPC ofrece la mejor conductividad térmica (~0,03–0,05 m²K/W), seguido del laminado de 8 mm con base PUM de 1,5 mm.",
+  "comparisonTable": {
+    "caption": "Resistencia térmica (R) combinada de pavimento + base aislante sobre suelo radiante",
+    "headers": [
+      "Sistema suelo + base aislante",
+      "R del suelo (m²K/W)",
+      "R de la base (m²K/W)",
+      "R total conjunta",
+      "¿Apto para radiante / refrescante?"
+    ],
+    "rows": [
+      [
+        "SPC 5 mm (IXPE integrado 1 mm)",
+        "0,025 – 0,035",
+        "0,020 (integrada)",
+        "~ 0,045 – 0,055 m²K/W",
+        "Excelente en radiante y refrescante"
+      ],
+      [
+        "Laminado 8 mm + Base PUM 1,5 mm",
+        "0,055 – 0,065",
+        "0,006 – 0,010",
+        "~ 0,065 – 0,075 m²K/W",
+        "Muy bueno en radiante y válido en refrescante"
+      ],
+      [
+        "Parquet multicapa 14 mm (encolado)",
+        "0,095 – 0,115",
+        "0,000 (adhesivo)",
+        "~ 0,100 – 0,115 m²K/W",
+        "Válido en radiante (mejor encolado que flotante)"
+      ],
+      [
+        "Laminado 8 mm + XPS 3 mm (ERROR)",
+        "0,060",
+        "0,100 – 0,110",
+        "~ 0,160 – 0,170 m²K/W",
+        "Supera 0,15 m²K/W: ineficiente y sobrecalienta"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec 1000 Base PUM para Suelo Radiante",
+      "badge": "R = 0,006 m²K/W",
+      "bestFor": "Maximizar el paso de calor en tarimas laminadas y parquet flotante sobre suelo radiante",
+      "priceRange": "38 € – 52 € (rollo 8 m²)",
+      "keySpecs": [
+        "Resistencia térmica ultrabaja de 0,006 m²K/W certificada EN 16354",
+        "Espesor de 1,5 mm en poliuretano-mineral de alta densidad (más de 220 kPa)",
+        "Barrera de vapor integrada (SD más de 75 m) para proteger contra humedad del mortero"
+      ],
+      "pros": [
+        "Permite que el calor llegue al salón más rápido y con menor temperatura de caldera/aerotermia",
+        "Reduce el ruido de pisadas dentro de la habitación hasta un 26 % (RWS)"
+      ],
+      "cons": [
+        "No sirve para compensar baches grandes en la solera",
+        "No es necesaria si instalas un SPC que ya trae IXPE integrado"
+      ],
+      "analysis": "El error más caro al poner tarima sobre suelo radiante es elegir una manta aislante de espuma o XPS que bloquea el calor debajo del suelo. La base Arbiton Multiprotec 1000 está fabricada con poliuretano y cargas minerales conductoras que reducen su resistencia térmica a apenas 0,006 m²K/W (prácticamente transparente al calor), dejando todo el margen disponible por debajo del límite de 0,15 m²K/W para que tu caldera o aerotermia trabaje a baja temperatura sin gastar energía extra.",
+      "queryES": "Arbiton Multiprotec 1000 suelo radiante",
+      "queryUS": "Arbiton Multiprotec radiant heat underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "limite-0-15-m2kw-como-se-calcula-la-resistencia-termica",
+      "heading": "La regla de los 0,15 m²K/W: cómo sumar suelo y base aislante",
+      "level": 2,
+      "paragraphs": [
+        "La resistencia térmica (R), expresada en m²K/W, mide cuánto frena un material el paso del calor. Cuanto más bajo sea ese número, mejor transmite el calor la tarima. La normativa europea y los fabricantes de aerotermia fijan un límite máximo conjunto de 0,15 m²K/W para que el sistema de calefacción por suelo radiante funcione de forma eficiente.",
+        "Para comprobar si tu combinación cumple, suma el valor R de la ficha técnica del suelo (por ejemplo, 0,06 m²K/W en un laminado de 8 mm) más el valor R de la base aislante (por ejemplo, 0,01 m²K/W en una base PUM). Si el resultado es 0,07 m²K/W, vas sobrado; si pones una base XPS de 3 mm (R = 0,10 m²K/W), subirás a 0,16 m²K/W y convertirás la base en un aislante que atrapa el calor abajo."
+      ]
+    },
+    {
+      "id": "suelo-radiante-de-agua-vs-electrico-y-suelo-refrescante",
+      "heading": "Suelo radiante de agua, eléctrico y suelo refrescante con aerotermia",
+      "level": 2,
+      "paragraphs": [
+        "Todos los suelos laminados, SPC y parquet flotante modernos admiten suelo radiante por agua caliente, ya que la temperatura superficial se mantiene estable por debajo de 27 °C. En cambio, los folios radiantes eléctricos directos alcanzan picos de calor más rápidos y muchos fabricantes de SPC prohíben su uso salvo control estricto por sonda.",
+        "Si tu vivienda tiene aerotermia con modo suelo refrescante en verano (agua fría circulando por la losa), el requisito se vuelve aún más estricto: la resistencia térmica total debe estar por debajo de 0,10 m²K/W y debes contar con control de punto de rocío para evitar condensación oculta bajo la tarima. En este escenario, el vinílico SPC es mucho más seguro que el laminado HDF porque no se hincha ante micro-condensaciones."
+      ],
+      "callout": {
+        "label": "Protocolo obligatorio antes de instalar",
+        "text": "En soleras nuevas de suelo radiante, exige siempre que se haya ejecutado el protocolo de puesta en marcha y purgado térmico antes de colocar la tarima, y apaga la calefacción 48 horas antes del montaje para trabajar a 18–20 °C."
+      }
+    },
+    {
+      "id": "comparativa-real-spc-laminado-y-parquet-multicapa",
+      "heading": "Comparativa real: SPC, laminado o parquet sobre suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "El vinílico rígido SPC (4,5–5,5 mm) es el campeón térmico entre los suelos flotantes tipo madera: su núcleo mineral conduce el calor con una resistencia conjunta en torno a 0,045–0,055 m²K/W, calentando la estancia casi tan rápido como la cerámica. Solo vigila que la temperatura superficial no supere los 27–28 °C.",
+        "El laminado HDF de 8 mm sobre base PUM ofrece un rendimiento excelente (~0,07 m²K/W) y evita la sensación fría cuando la calefacción está apagada en entretiempo. El parquet multicapa de madera natural (13–15 mm) tiene mayor resistencia térmica (~0,10–0,12 m²K/W), por lo que en suelos radiantes rinde mucho mejor encolado directamente a la solera que instalado flotante sobre una manta."
+      ],
+      "bullets": [
+        "Evita tarimas laminadas de 12 mm si tienes suelo radiante: frenan más el calor sin aportar ventaja térmica.",
+        "En parquet sobre radiante, prioriza maderas estables como el roble frente a hayas o arces muy nerviosos.",
+        "Calcula los metros cuadrados exactos de suelo y base PUM en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "consejos-de-uso-diario-y-temperatura-maxima-27-grados",
+      "heading": "Cómo usar la calefacción radiante sin dañar las juntas",
+      "level": 2,
+      "paragraphs": [
+        "La regla de oro tras instalar cualquier pavimento sobre suelo radiante es evitar los choques térmicos bruscos. Al encender la calefacción al inicio del invierno, sube la temperatura del agua de impulsión de forma gradual (unos 3–5 °C al día) hasta alcanzar el régimen normal de confort.",
+        "No cubras grandes zonas del suelo con alfombras muy gruesas de pelo largo encima de una tarima con suelo radiante, ya que el calor queda retenido debajo de la alfombra, eleva localmente la temperatura por encima de los 30 °C y puede resecar las juntas del parquet o ablandar el vinílico."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir sin equivocarte si tienes aerotermia o caldera radiante",
+    "paragraphs": [
+      "Si buscas la máxima rapidez de respuesta térmica y tienes modo refrescante en verano, apuesta por un vinílico SPC de 5 mm con base IXPE integrada (y limita el sol directo con estores en horas punta).",
+      "Si prefieres calidez natural al tacto cuando la calefacción está apagada en otoño o primavera, elige un laminado AC4–AC5 de 8 mm combinado obligatoriamente con una base PUM de 1,5 mm (R ≤ 0,01 m²K/W)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner tarima flotante de 8 mm con suelo radiante?",
+      "answer": "Sí, es totalmente compatible y muy eficiente siempre que uses una base aislante conductora de poliuretano-mineral (PUM) y no superes 0,15 m²K/W en conjunto."
+    },
+    {
+      "question": "¿Qué temperatura máxima soporta el suelo laminado o SPC?",
+      "answer": "La temperatura en la superficie del suelo nunca debe superar los 27 °C (en algunos SPC hasta 28 °C), límite que cumplen automáticamente las instalaciones bien reguladas de agua caliente."
+    },
+    {
+      "question": "¿Es obligatorio poner barrera de vapor sobre suelo radiante?",
+      "answer": "Sí, en soleras minerales de mortero o anhidrita es imprescindible colocar film de polietileno de 0,2 mm o usar una base PUM que ya incorpore barrera de vapor certificada (SD ≥ 75 m)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

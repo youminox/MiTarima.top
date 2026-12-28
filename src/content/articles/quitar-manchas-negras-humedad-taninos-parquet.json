@@ -1,0 +1,154 @@
+{
+  "id": 170,
+  "slug": "quitar-manchas-negras-humedad-taninos-parquet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cómo Quitar Manchas Negras de Humedad y Taninos en Parquet",
+  "metaDescription": "Por qué las macetas o fugas oscurecen el roble por reacción de taninos y cómo aclarar la madera de forma controlada con ácido oxálico.",
+  "primaryKeyword": "quitar manchas negras humedad parquet madera",
+  "secondaryKeywords": [
+    "acido oxalico blanquear roble",
+    "mancha maceta agua parquet",
+    "oxidacion taninos madera"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder quitar manchas negras humedad parquet madera con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Parquet y Tarima de Madera Natural (Roble, Castaño)",
+    "thicknessOrSpec": "Reacción hierro-tanino | Ácido oxálico 5-10 % | Lijado puntual",
+    "useCase": "Eliminar cercos negros de macetas, fugas o pis de mascota"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las manchas negras en parquet de roble causadas por macetas húmedas, radiadores o pis de mascota se deben a una reacción química entre el agua, las sales minerales y los taninos naturales de la madera. Para eliminarlas sin comerte media tabla lijando, hay que retirar el barniz solo sobre la zona afectada, aplicar una disolución templada de ácido oxálico (5-10 %) durante 15-30 minutos, neutralizar con agua limpia y volver a barnizar o aceitar la zona.",
+  "comparisonTable": {
+    "caption": "Diagnóstico y tratamiento según el origen de la mancha negra en madera",
+    "headers": [
+      "Origen de la mancha",
+      "Profundidad habitual",
+      "Producto más eficaz",
+      "¿Requiere lijar barniz?"
+    ],
+    "rows": [
+      [
+        "Maceta o agua estancada reciente",
+        "Superficial (0,5 – 1 mm)",
+        "Ácido oxálico diluido",
+        "Sí, en la zona del cerco"
+      ],
+      [
+        "Orina de mascota (amoniaco)",
+        "Media-profunda (1 – 2 mm)",
+        "Ácido oxálico (2 aplicaciones) / Peróxido",
+        "Sí, lijado localizado"
+      ],
+      [
+        "Fuga prolongada bajo tarima",
+        "Profunda (toda la capa noble)",
+        "Sustitución de tablillas",
+        "No basta blanqueador"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Ácido Oxálico Puro en Polvo para Madera (1 kg)",
+      "badge": "Tratamiento Específico Taninos",
+      "bestFor": "Aclarar cercos negros por humedad y óxido en parquet de roble o castaño",
+      "priceRange": "11 € – 17 € (envase 500 g - 1 kg)",
+      "keySpecs": [
+        "Cristales solubles en agua tibia al 5-10 % (50-100 g por litro)",
+        "Actúa selectivamente sobre el tanato férrico sin destruir la fibra de la madera",
+        "Permite controlar el aclarado en una o varias pasadas"
+      ],
+      "pros": [
+        "Elimina manchas oscuras que no desaparecen ni tras lijar 1 mm de madera",
+        "Mucho menos agresivo con el tono natural del roble que la lejía doméstica"
+      ],
+      "cons": [
+        "Exige guantes de nitrilo, mascarilla y buena ventilación al manipularlo",
+        "Obliga a retirar antes el barniz de la zona para que penetre en el poro"
+      ],
+      "analysis": "El ácido oxálico en cristales es el producto profesional por excelencia para revertir las manchas negras en parquets ricos en taninos como el roble. A diferencia de la lejía (hipoclorito sódico), que quema el color natural de la madera y la deja de un blanco grisáceo artificial, el ácido oxálico reduce químicamente el complejo hierro-tanino devolviendo el tono dorado original de la veta.",
+      "queryES": "acido oxalico madera manchas negras",
+      "queryUS": "oxalic acid wood bleach powder oak stains"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pone-negro-el-roble-con-la-humedad",
+      "heading": "La química detrás de la mancha: agua, hierro y taninos del roble",
+      "level": 2,
+      "paragraphs": [
+        "Maderas como el roble, el castaño o el nogal contienen un alto porcentaje de ácido tánico (taninos) como defensa natural. Cuando el agua de riego de una maceta, un goteo de radiador o la orina de una mascota atraviesa una microfisura del barniz, disuelve esos taninos y reacciona con trazas de hierro presentes en el polvo, la arcilla o la propia agua.",
+        "El resultado es el tanato férrico: una mancha de color negro azulado intenso que penetra varios décimas de milímetro dentro de la veta. Por eso, cuando intentas lijar directamente sin tratar, descubres que la mancha sigue ahí y acabas dejando un hoyo en el parquet."
+      ]
+    },
+    {
+      "id": "por-que-nunca-debes-usar-lejia",
+      "heading": "Por qué los remedios con lejía empeoran el problema en parquet",
+      "level": 2,
+      "paragraphs": [
+        "En internet abundan trucos caseros que recomiendan empapar la mancha con lejía. En un parquet de roble barnizado o aceitado, la lejía destruye la lignina de la madera, deja un cerco blanquecino muerto alrededor de la mancha y debilita las fibras superficiales, volviéndolas astillosas.",
+        "Además, los restos alcalinos de la lejía reaccionan después con el nuevo barniz que apliques, provocando manchas opacas o falta de adherencia. El agente correcto para taninos siempre es el ácido oxálico."
+      ],
+      "callout": {
+        "label": "Precaución de seguridad",
+        "text": "El ácido oxálico es irritante y tóxico por inhalación o ingestión. Disuélvelo en agua tibia usando guantes de goma, gafas protectoras y ventana abierta, y mantén a niños y mascotas fuera de la habitación."
+      }
+    },
+    {
+      "id": "paso-a-paso-como-aplicar-acido-oxalico",
+      "heading": "Paso a paso para aclarar la mancha sin dejar marcas",
+      "level": 2,
+      "paragraphs": [
+        "Primero, comprueba que la fuga o humedad ha desaparecido por completo (la madera debe estar por debajo del 10-12 % de humedad). Delimita las tablillas afectadas siguiendo sus juntas naturales con cinta de carrocero para no trabajar a mitad de una tabla y crear halos.",
+        "Lija suavemente con grano 120-150 en el sentido de la veta solo hasta retirar el barniz viejo y abrir el poro. Prepara una solución de 50 a 80 gramos de ácido oxálico por litro de agua tibia en un recipiente plástico, aplícala con brocha sintética sobre toda la tablilla lijada (no solo en el punto negro) y deja actuar 15-20 minutos."
+      ],
+      "bullets": [
+        "Si tras secar sigue oscura, repite una segunda aplicación antes de dar por terminado el blanqueo.",
+        "Neutraliza obligatoriamente aclarando con un trapo húmedo en agua limpia (o agua con una pizca de bicarbonato) para detener la acción ácida.",
+        "Deja secar 24 horas, lija suavemente con grano 220 para bajar el repelo y aplica barniz al agua o aceite a juego."
+      ]
+    },
+    {
+      "id": "cuando-es-mejor-sustituir-la-tablilla",
+      "heading": "Cuándo el ácido oxálico no basta y toca cambiar la lama o tablilla",
+      "level": 2,
+      "paragraphs": [
+        "Si la humedad ha estado actuando durante meses bajo una alfombra o un mueble pesado y la madera está hinchada, blanda al tacto o teñida en todo el espesor de su capa noble (3-4 mm), ningún tratamiento superficial podrá rescatarla. En ese caso, la reparación limpia consiste en recortar y sustituir las tablillas dañadas usando piezas de repuesto guardadas.",
+        "Si estás valorando una reparación mayor o necesitas calcular cuántas cajas de parquet harían falta para renovar una habitación completa, puedes apoyarte en la Calculadora de MiTarima.top. Y recuerda: en suelos laminados HDF o vinílicos SPC nunca apliques ácido oxálico, ya que su capa superior es melamina o PVC fotográfico, no madera con taninos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Funciona el ácido oxálico sobre suelo laminado sintético?",
+      "answer": "No. El suelo laminado tiene una fotografía impresa protegida por melamina; si se ha puesto negro en las juntas por agua, es hinchazón o moho bajo el papel decorativo y el ácido oxálico no lo aclarará."
+    },
+    {
+      "question": "¿Cuánto tarda en verse el resultado tras aplicar el ácido oxálico?",
+      "answer": "El aclarado real se aprecia sobre todo cuando la madera seca por completo tras el aclarado con agua (entre 4 y 12 horas después). No juzgues el tono mientras la madera siga mojada."
+    },
+    {
+      "question": "¿Puedo evitar volver a barnizar toda la habitación tras quitar una mancha?",
+      "answer": "Sí, si trabajas delimitando exactamente las tablillas enteras afectadas por sus juntas naturales y utilizas un barniz al agua del mismo grado de brillo (mate o satinado), el parche queda prácticamente invisible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

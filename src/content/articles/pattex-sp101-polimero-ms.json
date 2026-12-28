@@ -1,0 +1,226 @@
+{
+  "id": 32,
+  "slug": "pattex-sp101-polimero-ms",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "rodapies-perfiles-acabado",
+  "title": "Pattex SP101 Polímero MS: Análisis para Rodapiés y Perfiles",
+  "metaDescription": "Probamos el adhesivo sellador Pattex SP101 Polímero MS para pegar rodapiés de MDF o PVC y sellar juntas elásticas en tarima sin isocianatos ni olor.",
+  "primaryKeyword": "pattex sp101 polimero ms opiniones",
+  "secondaryKeywords": [
+    "pattex sp101 pegar rodapies",
+    "polimero ms flextec pattex",
+    "adhesivo elastico perfiles tarima"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre pattex sp101 polimero ms opiniones",
+  "amazonBrandsModels": [
+    "Pattex SP101 Polímero MS",
+    "Soudal Fix All High Tack",
+    "Sikaflex-11 FC Purform"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Rodapiés MDF/PVC y Perfiles transición",
+    "thicknessOrSpec": "Polímero MS Flextec · 280 ml",
+    "useCase": "Pegado elástico y sellado sin olor"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Pattex SP101 Polímero MS (tecnología Flextec) es un adhesivo-sellador muy versátil para pegar rodapiés de MDF, PVC o madera y fijar perfiles de transición en tarima flotante. Su mayor ventaja en viviendas habitadas es que no contiene disolventes ni isocianatos, cura sin olor fuerte, es pintable y mantiene elasticidad permanente, aunque en zócalos altos sobre paredes alabeadas tiene menos agarre inicial inmediato que un High Tack puro.",
+  "comparisonTable": {
+    "caption": "Pattex SP101 Polímero MS frente a sus rivales directos en montaje de rodapiés",
+    "headers": [
+      "Adhesivo / Sellador",
+      "Base química",
+      "Agarre inicial (tack)",
+      "¿Sirve para sellar junta?",
+      "¿Pintable?",
+      "Precio orientativo (cartucho)"
+    ],
+    "rows": [
+      [
+        "Pattex SP101 Polímero MS",
+        "Polímero MS (Flextec)",
+        "Medio-alto",
+        "Sí (adhesivo + sellador)",
+        "Sí, tras curado",
+        "8 € – 12 €"
+      ],
+      [
+        "Soudal Fix All High Tack",
+        "Polímero híbrido SMX",
+        "Extremo (hasta 320 kg/10 cm²)",
+        "Limitado (muy pastoso)",
+        "Sí, con pinturas al agua",
+        "9 € – 13 €"
+      ],
+      [
+        "Sikaflex-11 FC Purform",
+        "Poliuretano bajo monómero",
+        "Medio",
+        "Sí, referencia en sellado",
+        "Sí",
+        "8 € – 12 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pattex SP101 Polímero MS",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Pegar rodapiés rectos, fijar pletinas de transición sobre cerámica y sellar encuentros húmedos en baños",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Polímero MS (Silano Modificado) tecnología Flextec de Henkel",
+        "Apto para interior y exterior, incluso sobre superficies ligeramente húmedas",
+        "Elasticidad permanente sin merma de volumen ni disolventes"
+      ],
+      "pros": [
+        "Cero olor penetrante y libre de isocianatos al aplicar en pisos cerrados",
+        "Sirve tanto para pegar el perfil como para sellar el encuentro superior del rodapié",
+        "Disponible en blanco, negro, gris y marrón para igualar acabados"
+      ],
+      "cons": [
+        "Más fluido que un High Tack: si la pared está curva hay que sujetar el rodapié con cinta o peso",
+        "Requiere pistola aplicadora robusta para extrudir de forma continua"
+      ],
+      "analysis": "El Pattex SP101 Polímero MS brilla en reformas de tarima cuando buscas un único cartucho polivalente que pegue con firmeza y, al mismo tiempo, permita sellar juntas elásticas sin agrietarse. A diferencia de los adhesivos de montaje acrílicos baratos —que se vuelven rígidos y acaban saltando cuando el tabique o la tarima dilatan—, el polímero MS Flextec cura con la humedad ambiental formando una unión gomosa pero muy tenaz. Es excelente para fijar perfiles de aluminio o latón al suelo donde no quieres taladrar por miedo a pinchar tubos de calefacción o suelo radiante. También funciona muy bien en rodapiés de PVC blanco o MDF hidrofugado en cocinas y baños, ya que resiste humedad y moho. Su único punto débil aparece cuando el rodapié es muy alto (10–12 cm) y la pared tiene panza: al no tener un efecto ventosa instantáneo extremo, conviene apoyar unos libros, cuñas o cinta de carrocero durante las primeras horas.",
+      "queryES": "Pattex SP101 Polimero MS",
+      "queryUS": "Pattex SP101 MS polymer adhesive"
+    },
+    {
+      "name": "Soudal Fix All High Tack",
+      "badge": "Alternativa Agarre Inmediato",
+      "bestFor": "Rodapiés altos, pesados o paredes irregulares donde no puedes poner pesos ni puntas",
+      "priceRange": "9 € – 13 €",
+      "keySpecs": [
+        "Polímero híbrido SMX con agarre inicial extremo",
+        "Soporta cargas verticales al instante sin descuelgue",
+        "Boquilla en V de dosificación triangular"
+      ],
+      "pros": [
+        "Sujeta rodapiés pesados al instante sin sujetarlos con cinta",
+        "Muy útil en esquinas donde la pared hace curva"
+      ],
+      "cons": [
+        "Muy denso para extrudir con pistolas baratas de chapa fina",
+        "Demasiado pastoso para usarlo como sellador fino de juntas vistas"
+      ],
+      "analysis": "El Soudal Fix All High Tack es el especialista puro en pegado vertical sin esperas. Su viscosidad altísima hace que el cordón triangular quede como una ventosa nada más presionar el rodapié contra el yeso. Si tus paredes están alabeadas y no vas a usar clavadora neumática, es más rápido que el SP101; en cambio, para sellar juntas elásticas en el perímetro de un baño con tarima SPC, el SP101 se alisa mucho mejor.",
+      "queryES": "Soudal Fix All High Tack",
+      "queryUS": "Soudal Fix All High Tack adhesive"
+    },
+    {
+      "name": "Sikaflex-11 FC Purform",
+      "badge": "Alternativa Poliuretano",
+      "bestFor": "Pegado de perfiles metálicos en zonas de alto tránsito y sellado de juntas estructurales",
+      "priceRange": "8 € – 12 €",
+      "keySpecs": [
+        "Poliuretano monocomponente Purform (< 0,1 % diisocianatos)",
+        "Excelente resistencia mecánica al desgarro",
+        "Gran adherencia sobre hormigón, mortero y metales"
+      ],
+      "pros": [
+        "Resistencia mecánica sobresaliente en perfiles de transición pisados a diario",
+        "Muy buen comportamiento en juntas de dilatación perimetrales"
+      ],
+      "cons": [
+        "Puede amarillear ligeramente si queda expuesto al sol directo",
+        "Mancha bastante las manos y la tarima si no se limpia al momento"
+      ],
+      "analysis": "El Sikaflex-11 FC Purform es un clásico de obra pesada renovado con menor contenido de isocianatos. Pega con una tenacidad enorme perfiles de aluminio sobre hormigón o gres y absorbe vibraciones constantes. Sin embargo, para remates finos en blanco dentro de casa, el polímero MS del Pattex SP101 es más limpio de alisar y no amarillea con la luz.",
+      "queryES": "Sikaflex 11 FC Purform",
+      "queryUS": "Sikaflex 11 FC Purform sealant adhesive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-pegar-rodapies-sin-clavos",
+      "heading": "Cómo pegar rodapiés de MDF o PVC con Pattex SP101 sin dejar clavos vistos",
+      "level": 2,
+      "paragraphs": [
+        "El montaje de zócalos con adhesivo elástico evita agujerear la pintura o dejar cabezas de puntas que luego hay que emplastecer. Con el Pattex SP101, el secreto está en no aplicar cordones continuos cerrados si la pared es de yeso húmedo, sino cordones verticales o en zigzag cada 15–20 cm para que el aire entre y el polímero cure de forma uniforme.",
+        "Presiona el rodapié firmemente contra el tabique deslizando un par de milímetros arriba y abajo para aplastar los cordones. Si la pared tiene alguna curva leve, coloca unos pesos (como cajas cerradas de tarima) empujando el zócalo durante 3 o 4 horas mientras fragua."
+      ],
+      "bullets": [
+        "Rendimiento orientativo: 1 cartucho de 280 ml rinde entre 8 y 12 metros lineales de rodapié estándar.",
+        "Limpieza antes de curar: quita cualquier rebose al instante con un trapo y aguarrás o alcohol antes de que forme piel."
+      ]
+    },
+    {
+      "id": "perfiles-transicion-suelo-radiante",
+      "heading": "Fijación de perfiles de transición sin taladrar sobre suelo radiante",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los momentos más delicados en una reforma con calefacción por suelo radiante es colocar las pletinas de transición entre habitaciones o en la entrada del baño: meter un taladro con taco de 6 mm en la solera puede perforar una tubería de agua caliente.",
+        "El Pattex SP101 resuelve este problema pegando directamente la base del perfil metálico o de aluminio al mortero o baldosa inferior. Su elasticidad absorbe los pequeños movimientos térmicos del pavimento sin despegarse con los cambios de temperatura."
+      ],
+      "callout": {
+        "label": "Regla de oro en tarima flotante",
+        "text": "Nunca pegues el rodapié ni el perfil de transición directamente a la tarima flotante: el rodapié se pega SIEMPRE a la pared, y el perfil al soporte inferior o mediante su carril, dejando que las lamas dilaten libres por debajo."
+      }
+    },
+    {
+      "id": "sellado-perimetral-banos-cocinas",
+      "heading": "Sellado perimetral en baños y cocinas con tarima SPC",
+      "level": 2,
+      "paragraphs": [
+        "Cuando instalas suelo vinílico SPC en un baño, el fabricante exige dejar una junta de dilatación de 5–8 mm contra la bañera, el plato de ducha o los azulejos, y rellenarla después con un sellador elástico impermeable.",
+        "El Pattex SP101 transparente o blanco actúa aquí como sellador sanitario flexible y pintable, impidiendo que el agua de la ducha se cuele debajo del vinilo sin bloquear la expansión natural de las lamas."
+      ]
+    },
+    {
+      "id": "curado-pintabilidad-y-limpieza",
+      "heading": "Tiempo de curado, pintabilidad y precauciones al alisar juntas",
+      "level": 2,
+      "paragraphs": [
+        "El polímero MS forma piel en unos 15–20 minutos y cura a razón de unos 2–3 mm cada 24 horas según la humedad ambiental. Si vas a pintar la pared o el canto superior del rodapié después de sellar la rendija con el tabique, espera al menos 24 horas y haz una prueba previa si usas pintura plástica muy rígida.",
+        "Para alisar el cordón visto en la parte superior del zócalo, pulveriza ligeramente agua con una gota de lavavajillas sobre el dedo o una espátula de goma antes de que forme piel; quedará un remate fino sin rebabas."
+      ]
+    },
+    {
+      "id": "cuando-si-y-no-pattex-sp101",
+      "heading": "Para quién sí es el Pattex SP101 Polímero MS y cuándo elegir High Tack",
+      "level": 2,
+      "paragraphs": [
+        "Cómpralo si buscas un cartucho todoterreno para toda la reforma: pegar rodapiés sobre paredes rectas, fijar perfiles de aluminio sin taladrar y sellar juntas húmedas en baños o cocinas sin soportar olores fuertes.",
+        "Si tu única necesidad es pegar rodapiés muy altos y pesados sobre tabiques antiguos con muchas panzas sin usar pesos ni clavos, un adhesivo High Tack específico como Soudal Fix All High Tack te sujetará la pieza al instante con menos esfuerzo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuántos cartuchos comprar y qué pistola necesitas",
+    "paragraphs": [
+      "Calcula aproximadamente un cartucho de 280 ml por cada 8–10 metros lineales de rodapié (contando que también sellarás algún perfil o encuentro). Si tienes 50 metros de zócalo, necesitarás entre 5 y 6 cartuchos.",
+      "Puedes obtener los metros lineales exactos de rodapié descontando huecos de puerta en la Calculadora de MiTarima.top. Y recuerda usar una pistola de silicona con buena relación de empuje (mínimo 12:1) para no cansarte la mano."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Pattex SP101 sirve para pegar rodapiés de MDF lacado en blanco?",
+      "answer": "Sí, adhiere perfectamente sobre la cara trasera cruda del MDF y sobre PVC, aluminio o madera, siempre que la pared esté limpia de polvo suelto y pintura desconchada."
+    },
+    {
+      "question": "¿Cuánto tarda en secar para poder pisar un perfil de transición pegado?",
+      "answer": "Conviene no pisar directamente el perfil durante las primeras 12 horas y evitar cargas fuertes hasta pasadas 24 horas para que el cordón cure por completo."
+    },
+    {
+      "question": "¿Se puede usar en rodapiés de exterior o terrazas?",
+      "answer": "Sí, el polímero MS Flextec resiste radiación UV, lluvia y heladas, por lo que también sirve para pegar zócalos cerámicos o perfiles en terrazas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-vs-sikaflex-11-fc",
+    "como-cortar-rodapies-inglete-esquinas-no-90-grados"
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "id": 166,
+  "slug": "lasur-vs-aceite-saturador-vs-barniz-marino-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Aceite Saturador vs Lasur vs Barniz Marino en Tarima Exterior",
+  "metaDescription": "Por qué los barnices de película cerrada se descascarillan bajo el sol y el agua estancada, y por qué el aceite penetrante facilita el mantenimiento.",
+  "primaryKeyword": "aceite saturador vs lasur vs barniz tarima exterior",
+  "secondaryKeywords": [
+    "por que se cuartea barniz suelo exterior",
+    "proteccion poro abierto pisable",
+    "mantenimiento sin lijar"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder aceite saturador vs lasur vs barniz tarima exterior con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima de Madera Exterior (Ipe, Teca, Pino, Acacia)",
+    "thicknessOrSpec": "Poro abierto vs Película cerrada | Mantenimiento anual",
+    "useCase": "Protección UV e hidrófuga en suelos pisables a la intemperie"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para una tarima de madera exterior pisable, el aceite saturador (o aceite de teca/ipe de poro abierto) es siempre la opción más recomendada frente al lasur o el barniz marino. El aceite penetra en la fibra sin formar película superficial, evita que el sol y la abrasión de los zapatos lo descascarillen y permite renovar cada año limpiando y aplicando una mano sin lijar; el barniz marino, al crear una capa rígida impermeable, acaba cuarteándose por dilatación térmica y exige decapado completo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de protectores para suelos de madera en exterior",
+    "headers": [
+      "Criterio técnico",
+      "Aceite Saturador",
+      "Lasur (Poro Abierto)",
+      "Barniz Marino (Película)"
+    ],
+    "rows": [
+      [
+        "Mecanismo de acción",
+        "Penetra y satura la fibra interna",
+        "Impregna y deja micro-resina superficial",
+        "Forma capa plástica cerrada encima"
+      ],
+      [
+        "Resistencia a pisadas y sillas",
+        "Alta (desgaste uniforme sin desconchar)",
+        "Media (se marca en zonas de paso)",
+        "Baja en suelos (raya y salta en escamas)"
+      ],
+      [
+        "Comportamiento ante sol y agua",
+        "Agrisa progresivamente sin pelarse",
+        "Buena protección UV en verticales",
+        "Se ampolla si entra humedad por juntas"
+      ],
+      [
+        "Mantenimiento necesario",
+        "Limpieza + 1 mano directa (sin lijar)",
+        "Lijado suave + 1-2 manos",
+        "Lijado profundo / decapado total"
+      ],
+      [
+        "Riesgo de resbalón mojado",
+        "Bajo (mantiene textura natural)",
+        "Medio según acabado",
+        "Alto (superficie lisa brillante/satinada)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xylazel Aceite para Teca y Maderas Exóticas",
+      "badge": "Referencia en Aceites",
+      "bestFor": "Tarimas de ipe, teca, acacia, cumarú y losetas modulares de balcón",
+      "priceRange": "18 € – 28 € (envase 750 ml - 2,5 L)",
+      "keySpecs": [
+        "Mezcla de aceites naturales y resinas con filtros UV frente al agrisamiento",
+        "Acabado mate/satinado a poro abierto que no forma película",
+        "Rendimiento aproximado de 10-12 m² por litro según absorción"
+      ],
+      "pros": [
+        "Fácil aplicación con brocha o rodillo limpiando el exceso a los 20 minutos",
+        "Permite reaplicar cada temporada sin necesidad de lijar toda la terraza"
+      ],
+      "cons": [
+        "En zonas de sol intenso requiere mantenimiento anual para conservar el tono cálido"
+      ],
+      "analysis": "El aceite de teca Xylazel es un clásico fiable para nutrir tarimas de exterior y baldosas de acacia sometidas a sol y lluvia. Al penetrar en profundidad sin sellar el poro, repele el agua de lluvia mediante efecto perlado y deja transpirar la humedad que sube desde el forjado. Su mantenimiento se limita a lavar la tarima con un limpiador específico o agua jabonosa neutra, dejar secar 24 horas y dar una capa fina anual.",
+      "queryES": "Xylazel aceite teca tarima exterior",
+      "queryUS": "teak oil wood deck sealer outdoor"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-fracasa-el-barniz-marino-en-suelos",
+      "heading": "Por qué el barniz marino es el peor enemigo de una tarima pisable",
+      "level": 2,
+      "paragraphs": [
+        "Muchos propietarios eligen barniz marino o poliuretano brillante pensando que, si resiste en un barco, aguantará eternamente en su terraza. El error está en la física de la madera exterior: un suelo horizontal recibe radiación ultravioleta directa durante horas y sufre cambios bruscos de temperatura (de 5 °C de noche a más de 50 °C al sol en verano).",
+        "Al formar una película plástica rígida y estanca sobre la madera, basta un pequeño arañazo de una silla o una microfisura en el canto de la tabla para que el agua de lluvia se filtre por debajo del barniz. Cuando el sol calienta la madera, esa humedad intenta evaporarse hacia arriba y levanta el barniz en ampollas y escamas imposibles de disimular sin lijar toda la terraza hasta la madera virgen."
+      ],
+      "bullets": [
+        "Además, el barniz marino liso resulta muy resbaladizo cuando llueve o alrededor de una piscina.",
+        "Reparar un desconchón puntual siempre deja parches visibles de distinto brillo."
+      ]
+    },
+    {
+      "id": "lasur-donde-funciona-y-sus-limites-en-suelos",
+      "heading": "El lasur de poro abierto: excelente en pérgolas, limitado en suelos",
+      "level": 2,
+      "paragraphs": [
+        "El lasur (especialmente el lasur al agua con pigmentos minerales) es una maravilla técnica para pérgolas, vallas, celosías y fachadas de madera vertical porque penetra en el poro, deja respirar la humedad y bloquea muy bien los rayos UV sin cuartearse.",
+        "Sin embargo, sobre superficies horizontales pisables presenta dos inconvenientes: primero, incorpora resinas acrílicas o alquídicas que dejan una micro-película superficial vulnerable al roce continuo del calzado y las patas de tumbonas; segundo, en maderas tropicales muy densas y oleosas (como ipe o teca) le cuesta anclar en profundidad y tiende a gastarse a rodales en los pasillos."
+      ]
+    },
+    {
+      "id": "aceite-saturador-la-solucion-tecnica-correcta",
+      "heading": "Aceite saturador: cómo protege por dentro y se renueva sin lijar",
+      "level": 2,
+      "paragraphs": [
+        "El aceite saturador (formulado con aceites vegetales modificados, hidrofugantes y pigmentos translúcidos anti-UV) trabaja por impregnación pura. Rellena los capilares superficiales de la madera, desplaza el agua líquida y reduce la aparición de fendas o grietas por sequedad extrema.",
+        "Como no crea ninguna capa encima, nunca se pela ni se escama. Cuando pasan 9 o 12 meses y el sol aclara ligeramente la superficie, solo tienes que lavar la tarima con un cepillo de cerdas duras y agua (o un producto desagrisador si se ha vuelto plateada), dejarla secar 48 horas y aplicar una mano fina retirando los charcos con un trapo limpio."
+      ],
+      "callout": {
+        "label": "Regla de aplicación",
+        "text": "Nunca dejes exceso de aceite brillando sobre la tabla: lo que la madera no absorbe en 15-20 minutos se vuelve pegajoso y atrae polvo. Retíralo siempre con un paño seco."
+      }
+    },
+    {
+      "id": "frecuencia-y-calculo-de-producto",
+      "heading": "Cada cuánto tratar la tarima y cuánto producto comprar",
+      "level": 2,
+      "paragraphs": [
+        "En terrazas descubiertas con sol de tarde en climas mediterráneos, lo habitual es dar una mano de mantenimiento cada primavera (una vez al año). Si la tarima está bajo porche cubierto, el tratamiento puede alargarse a cada 18 o 24 meses. Calcula un rendimiento medio de 8 a 12 m² por litro en maderas tropicales densas y de 6 a 9 m² por litro en pino tratado en autoclave más poroso.",
+        "Si estás planificando la superficie exacta de tu terraza o balcón antes de comprar el aceite o las propias lamas, puedes medir y calcular los metros cuadrados reales con la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "aceite-incoloro-vs-aceite-con-pigmento",
+      "heading": "Aceite incoloro o pigmentado: el secreto contra el color gris",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle que pocos conocen es que los aceites 100 % incoloros carecen de suficiente filtro físico contra la radiación UV, por lo que la madera termina agrisándose en pocos meses aunque esté nutrida. Si quieres mantener el tono cálido miel o marrón del primer día, elige un aceite saturador con un ligero pigmento (tono teca, ipe o roble) que actúe como pantalla solar mineral."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo aplicar aceite saturador encima de una tarima que ya tenía barniz?",
+      "answer": "No directamente. El barniz sella el poro e impide que el aceite penetre, quedando una capa aceitosa que no seca. Debes lijar o decapar completamente el barniz antiguo hasta llegar a la madera abierta antes de aceitar."
+    },
+    {
+      "question": "¿Es peligroso que la tarima se vuelva gris si no la aceito un año?",
+      "answer": "El agrisamiento superficial es una oxidación estética de la lignina provocada por el sol y la lluvia, pero no significa que la madera tropical esté podrida. Puedes devolverle su tono original en cualquier momento usando un limpiador desagrisador con ácido oxálico y aceitando después."
+    },
+    {
+      "question": "¿Qué diferencia hay entre aceite de teca y aceite de linaza para exterior?",
+      "answer": "El aceite de linaza puro tarda muchísimo en secar, puede amarillear y tiende a oscurecerse favoreciendo moho en zonas húmedas. Los aceites específicos para tarima exterior (tipo teca/saturador) llevan secantes, fungicidas y filtros UV mucho más estables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

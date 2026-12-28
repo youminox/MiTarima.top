@@ -1,0 +1,238 @@
+{
+  "id": 265,
+  "slug": "adhesivos-selladores-sika-suelos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Sika para Suelos y Tarimas: Sikaflex, SikaBond y SikaLevel",
+  "metaDescription": "Recorremos las soluciones clave de Sika en Amazon para reformas de pisos: imprimaciones de solera, adhesivos elásticos para parquet y selladores.",
+  "primaryKeyword": "sika adhesivos parquet soleras comparativa",
+  "secondaryKeywords": [
+    "sikaflex 11 fc sikabond sikalevel",
+    "catalogo sika suelos amazon",
+    "selladores sika tarima"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar en Google y convertir en Amazon ES/US sobre sika adhesivos parquet soleras comparativa",
+  "amazonBrandsModels": [
+    "Sikaflex-11 FC Purform",
+    "SikaBond-152",
+    "SikaLevel-01 Primer",
+    "SikaLevel-300"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Química de Construcción para Soleras, Parquet y Rodapiés",
+    "thicknessOrSpec": "Selladores Purform, Adhesivos Híbridos y Autonivelantes",
+    "useCase": "Preparación de soporte, encolado de madera y sellado perimetral"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de Sika para instalación de suelos destacan cuatro referencias clave según la fase de obra: SikaLevel-01 Primer para regular la absorción antes de nivelar, SikaLevel-300 para dejar la solera plana en capas de 1 a 15 mm, SikaBond-152 como adhesivo elástico monocomponente para pegar parquet y tarima maciza sin disolventes, y Sikaflex-11 FC Purform para fijar rodapiés, perfiles de transición y sellar juntas perimetrales con total elasticidad.",
+  "comparisonTable": {
+    "caption": "Guía rápida de productos Sika por fase de instalación de suelos y tarimas",
+    "headers": [
+      "Producto Sika",
+      "Fase de obra",
+      "Base química",
+      "Rendimiento / Consumo típico",
+      "Uso principal recomendado"
+    ],
+    "rows": [
+      [
+        "SikaLevel-01 Primer",
+        "1. Preparación soporte",
+        "Dispersión acrílica concentrada",
+        "0,10 – 0,15 kg/m² diluido",
+        "Puente de adherencia y sellado de poros en soleras antes de autonivelar"
+      ],
+      [
+        "SikaLevel-300",
+        "2. Nivelación",
+        "Mortero cementoso polimérico",
+        "1,6 kg/m² por mm de espesor",
+        "Autonivelante rápido (1–15 mm) apto para suelo radiante y PVC/parquet"
+      ],
+      [
+        "SikaBond-152",
+        "3. Encolado de madera",
+        "Polímero silano terminado (STP)",
+        "0,8 – 1,2 kg/m² (llana dentada)",
+        "Pegado directo de parquet multicapa, macizo y tarima sobre solera"
+      ],
+      [
+        "Sikaflex-11 FC Purform",
+        "4. Remate y sellado",
+        "Poliuretano Purform (< 0,1 % diisocianato)",
+        "1 cartucho = ~3 m de cordón 10x10 mm",
+        "Pegado elástico de rodapiés, perfiles de dilatación y sellado de juntas"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Sikaflex-11 FC Purform",
+      "badge": "El Sellador Todo-Uso de Obra",
+      "bestFor": "Pegar rodapiés sobre paredes irregulares, fijar perfiles metálicos y sellar juntas de dilatación perimetrales",
+      "priceRange": "10 € – 15 € (cartucho 300 ml)",
+      "keySpecs": [
+        "Tecnología Purform con contenido de diisocianatos monoméricos < 0,1 %",
+        "Movimiento admisible de junta ± 25 %",
+        "Color blanco, negro, gris, marrón y beige"
+      ],
+      "pros": [
+        "Elasticidad permanente que absorbe dilataciones de rodapiés y mamparas",
+        "Excelente agarre sin imprimación sobre hormigón, madera, PVC y aluminio",
+        "Apto para sellado de juntas en suelos transitables interiores y exteriores"
+      ],
+      "cons": [
+        "No tiene agarre inmediato (high tack) en piezas muy pesadas sin apoyo inicial",
+        "Requiere pistola de extrusión robusta por su alta viscosidad"
+      ],
+      "analysis": "Sikaflex-11 FC Purform es la evolución segura del clásico sellador-adhesivo de poliuretano de Sika, formulado ahora para cumplir con las restricciones europeas sobre diisocianatos sin necesidad de formación específica adicional. En instalación de tarimas cumple dos papeles insustituibles: por un lado, actúa como adhesivo elástico de relleno para zócalos de madera, MDF o PVC en paredes con ligero desplome; por otro, permite ejecutar juntas elásticas limpias entre el pavimento de madera y los marcos de puertas, platos de ducha o ventanales correderos. Su capacidad de movimiento del 25 % evita que el cordón se agriete cuando la madera cambia de volumen entre invierno y verano, y una vez curado se puede pintar encima sin problemas.",
+      "queryES": "Sikaflex 11 FC Purform cartucho",
+      "queryUS": "Sikaflex 11FC sealant adhesive"
+    },
+    {
+      "name": "SikaBond-152",
+      "badge": "Mejor Adhesivo para Parquet",
+      "bestFor": "Encolado de parquet multicapa, tarima maciza estable y suelos de madera sobre calefacción radiante",
+      "priceRange": "55 € – 75 € (cubo 13 kg)",
+      "keySpecs": [
+        "Tecnología STP libre de agua, disolventes e isocianatos",
+        "Reducción acústica al impacto combinada con elasticidad duradera",
+        "Apto para aplicación con llana dentada B3, B6 o B11"
+      ],
+      "pros": [
+        "No aporta agua ni provoca hinchamiento inicial en lamas de madera",
+        "Transmite eficazmente el calor en suelos radiantes",
+        "Se limpia fácilmente de la superficie barnizada si se mancha en fresco"
+      ],
+      "cons": [
+        "Coste superior por m² frente a colas vinílicas blancas tradicionales",
+        "La solera debe estar limpia y cohesiva (resistencia a tracción > 1 N/mm²)"
+      ],
+      "analysis": "SikaBond-152 es un adhesivo monocomponente de tecnología silano-modificada (STP) diseñado específicamente para pegar suelos de madera sin los riesgos de las colas al agua ni la toxicidad de los antiguos poliuretanos con disolvente. Al ser elástico, acompaña las microtensiones de la madera sin transferir esfuerzos de cizalla excesivos a una solera de recrecido, reduciendo el riesgo de desprendimiento por bordes levantados. Su trabajabilidad con llana dentada es muy cómoda (tiempo abierto de unos 30–35 minutos a 23 °C) y permite pisar suavemente el parquet a partir de las 12 horas, esperando 24–48 horas antes de lijar si se trata de madera en bruto.",
+      "queryES": "SikaBond 152 adhesivo parquet",
+      "queryUS": "SikaBond wood floor adhesive"
+    },
+    {
+      "name": "SikaLevel-01 Primer",
+      "badge": "Imprimación Imprescindible",
+      "bestFor": "Sellar soportes de cemento o anhidrita antes de verter pasta autonivelante para tarima o SPC",
+      "priceRange": "30 € – 45 € (garrafa 5 kg)",
+      "keySpecs": [
+        "Concentrado acrílico diluible en agua (1:1 a 1:3 según porosidad)",
+        "Secado rápido entre 30 y 90 minutos",
+        "Reduce la formación de burbujas y cráteres en autonivelantes"
+      ],
+      "pros": [
+        "Rinde muchísimos metros cuadrados al aplicarse diluido",
+        "Unifica la absorción del mortero evitando que el autonivelante se fisure por pérdida de agua"
+      ],
+      "cons": [
+        "No sirve como barrera de vapor frente a humedad por capilaridad (para eso usar epoxi)"
+      ],
+      "analysis": "Muchos fallos en suelos autonivelantes ocurren por omitir la imprimación o usar agua con cola blanca casera. SikaLevel-01 Primer sella los capilares superficiales de la solera existente para impedir que el mortero seco absorba de golpe el agua de amasado del autonivelante, lo que provocaría fisuras de retracción y microburbujas en forma de cráter. Además, fija el polvo residual tras el aspirado y actúa como puente de adherencia. En soleras absorbentes se diluye 1:3 con agua y se aplica con rodillo de pelo corto o brocha ancha; en soportes poco porosos se aplica 1:1 o puro según ficha técnica.",
+      "queryES": "SikaLevel 01 Primer imprimacion",
+      "queryUS": "SikaLevel 01 Primer"
+    },
+    {
+      "name": "SikaLevel-300",
+      "badge": "Autonivelante Alta Resistencia",
+      "bestFor": "Nivelación fina de soleras irregulares antes de colocar SPC fino, losetas autoadhesivas o parquet encolado",
+      "priceRange": "22 € – 32 € (saco 25 kg)",
+      "keySpecs": [
+        "Espesor de aplicación de 1 a 15 mm en una capa",
+        "Transitable a las 2–3 horas; apto para revestir en 24 horas (hasta 3 mm)",
+        "Resistencia a compresión > 30 N/mm² (C30)"
+      ],
+      "pros": [
+        "Excelente fluidez que deja acabados lisos aptos para vinilo fino",
+        "Soporta tráfico intenso de sillas con ruedas y calefacción radiante"
+      ],
+      "cons": [
+        "Exige respetar estrictamente la proporción de agua (5,25–5,5 L por saco) para no perder resistencia"
+      ],
+      "analysis": "Cuando vas a instalar un suelo vinílico SPC de 4 mm, un laminado exigente o un parquet pegado, la planitud del soporte debe ser inferior a 2 mm bajo regla de 2 metros. SikaLevel-300 es un mortero autonivelante de altas prestaciones mecánicas (clase C30-F7) que se extiende con fluidez mediante llana y rodillo de púas, borrando crestas, restos de cola vieja y desniveles de hasta 15 mm. Su fraguado rápido permite pisar la superficie a las pocas horas y acelera los plazos de reforma sin comprometer la dureza superficial.",
+      "queryES": "SikaLevel 300 mortero autonivelante",
+      "queryUS": "SikaLevel self leveling underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "orden-correcto-sistema-sika",
+      "heading": "El orden técnico correcto: preparar, nivelar, pegar y sellar",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de una reforma con productos Sika depende de respetar la compatibilidad entre capas. Aplicar un adhesivo de poliuretano o STP como SikaBond-152 sobre un mortero polvoriento sin consolidar provoca que la cola se despegue llevándose consigo una capa de arena.",
+        "La secuencia profesional empieza siempre aspirando la solera, aplicando SikaLevel-01 Primer si hay que nivelar, vertiendo SikaLevel-300 para dejar la cota plana, pegando la madera con SikaBond-152 y rematando rodapiés y juntas perimetrales con Sikaflex-11 FC Purform."
+      ]
+    },
+    {
+      "id": "calculo-consumo-colas-autonivelante",
+      "heading": "Cómo calcular sacos de autonivelante y cubos de cola sin quedarte corto",
+      "level": 2,
+      "paragraphs": [
+        "Un saco de 25 kg de SikaLevel-300 rinde aproximadamente 15,5 litros de mezcla, lo que equivale a 1,6 kg por m² y milímetro de espesor. En una habitación de 20 m² donde necesites recrecer un espesor medio de 4 mm, consumirás unos 128 kg (6 sacos completos).",
+        "En cuanto al adhesivo SikaBond-152, con una llana dentada B11 para parquet multicapa gastarás alrededor de 1 kg/m², es decir, un cubo de 13 kg cubre unos 12–13 m². Puedes planificar los metros exactos de tu estancia con la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "sikaflex-vs-cola-montaje-rodapies",
+      "heading": "Sikaflex-11 FC Purform frente a adhesivos de agarre inmediato en rodapiés",
+      "level": 2,
+      "paragraphs": [
+        "Aunque muchos instaladores usan Sikaflex-11 FC para todo tipo de zócalos, conviene tener en cuenta su comportamiento físico: es un sellador-adhesivo elástico de curado por humedad, no un adhesivo de tac instantáneo (high tack).",
+        "Si colocas rodapiés pesados de MDF o madera maciza en una pared ligeramente abombada, necesitarás sujetar la pieza con cinta de carrocero o puntas sin cabeza durante las primeras horas hasta que el poliuretano cure. A cambio, una vez seco, su resistencia a la vibración y a golpes de aspiradora es muy superior a las colas rígidas."
+      ],
+      "callout": {
+        "label": "Tip de limpieza en obra",
+        "text": "Ten siempre a mano toallitas limpiadoras específicas o alcohol antes de que curen Sikaflex-11 FC o SikaBond-152. Una vez polimerizados, solo se eliminan mecánicamente con cuchilla o abrasión."
+      }
+    },
+    {
+      "id": "humedad-residual-solera",
+      "heading": "Control de humedad en la solera antes de encolar parquet",
+      "level": 2,
+      "paragraphs": [
+        "Ningún adhesivo para parquet puede bloquear por sí solo una humedad por capilaridad activa si no se ha aplicado una barrera de vapor epoxi previa. Antes de usar SikaBond-152 sobre un recrecido nuevo o sobre SikaLevel-300, mide la humedad residual con higrómetro de carburo (CM).",
+        "En soleras cementosas convencionales sin calefacción radiante, el límite máximo suele situarse en el 2,0 % CM (1,8 % CM con suelo radiante). En soleras de anhidrita el límite baja al 0,5 % CM."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el producto Sika adecuado para tu reforma",
+    "paragraphs": [
+      "No compres SikaBond-152 si vas a instalar tarima flotante o suelo laminado en clic: los suelos flotantes nunca se pegan a la solera. Para tarima flotante solo necesitarás SikaLevel-01 y SikaLevel-300 si el suelo base está desnivelado, más Sikaflex-11 FC Purform para los rodapiés y juntas.",
+      "Comprueba siempre las fechas de caducidad en los cubos de adhesivo y sacos de mortero: un cemento autonivelante almacenado en humedad o un poliuretano caducado pierde capacidad de fraguado y adherencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar Sikaflex-11 FC Purform para sellar la junta entre el parquet y un plato de ducha?",
+      "answer": "Sí, es uno de sus usos más fiables siempre que los bordes estén limpios y secos. Al mantener un 25 % de capacidad de movimiento y resistir la humedad, absorbe las dilataciones de la madera sin despegarse ni agrietarse."
+    },
+    {
+      "question": "¿Cuánto tiempo debo esperar para poner tarima sobre SikaLevel-300?",
+      "answer": "Para capas finas de hasta 3 mm en condiciones normales (23 °C y 50 % HR), suele estar listo para revestir en unas 24 horas. En espesores mayores de 10 a 15 mm conviene esperar entre 48 y 72 horas o comprobar la humedad residual antes de colocar madera."
+    },
+    {
+      "question": "¿SikaBond-152 sirve para pegar tarima maciza de exterior?",
+      "answer": "No. SikaBond-152 está formulado para suelos de madera en interiores. Para exteriores sometidos a lluvia directa y heladas deben emplearse rastreles y fijación mecánica con tornillos o grapas de acero inoxidable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "id": 223,
+  "slug": "copiadores-contornos-jambas-tuberias-tarima",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "kits-instalacion-montaje",
+  "title": "Copiadores de Contornos con Bloqueo para Jambas y Tuberías",
+  "metaDescription": "Selección de peines copiadores de perfiles metálicos y ABS con palanca de bloqueo para recortar lamas alrededor de marcos y tubos al milímetro.",
+  "primaryKeyword": "copiadores contornos cortar tarima tuberias",
+  "secondaryKeywords": [
+    "medidor perfiles con bloqueo",
+    "plantilla marcos puertas radiadores",
+    "saker wolfcraft contorno"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre copiadores contornos cortar tarima tuberias",
+  "amazonBrandsModels": [
+    "Wolfcraft 6949000",
+    "Saker Contour Gauge 25 cm + 12 cm",
+    "General Tools 833"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado, SPC y Parquet",
+    "thicknessOrSpec": "Púas ABS 1,5-2 mm con palanca de bloqueo",
+    "useCase": "Transferencia exacta de marcos, molduras y tuberías"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un copiador de contornos con palanca de bloqueo evita desperdiciar lamas enteras al recortar marcos de puerta irregulares, zócalos antiguos o salidas de radiador. El Wolfcraft 6949000 destaca por su precisión alemana y ajuste de tensión regulable, el pack Saker de 25 cm + 12 cm cubre tanto tramos largos como huecos estrechos de baño, y el General Tools 833 es la referencia compacta más duradera.",
+  "comparisonTable": {
+    "caption": "Comparativa de copiadores de contornos con bloqueo para tarima y rodapiés",
+    "headers": [
+      "Modelo",
+      "Ancho útil de copiado",
+      "Profundidad máxima",
+      "Sistema de bloqueo",
+      "Material de púas"
+    ],
+    "rows": [
+      [
+        "Wolfcraft 6949000",
+        "130 mm",
+        "30 mm",
+        "Palanca lateral de presión",
+        "Plástico ABS alta densidad"
+      ],
+      [
+        "Saker Contour Gauge (Pack 2)",
+        "250 mm + 120 mm",
+        "60 mm (extra profundo)",
+        "Bloqueo metálico regulable",
+        "ABS 1,5 mm bicolor"
+      ],
+      [
+        "General Tools 833",
+        "150 mm (6 pulgadas)",
+        "38 mm",
+        "Fricción calibrada (sin palanca)",
+        "Polímero técnico resistente"
+      ],
+      [
+        "Bessey / Genérico Aluminio",
+        "250 mm",
+        "45 mm",
+        "Cierre de leva metálico",
+        "ABS con cuerpo de aluminio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6949000",
+      "badge": "Más Preciso",
+      "bestFor": "Instaladores que buscan cero holgura en las láminas al transferir jambas y molduras",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Anchura máxima de perfilado de 130 mm con escala en milímetros y pulgadas",
+        "Profundidad de calado de 30 mm suficiente para marcos y molduras",
+        "Palanca de bloqueo integrada que inmoviliza todas las agujas de golpe"
+      ],
+      "pros": [
+        "Las láminas deslizan con suavidad pero sin juego lateral gracias a la guía interna",
+        "El plástico ABS no raya marcos lacados blancos ni porcelana de inodoros",
+        "Permite ajustar la dureza de las láminas con llave Allen si se aflojan con los años"
+      ],
+      "cons": [
+        "Los 13 cm de ancho obligan a copiar en dos pasos en pilares anchos",
+        "Profundidad de 30 mm algo justa para tubos muy separados de la pared"
+      ],
+      "analysis": "El Wolfcraft 6949000 es la herramienta de referencia cuando quieres que un recorte alrededor de una jamba metálica o un rodapié antiguo encaje a la primera. La diferencia frente a los peines económicos de bazar está en la tolerancia de sus púas: no bailan hacia los lados cuando apoyas el lápiz para marcar sobre la lama de tarima. Su palanca de bloqueo lateral fija el perfil capturado al instante, permitiéndote levantarlo del suelo, caminar hasta los caballetes y calcar el dibujo sin que un roce accidental mueva las agujas. Además, su cuerpo compacto cabe en cualquier bolsillo del pantalón de trabajo y resulta comodísimo en pasillos estrechos.",
+      "queryES": "Wolfcraft 6949000 copiador contornos",
+      "queryUS": "Wolfcraft 6949000 contour gauge"
+    },
+    {
+      "name": "Saker Contour Gauge 25 cm + 12 cm",
+      "badge": "Mejor Pack Versátil",
+      "bestFor": "Reformas completas con pilares anchos, tubos de radiador profundos y baños",
+      "priceRange": "16 € – 24 €",
+      "keySpecs": [
+        "Incluye dos unidades: 250 mm para tramos largos y 120 mm para rincones",
+        "Profundidad extendida de 60 mm para copiar tuberías y zócalos salientes",
+        "Cierre de bloqueo metálico resistente con tornillo de ajuste de tensión"
+      ],
+      "pros": [
+        "Los 6 cm de profundidad permiten rodear por completo tubos de calefacción dobles",
+        "El peine corto de 12 cm entra donde otros chocan contra la pared o el sanitario",
+        "Excelente relación calidad-precio al traer dos tamaños en un solo pedido"
+      ],
+      "cons": [
+        "La versión de 25 cm es algo voluminosa para llevar en el cinturón",
+        "Conviene comprobar y apretar ligeramente los tornillos de tensión tras estrenarlo"
+      ],
+      "analysis": "El pack Saker de 25 cm + 12 cm resuelve prácticamente cualquier obstáculo geométrico que aparece durante la colocación de un suelo laminado o vinílico SPC. El copiador grande de 250 mm supera la longitud estándar del ancho de una lama (190-240 mm), por lo que puedes copiar de una sola vez el perfil completo de una columna o un marco ancho de puerta corredera. Su gran baza frente a modelos más caros es la profundidad de 60 mm: cuando te encuentras dos tuberías de cobre saliendo del suelo, las púas alcanzan detrás del tubo con margen suficiente. El peine pequeño de 12 cm queda perfecto para esquinas de platos de ducha y pies de lavabo.",
+      "queryES": "Saker copiador contornos 25 cm 12 cm",
+      "queryUS": "Saker contour gauge 10 inch 5 inch"
+    },
+    {
+      "name": "General Tools 833",
+      "badge": "Clásico Compacto",
+      "bestFor": "Trabajos de carpintería fina y ajuste de rodapiés sobre paredes irregulares",
+      "priceRange": "15 € – 22 €",
+      "keySpecs": [
+        "Longitud de 150 mm (6 pulgadas) con cuerpo de acero y púas plásticas",
+        "Imanes integrados en la base para fijarse en marcos metálicos",
+        "Regla graduada en el cuerpo en centímetros y pulgadas"
+      ],
+      "pros": [
+        "Los imanes facilitan el copiado en premarcos o perfiles de acero sin sujetar con dos manos",
+        "Púas muy finas que copian molduras molduradas con gran detalle",
+        "Cuerpo extremadamente resistente a caídas sobre hormigón"
+      ],
+      "cons": [
+        "No dispone de palanca de bloqueo rápido, depende de la fricción calibrada",
+        "Profundidad de calado limitada frente a los modelos de 60 mm"
+      ],
+      "analysis": "El General Tools 833 es un veterano muy apreciado en carpintería y montaje de parquet clásico. Aunque carece de palanca de bloqueo mecánico, su canal interno mantiene una fricción muy uniforme que impide que las púas se desplacen solas si lo manejas con cuidado. Su rasgo distintivo es la incorporación de pequeños imanes en el cuerpo, algo muy práctico cuando instalas suelos en oficinas, trasteros o viviendas con marcos de puerta metálicos, ya que el medidor se queda adherido mientras compruebas la escuadra. Su ancho de 15 cm y sus agujas delgadas copian curvas de molduras barrocas o rodapiés antiguos con una fidelidad superior a la media.",
+      "queryES": "General Tools 833 medidor contornos",
+      "queryUS": "General Tools 833 contour gauge"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-necesitas-copiador",
+      "heading": "En qué partes de una tarima ahorra más tiempo y lamas",
+      "level": 2,
+      "paragraphs": [
+        "Medir con metro y falsa escuadra una pared recta es rápido, pero cuando llegas a un marco de puerta con moldura moldurada, una tubería de radiador doble o un pilar con rebaje de escayola, tomar medidas punto por punto suele acabar en un recorte fallido y una lama de 15 o 20 euros a la basura.",
+        "Un copiador de contornos traslada la silueta negativa exacta en tres segundos. Aunque en marcos de madera lo ideal sigue siendo rebajar la base de la jamba con una multiherramienta oscilante para meter la lama por debajo, hay casos donde no puedes cortar: marcos metálicos, jambas de aluminio, ladrillo visto o sanitarios."
+      ],
+      "bullets": [
+        "Jambas metálicas o de PVC donde la sierra oscilante no puede penetrar.",
+        "Encuentros con escalones, chimeneas de piedra irregular o pilares de ladrillo.",
+        "Recortes curvos alrededor de tuberías de calefacción y desagües.",
+        "Ajuste de la última pieza de rodapié contra marcos con moldura curva."
+      ],
+      "callout": {
+        "label": "Regla de oro al marcar",
+        "text": "Recuerda que el copiador copia la forma exacta a 0 mm. Antes de cortar con la caladora, retrasa la línea marcada entre 5 y 8 mm si es un encuentro perimetral que necesita junta de dilatación."
+      }
+    },
+    {
+      "id": "abs-vs-acero-puas",
+      "heading": "Púas de plástico ABS frente a agujas metálicas",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon conviven dos familias de peines copiadores: los clásicos de agujas metálicas finas y los modernos de láminas de plástico ABS de 1,5 a 2 mm de grosor. Para instalar suelos laminados, SPC y parquet barnizado, el ABS gana por goleada.",
+        "Las agujas de acero son finas y precisas, pero si presionas contra un marco lacado en blanco o contra la porcelana de un inodoro, pueden dejar rayas grises metálicas difíciles de limpiar. Además, si una aguja metálica se dobla por un golpe en la caja de herramientas, todo el peine queda inutilizado; el ABS recupera su forma y desliza sin dañar superficies delicadas."
+      ],
+      "table": {
+        "caption": "Comparativa de materiales en peines copiadores de contornos",
+        "headers": [
+          "Criterio",
+          "Láminas de ABS (Wolfcraft / Saker)",
+          "Agujas de acero inoxidable"
+        ],
+        "rows": [
+          [
+            "Riesgo de rayar marcos lacados",
+            "Nulo",
+            "Alto si se presiona en ángulo"
+          ],
+          [
+            "Bloqueo mecánico con palanca",
+            "Sí, en la mayoría de modelos",
+            "Raro; suelen ir por fricción"
+          ],
+          [
+            "Resistencia a golpes en obra",
+            "Muy alta",
+            "Media (puntas se doblan)"
+          ],
+          [
+            "Resolución de detalle",
+            "1,5 a 2 mm por lámina",
+            "0,8 a 1 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-usar-copiador-paso-a-paso",
+      "heading": "Cómo usar el copiador de contornos sin errores de cálculo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al estrenar un copiador es presionar las púas en ángulo respecto a la dirección de la fila de tarima. Si el peine no está paralelo a la junta de la lama ya instalada, el dibujo transferido quedará girado y la pieza no encajará en su sitio.",
+        "Apoya siempre una regla o usa una lama sobrante como referencia paralela, desliza el copiador en línea recta hasta hacer tope con el obstáculo, cierra la palanca de bloqueo y traslada la forma respetando la distancia desde el borde macho o hembra de la lama."
+      ],
+      "bullets": [
+        "Desbloquea la palanca y nivela todas las púas apoyando el peine sobre una superficie plana.",
+        "Coloca la lama a cortar en posición aproximada o mide la distancia desde la fila anterior hasta el tope del copiador.",
+        "Presiona firmemente contra el perfil, acciona la palanca de bloqueo y comprueba que no cede.",
+        "Transfiere el contorno con lápiz fino o rotulador de punta estrecha y resta la holgura de dilatación."
+      ]
+    },
+    {
+      "id": "que-tamano-elegir",
+      "heading": "Por qué importa la profundidad de 60 mm frente a los 30 mm estándar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos compradores solo se fijan en el ancho del copiador (12 cm frente a 25 cm), olvidando la profundidad útil de las púas. Un modelo estándar de 30 mm de fondo funciona perfectamente en jambas, rodapiés y esquinas de pared.",
+        "Sin embargo, cuando te enfrentas a un radiador con dos tubos separados 4 cm del tabique o a un marco con tapajuntas muy saliente, 30 mm se quedan cortos y las púas hacen tope antes de llegar al fondo. Por eso un kit doble como el Saker con 60 mm de fondo resulta tan práctico en viviendas antiguas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué copiador de contornos comprar según tu proyecto",
+    "paragraphs": [
+      "Si buscas la máxima exactitud en la unión de láminas y una herramienta robusta para años de uso en carpintería y montaje de rodapiés, el Wolfcraft 6949000 es la apuesta más fiable.",
+      "Si vas a reformar un piso completo con múltiples obstáculos, radiadores y pilares anchos, el pack Saker 25 cm + 12 cm ofrece mayor versatilidad y profundidad extra de 60 mm por un precio similar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un copiador de contornos para cortar rodapiés en esquinas que no están a 90°?",
+      "answer": "Para ángulos de pared abiertos o cerrados es mucho más precisa una falsa escuadra. El copiador de contornos brilla cuando la esquina tiene curvas, molduras, cables vistos o desplomes irregulares imposibles de medir con dos rectas."
+    },
+    {
+      "question": "¿Es mejor comprar el de 12 cm o el de 25 cm?",
+      "answer": "El de 12-13 cm es más manejable en baños, jambas y pasos de tubería, mientras que el de 25 cm cubre de una vez el ancho completo de una lama XXL o un pilar. Por eso los packs que incluyen ambos tamaños suelen ser la compra más práctica."
+    },
+    {
+      "question": "¿Se afloja el bloqueo con el uso?",
+      "answer": "Con cientos de usos las láminas pueden perder algo de fricción, pero modelos como Wolfcraft 6949000 o Saker incorporan tornillos Allen en la carcasa para reajustar la presión interna en segundos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

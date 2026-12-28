@@ -1,0 +1,174 @@
+{
+  "id": 244,
+  "slug": "humedad-ideal-obra-ventilacion-instalacion-suelos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Temperatura y Humedad Ambiental Ideal el Día de la Instalación",
+  "metaDescription": "Por qué instalar tarima tras pintar o enyesar paredes húmedas provoca abombamientos y qué valores exactos debe marcar tu higrómetro.",
+  "primaryKeyword": "humedad ambiente ideal instalar parquet",
+  "secondaryKeywords": [
+    "controlar higrometro obra",
+    "rango 45 60 humedad relativa",
+    "secado forzado deshumidificador"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder humedad ambiente ideal instalar parquet con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Parquet, Laminado HDF y Madera",
+    "thicknessOrSpec": "Humedad relativa 40 – 60 % | Temp. 18 – 24 °C",
+    "useCase": "Control climático antes y durante la instalación"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rango ambiental ideal para instalar tarima laminada o parquet de madera es de 18 °C a 24 °C de temperatura y entre un 40 % y un 60 % de humedad relativa (HR). Instalar por encima del 65 % HR —muy habitual tras enyesar, alicatar o pintar— hace que las lamas absorban vapor de agua durante el montaje y se abomben o agrieten cuando se enciende la calefacción.",
+  "comparisonTable": {
+    "caption": "Valores climáticos admisibles según tipo de pavimento durante la obra",
+    "headers": [
+      "Tipo de suelo",
+      "Temperatura ideal",
+      "Humedad relativa (HR)",
+      "Aclimatación previa",
+      "Humedad máx. solera cemento"
+    ],
+    "rows": [
+      [
+        "Parquet madera maciza / multicapa",
+        "18 – 22 °C",
+        "45 – 60 %",
+        "48 – 72 horas",
+        "≤ 2,0 % CM"
+      ],
+      [
+        "Tarima laminada (núcleo HDF)",
+        "18 – 24 °C",
+        "40 – 60 %",
+        "48 horas",
+        "≤ 2,0 % CM"
+      ],
+      [
+        "Suelo vinílico SPC clic",
+        "18 – 25 °C",
+        "35 – 75 %",
+        "24 – 48 horas",
+        "≤ 2,5 % CM"
+      ],
+      [
+        "Loseta vinílica autoadhesiva",
+        "18 – 24 °C",
+        "40 – 65 %",
+        "48 horas",
+        "≤ 2,0 % CM"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch UniversalHumid",
+      "badge": "Control de Madera y Obra",
+      "bestFor": "Verificar la humedad interna de lamas de parquet y rodapiés antes de colocar",
+      "priceRange": "42 € – 55 €",
+      "keySpecs": [
+        "Medición por pines de alta precisión (rango 7 % – 50 %)",
+        "Dos grupos de madera preprogramados (A y B)",
+        "Semáforo LED verde/amarillo/rojo para lectura instantánea"
+      ],
+      "pros": [
+        "Indica al segundo si la tarima ya está equilibrada con la habitación",
+        "Incluye clavija de comprobación de calibrado en la tapa",
+        "Muy robusto y fácil de interpretar sin tablas externas"
+      ],
+      "cons": [
+        "Al usar pines deja dos micro-marcas, por lo que debe pincharse en la cara inferior de la lama",
+        "No mide humedad profunda en soleras de hormigón (para eso requiere medidor inductivo)"
+      ],
+      "analysis": "Antes de abrir las cajas de parquet o laminado en una vivienda recién reformada, confiar en el tacto lleva a errores graves. El Bosch UniversalHumid permite pinchar en el reverso de una lama de muestra para confirmar que su humedad interna ronda el 7-10 % antes de bloquearla con el clic o el adhesivo. Combinado con un termohigrómetro ambiental en la estancia, te da la certeza objetiva de que ni la madera ni el ambiente están cargados de agua.",
+      "queryES": "Bosch UniversalHumid medidor humedad madera",
+      "queryUS": "Bosch UniversalHumid wood moisture meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-humedad-ambiente",
+      "heading": "Por qué la madera y el HDF se mueven con la humedad del aire",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el parquet natural como el tablero de fibras de alta densidad (HDF) de la tarima laminada son materiales higroscópicos: intercambian humedad con el aire hasta alcanzar el equilibrio. Si instalas en una obra húmeda al 75 % HR, las tablas están dilatadas en el momento de encajarlas.",
+        "Semanas después, cuando los propietarios entran a vivir, ventilan y encienden la calefacción, la humedad relativa cae al 35-40 %. Las lamas se encogen, aparecen rendijas abiertas en las testas y los rodapiés se despegan de la pared. El escenario inverso —instalar en invierno con calefacción fuerte al 25 % HR— provoca que en primavera la tarima se expanda y choque contra los muros levantándose por el centro."
+      ]
+    },
+    {
+      "id": "peligro-de-instalar-tras-pintura-y-yeso",
+      "heading": "El peligro de instalar justo después de pintar o dar yeso",
+      "level": 2,
+      "paragraphs": [
+        "En las reformas integrales, el suelo suele quedar para el final, pero los plazos aprietan y a menudo se coloca la tarima al día siguiente de aplicar yeso en las paredes o dos manos de pintura plástica. Cada metro cuadrado de lucido de yeso libera cientos de gramos de agua en forma de vapor durante varios días.",
+        "Ese vapor satura el ambiente de la habitación cerrada y condensa sobre la solera fría. La regla de oro en obra es finalizar todos los trabajos húmedos (albañilería, alicatado, yeso y primera mano de pintura) y esperar al menos 7 a 10 días de ventilación controlada antes de meter las cajas de madera o laminado."
+      ],
+      "bullets": [
+        "Mide con un termohigrómetro digital a 50 cm del suelo durante 48 horas seguidas.",
+        "No bajes el material a la obra si el ambiente supera el 65 % HR de forma sostenida.",
+        "La última mano de pintura de paredes conviene darla antes de instalar el suelo, dejando solo un repaso de rodapiés al final."
+      ]
+    },
+    {
+      "id": "aclimatacion-correcta-de-las-cajas",
+      "heading": "Cómo aclimatar las cajas de suelo sin estropearlas",
+      "level": 2,
+      "paragraphs": [
+        "La aclimatación de 48 horas no consiste en apilar 40 paquetes en una esquina pegados a la pared fría. Las cajas deben distribuirse en pilas pequeñas de máximo 4 o 5 paquetes de altura, separadas al menos 50 cm de las paredes exteriores y elevadas del suelo sobre listones si la solera es de hormigón.",
+        "En suelos laminados y SPC, las cajas se dejan cerradas dentro de su plástico protector durante esas 48 horas para que igualen temperatura sin absorber picos puntuales de humedad. En parquet macizo sin barnizar, se pueden abrir los extremos de los paquetes si el fabricante lo indica expresamente."
+      ]
+    },
+    {
+      "id": "ventilacion-vs-deshumidificador-en-obra",
+      "heading": "Ventilación cruzada vs deshumidificador de obra",
+      "level": 2,
+      "paragraphs": [
+        "Abrir las ventanas de par en par en un día lluvioso (85 % HR exterior) no seca una obra, sino que introduce más humedad dentro. La ventilación natural solo funciona cuando la humedad exterior es inferior a la interior o hace aire seco.",
+        "En climas costeros o meses de invierno, la única forma fiable de bajar el ambiente al rango 45-55 % HR es alquilar o usar un deshumidificador eléctrico de 20 a 30 litros/día con las ventanas cerradas y la calefacción suave encendida a 19-20 °C. Evita los cañones de calor de gas o butano, ya que su combustión genera aún más vapor de agua en la estancia."
+      ],
+      "callout": {
+        "label": "Precaución crítica",
+        "text": "Nunca fuerces el secado de una solera o habitación con estufas de butano o quemadores de gas: por cada kilo de gas quemado se liberan aproximadamente 1,6 litros de agua al aire."
+      }
+    },
+    {
+      "id": "checklist-dia-instalacion",
+      "heading": "Lista de comprobación el mismo día del montaje",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cortar la primera lama, comprueba temperatura (18-24 °C), humedad relativa (40-60 %) y deja calculada la junta de dilatación perimetral correcta (normalmente 8 a 12 mm según el largo de la estancia). Si tienes dudas sobre cuántas cajas necesitas incluyendo recortes de obra, apóyate en la Calculadora de MiTarima.top antes de abrir todos los paquetes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo instalar suelo vinílico SPC si la humedad ambiente es del 70 %?",
+      "answer": "El SPC es estable dimensionalmente frente a la humedad porque su núcleo es mineral y PVC, pero si la humedad es tan alta por obra húmeda reciente, podría quedar condensación atrapada bajo la base o impedir que las cintas adhesivas peguen bien. Lo ideal es bajar primero del 65 %."
+    },
+    {
+      "question": "¿Qué pasa si no aclimato la tarima 48 horas?",
+      "answer": "Si las cajas vienen de un almacén frío a 6 °C y las instalas en un salón a 22 °C, las lamas se expandirán al calentarse después de haber quedado encajadas, provocando tensiones en las juntas y ruidos de crujido."
+    },
+    {
+      "question": "¿Es bueno dejar el aire acondicionado en modo frío mientras se instala?",
+      "answer": "En verano, poner el aire acondicionado a 22-23 °C ayuda a deshumidificar el ambiente de forma excelente. Solo asegúrate de mantenerlo estable durante las 48 horas de aclimatación y el montaje."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": 271,
+  "slug": "herramientas-makita-instaladores-parquet",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "kits-instalacion-montaje",
+  "title": "Herramientas Makita 18V para Instaladores de Tarima y Parquet",
+  "metaDescription": "Qué modelos del ecosistema Makita LXT merecen la inversión si instalas suelos: multiherramienta DTM51Z, caladora 4351FCTJ e ingletadora LS1018LN.",
+  "primaryKeyword": "herramientas makita instalar parquet tarima",
+  "secondaryKeywords": [
+    "makita 18v lxt carpinteria suelos",
+    "makita dtm51z ls1018ln 4351fctj",
+    "sierra makita laminado"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) para posicionar en Google y convertir en Amazon ES/US sobre herramientas makita instalar parquet tarima",
+  "amazonBrandsModels": [
+    "Makita DTM51Z",
+    "Makita 4351FCTJ",
+    "Makita LS1018LN",
+    "Makita DHS680Z"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Maquinaria Eléctrica y Batería LXT 18V para Suelos",
+    "thicknessOrSpec": "Multiherramienta, Caladora, Ingletadora Telescópica y Circular",
+    "useCase": "Corte de parquet macizo, laminado, rodapiés y rebaje de marcos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1440,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El ecosistema Makita destaca entre instaladores profesionales de tarima y parquet por su fiabilidad mecánica y baterías LXT 18V intercambiables. El cuarteto más rentable en obra combina la multiherramienta oscilante DTM51Z para rebajar marcos de puerta sin desmontarlos, la caladora 4351FCTJ para recortes curvos y tuberías, la circular DHS680Z para ripados longitudinales rápidos de última fila, y la ingletadora telescópica LS1018LN para cortes limpios en madera natural y rodapiés.",
+  "comparisonTable": {
+    "caption": "Comparativa de máquinas Makita clave para instalación profesional de tarima y parquet",
+    "headers": [
+      "Modelo Makita",
+      "Alimentación",
+      "Corte / Capacidad clave",
+      "Uso principal en obra de suelos",
+      "Peso aprox."
+    ],
+    "rows": [
+      [
+        "Makita DTM51Z",
+        "Batería 18V LXT",
+        "Oscilación 6.000–20.000 opm (3,2°)",
+        "Rebaje de jambas de puertas y ajustes en esquinas",
+        "2,0 – 2,2 kg"
+      ],
+      [
+        "Makita 4351FCTJ",
+        "Cable 720 W (o DJV182Z 18V)",
+        "Carrera 26 mm / 3 posiciones pendulares",
+        "Recortes en U para radiadores y formas irregulares",
+        "2,5 kg"
+      ],
+      [
+        "Makita LS1018LN",
+        "Cable 1.430 W (disco 260 mm)",
+        "Corte ancho hasta 310 mm a 90°",
+        "Ingletes de rodapiés altos y corte de parquet macizo",
+        "19,9 kg"
+      ],
+      [
+        "Makita DHS680Z",
+        "Batería 18V LXT Brushless",
+        "Disco 165 mm / Profundidad 57 mm",
+        "Cortes longitudinales largos en primera/última fila",
+        "3,3 kg"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Makita DTM51Z Multiherramienta Oscilante 18V LXT",
+      "badge": "Imprescindible en Marcos de Puerta",
+      "bestFor": "Cortar a ras la base de marcos de madera, tapajuntas y realizar cajeados puntuales sin sacar las hojas de puerta",
+      "priceRange": "125 € – 165 € (solo cuerpo sin batería)",
+      "keySpecs": [
+        "Cambio rápido de accesorios sin herramientas (sistema OIS)",
+        "Selector de 6 velocidades (6.000 a 20.000 oscilaciones/min)",
+        "Arranque suave y bloqueo contra re-arranque accidental"
+      ],
+      "pros": [
+        "Permite apoyar una lama de muestra como galga y rebajar jambas en 30 segundos",
+        "Cuerpo ergonómico que permite entrar pegado al suelo",
+        "Compatible con hojas bimetálicas y de carburo para cortar clavos ocultos"
+      ],
+      "cons": [
+        "No incluye sistema Starlock (usa OIS, aunque hay adaptadores)",
+        "Vibra algo más que la versión superior DTM52Z con sistema AVT"
+      ],
+      "analysis": "Para cualquier instalador de suelos, la multiherramienta oscilante es la máquina que más tiempo ahorra en viviendas ya terminadas. La Makita DTM51Z permite rebajar la parte inferior de los cercos y tapajuntas de las puertas apoyando directamente un retal de la tarima junto con la manta aislante para obtener la altura exacta de holgura. Con una hoja japonesa de diente fino corta pino o DM de forma limpia; si aparece un clavo escondido en el marco, basta cambiar a hoja bimetálica sin herramientas gracias a su palanca superior. Al funcionar con baterías de 18V LXT, te olvidas de arrastrar alargadores por todo el pasillo.",
+      "queryES": "Makita DTM51Z multiherramienta 18V",
+      "queryUS": "Makita XMT03Z 18V LXT multi-tool"
+    },
+    {
+      "name": "Makita 4351FCTJ Sierra de Calar 720W",
+      "badge": "Caladora de Precisión sin Desvío",
+      "bestFor": "Cortes curvos en columnas, rebajes alrededor de tubos de calefacción y cajeados complejos",
+      "priceRange": "185 € – 230 € (con maletín Makpac)",
+      "keySpecs": [
+        "Motor de 720 W con control electrónico constante de velocidad",
+        "Luz LED integrada y sistema de soplado frontal de serrín",
+        "Empuñadura tipo barril (body grip) para máximo control desde arriba"
+      ],
+      "pros": [
+        "Guiado de hoja extremadamente estable que evita cortes torcidos en maderas gruesas",
+        "Base de aluminio fundido inclinable hasta 45° a ambos lados",
+        "Vibración muy contenida en uso prolongado"
+      ],
+      "cons": [
+        "Funciona con cable (para versión a batería 18V equivale a la DJV181Z)",
+        "El agarre tipo barril requiere acostumbrarse si vienes de asa superior"
+      ],
+      "analysis": "Quien ha cortado laminado AC5 o parquet de roble con una caladora barata sabe que la hoja tiende a torcerse por debajo dejando un corte diagonal. La Makita 4351FCTJ destaca por su patín rígido de aluminio y su rodillo guía de precisión, que mantienen la hoja perpendicular incluso en curvas cerradas alrededor de tuberías de radiador. Su empuñadura cilíndrica baja el centro de gravedad de la mano, permitiendo guiar el corte con precisión milimétrica. Usando hojas de diente invertido (corte limpio hacia abajo como las T101BR), la melanina superior queda intacta sin astillado.",
+      "queryES": "Makita 4351FCTJ sierra calar",
+      "queryUS": "Makita 4351FCTJ barrel grip jig saw"
+    },
+    {
+      "name": "Makita LS1018LN Ingletadora Telescópica 260 mm",
+      "badge": "Referencia en Rodapiés y Madera Real",
+      "bestFor": "Cortar rodapiés altos de hasta 95 mm en vertical, tarima maciza y parquet multicapa con acabado de ebanistería",
+      "priceRange": "360 € – 440 €",
+      "keySpecs": [
+        "Disco de 260 mm con capacidad de corte transversal de hasta 310 mm",
+        "Línea láser integrada para alinear la marca de lápiz al milímetro",
+        "Doble guía telescópica lineal suave y freno eléctrico rápido"
+      ],
+      "pros": [
+        "Corta de una sola pasada lamas anchas de 240–300 mm sin dar la vuelta a la tabla",
+        "Mesa amplia con extensiones laterales estables para piezas largas de rodapié",
+        "Excelente precisión en ingletes a 45° y ángulos intermedios"
+      ],
+      "cons": [
+        "Pesa casi 20 kg, menos cómoda para subir a pisos altos sin ascensor",
+        "El láser pierde visibilidad bajo sol directo en terrazas exteriores"
+      ],
+      "analysis": "Mientras que el laminado y el SPC pueden cortarse con guillotina, el parquet multicapa, la tarima maciza y los rodapiés lacados de MDF exigen una ingletadora precisa. La Makita LS1018LN con disco de 260 mm y brazo telescópico ofrece el equilibrio ideal entre capacidad y portabilidad para obra interior: sus 310 mm de recorrido cubren prácticamente cualquier ancho de lama de gran formato actual, y permite cortar rodapiés altos apoyados en plano o en vertical sin vibraciones. Montando un disco de 60 u 80 dientes de carburo fino, los ingletes de zócalo blanco quedan listos para pegar sin necesidad de masilla.",
+      "queryES": "Makita LS1018LN ingletadora telescopica",
+      "queryUS": "Makita LS1018L 10 inch sliding compound miter saw"
+    },
+    {
+      "name": "Makita DHS680Z Sierra Circular 18V LXT Brushless",
+      "badge": "Cortes Longitudinales Sin Cable",
+      "bestFor": "Rajar longitudinalmente las lamas de la primera y última fila de tarima o tableros de madera",
+      "priceRange": "205 € – 250 € (solo cuerpo)",
+      "keySpecs": [
+        "Motor sin escobillas (Brushless) con ajuste automático de par (ADT)",
+        "Hoja a la izquierda de 165 mm: visibilidad directa de la línea de corte",
+        "Soplador de polvo frontal y doble luz LED sobre la marca"
+      ],
+      "pros": [
+        "Visibilidad excelente para diestros al llevar el disco en el lado izquierdo",
+        "Muy ligera (3,3 kg) para trabajar cómodamente sobre caballetes",
+        "Gran autonomía con baterías LXT de 5,0 Ah"
+      ],
+      "cons": [
+        "No lleva carril guía directo sin adaptador (para carril específico está la DSP600Z)",
+        "Para cortes de 1 metro seguido conviene usar guía paralela o regla con sargentos"
+      ],
+      "analysis": "En casi todas las habitaciones llega el momento de estrechar a lo largo toda la última fila de lamas para adaptarla a la pared. Hacer un corte recto de 1,30 metros con sierra de calar es lento y propenso a serpenteos. La sierra circular Makita DHS680Z resuelve ese ripado longitudinal en cinco segundos con una limpieza absoluta. Al tener el motor brushless y disco de 165 mm ubicado a la izquierda, ves perfectamente la línea trazada sin inclinar la cabeza, y su peso contenido permite manejarla con seguridad sobre dos borriquetas.",
+      "queryES": "Makita DHS680Z sierra circular 18v",
+      "queryUS": "Makita XSH03Z 18V LXT brushless circular saw"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ecosistema-18v-lxt-baterias",
+      "heading": "Por qué el sistema Makita 18V LXT ahorra peso y dinero en obra",
+      "level": 2,
+      "paragraphs": [
+        "La gran ventaja de estandarizar tu equipo en la plataforma Makita 18V LXT es compartir un par de baterías de 5,0 Ah (BL1850B) y un cargador rápido DC18RC entre la multiherramienta, la sierra circular, el atornillador de impacto y el aspirador portátil.",
+        "Al comprar las máquinas en versión 'Z' (solo cuerpo, sin maletín ni baterías repetidas), reduces el coste de cada nueva herramienta entre 80 € y 120 €."
+      ]
+    },
+    {
+      "id": "discos-y-hojas-recomendadas",
+      "heading": "Qué discos y hojas montar para no astillar melanina ni barniz",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor ingletadora Makita dejará bordes astillados si usas el disco estándar de 24 dientes que viene de fábrica para obra gruesa. Para tarima laminada, SPC y rodapiés lacados, cambia inmediatamente a discos de 60 a 80 dientes con geometría TCG (diente trapezoidal plano) o ATB alterno negativo.",
+        "En la caladora 4351FCTJ, usa hojas de diente invertido (como Bosch T101BR o Makita B-19) para cortar con la cara vista hacia arriba sin saltar la capa decorativa."
+      ],
+      "callout": {
+        "label": "Seguridad con SPC y polvo",
+        "text": "Al cortar suelo vinílico SPC con sierra circular o ingletadora se genera un polvo mineral muy fino. Conecta siempre un aspirador clase M o L a la toma trasera de la máquina y utiliza mascarilla FFP2."
+      }
+    },
+    {
+      "id": "mantenimiento-y-planificacion",
+      "heading": "Mantenimiento básico y preparación antes de arrancar la obra",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar a cortar cajas de tarima, verifica la cuadratura de la ingletadora LS1018LN con una escuadra metálica certificada y limpia la resina acumulada en los dientes de los discos tras cortar maderas tropicales o pino.",
+        "Si necesitas calcular exactamente cuántas lamas y metros lineales de rodapié vas a tener que cortar en tu proyecto antes de llevar las máquinas al piso, apóyate en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "aspiracion-y-orden-en-obra",
+      "heading": "Control de polvo y transporte ordenado en maletines Makpac",
+      "level": 2,
+      "paragraphs": [
+        "En reformas de pisos habitados, la limpieza marca la diferencia frente al cliente. Tanto la caladora 4351FCTJ como la ingletadora LS1018LN y la circular DHS680Z cuentan con tomas de aspiración compatibles con mangueras estándar de aspiradores de taller.",
+        "Organizar la multiherramienta, la caladora, cargadores y discos en maletines apilables Makpac permite subir todo el equipo en un solo viaje en el ascensor sin golpes ni cables enredados."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo empezar tu equipo Makita según tu presupuesto",
+    "paragraphs": [
+      "Si estás empezando y solo quieres comprar dos máquinas eléctricas de la marca para combinar con una guillotina manual, prioriza la multiherramienta DTM51Z (insustituible para marcos de puertas) y la caladora 4351FCTJ (o su hermana a batería DJV181Z).",
+      "Si además vas a montar parquet de madera natural o rodapiés altos de MDF lacado de forma recurrente, la ingletadora telescópica LS1018LN amortiza su precio en la segunda reforma gracias a la perfección de sus ingletes."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La gama Makita 40V XGT merece la pena frente a 18V LXT para instalar suelos?",
+      "answer": "Para tarima flotante, rodapiés y carpintería interior de acabado, la gama 18V LXT tiene potencia de sobra, máquinas más ligeras y baterías mucho más económicas. La plataforma 40V XGT solo compensa en corte pesado de vigas estructurales o demolición intensiva."
+    },
+    {
+      "question": "¿Qué significan las letras Z, RTJ o FCTJ en los modelos de Makita?",
+      "answer": "La letra 'Z' al final indica solo máquina en caja de cartón sin baterías ni cargador. 'RTJ' suele incluir dos baterías de 5,0 Ah, cargador y maletín apilable Makpac. En la caladora 4351FCTJ, la 'F' indica luz LED, 'C' control electrónico, 'T' cambio sin herramienta y 'J' maletín Makpac."
+    },
+    {
+      "question": "¿Puedo cortar vinilo SPC con la sierra circular DHS680Z?",
+      "answer": "Sí, montando un disco de diente fino (48–60 dientes para aluminio/plástico), aunque para cortes transversales cotidianos en pisos habitados es más limpio usar una guillotina manual para evitar polvo fino."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

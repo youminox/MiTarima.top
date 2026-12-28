@@ -1,0 +1,161 @@
+{
+  "id": 290,
+  "slug": "instalar-tarima-habitacion-con-armarios-empotrados-columnas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cómo Instalar Tarima Alrededor de Columnas y Armarios Empotrados",
+  "metaDescription": "Técnicas limpias para rodear pilares cuadrados o redondos y resolver encuentros con carriles de armarios empotrados sin bloquear el movimiento.",
+  "primaryKeyword": "instalar tarima alrededor columnas armarios",
+  "secondaryKeywords": [
+    "corte en u alrededor pilar",
+    "junta perimetral guia armario empotrado",
+    "esquinas complejas laminado"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder instalar tarima alrededor columnas armarios con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Wolfcraft Contorno Medidor de Perfiles"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado HDF, Vinílico SPC y Parquet Flotante",
+    "thicknessOrSpec": "Junta dilatación 8–10 mm / Corte en U / Desacople en guías",
+    "useCase": "Resolución limpia de pilares, mochetas y armarios empotrados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-22",
+  "publishedAt": "2027-04-22",
+  "updatedAt": "2027-04-22",
+  "readTime": "5 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar tarima alrededor de columnas y armarios empotrados sin bloquear la dilatación flotante, debes dejar una junta perimetral de 8 a 10 mm alrededor de todo pilar (ocultándola después con rodapié o masilla acrílica elástica) y evitar atornillar las guías de puertas correderas directamente a través de la tarima hasta la solera; en su lugar, corta la tarima delante del carril y remata con un perfil de transición o junta sellada.",
+  "comparisonTable": {
+    "caption": "Soluciones técnicas según el obstáculo arquitectónico en la habitación",
+    "headers": [
+      "Obstáculo",
+      "Junta mínima requerida",
+      "Herramienta de corte ideal",
+      "Remate recomendado"
+    ],
+    "rows": [
+      [
+        "Columna cuadrada o mocheta",
+        "8 – 10 mm por los 4 lados",
+        "Sierra de calar (hoja invertida) + escuadra",
+        "Rodapié en inglete o junquillo de cuarto bocel"
+      ],
+      [
+        "Columna redonda o tubo grueso",
+        "8 – 10 mm radial",
+        "Medidor de contornos + sierra de calar",
+        "Masilla acrílica elástica + fondo de junta (o rosetón)"
+      ],
+      [
+        "Armario empotrado (puertas correderas)",
+        "8 – 10 mm antes del carril inferior",
+        "Guillotina o sierra circular / calar",
+        "Carril sobre solera + perfil ángulo o corte limpio"
+      ],
+      [
+        "Armario empotrado (suelo interior incluido)",
+        "8 – 10 mm en paredes interiores del armario",
+        "Multiherramienta (si hay rodapié fijo) o calar",
+        "Mismo suelo continuo sin atornillar baldas al suelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft Medidor de Contornos con Bloqueo (250 mm)",
+      "badge": "Precisión en Curvas",
+      "bestFor": "Copiar la curvatura exacta de columnas redondas, mochetas irregulares y marcos moldurados sin plantillas de cartón",
+      "priceRange": "16 € – 24 €",
+      "keySpecs": [
+        "Ancho de copiado de 250 mm con láminas finas de plástico ABS",
+        "Palanca metálica de bloqueo para que el perfil no se mueva al trasladarlo a la lama",
+        "Escala en milímetros y pulgadas integrada en el cuerpo"
+      ],
+      "pros": [
+        "Evita desperdiciar lamas por cortes curvos mal medidos a ojo",
+        "La palanca de bloqueo garantiza que el perfil no se deforme camino de la mesa de corte"
+      ],
+      "cons": [
+        "En columnas muy gruesas (> 25 cm de radio) hay que tomar la medida en dos mitades"
+      ],
+      "analysis": "Cuando te enfrentas a un pilar circular o a una jamba moldurada, medir con cinta métrica y compás suele acabar en huecos irregulares imposibles de tapar con silicona. El medidor de contornos con bloqueo de Wolfcraft copia el perfil exacto en cinco segundos, fija las púas con su palanca y te permite dibujarlo con lápiz sobre la lama (añadiendo siempre los 8–10 mm de holgura de dilatación).",
+      "queryES": "Wolfcraft medidor contornos bloqueo",
+      "queryUS": "Wolfcraft contour gauge with lock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-cortar-y-rodear-columna-cuadrada",
+      "heading": "Cómo rodear una columna cuadrada o mocheta sin abrir el clic",
+      "level": 2,
+      "paragraphs": [
+        "Cuando una fila de tarima choca contra una columna adosada a la pared o exenta en mitad del salón, necesitas hacer un corte en U (o en L si está en esquina) descontando siempre 8–10 mm de junta de dilatación en cada cara del pilar.",
+        "Si la columna está exenta en el centro de la habitación, nunca podrás encajar una sola pieza entera rodeándola por completo. El método limpio consiste en hacer coincidir una junta de testa justo en el eje de la columna, o cortar la lama longitudinalmente por detrás del pilar en dos mitades que encajen por delante y por detrás manteniendo el clic enganchado."
+      ],
+      "bullets": [
+        "Mide desde la última lama instalada hasta la cara del pilar y resta 10 mm para la dilatación.",
+        "Usa hoja de caladora de diente invertido (como Bosch T101BR) por la cara vista para evitar astillar las esquinas del cajeado en U.",
+        "Si necesitas realizar el corte oculto por detrás de una columna, utiliza cola blanca D3 en la lengüeta de la pieza trasera si has tenido que rebajar el clic para deslizarla plana."
+      ]
+    },
+    {
+      "id": "columnas-redondas-y-plantillas-carton",
+      "heading": "Columnas redondas: plantilla de cartón y sellado elástico",
+      "level": 2,
+      "paragraphs": [
+        "En pilares cilíndricos de hormigón o acero vistos no queda bien colocar un rodapié rígido poligonal. Aquí la precisión del corte con la sierra de calar es fundamental porque la junta quedará a la vista o rellena únicamente con masilla acrílica flexible del color de la madera.",
+        "Apoya un cartón fino o un medidor de contornos contra la base de la columna, dibuja el arco añadiendo exactamente 8 mm de separación uniforme y traslada esa curva a la lama. Introduce un cordón celular de espuma (fondo de junta) en el hueco y remata con masilla acrílica para parquet sin siliconas."
+      ],
+      "callout": {
+        "label": "Error clásico",
+        "text": "Jamás rellenes la junta alrededor de un pilar con pasta de madera rígida o cemento cola: al dilatar el suelo en verano se abombará justo delante de la columna."
+      }
+    },
+    {
+      "id": "encuentro-armarios-empotrados-puertas-correderas",
+      "heading": "Armarios empotrados: ¿instalar dentro o parar en la guía corredera?",
+      "level": 2,
+      "paragraphs": [
+        "Si el armario empotrado ya está montado con sus puertas correderas y su carril inferior fijado al suelo, tienes dos opciones: si el carril va pegado o atornillado a la solera, instala la tarima hasta 8 mm antes del carril y tapa esa junta con un perfil de remate en L o un junquillo fino.",
+        "Si vas a instalar un armario nuevo después de poner la tarima, el consejo profesional es no apoyar nunca el peso de un armario empotrado pesado ni atornillar sus carriles atravesando la tarima flotante hasta el forjado. Atornillar el carril al hormigón a través de la lama bloquea la dilatación de todo el salón y provoca levantamientos en el centro de la estancia."
+      ]
+    },
+    {
+      "id": "puertas-abatibles-armarios-y-paso-de-hojas",
+      "heading": "Puertas abatibles de armario y cálculo de altura libre",
+      "level": 2,
+      "paragraphs": [
+        "Antes de empezar a colocar la base aislante y la tarima, comprueba la holgura inferior de todas las puertas abatibles del armario empotrado. Una tarima laminada de 8 mm más 2–3 mm de base aislante suma 10–11 mm de altura extra.",
+        "Si la puerta roza, deberás descolgar la hoja y cepillar o cortar con sierra circular y guía 12–15 mm por la parte inferior. Además, recuerda calcular un 8–10 % de merma adicional si tu habitación tiene varias mochetas o columnas, usando la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo pegar el carril inferior de un armario corredero encima de la tarima flotante sin atornillarlo al hormigón?",
+      "answer": "En armarios ligeros con guías de aluminio que solo guían las puertas (cuando el peso cuelga del riel superior) sí se puede pegar con cinta de doble cara extrafuerte o polímero MS sobre la tarima para que flote con ella. Si el peso descansa en el riel inferior, es mejor interrumpir la tarima antes del carril."
+    },
+    {
+      "question": "¿Cómo tapo la junta alrededor de un pilar redondo si no quiero poner masilla?",
+      "answer": "Existen perfiles flexibles de PVC o goma decorativa en forma de L o cuarto bocel curvable (como los perfiles flexibles Döllken o Co-Ex) que se adaptan a radios amplios pegándose al pilar."
+    },
+    {
+      "question": "¿Cuánto peso soporta una tarima flotante sin hundirse?",
+      "answer": "Una tarima laminada o SPC con una base aislante de alta densidad (>= 90–200 kPa) soporta sin problema camas, sofás y librerías estándar, pero los armarios empotrados de obra de techo a suelo deben evitar fijarse mecánicamente a través del suelo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

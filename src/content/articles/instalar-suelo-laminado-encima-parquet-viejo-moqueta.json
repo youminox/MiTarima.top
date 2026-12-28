@@ -1,0 +1,157 @@
+{
+  "id": 116,
+  "slug": "instalar-suelo-laminado-encima-parquet-viejo-moqueta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "¿Se Puede Poner Tarima sobre Parquet Viejo, Moqueta o Linóleo?",
+  "metaDescription": "Por qué la moqueta debe retirarse siempre, cuándo sí puedes cubrir un parquet antiguo encolado y el error mortal de encerrar madera con plástico.",
+  "primaryKeyword": "poner tarima encima parquet viejo moqueta",
+  "secondaryKeywords": [
+    "por que quitar moqueta antes laminado",
+    "poner suelo nuevo sobre parquet acuchillado",
+    "barrera vapor sobre madera error"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder poner tarima encima parquet viejo moqueta con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Preparación del Soporte Antiguo",
+    "thicknessOrSpec": "Parquet encolado vs Moqueta / Linóleo",
+    "useCase": "Reglas de compatibilidad y humedad"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sí puedes instalar suelo laminado o vinílico SPC encima de un parquet antiguo encolado o un linóleo firme y plano, pero jamás debes ponerlo sobre moqueta ni sobre una tarima flotante vieja. Además, si cubres un parquet de madera natural existente, está terminantemente prohibido colocar plástico barrera de vapor encima: atraparías la humedad y pudrirías la madera inferior en pocos meses.",
+  "comparisonTable": {
+    "caption": "Compatibilidad de instalación sobre pavimentos existentes",
+    "headers": [
+      "Pavimento actual",
+      "¿Se puede instalar encima?",
+      "Tipo de base aislante adecuada",
+      "Motivo técnico principal"
+    ],
+    "rows": [
+      [
+        "Moqueta de pelo o bucle",
+        "NO (retirar siempre)",
+        "—",
+        "Hundimiento excesivo, rotura del clic y ácaros/moho"
+      ],
+      [
+        "Tarima flotante antigua",
+        "NO (retirar siempre)",
+        "—",
+        "Doble flotación inestable y pérdida de altura excesiva"
+      ],
+      [
+        "Parquet macizo encolado a solera",
+        "SÍ (si está firme y nivelado)",
+        "Transpirable (corcho o fibra de madera, SIN plástico)",
+        "Permite respirar a la madera inferior sin condensación"
+      ],
+      [
+        "Linóleo / PVC antiguo pegado",
+        "SÍ (si está duro y sin bolsas)",
+        "Espuma o base mineral estándar",
+        "Soporte rígido y estable si no es acolchado grueso"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Base Aislante de Fibra de Madera o Corcho Natural (Transpirable)",
+      "badge": "Obligatoria sobre Parquet Antiguo",
+      "bestFor": "Cubrir un parquet encolado existente sin crear efecto invernadero ni condensación",
+      "priceRange": "4,0 € – 7,0 € / m²",
+      "keySpecs": [
+        "Estructura porosa abierta a la difusión del vapor de agua (SD bajo)",
+        "Sin lámina plástica ni aluminio metalizado en la cara inferior",
+        "Espesor de 2 a 4 mm con buena amortiguación acústica"
+      ],
+      "pros": [
+        "Deja respirar el parquet antiguo evitando pudrición y hongos",
+        "Absorbe pequeñas diferencias de altura entre tablillas viejas"
+      ],
+      "cons": [
+        "No protege contra humedad ascendente de soleras nuevas (uso exclusivo sobre madera seca)"
+      ],
+      "analysis": "Cuando decides conservar un parquet antiguo pegado en lugar de arrancarlo, la elección de la base aislante es crítica. Un rollo barato con lámina de polietileno o aluminio sella herméticamente la madera vieja entre el forjado y el plástico; cualquier mínima humedad acabará pudriendo las tablillas y abombando ambos suelos. Usar fibra de madera prensada o corcho natural transpirable garantiza que el conjunto respire con seguridad.",
+      "queryES": "base aislante fibra de madera tarima",
+      "queryUS": "breathable wood fiber cork underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-arrancar-siempre-la-moqueta",
+      "heading": "Por qué es obligatorio retirar cualquier moqueta antes de poner tarima",
+      "level": 2,
+      "paragraphs": [
+        "Aunque resulte tentador pensar que una moqueta fina servirá como base aislante acústica gratuita, instalar suelo laminado o SPC encima es garantía de fracaso en menos de un año. Al pisar, las fibras textiles ceden varios milímetros y las pestañas del clic sufren flexiones continuas para las que no están diseñadas, acabando partidas y con juntas abiertas.",
+        "Además, las moquetas usadas acumulan polvo orgánico, humedad y esporas que, al quedar selladas bajo un suelo laminado o vinílico, generan malos olores persistentes y moho. Arrancar la moqueta y rascar los restos de adhesivo blando lleva una mañana y te evita tirar el dinero de la tarima nueva."
+      ]
+    },
+    {
+      "id": "error-mortal-barrera-vapor-sobre-parquet",
+      "heading": "Cómo cubrir un parquet viejo encolado sin pudrirlo",
+      "level": 2,
+      "paragraphs": [
+        "Solo puedes instalar encima de un parquet existente si este está completamente pegado a la solera (como el parquet de tablillas tipo mosaico o espiga tradicional), no tiene tablillas sueltas ni carcoma, y mantiene una planitud de ≤ 2–3 mm en 2 metros. Si el parquet viejo cruje o tiene zonas levantadas por una fuga pasada, fíjalas antes con tornillos o pasta reparadora.",
+        "El error más grave al cubrir parquet es extender un plástico barrera de vapor o una base con aluminio encima. La madera necesita intercambiar humedad con el ambiente; si la encierras bajo plástico, la humedad natural del forjado queda atrapada y en pocos meses el parquet inferior se hincha y levanta el suelo nuevo. Usa siempre una base transpirable (corcho o fibra de madera) y coloca las lamas nuevas en dirección perpendicular a las tablillas viejas."
+      ],
+      "callout": {
+        "label": "Regla de dirección de lamas",
+        "text": "Si el parquet antiguo tiene lamas largas orientadas en una dirección, instala el suelo laminado nuevo en sentido perpendicular (a 90°) respecto al viejo para evitar que las juntas coincidan y para repartir mejor las tensiones."
+      }
+    },
+    {
+      "id": "linoleo-y-vinilos-antiguos-cuando-sirven",
+      "heading": "Linóleo, sintasol y suelos de PVC antiguos: cuándo valen de base",
+      "level": 2,
+      "paragraphs": [
+        "Si el suelo actual es un linóleo o PVC comercial duro y completamente adherido sin burbujas, sirve perfectamente como soporte firme y limpio para un laminado o un SPC clic.",
+        "Por el contrario, si se trata de un sintasol doméstico acolchado con reverso de espuma gruesa y blanda que se hunde al presionar con el talón, debes retirarlo por el mismo motivo que la moqueta: demasiada compresión bajo el sistema clic."
+      ],
+      "bullets": [
+        "Comprueba también la altura libre de las puertas: sumar 2–4 mm de base + 8–10 mm de tarima resta 12–14 mm de luz.",
+        "Calcula los paquetes exactos de tarima y base en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "precaucion-con-amianto-en-vinilos-anteriores-a-1985",
+      "heading": "Precaución en viviendas anteriores a 1985 con losetas viejas",
+      "level": 2,
+      "paragraphs": [
+        "En pisos construidos entre los años 60 y mediados de los 80, algunas losetas vinílicas rígidas de 25×25 o 30×30 cm y sus adhesivos bituminosos negros contenían fibras de amianto encapsulado. Si están intactas y firmemente pegadas, nunca las lijes ni las arranques en seco rompiéndolas: cubrirlas directamente con una base aislante y un suelo flotante nuevo es la opción más segura siempre que estén planas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner tarima flotante encima de otra tarima flotante vieja?",
+      "answer": "No es recomendable. Dos suelos flotantes superpuestos suman demasiada elasticidad vertical, multiplican el ruido a hueco y hacen que los clics del suelo superior trabajen en falso. Desmontar una tarima flotante vieja es rápido y te permite revisar la solera."
+    },
+    {
+      "question": "¿Tengo que lijar o acuchillar el parquet viejo antes de poner laminado encima?",
+      "answer": "No hace falta acuchillarlo ni barnizarlo, pero sí debes clavar o pegar cualquier tablilla que baile y rebajar con cepillo o lijadora gruesa cualquier ceja que sobresalga más de 2 mm."
+    },
+    {
+      "question": "¿Qué pasa con las puertas si pongo tarima encima del parquet antiguo?",
+      "answer": "El suelo subirá entre 10 y 14 mm respecto al nivel actual, por lo que casi con seguridad tendrás que cepillar la parte inferior de las puertas de paso y posiblemente ajustar la puerta de entrada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

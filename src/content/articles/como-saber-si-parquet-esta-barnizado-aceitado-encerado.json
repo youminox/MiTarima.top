@@ -1,0 +1,176 @@
+{
+  "id": 202,
+  "slug": "como-saber-si-parquet-esta-barnizado-aceitado-encerado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cómo Saber si tu Parquet Está Barnizado, Aceitado o Encerado",
+  "metaDescription": "Tres pruebas sencillas en una esquina oculta (gota de agua, tacto de poro y alcohol suave) para no arruinar el acabado aplicando el producto equivocado.",
+  "primaryKeyword": "como saber si parquet es barnizado o aceitado",
+  "secondaryKeywords": [
+    "prueba gota agua madera",
+    "elegir producto mantenimiento correcto",
+    "diferenciar cera de poliuretano"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como saber si parquet es barnizado o aceitado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Parquet Macizo y Tarima Multicapa",
+    "thicknessOrSpec": "Diagnóstico de acabado: Poliuretano / Aceite / Cera",
+    "useCase": "Elegir el limpiador y renovador compatible sin dañar la madera"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para saber si tu parquet está barnizado, aceitado o encerado, realiza la prueba de la gota de agua durante 10 minutos en una esquina discreta. Si la gota queda redonda sin oscurecer la madera, es barniz de poliuretano o acrílico; si la madera absorbe parte de la humedad dejando un cerco mate temporal, está aceitado; y si al raspar suavemente con una moneda aparece un residuo blanquecino o graso, tiene cera.",
+  "comparisonTable": {
+    "caption": "Resultados de diagnóstico rápido según el tipo de acabado del parquet",
+    "headers": [
+      "Prueba práctica",
+      "Parquet Barnizado",
+      "Parquet Aceitado",
+      "Parquet Encerado"
+    ],
+    "rows": [
+      [
+        "Gota de agua (10 min)",
+        "No penetra; bola tensa",
+        "Oscurece levemente la veta",
+        "Repele al inicio, pero deja cerco blanco si reposa"
+      ],
+      [
+        "Tacto y reflejo lateral",
+        "Película lisa continua, poro sellado",
+        "Tacto cálido natural, poro abierto",
+        "Brillo sedoso, tacto ligeramente céreo"
+      ],
+      [
+        "Raspado suave con uña/moneda",
+        "No desprende polvo ni viruta blanda",
+        "No desprende capa superficial",
+        "Desprende fina viruta cerosa opaca"
+      ],
+      [
+        "Limpiador recomendado",
+        "pH neutro sin ceras (ej. Bona Parquet)",
+        "Jabón específico para madera aceitada",
+        "Limpiador con base de cera o disolvente suave"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bona Limpiador para Suelos Barnizados pH Neutro 1 L",
+      "badge": "Estándar para Barniz",
+      "bestFor": "Parquet y tarima flotante de madera con acabado barnizado mate, satinado o brillo",
+      "priceRange": "12 € – 17 €",
+      "keySpecs": [
+        "Fórmula pH neutro lista para usar sin aclarado",
+        "Certificación GREENGUARD Gold baja emisión VOC",
+        "Cero residuos de cera o siliconas"
+      ],
+      "pros": [
+        "No deja velo opaco ni marcas de pisadas al secar",
+        "Compatible con futuros rebarnizados sin problemas de adherencia",
+        "Rinde más de 100 m² por botella con pulverizador"
+      ],
+      "cons": [
+        "No nutre suelos aceitados o encerados tradicionales",
+        "Requiere mopa de microfibra limpia para evitar arrastres"
+      ],
+      "analysis": "Una vez confirmas mediante la prueba de la gota de agua que tu suelo tiene una película de barniz sellada, el mayor error es usar friegasuelos jabonosos con ceras o aceites de pino que dejan una capa pegajosa imposible de limpiar. Este limpiador específico de Bona elimina la grasa y la suciedad diaria sin atacar el poliuretano y se evapora en menos de 30 segundos, manteniendo intacta la tensión superficial del barniz.",
+      "queryES": "bona limpiador parquet barnizado 1 litro",
+      "queryUS": "bona hardwood floor cleaner spray"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-identificar-acabado",
+      "heading": "Por qué aplicar el producto equivocado arruina un parquet en semanas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando entras a vivir en una vivienda de segunda mano o heredas un piso con parquet de roble o jatoba, rara vez sabes qué tratamiento recibió en su último acuchillado. Aplicar un jabón nutritivo con ceras sobre un suelo barnizado crea una película grasienta que atrapa el polvo, vuelve el suelo resbaladizo y obliga a lijar por completo si algún día quieres dar una mano de barniz de refresco.",
+        "Al revés, fregar un parquet aceitado con un limpiador desengrasante fuerte o alcohol disuelve los aceites naturales que protegen el poro abierto de la madera, dejándola reseca, grisácea y vulnerable a manchas de café o agua en cuestión de días."
+      ],
+      "bullets": [
+        "Barniz (poliuretano o al agua): forma una coraza plástica transparente sobre la madera.",
+        "Aceite (duro o UV): penetra entre 0,5 y 1,5 mm en la fibra sin crear película superficial.",
+        "Cera (abeja o carnauba): recubre de forma blanda y requiere pulido mecánico periódico."
+      ]
+    },
+    {
+      "id": "prueba-1-gota-agua",
+      "heading": "Prueba 1: el test de la gota de agua durante 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Elige una zona poco visible, como el interior de un armario o detrás de una puerta, y limpia primero un cuadrado de 10 x 10 cm con un paño seco. Deposita dos gotas de agua del grifo sobre una zona de veta abierta y cronometra exactamente 10 minutos antes de secarlas con papel absorbente.",
+        "Si tras esos 10 minutos el agua mantiene su forma convexa intacta y al secarla no hay cambio alguno de color ni de textura al tacto, tu parquet está barnizado. Si parte del agua ha penetrado oscureciendo ligeramente la fibra —aunque el resto quede en superficie—, se trata de un suelo aceitado cuyo tratamiento ya empieza a pedir mantenimiento, o bien de un barniz muy desgastado en zonas de paso."
+      ],
+      "callout": {
+        "label": "Precaución en la prueba",
+        "text": "Si el parquet es antiguo y sospechas que lleva cera, no dejes la gota más de 10 minutos: el agua estancada blanquea la cera de abeja dejando un cerco lechoso que luego requiere frotar con cera líquida."
+      }
+    },
+    {
+      "id": "prueba-2-tacto-y-raspado",
+      "heading": "Prueba 2: inspección lateral con luz rasante y raspado suave",
+      "level": 2,
+      "paragraphs": [
+        "Agáchate hasta situar los ojos a unos 20 cm del suelo mirando hacia una ventana. El parquet barnizado —incluso en acabados ultramates de 5–10 grados de brillo— refleja la luz como una lámina uniforme que puentea los pequeños poros de la madera. En un suelo aceitado, la luz dibuja cada vaso y veta de la fibra porque el poro sigue abierto al tacto.",
+        "Para descartar la cera tradicional, pasa el canto de una moneda de cobre o una tarjeta rígida de plástico ejerciendo una presión moderada en una esquina oculta. Si aparece una viruta fina, blanquecina o cerosa que se reblandece al frotarla entre los dedos, el suelo está encerado (o recibió algún abrillantador con ceras en el pasado)."
+      ]
+    },
+    {
+      "id": "prueba-3-alcohol-y-acetona",
+      "heading": "Prueba 3: el test con bastoncillo y alcohol o disolvente suave",
+      "level": 2,
+      "paragraphs": [
+        "Si las dos pruebas anteriores dejan dudas —por ejemplo, en parquets antiguos con barniz al disolvente muy envejecido o aceites de cera dura tipo Osmo—, humedece un bastoncillo de algodón en alcohol isopropílico o aguarrás mineral y frótalo durante 15 segundos en un rincón.",
+        "En un barniz de poliuretano de dos componentes curado, el bastoncillo saldrá limpio y el brillo no cambiará. En un acabado a la cera, el algodón se teñirá ligeramente de tono ámbar y la zona frotada quedará mate al instante. En acabados al aceite, el algodón puede recoger un ligero tono aceitoso sin llegar a levantar escamas."
+      ]
+    },
+    {
+      "id": "mantenimiento-correcto-segun-resultado",
+      "heading": "Qué producto usar según el diagnóstico obtenido",
+      "level": 2,
+      "paragraphs": [
+        "Con el diagnóstico claro, puedes elegir el mantenimiento exacto sin gastar dinero en productos incompatibles. Además, si planeas renovar una estancia completa o sustituir zonas dañadas por tarima flotante o parquet nuevo, recuerda calcular los metros con un 7–10 % de merma usando la calculadora de MiTarima.top antes de pedir material.",
+        "En suelos barnizados con microarañazos pero sin madera al desnudo, un renovador acrílico compatible (siempre tras limpiar restos previos) devuelve la uniformidad en una tarde. En suelos aceitados, bastará con aplicar un aceite de mantenimiento cada 12–18 meses sin necesidad de lijar."
+      ],
+      "bullets": [
+        "Barnizado en buen estado: mopa pulverizadora con limpiador pH neutro cada semana.",
+        "Aceitado: jabón vegetal específico para madera aceitada en cada fregado húmedo muy escurrido.",
+        "Encerado: barrido en seco o aspirado con cepillo suave y encerado de repaso cada 6–12 meses."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede barnizar un parquet que actualmente está aceitado o encerado?",
+      "answer": "Sí, pero nunca directamente encima. La cera y el aceite impiden que el barniz agarre y provocan desconchados inmediatos. Es obligatorio realizar un acuchillado completo con lija hasta llegar a madera virgen y aspirar el polvo antes de aplicar imprimación y barniz."
+    },
+    {
+      "question": "¿Cómo sé si un suelo es parquet barnizado de madera real o laminado sintético?",
+      "answer": "Observa los nudos y vetas en tres lamas distintas: si el dibujo se repite idéntico, es laminado. También puedes mirar el borde junto a una tubería de radiador o retirar un segundo la rejilla de ventilación: la madera maciza o multicapa muestra fibra real y olor a madera, no tablero HDF prensado."
+    },
+    {
+      "question": "¿Qué pasa si usé limpiador con cera sobre un parquet barnizado hace meses?",
+      "answer": "Notarás huellas marcadas, velos opacos y zonas resbaladizas. Deberás aplicar un decapante o eliminador de ceras específico para parquet (como Bona Remover) siguiendo las instrucciones del fabricante antes de volver a usar limpiadores pH neutro."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

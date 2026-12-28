@@ -1,0 +1,160 @@
+{
+  "id": 234,
+  "slug": "cada-cuanto-acuchillar-barnizar-parquet-capa-noble",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cada Cuánto Acuchillar un Parquet y Cuánta Capa Noble se Pierde",
+  "metaDescription": "Cálculo real de lijados según espesor (multicapa 3 mm vs macizo 14 mm) y la alternativa intermedia de matizado y rebarnizado (screen & recoat).",
+  "primaryKeyword": "cuantas veces se puede acuchillar parquet",
+  "secondaryKeywords": [
+    "espesor perdido lijado 0.6 mm",
+    "duracion barniz poliuretano agua",
+    "screen and recoat sin acuchillar"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder cuantas veces se puede acuchillar parquet con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Parquet Macizo y Multicapa de Capa Noble",
+    "thicknessOrSpec": "Pérdida 0,6-1,0 mm por acuchillado / Refresco cada 5-8 años",
+    "useCase": "Alargar la vida útil de la madera sin agotar la capa noble"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un acuchillado completo elimina entre 0,6 mm y 1,0 mm de madera (hasta 1,2 mm si las lamas están alabeadas). Por tanto, un parquet multicapa con 2,5-3,5 mm de capa noble admite 1 a 2 acuchillados completos en su vida útil, mientras que una tarima maciza de 14-22 mm soporta de 4 a 6 lijados (hasta llegar al machihembrado). En uso doméstico normal conviene acuchillar cada 12-15 años, o hacer un matizado y rebarnizado (screen & recoat) cada 5-8 años sin comer madera.",
+  "comparisonTable": {
+    "caption": "Número real de acuchillados posibles según el tipo de parquet y su capa noble",
+    "headers": [
+      "Tipo de suelo de madera",
+      "Espesor de capa noble útil",
+      "Pérdida media por lijado completo",
+      "Acuchillados máximos recomendados"
+    ],
+    "rows": [
+      [
+        "Parquet chapado / multicapa fino (capa < 2 mm)",
+        "0,6 – 1,5 mm",
+        "0,6 – 0,8 mm",
+        "0 (solo admite matizado superficial muy suave)"
+      ],
+      [
+        "Parquet multicapa estándar (14 mm total)",
+        "2,5 – 3,5 mm",
+        "0,7 – 1,0 mm",
+        "1 a 2 acuchillados completos"
+      ],
+      [
+        "Parquet multicapa grueso (15-20 mm)",
+        "4,0 – 6,0 mm",
+        "0,7 – 1,0 mm",
+        "3 a 4 acuchillados completos"
+      ],
+      [
+        "Parquet macizo encolado / tarima maciza",
+        "6 – 10 mm sobre lengüeta (14-22 mm total)",
+        "0,8 – 1,2 mm",
+        "4 a 6 acuchillados completos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bona Spray Mop Parquet",
+      "badge": "Protege el Barniz",
+      "bestFor": "Retrasar la necesidad de acuchillar limpiando sin rayar ni dejar residuos jabonosos",
+      "priceRange": "35 € – 48 €",
+      "keySpecs": [
+        "Fórmula de pH neutro libre de ceras y aceites abrillantadores",
+        "Cabezal giratorio con mopa de microfibra de alta densidad lavable",
+        "No daña barnices al agua mate, satinados ni aceites curados"
+      ],
+      "pros": [
+        "Evita el desgaste prematuro del barniz causado por detergentes agresivos",
+        "No deja película cerosa que obligue a decapar antes de un futuro rebarnizado"
+      ],
+      "cons": [
+        "No repara arañazos profundos que ya hayan atravesado la madera"
+      ],
+      "analysis": "La frecuencia con la que tendrás que acuchillar tu parquet depende en gran medida de cómo lo limpies cada semana. Muchos suelos acaban necesitando un lijado prematuro a los 6 años no por desgaste de la madera, sino por acumulación de ceras autobrillantes y fregados con exceso de agua o amoniaco que queman el barniz. Usar Bona Spray Mop mantiene limpia la capa protectora y deja la superficie lista para un simple refresco (screen & recoat) sin tener que lijar hasta la madera virgen.",
+      "queryES": "Bona Spray Mop parquet madera",
+      "queryUS": "Bona hardwood floor cleaner spray mop"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuanta-madera-se-pierde",
+      "heading": "Cuántos milímetros de madera se pierden realmente en un acuchillado",
+      "level": 2,
+      "paragraphs": [
+        "Existe el mito de que un lijado apenas quita una décima de milímetro. En realidad, un acuchillado completo con máquina de banda (empezando por grano 36 o 40 para arrancar el barniz viejo y nivelar cejas, siguiendo con 60-80 y afinando con 100-120) elimina entre 0,6 y 1,0 mm de espesor de madera.",
+        "Si el parquet ha sufrido humedad y las lamas presentan ligero abarquillado o escalones entre juntas, el maquinista tendrá que rebajar hasta 1,2 mm en los bordes para dejar el suelo plano. En un parquet flotante multicapa con 3 mm de chapa noble de roble, eso significa que tras dos lijados profundos quedarás a menos de 1 mm del contrachapado inferior, momento en que la capa superior puede despegarse o rajarse."
+      ],
+      "callout": {
+        "label": "Cómo medir tu capa noble antes de lijar",
+        "text": "Desmonta una tapa de registro o levanta un tramo pequeño de rodapié para ver el canto de una lama: mide con un pie de rey cuántos milímetros hay desde la superficie hasta la primera línea de cola del soporte o hasta el labio superior del machihembrado."
+      }
+    },
+    {
+      "id": "screen-and-recoat-alternativa",
+      "heading": "Matizado y rebarnizado (Screen & Recoat): renovar sin perder capa noble",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el barniz presenta microarañazos de mascotas, zonas mates en el pasillo o pérdida de brillo, pero la madera de debajo sigue intacta y sin manchas negras de humedad, no necesitas acuchillar hasta la madera cruda.",
+        "La técnica profesional llamada screen & recoat (matizado y rebarnizado) consiste en pasar una pulidora rotativa con malla abrasiva fina (grano 120-150) que únicamente araña y limpia la capa superficial del barniz antiguo sin tocar la madera (pérdida de 0,0 mm de madera), aspirar a fondo y aplicar una mano nueva de barniz compatible al agua. Cuesta menos de la mitad, no genera polvo grueso y duplica la vida útil del parquet."
+      ],
+      "bullets": [
+        "Ideal cada 5 a 8 años si el suelo no tiene grietas ni decoloración solar grave.",
+        "Imprescindible que el suelo no haya sido tratado nunca con ceras o siliconas domésticas.",
+        "Permite cambiar el nivel de brillo (por ejemplo, pasar de satinado a mate) en un solo día."
+      ]
+    },
+    {
+      "id": "frecuencia-segun-uso-y-barniz",
+      "heading": "Cada cuántos años toca renovar según el tránsito y el acabado",
+      "level": 2,
+      "paragraphs": [
+        "En una vivienda estándar sin mascotas grandes ni entrada directa desde jardín con arena, un buen barniz de poliuretano bicomponente al agua aguanta perfectamente entre 10 y 15 años antes de exigir una intervención.",
+        "En cambio, los suelos tratados con aceite natural requieren mantenimiento periódico (reaceitado anual o bianual en zonas de paso) pero a cambio se reparan localmente sin necesidad de acuchillar toda la habitación. Si estás valorando renovar o instalar madera nueva en casa, puedes estimar los metros exactos por estancia en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "senales-para-no-retrasar-lijado",
+      "heading": "Señales de alerta de que has esperado demasiado para rebarnizar",
+      "level": 2,
+      "paragraphs": [
+        "El momento perfecto para intervenir es cuando el barniz empieza a clarear en la zona delante del sofá o en el pasillo, pero la veta de la madera aún no está gris ni sucia.",
+        "Si esperas a que desaparezca por completo el barniz y la madera absorba agua de fregado o grasa de zapatos, la mancha oscura penetrará varios milímetros en el poro y obligará a un acuchillado mucho más agresivo para intentar limpiarla."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede acuchillar un suelo laminado sintético?",
+      "answer": "No, jamás. El suelo laminado lleva una fotografía impresa sobre papel melamínico de menos de 0,5 mm de espesor encima de un tablero de fibras HDF; si pasas una lijadora destruirás el dibujo al instante."
+    },
+    {
+      "question": "¿Cuánto tarda en secar el barniz al agua tras acuchillar?",
+      "answer": "Los barnices modernos al agua permiten caminar con calcetines a las 4-6 horas de la última mano, colocar muebles con fieltros a las 24-48 horas y alcanzar el curado químico completo (para poner alfombras y fregar) a los 7 días."
+    },
+    {
+      "question": "¿Un parquet biselado en los 4 lados pierde el bisel al acuchillar?",
+      "answer": "Sí, un lijado completo profundo de 0,8-1,0 mm rebaja o elimina los microbiseles de fábrica (que suelen medir entre 0,5 y 1 mm), dejando el suelo plano salvo que el instalador vuelva a repasar los cantos manualmente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

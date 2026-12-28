@@ -1,0 +1,245 @@
+{
+  "id": 153,
+  "slug": "jorgensen-cizalla-multiangulo-molduras",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Jorgensen Cizalla Multiángulo 45°-135°: Corte Limpio Junquillos",
+  "metaDescription": "Probamos la tijera de ingletes multiángulo para cortar junquillos, cuarto bocel, perfiles de PVC y burletes en segundos sin sierra ni polvo.",
+  "primaryKeyword": "cizalla multiangulo cortar junquillos molduras",
+  "secondaryKeywords": [
+    "tijera ingletes 45 135 grados",
+    "cortar cuarto bocel pvc madera",
+    "jorgensen miter shears"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre cizalla multiangulo cortar junquillos molduras",
+  "amazonBrandsModels": [
+    "Jorgensen Cizalla Multiángulo",
+    "Gahrens+Battermann Tijera Ingletes",
+    "Wolfcraft Tijera Molduras"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Junquillos, Cuarto bocel PVC/Madera y Burletes",
+    "thicknessOrSpec": "Ángulos 45°–135° · Hoja acero SK5 recambiable",
+    "useCase": "Ingletes limpios en remates de tarima sin sierra ni ruido"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Jorgensen Cizalla Multiángulo 45°–135° es la herramienta más rápida para cortar junquillos de cuarto bocel, molduras finas de PVC, canaletas de cables y burletes de goma al rematar una tarima sin sacar la ingletadora eléctrica. Su yunque graduado bloquea ángulos exactos cada 15° (45°, 60°, 75°, 90°, 105°, 120° y 135°) y su cuchilla de acero SK5 corta de un apretón sin generar serrín. Frente a la tijera Wolfcraft básica, aporta mayor brazo de palanca y tope angular más rígido.",
+  "comparisonTable": {
+    "caption": "Jorgensen Cizalla Multiángulo frente a otras tijeras de ingletes en Amazon",
+    "headers": [
+      "Modelo",
+      "Rango de ángulos",
+      "Material de cuchilla",
+      "Hojas de repuesto",
+      "Bloqueo angular",
+      "Capacidad de corte"
+    ],
+    "rows": [
+      [
+        "Jorgensen Cizalla Multiángulo",
+        "45° a 135° (cada 15°)",
+        "Acero japonés SK5",
+        "Sí (incluye recambios)",
+        "Palanca metálica con muescas",
+        "Molduras PVC/pino hasta ~18–20 mm"
+      ],
+      [
+        "Gahrens+Battermann Tijera Ingletes",
+        "45° a 135°",
+        "Acero inoxidable templado",
+        "Sí",
+        "Guía de aluminio con tope",
+        "Junquillos, PVC y perfiles finos"
+      ],
+      [
+        "Wolfcraft Tijera para Molduras",
+        "45° / 90° principales",
+        "Acero especial intercambiable",
+        "Sí (disponibles aparte)",
+        "Tope fijo reversible",
+        "Canaletas y listones hasta 15 mm"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jorgensen Cizalla Multiángulo 45°-135° (Miter Shears)",
+      "badge": "Mejor relación precisión-precio",
+      "bestFor": "Cortar cuarto bocel, junquillos de dilatación y molduras de PVC en remates de tarima",
+      "priceRange": "22 € – 32 €",
+      "keySpecs": [
+        "Yunque de acero con escala grabada y topes positivos en 45°, 60°, 75°, 90°, 105°, 120° y 135°",
+        "Cuchilla afilada en bisel de acero SK5 de alta retención de filo (con recambios incluidos)",
+        "Mangos ergonómicos de aleación con recubrimiento antideslizante y cierre de seguridad"
+      ],
+      "pros": [
+        "Cortes a 45° instantáneos en el mismo pasillo donde estás arrodillado sin levantarte",
+        "Cero polvo y cero ruido, ideal para rematar habitaciones en pisos habitados",
+        "El bloqueo por muescas mecánicas evita que el ángulo se mueva al apretar"
+      ],
+      "cons": [
+        "No sirve para cortar rodapiés altos de DM (6–10 cm) ni maderas tropicales muy duras",
+        "Si aprietas de lado sobre cuarto bocel hueco de PVC muy fino puede aplastarlo un poco si la hoja está roma"
+      ],
+      "analysis": "Cuando instalas tarima laminada o vinílico SPC en una vivienda donde el dueño prefiere no arrancar los rodapiés antiguos de cerámica, o cuando necesitas rematar el encuentro contra el marco de una puerta o una puerta corredera exterior, la solución habitual es colocar junquillos de cuarto bocel (14x14 mm o 18x18 mm). Cortar treinta trozos pequeños de junquillo a 45° en una ingletadora eléctrica es lento, peligroso para los dedos y genera serrín por toda la casa. La cizalla Jorgensen resuelve exactamente ese trabajo en segundos: apoyas el junquillo contra la guía calibrada a 45° (o a 60° en pilares achaflanados), aprietas el mango como unas tijeras de podar y obtienes un inglete limpio listo para pegar con polímero MS. Su cuchilla SK5 mantiene el filo durante decenas de cortes en pino, abeto y PVC.",
+      "queryES": "jorgensen cizalla multiangulo molduras",
+      "queryUS": "jorgensen miter shears 45 to 135"
+    },
+    {
+      "name": "Gahrens+Battermann Tijera de Ingletes Profesional",
+      "badge": "Alternativa yunque ancho",
+      "bestFor": "Cortar burletes, perfiles de remate flexibles y junquillos de PVC en obra",
+      "priceRange": "24 € – 35 €",
+      "keySpecs": [
+        "Guía angular de 45° a 135° con marcas grabadas",
+        "Cuchilla intercambiable de acero templado",
+        "Empuñadura con muelle de apertura automática"
+      ],
+      "pros": [
+        "Buena apertura de boca para perfiles planos anchos hasta 45 mm",
+        "Fácil cambio de hoja con un solo tornillo"
+      ],
+      "cons": [
+        "Menos conocida en EE. UU. y stock variable según temporada en Amazon España"
+      ],
+      "analysis": "La tijera de Gahrens+Battermann es una competidora muy directa de la Jorgensen, habitual entre montadores de suelos vinílicos en Europa para cortar remates de PVC y zócalos flexibles. Su rendimiento de corte es muy similar, aunque la Jorgensen suele incluir más cuchillas de repuesto en el blíster original.",
+      "queryES": "tijera ingletes multiangulo molduras",
+      "queryUS": "multi angle miter shear cutter trim"
+    },
+    {
+      "name": "Wolfcraft Tijera para Molduras y Canaletas",
+      "badge": "Opción básica 45°/90°",
+      "bestFor": "Pequeños arreglos domésticos con canaletas eléctricas y listones finos",
+      "priceRange": "18 € – 25 €",
+      "keySpecs": [
+        "Topes angulares básicos a 45° y 90°",
+        "Cuerpo ligero de plástico reforzado y aluminio",
+        "Longitud compacta para caja de herramientas pequeña"
+      ],
+      "pros": [
+        "Marca muy fácil de encontrar en cualquier ferretería o Amazon",
+        "Suficiente para cuatro o cinco cortes rectos de canaleta"
+      ],
+      "cons": [
+        "Menor rigidez en el tope que la Jorgensen, lo que puede desviar el inglete en madera dura"
+      ],
+      "analysis": "La tijera Wolfcraft cumple en trabajos ligeros de electricidad con canaleta de PVC, pero para rematar un piso entero con junquillos de madera o cuarto bocel macizo se queda algo corta de palanca y estabilidad angular frente a la Jorgensen.",
+      "queryES": "wolfcraft tijera molduras",
+      "queryUS": "wolfcraft miter cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-corta-y-que-no-corta",
+      "heading": "Qué materiales corta sin esfuerzo y dónde está su límite físico",
+      "level": 2,
+      "paragraphs": [
+        "Una cizalla multiángulo funciona por corte de guillotina sobre un yunque plano, no por arranque de viruta como una sierra. Eso la hace imbatible en molduras de sección pequeña (hasta unos 18–20 mm de altura y 40 mm de ancho) de pino blando, abeto, DM fino, PVC macizo o celular, goma y listones de plástico.",
+        "Sin embargo, no es una sustituta de la ingletadora para rodapiés de 70 a 100 mm de altura ni para perfiles de aluminio. Si intentas cortar un rodapié de DM denso de 15 mm de espesor, la hoja no abarca la altura y la presión puede partir el tablero o mellar el filo SK5."
+      ],
+      "bullets": [
+        "Corta perfecto: junquillo cuarto bocel de 14x14 mm, listones tapajuntas de 20x5 mm, perfiles PVC flexibles, burletes de goma.",
+        "No intentar cortar: perfiles de transición metálicos de aluminio, rodapiés altos de DM/HDF, madera de roble o haya maciza gruesa.",
+        "Truco en cuarto bocel de PVC hueco: apoya siempre la cara plana más ancha sobre el yunque y corta de un golpe firme y continuo."
+      ],
+      "callout": {
+        "label": "Consejo de seguridad",
+        "text": "La hoja SK5 viene extremadamente afilada de fábrica. Usa siempre el pestillo de bloqueo del mango al guardarla en el bolsillo del pantalón o en la bolsa."
+      }
+    },
+    {
+      "id": "ingletes-45-y-esquinas-descuadradas",
+      "heading": "Cómo usar los ángulos de 45° a 135° en esquinas que no están a escuadra",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas reales, pocas esquinas miden exactamente 90 grados. Si cortas dos junquillos a 45° exactos para una esquina que abre a 96°, quedará una rendija abierta en la punta imposible de disimular sin masilla.",
+        "Gracias a la escala intermedia de la Jorgensen (con muescas cada 15° y marcas intermedias en el yunque), puedes ajustar ligeramente el ángulo a 47°–48° en ambos lados para cerrar la junta a la perfección sin tener que ir hasta el banco de corte a reajustar una sierra eléctrica."
+      ],
+      "table": {
+        "caption": "Guía rápida de ángulos en la cizalla Jorgensen según encuentro en pared",
+        "headers": [
+          "Tipo de encuentro",
+          "Ángulo de la esquina",
+          "Posición en la escala Jorgensen",
+          "Corte de las dos piezas"
+        ],
+        "rows": [
+          [
+            "Esquina interior/exterior estándar",
+            "90°",
+            "45° (izq. y der.)",
+            "45° + 45° invertidos"
+          ],
+          [
+            "Pilar o muro achaflanado",
+            "135°",
+            "67,5° (entre 60° y 75°)",
+            "Dos cortes simétricos"
+          ],
+          [
+            "Empalme longitudinal invisible",
+            "180° (recto)",
+            "45° solapado (corte en bisel)",
+            "45° paralelo para disimular unión"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "corte-limpio-sin-desgarros-laminado",
+      "heading": "Evitar que el papel decorativo del junquillo se levante al cortar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos junquillos recubiertos de papel melamínico o folio PVC a juego con la tarima tienden a desgarrarse en la cara inferior si la hoja entra sin filo o si la moldura baila sobre el yunque.",
+        "Coloca siempre la cara decorativa visible mirando hacia arriba (hacia el filo de la cuchilla) y la parte trasera apoyada contra la guía metálica. De ese modo, el filo limpio entra primero por la superficie vista y cualquier mínima rebaba queda oculta debajo contra el suelo."
+      ]
+    },
+    {
+      "id": "mantenimiento-cambio-hojas-sk5",
+      "heading": "Mantenimiento y cuándo cambiar la cuchilla SK5",
+      "level": 2,
+      "paragraphs": [
+        "Cuando notes que tienes que hacer demasiada fuerza con las dos manos o que las molduras de pino blando empiezan a chafarse antes de cortarse, es momento de cambiar la hoja. En la Jorgensen basta con aflojar el tornillo central de retención, deslizar la cuchilla gastada y montar una nueva de acero SK5 en menos de un minuto.",
+        "Limpia de vez en cuando la resina o el adhesivo que pueda pegarse al filo con un paño humedecido en alcohol isopropílico para que el corte siga deslizándose suave."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué comprobar antes de comprar la cizalla Jorgensen",
+    "paragraphs": [
+      "Fíjate en que la oferta de Amazon incluya las cuchillas SK5 de repuesto dentro del paquete (la mayoría de kits Jorgensen traen entre 2 y 10 hojas extra, lo que cubre varias reformas completas).",
+      "Si vas a instalar rodapié nuevo de 7 u 8 cm de altura en toda la casa, necesitarás una ingletadora o caja de ingletes clásica para el rodapié; reserva la cizalla multiángulo para los junquillos de cuarto bocel, remates de aluminio flexible PVC y molduras estrechas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la cizalla Jorgensen para cortar rodapiés de tarima?",
+      "answer": "No para rodapiés estándar de 6 a 10 cm de alto. Está diseñada para junquillos (cuarto bocel de 14–18 mm), tapajuntas finos, molduras estrechas de PVC y canaletas."
+    },
+    {
+      "question": "¿Puedo cortar perfiles de transición de aluminio con esta tijera?",
+      "answer": "No. Cortar aluminio con una cuchilla SK5 para madera y plástico mellaría el filo al instante y podría doblar el eje de la cizalla. Para aluminio usa sierra de arco para metal o ingletadora con disco multimaterial."
+    },
+    {
+      "question": "¿Cuánto dura cada cuchilla de repuesto?",
+      "answer": "Cortando PVC y junquillo de pino blando, una hoja SK5 aguanta fácilmente entre 100 y 150 cortes limpios antes de empezar a perder mordiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

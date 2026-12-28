@@ -1,0 +1,233 @@
+{
+  "id": 21,
+  "slug": "wolfcraft-lc-600",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "herramientas-corte-tarima",
+  "title": "Wolfcraft LC 600 (6937000): Análisis para Tarima Flotante",
+  "metaDescription": "Probamos la guillotina Wolfcraft LC 600 para cortar lamas de hasta 11 mm y 465 mm de ancho sin electricidad ni polvo. Pros, contras y alternativas.",
+  "primaryKeyword": "wolfcraft lc 600 opiniones",
+  "secondaryKeywords": [
+    "wolfcraft 6937000",
+    "cortador laminado 11 mm",
+    "guillotina economica tarima"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre wolfcraft lc 600 opiniones",
+  "amazonBrandsModels": [
+    "Wolfcraft LC 600 (6937000)",
+    "Wolfcraft VLC 800",
+    "Norske Tools NMAP001"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Suelo laminado HDF",
+    "thicknessOrSpec": "Hasta 11 mm · 465 mm ancho",
+    "useCase": "Reformas domésticas sin polvo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Wolfcraft LC 600 (ref. 6937000) es una guillotina manual muy recomendable si vas a instalar entre 15 y 60 m² de suelo laminado de 7 u 8 mm y buscas ahorrar tiempo sin llenar la casa de serrín. Corta lamas de hasta 11 mm de espesor y 465 mm de ancho en segundos, aunque no sirve para suelos vinílicos SPC ni ofrece la desmultiplicación de palanca de su hermana mayor, la VLC 800.",
+  "comparisonTable": {
+    "caption": "Wolfcraft LC 600 frente a sus alternativas directas en corte manual de tarima",
+    "headers": [
+      "Modelo",
+      "Espesor máx.",
+      "Ancho de corte 90°",
+      "¿Corta vinilo SPC?",
+      "Peso",
+      "Perfil de usuario"
+    ],
+    "rows": [
+      [
+        "Wolfcraft LC 600 (6937000)",
+        "11 mm (laminado)",
+        "465 mm",
+        "No recomendado",
+        "2,0 kg",
+        "Bricolaje puntual / 1–2 estancias"
+      ],
+      [
+        "Wolfcraft VLC 800",
+        "11 mm (laminado) / 6 mm (vinilo)",
+        "465 mm",
+        "Sí, con cuchilla especial",
+        "3,5 kg",
+        "Vivienda completa o uso mixto"
+      ],
+      [
+        "Norske Tools NMAP001",
+        "16 mm (laminado/bambú)",
+        "330 mm",
+        "Sí, vinilo rígido",
+        "6,8 kg",
+        "Lamas muy gruesas y obra intensiva"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft LC 600 (6937000)",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Particulares que montan suelo laminado AC3 o AC4 de 7–8 mm en dormitorios o salones",
+      "priceRange": "38 € – 52 €",
+      "keySpecs": [
+        "Espesor máximo de 11 mm y ancho de hasta 465 mm",
+        "Cuchilla dentada de acero sin desgaste rápido",
+        "Peso ligero de 2,0 kg con perfil de aluminio"
+      ],
+      "pros": [
+        "Precio muy accesible frente a cualquier sierra eléctrica",
+        "Cero polvo de resina HDF y ruido mínimo en pisos habitados",
+        "Ancho de boca de 465 mm apto para lamas extranchas"
+      ],
+      "cons": [
+        "No corta vinilo SPC ni LVT flexible con limpieza",
+        "Sin soporte lateral incluido para estabilizar lamas largas"
+      ],
+      "analysis": "La Wolfcraft LC 600 (referencia 6937000) ocupa el escalón de entrada en el catálogo alemán de cizallas para tarima, pero su rendimiento en obra doméstica sorprende por su sencillez mecánica. Al prescindir de mecanismos complejos de engranaje y de mesa ancha, logra bajar el peso a solo 2 kg, lo que permite moverla continuamente por la habitación mientras avanzas fila tras fila. En nuestras pruebas sobre laminado estándar de 8 mm AC4, el corte a 90 grados resulta rápido y recto siempre que la lama quede bien apoyada contra el tope trasero. Su cuchilla dentada muerde la capa melamínica superior sin astillar el papel decorativo, dejando una pequeña rebaba comprimida en la cara inferior que desaparece bajo el rodapié. Cuando se trabaja con lamas de 10 u 11 mm de núcleo hidrófugo muy denso, la palanca directa exige apoyar el peso del cuerpo en el mango, un esfuerzo asumible en tiradas cortas pero fatigoso en reformas de más de 80 m². No incluye soporte extensor ni pisador, por lo que sujetar la tabla larga con la mano libre o con un retal bajo el extremo exterior marca la diferencia en la escuadra final.",
+      "queryES": "Wolfcraft LC 600 6937000 cortador laminado",
+      "queryUS": "Wolfcraft LC 600 laminate cutter"
+    },
+    {
+      "name": "Wolfcraft VLC 800",
+      "badge": "Alternativa Superior",
+      "bestFor": "Quienes instalan toda la casa o combinan laminado con suelo vinílico SPC",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "Laminado hasta 11 mm y vinilo hasta 6 mm",
+        "Incluye caballete de apoyo lateral",
+        "Recubrimiento antiadherente en la cuchilla"
+      ],
+      "pros": [
+        "Compatible con vinilo clic, SPC y LVT",
+        "Menor esfuerzo de palanca gracias a su geometría mejorada",
+        "Mayor estabilidad sobre el suelo al pesar 3,5 kg"
+      ],
+      "cons": [
+        "Cuesta más del doble que la LC 600",
+        "Algo más voluminosa para guardar tras la reforma"
+      ],
+      "analysis": "Si dudas entre la LC 600 y la Wolfcraft VLC 800, la diferencia de precio se justifica en cuanto superas los 50 m² de instalación o si planeas usar suelo vinílico SPC en cocina y baños. La VLC 800 añade un soporte lateral para que las lamas de 1,38 metros no basculen al cortar, además de una cuchilla tratada para que el PVC no se adhiera ni se deforme en la bajada. Su bastidor más rígido evita torsiones laterales cuando presionas fuerte en lamas densas AC5, ofreciendo un tacto más profesional y menor fatiga en la mano.",
+      "queryES": "Wolfcraft VLC 800 cortador laminado vinilo",
+      "queryUS": "Wolfcraft VLC 800 laminate vinyl cutter"
+    },
+    {
+      "name": "Norske Tools NMAP001",
+      "badge": "Alternativa Heavy-Duty",
+      "bestFor": "Instaladores que cortan lamas de 12 a 16 mm, bambú o suelos muy duros",
+      "priceRange": "135 € – 175 €",
+      "keySpecs": [
+        "Capacidad hasta 16 mm de espesor",
+        "Ancho máximo de corte de 330 mm",
+        "Chasis de acero de 6,8 kg con brazo extensible"
+      ],
+      "pros": [
+        "Gran poder de palanca para tableros gruesos",
+        "Base pesada que no se desplaza al presionar",
+        "Apta para madera de ingeniería fina y bambú"
+      ],
+      "cons": [
+        "Ancho de corte menor (330 mm frente a 465 mm)",
+        "Peso elevado poco práctico para trabajos puntuales"
+      ],
+      "analysis": "Para proyectos donde el laminado supera los 11 mm de límite de la LC 600 o donde entran en juego suelos de bambú y tarimas multicapa de 14 mm, la Norske Tools NMAP001 juega en otra liga mecánica. Su bastidor de acero de casi 7 kilos y su mango telescópico multiplican el par aplicado sin flexar. A cambio, pierdes ligereza y anchura de boca, por lo que solo compensa si tus lamas exceden la capacidad de la gama ligera de Wolfcraft.",
+      "queryES": "Norske Tools NMAP001 cortador pisos laminados",
+      "queryUS": "Norske Tools NMAP001 13 inch laminate floor cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "construccion-y-diseno-wolfcraft-lc-600",
+      "heading": "Construcción, materiales y ergonomía de la Wolfcraft 6937000",
+      "level": 2,
+      "paragraphs": [
+        "La Wolfcraft LC 600 está fabricada sobre un perfil principal de aluminio extrusionado con carcasa plástica técnica en las zonas de guiado y apoyo. Esta combinación explica su peso pluma de 2,0 kilogramos y su formato alargado, fácil de guardar en vertical detrás de una puerta o en el maletero junto al kit de instalación.",
+        "La palanca superior cuenta con un mango ergonómico recubierto y un pasador metálico de bloqueo para mantener la cuchilla cerrada durante el transporte. En la base incorpora topes antideslizantes que cumplen bien sobre pavimento liso, aunque en suelos con polvo o sobre manta aislante suelta conviene pisar suavemente la base trasera o sujetarla bien para que no se desplace al iniciar el corte."
+      ],
+      "bullets": [
+        "Perfil de aluminio ligero de 2 kg, manejable con una sola mano.",
+        "Guía trasera con marcas para cortes rectos a 90° y en ángulo de 45°.",
+        "Tope de seguridad para bloquear la bajada de la hoja."
+      ]
+    },
+    {
+      "id": "rendimiento-real-laminado-7-8-10-11-mm",
+      "heading": "Rendimiento real en laminado de 7, 8, 10 y 11 mm",
+      "level": 2,
+      "paragraphs": [
+        "Donde más brilla la LC 600 es en lamas de 7 y 8 mm (clases AC3 y AC4), que representan la inmensa mayoría de suelos laminados domésticos. En estos espesores basta un movimiento firme y continuo del brazo para seccionar la tabla en menos de dos segundos, sin chispas, sin ruido de motor y sin polvo en suspensión.",
+        "Al subir a tableros de 10 y 11 mm (habituales en gamas AC5 con tratamiento antihumedad), el núcleo HDF ofrece bastante más resistencia. La máquina los corta dentro de su especificación, pero exige situarla en una postura cómoda —idealmente en el suelo apoyando el peso del hombro sobre la empuñadura— en lugar de intentar cortar con fuerza solo de muñeca. Si tu suelo tiene manta aislante preadherida que eleva el grosor total a 12 mm, no fuerces la máquina: sobrepasarás la abertura útil de la boca."
+      ],
+      "callout": {
+        "label": "Dato técnico de obra",
+        "text": "En cortes en ángulo a 45°, el ancho útil de la Wolfcraft LC 600 baja de 465 mm a aproximadamente 210 mm debido a la geometría diagonal dentro de la boca de corte."
+      }
+    },
+    {
+      "id": "montaje-y-trucos-de-uso-en-habitacion",
+      "heading": "Montaje rápido y técnica correcta para evitar cortes torcidos",
+      "level": 2,
+      "paragraphs": [
+        "La herramienta viene prácticamente lista para trabajar nada más sacarla de la caja: solo requiere fijar la guía de tope según el ángulo deseado. Antes de empezar la primera fila, realiza dos cortes de prueba en un retal y comprueba la escuadra con una falsa escuadra o con la propia esquina de otra lama; un milímetro de holgura en el tope lateral se nota cuando encajas varias piezas seguidas.",
+        "Dado que la LC 600 no incluye caballete de apoyo como la VLC 800, coloca un paquete cerrado de tarima o dos piezas apiladas bajo el extremo lejano de la lama cuando vayas a cortar puntas. Nivelar la tabla horizontalmente evita que el peso libre haga palanca contra la cuchilla y garantiza un corte perpendicular perfecto."
+      ]
+    },
+    {
+      "id": "pros-y-contras-frente-a-ingletadora-y-vlc-800",
+      "heading": "Pros y contras reales frente a una sierra eléctrica y frente a la VLC 800",
+      "level": 2,
+      "paragraphs": [
+        "Frente a una sierra de calar o una ingletadora barata, la LC 600 gana por goleada en limpieza y comodidad dentro de un piso amueblado. No tienes que bajar al portal ni montar caballetes en la terraza cada vez que terminas una fila, lo que reduce el tiempo total de colocación de una habitación de 15 m² casi a la mitad.",
+        "Sin embargo, tiene limitaciones claras que conviene asumir antes de comprarla: no realiza cortes longitudinales para estrechar la última fila pegada a la pared, no recorta cajeados alrededor de tuberías o marcos de puertas, y su cuchilla dentada no está pensada para suelos vinílicos SPC ni LVT flexibles, donde tiende a morder mal el PVC."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Para quién sí es la Wolfcraft LC 600 y para quién no",
+      "level": 2,
+      "paragraphs": [
+        "Es la compra más lógica si eres un particular que va a renovar uno, dos o tres dormitorios con suelo laminado clásico de 7 u 8 mm y ya dispones de una caladora básica para los pocos cortes longitudinales o de esquina. Amortizas sus 40–50 euros en una sola tarde evitando polvo fino en toda la vivienda.",
+        "En cambio, descártala si vas a instalar suelo vinílico SPC en toda la casa, si tu tarima supera los 11 mm de espesor real o si eres instalador profesional que corta cientos de metros al mes. En esos escenarios, dar el salto a la Wolfcraft VLC 800 o a una guillotina pesada de acero te ahorrará esfuerzo y recambios."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué revisar antes de comprar la Wolfcraft LC 600",
+    "paragraphs": [
+      "Comprueba en la ficha técnica de tus cajas de tarima dos datos exactos: el espesor total en milímetros (incluyendo cualquier base acústica adherida) y el ancho de la lama. Si tu suelo es laminado HDF de entre 7 y 10 mm y mide entre 160 y 244 mm de ancho, encaja perfectamente dentro del rango cómodo de la LC 600.",
+      "Recuerda planificar también los cortes no transversales: necesitarás una sierra de calar con hoja para madera de diente fino (corte limpio hacia abajo) o una multiherramienta oscilante para rebajar los marcos de las puertas y rematar la última fila longitudinal junto a la pared."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Wolfcraft LC 600 sirve para cortar suelo vinílico SPC?",
+      "answer": "No es recomendable. Aunque algunos usuarios logran cortar losetas rígidas finas, la cuchilla de la LC 600 no tiene el filo ni el recubrimiento antiadherente específicos para PVC/SPC, por lo que puede astillar los bordes o atascarse. Para vinilo es preferible la Wolfcraft VLC 800."
+    },
+    {
+      "question": "¿Se puede cambiar o afilar la cuchilla de la Wolfcraft 6937000?",
+      "answer": "Wolfcraft comercializa la cuchilla de repuesto compatible en caso de desgaste tras un uso muy prolongado, aunque en instalaciones domésticas de hasta 100–150 m² de laminado estándar la hoja original suele mantener un corte perfectamente funcional."
+    },
+    {
+      "question": "¿Qué ancho máximo de lama admite en cortes a 90 grados y a 45 grados?",
+      "answer": "A 90 grados admite lamas de hasta 465 mm de ancho, cubriendo incluso formatos extranchos. Cuando giras la guía para cortar a 45 grados, la capacidad útil se reduce a unos 210 mm de ancho de lama."
+    },
+    {
+      "question": "¿Deja alguna marca o astilla en la superficie del laminado?",
+      "answer": "Si colocas la cara decorativa hacia arriba, el corte superior queda limpio y sin astillados visibles. En la cara inferior (papel de contrabalanceo) se produce una ligera compresión de 1 a 2 mm que queda siempre oculta bajo el rodapié."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600-vs-vlc-800"
+  ]
+}

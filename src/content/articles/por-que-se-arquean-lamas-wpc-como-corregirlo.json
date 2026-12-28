@@ -1,0 +1,155 @@
+{
+  "id": 230,
+  "slug": "por-que-se-arquean-lamas-wpc-como-corregirlo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Por Qué se Arquean las Lamas de WPC y Cómo Corregirlo",
+  "metaDescription": "Las 4 causas técnicas de deformación (rastreles demasiado espaciados, estancamiento de agua, falta de junta y atornillado rígido sin holgura).",
+  "primaryKeyword": "por que se arquea tarima composite wpc",
+  "secondaryKeywords": [
+    "rastreles muy separados 50 cm",
+    "falta ventilacion humedad inferior",
+    "corregir deck abombado"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder por que se arquea tarima composite wpc con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima Exterior Composite WPC",
+    "thicknessOrSpec": "Rastreles <= 35 cm / Pendiente 1,5 % / Clips dilatación",
+    "useCase": "Diagnosticar y prevenir el abombamiento en terrazas y piscinas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-23",
+  "publishedAt": "2027-03-23",
+  "updatedAt": "2027-03-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las lamas de tarima exterior WPC se arquean o abomban por cuatro errores de instalación: rastreles separados más de 30-35 cm entre ejes, falta de ventilación y estancamiento de agua debajo (que crea diferencia de humedad y temperatura entre cara superior e inferior), juntas longitudinales menores de 5-8 mm en testas y atornillado directo rígido sin grapas deslizantes. Corregirlo exige desmontar el paño afectado, corregir drenaje/rastreles y reinstalar con holgura.",
+  "comparisonTable": {
+    "caption": "Diagnóstico rápido de deformaciones en tarima exterior WPC y su solución",
+    "headers": [
+      "Síntoma observado",
+      "Causa técnica probable",
+      "Solución correctiva en obra"
+    ],
+    "rows": [
+      [
+        "Olas longitudinales entre apoyos",
+        "Rastreles a 45-60 cm (exceso de luz)",
+        "Añadir rastreles intermedios hasta bajar a <= 30-35 cm entre ejes"
+      ],
+      [
+        "Abarquillado (bordes subidos en U)",
+        "Agua estancada abajo + sol arriba",
+        "Mejorar pendiente (>= 1,5 %), desatascar desagües y elevar cámara >= 40 mm"
+      ],
+      [
+        "Levantamiento en las uniones de testa",
+        "Junta de dilatación insuficiente (< 5 mm)",
+        "Recortar testas dejando 6-8 mm libres y montar doble rastrel en unión"
+      ],
+      [
+        "Rotura de alas o grietas junto al tornillo",
+        "Atornillado pasante sin taladro ovalado",
+        "Sustituir por grapas ocultas deslizantes de acero inoxidable"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casaria Baldosas Exterior WPC 30x30",
+      "badge": "Alternativa sin Rastreles",
+      "bestFor": "Terrazas planas y balcones donde quieres evitar estructuras de rastreles complejas",
+      "priceRange": "34 € – 48 € (pack 11 uds / 1 m²)",
+      "keySpecs": [
+        "Base de rejilla plástica drenante integrada que eleva el WPC del suelo",
+        "Sistema clic sin tornillos rígidos que absorbe pequeñas dilataciones",
+        "Fácil desmontaje individual para limpiar desagües inferiores"
+      ],
+      "pros": [
+        "Elimina el riesgo de error al calcular distancias entre rastreles",
+        "Permite ventilación y evacuación de agua de lluvia en 360 grados"
+      ],
+      "cons": [
+        "Requiere solera previa firme y nivelada con pendiente de desagüe"
+      ],
+      "analysis": "Si no quieres complicarte calculando separaciones milimétricas de rastreles, pendientes y dobles apoyos en una terraza pequeña o balcón, las baldosas modulares como Casaria WPC 30×30 cm incorporan su propia rejilla inferior de drenaje en polipropileno. Esta subestructura ventilada mantiene el composite separado del agua estancada y permite el movimiento térmico individual de cada loseta sin generar empujes acumulados.",
+      "queryES": "Casaria baldosas exterior WPC 30x30",
+      "queryUS": "WPC interlocking deck tiles 12x12"
+    }
+  ],
+  "sections": [
+    {
+      "id": "rastreles-demasiado-espaciados",
+      "heading": "1. Rastreles separados más de 35 cm: el error más frecuente",
+      "level": 2,
+      "paragraphs": [
+        "El composite WPC (mezcla de fibras de madera y polímero plástico) no tiene la rigidez estructural de una viga de madera maciza tropical. Cuando recibe sol de verano a 55-65 °C en superficie, el plástico de la matriz se reblandece ligeramente.",
+        "Si los rastreles de apoyo se colocaron a 45 o 50 cm entre ejes para ahorrar material, el propio peso de las lamas y el paso de muebles provocan un pandeo permanente entre apoyos. En lamas huecas estándar de 22-25 mm de espesor, la distancia máxima entre ejes de rastreles nunca debe superar los 30-35 cm (y 25 cm si se instalan en diagonal a 45°)."
+      ]
+    },
+    {
+      "id": "estancamiento-agua-ventilacion",
+      "heading": "2. Agua estancada y falta de ventilación bajo la tarima",
+      "level": 2,
+      "paragraphs": [
+        "El abarquillado (cuando los bordes laterales de la lama se curvan hacia arriba formando una canal) ocurre por un gradiente térmico e higrométrico extremo entre las dos caras de la pieza.",
+        "Si la cámara inferior queda cerrada contra el perímetro sin rejillas de aireación o si los rastreles bloquean el desagüe de lluvia formando charcos debajo, la cara inferior permanece húmeda y fría mientras la cara superior seca y arde al sol. La diferencia de expansión deforma la lama. Deja siempre una pendiente mínima del 1,5 % en la solera, rastreles en el sentido de la caída del agua y al menos 20-30 mm de hueco libre perimetral."
+      ],
+      "callout": {
+        "label": "Dato técnico de montaje",
+        "text": "Nunca bloquees el paso del agua colocando rastreles transversales pegados a la solera sin calzos elevadores. Usa plots regulables o calzos de goma cada 40 cm para que el agua circule libre por debajo."
+      }
+    },
+    {
+      "id": "falta-junta-dilatacion-testas",
+      "heading": "3. Falta de junta de dilatación en testas y contra muros",
+      "level": 2,
+      "paragraphs": [
+        "El WPC tiene un coeficiente de dilatación lineal muy superior al de la madera natural: una lama de 2,20 metros puede alargarse entre 4 y 6 mm entre una madrugada de invierno y una tarde de agosto. Si se colocan las testas pegadas a cero milímetros o a tope contra el muro de la fachada, el empuje longitudinal levanta las uniones en pico.",
+        "Respeta siempre 5 a 8 mm de separación en cada unión de testa (apoyando cada extremo en su propio rastrel doble, nunca compartiendo un solo rastrel estrecho) y entre 10 y 15 mm contra paredes y pilares. Si vas a replantear una terraza nueva, calcula las piezas y holguras con la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "como-corregir-deck-arqueado",
+      "heading": "Cómo corregir paso a paso una tarima WPC ya abombada",
+      "level": 2,
+      "paragraphs": [
+        "Intentar aplastar una lama de WPC arqueada metiendo tornillos pasantes desde arriba solo empeora el problema: la cabeza del tornillo arrancará el composite en el siguiente ciclo térmico.",
+        "La única reparación definitiva consiste en soltar las grapas de la zona afectada, corregir la causa raíz y volver a fijar permitiendo el deslizamiento:"
+      ],
+      "bullets": [
+        "Si las testas chocan entre sí: recorta 6-8 mm con sierra circular o multiherramienta y asegura doble apoyo inferior.",
+        "Si hay pandeo entre rastreles: intercala un rastrel de aluminio o WPC adicional a mitad de vano.",
+        "Si las lamas están muy curvadas por humedad inferior: déjalas boca abajo sobre suelo plano con peso encima en un lugar seco 48 horas antes de recolocar, o sustituye las más deformadas."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿El WPC encapsulado (capped composite) se arquea menos que el WPC normal?",
+      "answer": "Sí. Las lamas encapsuladas llevan una funda polimérica exterior impermeable que reduce casi a cero la absorción de humedad ambiental, minimizando el abarquillado frente al composite tradicional poroso."
+    },
+    {
+      "question": "¿Es mejor usar rastreles de aluminio o de WPC?",
+      "answer": "El rastrel de aluminio es muy superior: no se deforma con el calor, no se pudre, permite salvar luces mayores con plots regulables y disipa mejor la dilatación que el rastrel de composite."
+    },
+    {
+      "question": "¿Puedo atornillar el WPC directamente al rastrel en lugar de usar grapas?",
+      "answer": "Solo en las lamas de remate perimetral o si usas tornillos específicos para composite con taladro previo ligeramente más ancho (oversized) que permita el deslizamiento longitudinal de la lama."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

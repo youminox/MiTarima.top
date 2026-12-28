@@ -1,0 +1,157 @@
+{
+  "id": 158,
+  "slug": "instalar-tarima-pasillo-en-l-continuo-sin-juntas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Instalar Tarima Continua por Pasillo y Puertas: Cuándo Sí y No",
+  "metaDescription": "Límites máximos de metros lineales (8–10 m), cuándo exige el fabricante perfil de dilatación en puertas y cómo enlazar habitaciones en L.",
+  "primaryKeyword": "instalar tarima continua sin perfiles paso puerta",
+  "secondaryKeywords": [
+    "cuando obligatoria junta dilatacion puerta",
+    "continuar lamas pasillo habitaciones",
+    "riesgo levantar suelo continuo"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder instalar tarima continua sin perfiles paso puerta con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima laminada HDF y Suelo vinílico SPC clic",
+    "thicknessOrSpec": "Límite laminado 8–10 m · Límite SPC 12–15 m",
+    "useCase": "Diseño de juntas de dilatación en pasillos en L y pasos de puerta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Puedes instalar tarima continua sin perfiles en pasos de puerta únicamente si no superas los límites máximos del fabricante (8–10 metros lineales en laminado HDF y 12–15 metros en vinílico SPC), mantienes 10 mm de holgura perimetral y no enlazas habitaciones con temperaturas o humedades muy distintas (como salón con sol directo y baño húmedo). En pasillos en L o tiradas largas de más de 10 metros, es obligatorio cortar con perfil de dilatación para evitar que el suelo se levante en tienda de campaña.",
+  "comparisonTable": {
+    "caption": "Límites técnicos habituales para instalación continua sin perfiles de dilatación",
+    "headers": [
+      "Tipo de pavimento",
+      "Largo máximo continuo",
+      "Ancho máximo continuo",
+      "Perfil obligatorio en puertas",
+      "Pasillo en L sin junta"
+    ],
+    "rows": [
+      [
+        "Tarima laminada HDF (8–12 mm)",
+        "8 – 10 metros",
+        "8 metros",
+        "Sí, en la mayoría de garantías y >8 m",
+        "Solo si total <= 8 m y ambiente uniforme"
+      ],
+      [
+        "Vinílico SPC rígido (4–6 mm)",
+        "12 – 15 metros",
+        "10 – 12 metros",
+        "Opcional si <= 12 m y sin sol extremo",
+        "Viable hasta 12 m dejando 8 mm perimetral"
+      ],
+      [
+        "Parquet flotante multicapa",
+        "8 – 10 metros",
+        "6 – 8 metros",
+        "Recomendado en pasos estrechos",
+        "Riesgo alto de abombamiento estacional"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000 Kit de Instalación + Cuñas de Dilatación",
+      "badge": "Control de holguras",
+      "bestFor": "Mantener juntas perimetrales exactas de 8–10 mm en pasillos continuos y marcos",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "30 cuñas espaciadoras encajables para ajustar 5, 8 o 10 mm según pavimento",
+        "Barra tiradora de acero con fieltro y taco de golpeo resistente",
+        "Permite calzar con seguridad marcos rebajados y esquinas de pasillo"
+      ],
+      "pros": [
+        "Imprescindible para que el suelo continuo no toque el premarco en ningún punto oculto",
+        "Facilita invertir la dirección de clic al entrar desde un pasillo hacia habitaciones"
+      ],
+      "cons": [
+        "Si superas los metros máximos, ningún kit evita la necesidad de perfil de transición"
+      ],
+      "analysis": "El secreto de una instalación continua que no se abomba en verano no está en pegar nada, sino en garantizar que cada milímetro de perímetro —incluidos los fondos ocultos bajo los marcos de las puertas— conserve sus 8 a 10 mm libres para dilatar. El kit Wolfcraft 6931000 ofrece cuñas estables que no resbalan mientras golpeas la fila larga del pasillo.",
+      "queryES": "wolfcraft 6931000 kit instalacion tarima",
+      "queryUS": "wolfcraft laminate flooring installation kit spacers"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-dilatacion-por-que-se-levanta",
+      "heading": "Por qué un pasillo largo sin juntas acaba levantando el suelo",
+      "level": 2,
+      "paragraphs": [
+        "El tablero HDF de la tarima laminada es un derivado de la madera higroscópico: absorbe humedad del aire en días lluviosos o en verano y se expande entre 1 y 1,5 mm por cada metro lineal. En un pasillo de 12 metros que enlaza con un dormitorio de 4 metros, la masa total intenta crecer hasta 15–20 mm a lo largo.",
+        "Cuando el suelo pasa por el cuello de botella de una puerta de 72 cm de ancho, toda la fuerza de expansión de la habitación queda estrangulada contra las jambas. Si un solo punto roza con el yeso o el premarco, la fila entera se arquea hacia arriba formando una joroba rígida en mitad del pasillo."
+      ],
+      "bullets": [
+        "La dilatación depende tanto del largo acumulado como de los cambios de humedad relativa (40 % a 70 %).",
+        "En suelo radiante, los fabricantes exigen casi siempre perfil de dilatación en todas las puertas para separar zonas térmicas.",
+        "Si anulas las juntas en puertas sobre laminado, la garantía del fabricante queda automáticamente invalidada."
+      ],
+      "callout": {
+        "label": "Punto crítico oculto",
+        "text": "El 70 % de los abombamientos en instalaciones continuas ocurren porque el instalador cortó el marco de la puerta pero dejó la lama tocando el premarco interior o el tabique."
+      }
+    },
+    {
+      "id": "cuando-si-puedes-ir-continuo",
+      "heading": "Cuándo SÍ es seguro instalar sin perfiles de transición",
+      "level": 2,
+      "paragraphs": [
+        "La instalación continua limpia sin pletinas metálicas es viable y segura en dos escenarios concretos: primero, en pisos pequeños o medianos donde la longitud total en línea recta desde el extremo del salón hasta el fondo del dormitorio no supera los 8–9 metros en laminado (o 12–14 metros en SPC rígido), siempre con el mismo sistema de climatización en toda la planta.",
+        "Segundo, en suelos vinílicos SPC de gama media-alta (5–6 mm) instalados en viviendas sin ventanales extremos de sol directo y con juntas perimetrales generosas de 8 mm bajo rodapiés y jambas. Aun así, si el pasillo gira en L y suma más de 10 metros en un eje, conviene interrumpir con un perfil discreto en el paso clave."
+      ]
+    },
+    {
+      "id": "tecnica-enlazar-pasillo-en-l-y-habitaciones",
+      "heading": "Cómo replantear un pasillo en L para que las filas cuadren sin escalones",
+      "level": 2,
+      "paragraphs": [
+        "El mayor reto técnico de unir un pasillo en L con las habitaciones sin perfiles es el replanteo de salida. Nunca empieces desde la pared exterior de una habitación esperando llegar recto al pasillo tres puertas después: cualquier descuadre de 1° en los tabiques hará que las juntas del pasillo queden torcidas.",
+        "Traza una línea maestra de referencia (con láser o tiralíneas) a lo largo de la pared más larga del pasillo principal y mide desde ahí hacia todas las habitaciones. En las habitaciones que quedan 'detrás' de la línea de avance, tendrás que montar las lamas en sentido inverso (metiendo la ranura bajo la lengüeta o usando cola D3 en el clic si el sistema lo requiere). Calcula la merma extra de este trazado en la Calculadora de MiTarima.top antes de pedir las cajas."
+      ]
+    },
+    {
+      "id": "disimular-junta-cuando-es-obligatoria",
+      "heading": "Cómo hacer que la junta obligatoria pase desapercibida",
+      "level": 2,
+      "paragraphs": [
+        "Si por metros o por suelo radiante debes poner junta de dilatación en la puerta, no hace falta colocar una pletina ancha plateada brillante. Hoy existen perfiles de aluminio ultrabajos recubiertos con el mismo diseño exacto de tu tarima, o perfiles T minimalistas en negro mate o latón cepillado de apenas 12–14 mm de ancho.",
+        "Coloca siempre la junta centrada exactamente debajo de la hoja de la puerta cuando está cerrada: de ese modo, desde fuera de la habitación ni siquiera se ve el perfil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo rellenar la junta de dilatación de la puerta con silicona en lugar de poner perfil?",
+      "answer": "En laminado HDF sobre tiradas largas no sirve: la silicona no aguanta la compresión de varios metros de madera expandiéndose y acaba escupiendo el cordón. Solo es aceptable en suelos SPC cortos o en encuentros perimetrales contra platos de ducha."
+    },
+    {
+      "question": "¿Qué pasa si una habitación tiene sol todo el día y el pasillo está siempre frío?",
+      "answer": "Esa diferencia térmica provoca que la habitación dilate mucho más que el pasillo. Es uno de los casos donde conviene separar ambas estancias con perfil de dilatación bajo la puerta."
+    },
+    {
+      "question": "¿Debo poner junta de dilatación en la entrada del baño si pongo SPC continuo?",
+      "answer": "Si el SPC no supera los 12 metros totales y el baño tiene buena ventilación, puede ir continuo sellando el perímetro del baño con silicona neutra. Si el piso tiene suelo radiante con circuitos independientes, separa el baño con perfil."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

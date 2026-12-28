@@ -1,0 +1,236 @@
+{
+  "id": 233,
+  "slug": "junquillos-cuarto-bocel-cubre-juntas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Junquillos y Cuarto Bocel para Instalar sin Quitar el Zócalo",
+  "metaDescription": "Cuándo conviene usar molduras cuarto bocel de madera o PVC para cubrir la junta de dilatación cuando mantienes el rodapié cerámico original.",
+  "primaryKeyword": "junquillos cuarto bocel tarima flotante",
+  "secondaryKeywords": [
+    "tapar junta sin quitar rodapie antiguo",
+    "moldura cuarto rodon roble blanco",
+    "junquillo adhesivo parquet"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre junquillos cuarto bocel tarima flotante",
+  "amazonBrandsModels": [
+    "Junquillo Cuarto Bocel PVC Blanco",
+    "Moldura Cuarto Rodón Roble",
+    "Jorgensen Cizalla Multiángulo"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tarima Flotante, SPC y Rodapiés Existentes",
+    "thicknessOrSpec": "Perfil 14×14 mm a 22×22 mm (PVC / Madera / MDF)",
+    "useCase": "Cubrir la junta de dilatación sin arrancar el zócalo cerámico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-25",
+  "publishedAt": "2027-03-25",
+  "updatedAt": "2027-03-25",
+  "readTime": "7 min de lectura",
+  "wordCount": 1340,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los junquillos o molduras de cuarto bocel permiten cubrir la junta perimetral de dilatación (8-10 mm) cuando instalas tarima o vinilo SPC sin arrancar el zócalo cerámico o de mármol original. En baños, cocinas y suelos blancos elige junquillo cuarto bocel de PVC blanco impermeable; para igualar el tono de la tarima, opta por moldura de cuarto rodón en roble o MDF rechapado; y para cortarlos a 45° en un segundo sin sierra eléctrica, añade una cizalla multiángulo como la Jorgensen.",
+  "comparisonTable": {
+    "caption": "Comparativa de soluciones y herramientas para rematar con cuarto bocel",
+    "headers": [
+      "Producto / Tipo",
+      "Material y medida habitual",
+      "Fijación recomendada",
+      "Mejor aplicación en obra"
+    ],
+    "rows": [
+      [
+        "Junquillo Cuarto Bocel PVC Blanco",
+        "PVC macizo / flexible (14×14 a 20×20 mm)",
+        "Autoadhesivo o polímero MS al zócalo",
+        "Zócalos blancos, baños, cocinas y paredes irregulares"
+      ],
+      [
+        "Moldura Cuarto Rodón Roble",
+        "Madera maciza / MDF foil roble (16×16 a 22×22 mm)",
+        "Polímero MS o clavo sin cabeza al zócalo",
+        "Igualar el color de la tarima laminada o parquet"
+      ],
+      [
+        "Jorgensen Cizalla Multiángulo",
+        "Cuchilla SK5 / ángulos 45° a 135°",
+        "Herramienta de corte manual limpio",
+        "Cortar junquillos de PVC o madera blanda sin polvo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Junquillo Cuarto Bocel PVC Blanco",
+      "badge": "Más Práctico en Baños y Cocina",
+      "bestFor": "Tapar la junta perimetral en estancias húmedas o junto a rodapiés lacados blancos",
+      "priceRange": "12 € – 24 € (pack tiras o rollo 5 m)",
+      "keySpecs": [
+        "Sección estándar de 14×14 mm a 20×20 mm (cubre juntas de hasta 12 mm)",
+        "100 % impermeable: no se hincha al fregar ni con salpicaduras de ducha",
+        "Disponible en tiras rígidas o perfil flexible autoadhesivo"
+      ],
+      "pros": [
+        "No requiere lijar ni barnizar; se limpia con cualquier paño húmedo",
+        "La versión con labio flexible o cuerpo semiblando se adapta a paredes curvas",
+        "Se corta limpio con cizalla de mano en dos segundos"
+      ],
+      "cons": [
+        "Los adhesivos preaplicados baratos pueden despegarse en esquinas si hay tensión",
+        "Estética más sencilla que una moldura de madera maciza barnizada"
+      ],
+      "analysis": "El junquillo cuarto bocel de PVC blanco es la solución más rápida y limpia cuando instalas suelo vinílico SPC en una cocina o un baño donde los azulejos llegan hasta abajo o el rodapié cerámico está embutido a ras de pared. Su gran ventaja frente al MDF recubierto es la inmunidad total al agua de fregado: aunque pase la fregona húmeda a diario, nunca se hinchará ni levantará el papel decorativo. Si compras la versión en tiras rígidas sin adhesivo o con cinta fina, conviene reforzar la fijación aplicando puntos de polímero MS transparente o blanco únicamente contra la cara vertical del zócalo antiguo, dejando el suelo flotante libre debajo.",
+      "queryES": "junquillo cuarto bocel PVC blanco autoadhesivo tarima",
+      "queryUS": "PVC quarter round molding white self adhesive"
+    },
+    {
+      "name": "Moldura Cuarto Rodón Roble",
+      "badge": "Acabado Madera Natural",
+      "bestFor": "Salones y dormitorios con zócalo de madera o cerámica oscura donde quieres continuidad visual",
+      "priceRange": "18 € – 32 € (lote 5-10 tiras)",
+      "keySpecs": [
+        "Disponible en madera maciza de roble barnizable o MDF rechapado en roble",
+        "Sección de 16×16 mm a 22×22 mm para cubrir holguras amplias de 10-14 mm",
+        "Largos habituales de 2,00 m a 2,40 m por tira"
+      ],
+      "pros": [
+        "Integra visualmente el borde del suelo con las puertas y jambas de madera",
+        "La versión de madera maciza se puede teñir o barnizar al tono exacto del parquet",
+        "Resiste mejor los golpes de aspiradora y sillas que los perfiles huecos de plástico"
+      ],
+      "cons": [
+        "No debe usarse en baños con charcos frecuentes si es de MDF estándar",
+        "Requiere corte preciso a 45° en esquinas y polímero MS para quedar bien pegado"
+      ],
+      "analysis": "Cuando mantienes un rodapié cerámico antiguo en el salón o un zócalo de madera noble que no quieres arrancar para no picar el yeso, una moldura cuarto rodón de roble ofrece un acabado mucho más elegante y arquitectónico que el plástico. Al tener sección de 18×18 mm o 20×20 mm, cubre cómodamente la junta de dilatación obligatoria de 10 mm incluso en paredes ligeramente torcidas. En madera maciza de roble puedes aplicar el mismo barniz mate que en tu parquet o ajustarlo con cera reparadora en las uniones a 45°. Para montarlo sobre rodapiés cerámicos donde no entran clavos, un cordón fino de adhesivo MS pegado solo al zócalo lo deja fijo en minutos.",
+      "queryES": "moldura cuarto bocel roble tarima",
+      "queryUS": "oak quarter round molding floor trim"
+    },
+    {
+      "name": "Jorgensen Cizalla Multiángulo",
+      "badge": "Corte Rápido 45°",
+      "bestFor": "Cortar decenas de junquillos y cuarto boceles a 45° sin sacar la ingletadora",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Yunque graduado con topes de 45°, 60°, 75°, 90°, 105°, 120° y 135°",
+        "Cuchilla afilada de acero SK5 reemplazable",
+        "Mango ergonómico antideslizante con cierre de seguridad"
+      ],
+      "pros": [
+        "Corta junquillos de PVC, goma y madera blanda en un segundo sin serrín ni ruido",
+        "Los topes angulares evitan tener que medir cada esquina interior y exterior",
+        "Cabe en el bolsillo para ir cortando de rodillas habitación por habitación"
+      ],
+      "cons": [
+        "No sirve para maderas muy duras gruesas ni perfiles de aluminio",
+        "En molduras de más de 22 mm de altura conviene hacer dos mordidas suaves"
+      ],
+      "analysis": "Cortar cuarto boceles de 15 mm con una sierra ingletadora grande resulta incómodo y peligroso porque el disco tiende a salir disparando piezas tan pequeñas. La cizalla multiángulo Jorgensen convierte esa tarea en un trabajo silencioso y rapidísimo: apoyas el junquillo contra el tope a 45°, aprietas la palanca y obtienes un inglete limpio sin rebabas. Es especialmente útil en pasillos con muchos marcos de puerta donde tienes que hacer cuatro o cinco remates seguidos con ángulo exterior e interior. Además, incluye cuchillas de repuesto fáciles de cambiar cuando pierden filo tras cortar PVC o madera.",
+      "queryES": "Jorgensen cizalla multiangulo molduras",
+      "queryUS": "Jorgensen miter shears trim cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-usar-junquillo",
+      "heading": "Cuándo tiene sentido poner junquillo en vez de cambiar el rodapié",
+      "level": 2,
+      "paragraphs": [
+        "Cambiar todo el rodapié siempre ofrece un resultado más limpio y moderno que añadir un junquillo por delante. Sin embargo, hay tres situaciones reales en obra donde mantener el zócalo existente y rematar con cuarto bocel es la decisión más inteligente:",
+        "En primer lugar, pisos con rodapié cerámico embutido a ras de pared, donde arrancarlo con cincel arranca también el yeso y obliga a lucir y pintar toda la casa. En segundo lugar, viviendas de alquiler o reformas exprés sobre suelos antiguos donde el presupuesto y el tiempo son limitados. Y por último, alrededor de armarios empotrados o muebles de cocina fijos donde no existe rodapié desmontable."
+      ],
+      "bullets": [
+        "Rodapié cerámico empotrado: ahorras albañilería y pintura perimetral.",
+        "Zócalo de muebles de cocina o armarios fijos: permite dejar junta de dilatación oculta.",
+        "Paredes con papel pintado delicado que se rasgaría al despegar el rodapié viejo."
+      ],
+      "callout": {
+        "label": "Regla de oro de instalación",
+        "text": "Pega o clava el junquillo SIEMPRE contra la cara vertical del rodapié antiguo o mueble, NUNCA contra las lamas del suelo flotante. Si lo pegas al suelo, al dilatar arrancará el junquillo o bloqueará la tarima."
+      }
+    },
+    {
+      "id": "medida-cuarto-bocel-segun-junta",
+      "heading": "Qué medida de cuarto bocel necesitas (14 mm vs 20 mm)",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los fallos más comunes al pedir molduras en Amazon es comprar un junquillo demasiado estrecho de 10 o 12 mm. Si dejaste una junta perimetral reglamentaria de 8 a 10 mm y la pared tiene un ligero desplome de 2-3 mm, un junquillo de 12 mm dejará rendijas abiertas al solapar.",
+        "Para ir sobre seguro en tarima laminada o SPC, elige siempre perfiles de al menos 15×15 mm o 18×20 mm de base. Así cubres los 10 mm de cámara de dilatación y te quedan 5 a 8 mm de apoyo limpio sobre la cara vista de la lama."
+      ],
+      "table": {
+        "caption": "Guía de tamaño de cuarto bocel según la junta dejada",
+        "headers": [
+          "Junta de dilatación perimetral",
+          "Medida mínima recomendada del junquillo",
+          "Margen de solape seguro sobre la lama"
+        ],
+        "rows": [
+          [
+            "5 – 6 mm (baños / habitaciones pequeñas SPC)",
+            "14 × 14 mm",
+            "8 – 9 mm"
+          ],
+          [
+            "8 – 10 mm (estándar laminado y salones)",
+            "18 × 18 mm o 20 × 20 mm",
+            "8 – 10 mm"
+          ],
+          [
+            "12 – 14 mm (paredes muy torcidas o paños grandes)",
+            "22 × 22 mm",
+            "8 – 10 mm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-pegar-sin-manchar",
+      "heading": "Cómo fijar el junquillo sobre rodapié cerámico sin clavos",
+      "level": 2,
+      "paragraphs": [
+        "Sobre un zócalo de madera puedes usar puntas sin cabeza o adhesivo, pero sobre un rodapié de gres o mármol no puedes clavar. Tampoco conviene fiarse únicamente de la cinta de doble cara que traen algunos junquillos económicos, porque el polvo residual y los cambios de humedad terminan despegándola en pocos meses.",
+        "Limpia primero el rodapié cerámico con alcohol o desengrasante, aplica un cordón fino en zigzag de polímero MS (como Pattex SP101) en la cara vertical trasera del junquillo —dejando libre la cara inferior que apoya en el suelo— y presiona firmemente con cinta de carrocero sujetando cada tramo durante un par de horas hasta que cure."
+      ]
+    },
+    {
+      "id": "remate-junto-a-puertas",
+      "heading": "Cómo rematar el cuarto bocel cuando llega al marco de una puerta",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el junquillo recorre la pared y choca contra el tapajuntas de una puerta, cortarlo recto a 90° deja un canto feo y muy expuesto a golpes de escoba. El acabado profesional consiste en hacer un pequeño corte de retorno a 45° hacia la pared (o un bisel inclinado a 45° hacia abajo) para que la moldura muera de forma suave y elegante antes del marco."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Resumen para elegir tu junquillo y herramienta de corte",
+    "paragraphs": [
+      "Si rematas sobre zócalos blancos o en zonas húmedas, el junquillo cuarto bocel de PVC blanco es imbatible por limpieza e impermeabilidad.",
+      "Si buscas calidez y continuidad con un suelo de madera natural o laminado roble, apuesta por moldura cuarto rodón de roble combinada con una cizalla multiángulo Jorgensen para hacer los ingletes sin polvo."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner junquillo cuarto bocel sobre tarima nueva si el rodapié viejo es muy fino?",
+      "answer": "Sí, pero asegúrate de que la cara vertical del junquillo pegue contra el rodapié antiguo o contra la pared, nunca contra la lama. Si el rodapié antiguo es más bajo que el junquillo, rellena la parte superior con masilla pintable."
+    },
+    {
+      "question": "¿Los junquillos autoadhesivos flexibles aguantan bien en las esquinas?",
+      "answer": "En esquinas exteriores de 90° los junquillos flexibles en rollo tienden a tirar hacia fuera con el tiempo. Para un resultado duradero, es mejor cortar el inglete a 45° y reforzar las esquinas con una gota de adhesivo polímero MS."
+    },
+    {
+      "question": "¿Qué diferencia hay entre junquillo cuarto bocel y perfil en L?",
+      "answer": "El cuarto bocel tiene cara curva convexa y sirve para cubrir la transición suelo-pared/rodapié. El perfil en L tiene ángulo recto y se usa para rematar bordes vistos contra ventanales, escalones o guías correderas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": 39,
+  "slug": "como-cortar-marcos-puertas-ras-instalar-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Cómo Cortar Marcos y Jambas de Puertas a Ras para Tarima",
+  "metaDescription": "Método profesional usando una lama sobrante y la base aislante como guía de altura para recortar jambas sin huecos visibles alrededor de puertas.",
+  "primaryKeyword": "como cortar marcos puertas para tarima",
+  "secondaryKeywords": [
+    "rebajar jambas a ras de suelo",
+    "truco tabla muestra multiherramienta",
+    "instalar suelo debajo marco"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como cortar marcos puertas para tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado, SPC y Parquet",
+    "thicknessOrSpec": "Altura lama + base + 1 mm",
+    "useCase": "Remate limpio bajo jambas"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cortar marcos y jambas de puertas a ras sin dejar huecos antiestéticos ni silicona vista, coloca un retal del suelo nuevo encima de un trozo de tu base aislante pegado al marco y úsalo como guía plana para apoyar la hoja de una multiherramienta oscilante o serrucho de costilla. Así obtienes la altura exacta más 1 mm de holgura para deslizar la lama por debajo manteniendo la junta de dilatación oculta.",
+  "comparisonTable": {
+    "caption": "Herramientas para rebajar marcos y jambas según el material y presupuesto",
+    "headers": [
+      "Herramienta",
+      "Precisión de corte",
+      "Tiempo por puerta",
+      "Material del marco",
+      "Ventaja principal"
+    ],
+    "rows": [
+      [
+        "Multiherramienta oscilante (hoja bimetálica)",
+        "Muy alta (+/- 0,5 mm)",
+        "3 – 5 minutos",
+        "Madera, MDF, PVC y aluminio",
+        "Corte rápido al ras sin vibración peligrosa"
+      ],
+      [
+        "Serrucho japonés o de costilla flexible",
+        "Alta (requiere pulso)",
+        "10 – 15 minutos",
+        "Madera maciza y MDF",
+        "Económico, silencioso y sin polvo fino"
+      ],
+      [
+        "Fresadora de jambas profesional",
+        "Máxima (tope micrométrico)",
+        "1 – 2 minutos",
+        "Madera y MDF",
+        "Ideal para instaladores con más de 15 puertas"
+      ],
+      [
+        "Sierra de calar (NO recomendada)",
+        "Nula en esquinas",
+        "Inviable",
+        "Riesgo de dañar el marco",
+        "El patín impide cortar a ras del suelo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch PMF 220 CE Multiherramienta Oscilante",
+      "badge": "Herramienta Esencial",
+      "bestFor": "Rebajar jambas y tapajuntas de puertas a ras con precisión milimétrica sin astillar la pintura",
+      "priceRange": "85 € – 115 €",
+      "keySpecs": [
+        "Motor de 220 W con control electrónico constante y velocidad variable",
+        "Sistema de anclaje Starlock compatible con hojas de corte por inmersión",
+        "Tope de profundidad de 4 posiciones incluido para controlar el corte"
+      ],
+      "pros": [
+        "Permite apoyar la hoja directamente sobre la lama de muestra sin marcar la cara vista",
+        "Corta también clavos ocultos o grapas del marco si montas hoja bimetálica"
+      ],
+      "cons": [
+        "Genera ruido agudo y algo de serrín fino en interiores",
+        "Las hojas Starlock originales son más caras que las universales"
+      ],
+      "analysis": "Cortar los marcos de las puertas a mano con un serrucho en un piso con ocho o diez pasos de puerta resulta agotador y fácil de torcer hacia arriba. La multiherramienta oscilante Bosch PMF 220 CE resuelve este punto crítico en pocos minutos: su movimiento oscilante de pequeño ángulo no da tirones, permite entrar recto bajo el galce de la puerta y, equipada con una hoja bimetálica de dientes finos para madera y metal, atraviesa tanto el tapajuntas de MDF lacado como posibles puntas metálicas ocultas.",
+      "queryES": "Bosch PMF 220 CE multiherramienta oscilante",
+      "queryUS": "Bosch oscillating multi-tool Starlock"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-cortar-jambas-en-lugar-de-bordearlas",
+      "heading": "Por qué cortar las jambas es obligatorio para un acabado profesional",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un principiante instala tarima flotante y rodea el marco de la puerta recortando la lama con la forma exacta de la moldura, se encuentra con dos problemas inmediatos: es casi imposible dejar una junta de dilatación perimetral uniforme de 8–10 mm alrededor de las curvas del tapajuntas, y cualquier relleno con masilla o silicona acaba agrietándose con el movimiento estacional del suelo.",
+        "Al rebajar la parte inferior de la jamba y el tapajuntas, la lama nueva se desliza entre 10 y 15 mm por debajo de la madera. De este modo el corte de la tarima queda completamente oculto, se respeta el espacio libre de dilatación contra el tabique interior y el encuentro visual parece obra de carpintería original."
+      ]
+    },
+    {
+      "id": "metodo-lama-muestra-y-base-aislante-paso-a-paso",
+      "heading": "El truco de la lama de muestra y la base aislante paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Nunca midas la altura con metro y lápiz para cortar a ojo, porque un error de 2 mm deja la jamba flotando en el aire o impide entrar la tabla. En su lugar, prepara un pequeño bloque guía con un retal de tu tarima (por ejemplo, 8 mm de laminado o 5 mm de SPC) colocado boca abajo —para no rayar la cara decorativa— sobre un recorte de la base aislante que vayas a instalar (2 a 5 mm).",
+        "Apoya ese conjunto directamente contra el marco en el suelo y coloca la hoja plana de la multiherramienta oscilante descansando encima de la muestra. La propia espesor de la hoja (aproximadamente 0,8 a 1 mm) añade automáticamente la holgura justa para que el suelo nuevo entre suave sin rozar ni quedar suelto."
+      ],
+      "bullets": [
+        "Coloca la muestra con la cara decorativa hacia abajo o protegida con cinta de carrocero.",
+        "Si vas a instalar SPC con base IXPE integrada, usa un retal del propio SPC sin añadir manta extra.",
+        "Haz primero un corte superficial de guía en el lacado blanco para evitar astillamientos.",
+        "Avanza despacio hacia el fondo del marco hasta atravesar toda la profundidad de la jamba."
+      ]
+    },
+    {
+      "id": "como-deslizar-la-lama-y-cerrar-el-clic-bajo-el-marco",
+      "heading": "Cómo encajar la lama bajo el marco si no puedes levantarla en ángulo",
+      "level": 2,
+      "paragraphs": [
+        "En muchos sistemas clic (especialmente los de enganche angular 2G o 5G), necesitas inclinar la tabla unos 20–30 grados para encajar la lengüeta en la fila anterior. Debajo de una jamba recién cortada no tendrás espacio vertical para levantar la lama en ese ángulo.",
+        "La solución técnica consiste en rebajar ligeramente el labio inferior del canal hembra de la fila previa (o de la pieza que entra bajo el marco) con un formón afilado o cúter resistente, aplicar un cordón fino de cola blanca D3 para madera (o adhesivo específico en SPC) sobre la lengüeta, deslizar la lama en horizontal por debajo de la jamba y cerrarla golpeando suavemente con el taco de montaje o la palanca tiralamas."
+      ],
+      "callout": {
+        "label": "Precaución con la hoja de la puerta",
+        "text": "Recuerda que al subir la cota del suelo entre 6 y 13 mm según el espesor elegido, la hoja de la puerta puede rozar al abrir. Comprueba antes si basta con ajustar los pernios (bisagras) o si deberás cepillar la base de la puerta."
+      }
+    },
+    {
+      "id": "que-hacer-con-marcos-metalicos-o-piedra",
+      "heading": "Qué hacer si los marcos son metálicos, de aluminio o piedra",
+      "level": 2,
+      "paragraphs": [
+        "En viviendas con premarcos metálicos, puertas blindadas de entrada o cercos de aluminio que no se pueden serrar con facilidad, no intentes forzar una hoja de madera. Si el marco es de aluminio o chapa fina, puedes rebajarlo con una hoja bimetálica o de carburo específica en la multiherramienta, aunque requiere paciencia.",
+        "Cuando se trata de piedra, mármol o un cerco de acero grueso de puerta acorazada, la alternativa limpia es contornear la lama dejando exactamente 5 a 8 mm de junta de dilatación y sellar ese perímetro milimétrico con una masilla acrílica o polímero MS flexible del mismo tono que el suelo o el marco."
+      ]
+    },
+    {
+      "id": "calculo-previo-de-altura-total-y-desperdicio",
+      "heading": "Cómo calcular la altura libre y el material necesario en pasos de puerta",
+      "level": 2,
+      "paragraphs": [
+        "Antes de cortar ninguna jamba, verifica la altura total del nuevo pavimento sumando el espesor de la lama y el de la base aislante bajo carga. En laminado estándar de 8 mm con base XPS de 3 mm subirás 11 mm; en un SPC de 5 mm con base integrada subirás solo 5 mm.",
+        "Asimismo, los recortes en forma de U o L que rodean los pasos de puerta generan más desperdicio que las filas rectas de un salón. Tenlo en cuenta al calcular tus cajas finales en la Calculadora de MiTarima.top añadiendo un 10 % de merma estándar."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué preparar antes de rebajar el primer marco",
+    "paragraphs": [
+      "Reúne una multiherramienta oscilante con hoja bimetálica nueva, un formón estrecho de 12–16 mm para retirar las astillas traseras que queden dentro del corte y cinta de carrocero para proteger la laca blanca del tapajuntas.",
+      "Prueba siempre en una puerta secundaria o interior de armario para coger el tacto a la herramienta antes de pasar a los marcos principales del salón."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede cortar el marco de la puerta con un serrucho manual en vez de multiherramienta?",
+      "answer": "Sí, usando un serrucho japonés flexible o un serrucho de costilla apoyado sobre la lama de muestra. Tardarás unos 10–15 minutos por puerta en lugar de 3, pero el acabado es igual de limpio y sin ruido."
+    },
+    {
+      "question": "¿Cuánto espacio libre debe quedar debajo de la jamba?",
+      "answer": "Justo el espesor de la lama más la base aislante y entre 0,5 y 1 mm de holgura para que la tabla entre sin forzar y pueda dilatar libremente sin quedar atrapada."
+    },
+    {
+      "question": "¿Qué hago si corté demasiado alto y queda un hueco sobre la tarima?",
+      "answer": "Si la holgura supera los 2–3 mm y resulta visible, puedes rellenar el hueco discretamente con masilla acrílica pintable del color del marco o con silicona neutra del tono de la madera."
+    },
+    {
+      "question": "¿Hay que cortar también el marco si instalo suelo vinílico autoadhesivo fino?",
+      "answer": "En vinílicos autoadhesivos de 2 mm no suele ser imprescindible, aunque rebajar el marco ofrece un remate más limpio; en SPC clic de 4 a 6 mm sí es muy recomendable cortarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

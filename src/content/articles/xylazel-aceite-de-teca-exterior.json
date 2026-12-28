@@ -1,0 +1,242 @@
+{
+  "id": 151,
+  "slug": "xylazel-aceite-de-teca-exterior",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tarima-exterior-deck",
+  "title": "Xylazel Aceite de Teca con Filtro UV: Análisis para Tarimas",
+  "metaDescription": "Prueba del aceite de teca Xylazel en maderas tropicales y mobiliario de jardín: rendimiento m²/L, tiempos de secado y frecuencia de reaplicación.",
+  "primaryKeyword": "xylazel aceite de teca opiniones",
+  "secondaryKeywords": [
+    "aceite teca incoloro miel filtro uv",
+    "nutrir tarima acacia ipe",
+    "xylazel exterior madera"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre xylazel aceite de teca opiniones",
+  "amazonBrandsModels": [
+    "Xylazel Aceite de Teca",
+    "Bona Decking Oil",
+    "Bondex Aceite Teca"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tarimas exteriores de Acacia, Teca, Ipé y Baldosas clic",
+    "thicknessOrSpec": "Filtro UV · Poro abierto · Rendimiento 10–15 m²/L",
+    "useCase": "Protección anual contra sol, lluvia y agrisado en terrazas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-12",
+  "publishedAt": "2027-02-12",
+  "updatedAt": "2027-02-12",
+  "readTime": "7 min de lectura",
+  "wordCount": 1320,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Xylazel Aceite de Teca con filtro UV es la opción más equilibrada y fácil de aplicar para mantener tarimas de madera exterior (acacia, ipé, teca o pino) y mobiliario de jardín en España. Penetra en la fibra a poro abierto sin formar película ni desconcharse, ofrece un rendimiento real de 10 a 14 m² por litro y permite elegir entre acabado incoloro o miel/teca para reavivar maderas apagadas. Frente al Bona Decking Oil, cuesta menos por litro aunque exige reaplicación anual en terrazas muy soleadas.",
+  "comparisonTable": {
+    "caption": "Xylazel Aceite de Teca frente a sus competidores directos para tarima exterior en Amazon",
+    "headers": [
+      "Producto",
+      "Base",
+      "Filtro UV",
+      "Rendimiento real",
+      "Tiempo secado al tacto",
+      "Precio orientativo / L"
+    ],
+    "rows": [
+      [
+        "Xylazel Aceite de Teca",
+        "Aceites y resinas al disolvente",
+        "Sí (versiones incoloro y tono teca/miel)",
+        "10 – 14 m² / L",
+        "4 horas (24 h pisado)",
+        "13 € – 19 € / L"
+      ],
+      [
+        "Bona Decking Oil",
+        "Aceite vegetal modificado",
+        "Alto filtro UV integrado",
+        "14 – 20 m² / L",
+        "12 – 24 horas",
+        "26 € – 34 € / L"
+      ],
+      [
+        "Bondex Aceite de Teca",
+        "Aceites naturales + ceras",
+        "Sí (protección solar media)",
+        "10 – 12 m² / L",
+        "4 – 6 horas",
+        "15 € – 22 € / L"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xylazel Aceite de Teca Exterior con Filtro UV",
+      "badge": "Más vendido y versátil",
+      "bestFor": "Tarimas de acacia, baldosas clic de madera, pérgolas y muebles de jardín",
+      "priceRange": "15 € (750 ml) – 65 € (5 L)",
+      "keySpecs": [
+        "Mezcla de aceites naturales y resinas hidrofugantes con aditivos protectores UV",
+        "Disponible en formatos de 750 ml, 2,5 L y garrafa de 5 L (incoloro, miel y teca)",
+        "Nutre la madera en profundidad sin crear capa plástica superficial"
+      ],
+      "pros": [
+        "Muy fácil de extender con brocha, rodillo de pelo corto o trapo",
+        "Mantenimiento futuro sin lijados agresivos: limpiar, secar y dar una mano",
+        "Excelente relación coste por metro cuadrado en formato garrafa de 5 litros"
+      ],
+      "cons": [
+        "Olor intenso a disolvente durante la aplicación y las primeras 12 horas",
+        "En terrazas orientadas al sur sin sombra, la variante incolora requiere repaso anual"
+      ],
+      "analysis": "Xylazel lleva décadas siendo el referente doméstico en protección de madera en España, y su Aceite de Teca cumple con exactitud lo que necesita una tarima exterior o un lote de baldosas de acacia de 30x30 cm: nutrir la fibra reseca por el sol de verano y repeler el agua de lluvia sin sellar el poro. A diferencia de los lasures con mucho cuerpo o los barnices sintéticos, este aceite no forma película; por tanto, nunca se levanta en escamas ni te obliga a acuchillar la terraza a los tres años. Su viscosidad fluida penetra bien en maderas densas como el ipé o la teca y satura rápido el pino tratado. El punto clave para obtener un acabado mate sedoso y profesional es no pasarse con la carga y retirar el exceso que no haya absorbido la madera tras 20 minutos.",
+      "queryES": "xylazel aceite de teca",
+      "queryUS": "teak oil exterior deck wood sealer"
+    },
+    {
+      "name": "Bona Decking Oil (Aceite Exterior Profesional)",
+      "badge": "Máxima durabilidad UV",
+      "bestFor": "Grandes tarimas de ipé, cumarú o teca expuestas a sol extremo y piscinas",
+      "priceRange": "65 € – 85 € (2,5 L)",
+      "keySpecs": [
+        "Aceite vegetal concentrado de muy bajo contenido en COV (casi sin olor)",
+        "Rendimiento superior de hasta 20 m² por litro en maderas tropicales densas",
+        "Resistencia reforzada frente a agua clorada y salina"
+      ],
+      "pros": [
+        "Mayor rendimiento por litro, reduciendo el número de botes necesarios en terrazas grandes",
+        "Prácticamente sin olor molesto al aplicarlo junto a ventanales abiertos"
+      ],
+      "cons": [
+        "Precio por envase bastante más alto que Xylazel",
+        "Tiempo de curado completo más lento si hay humedad nocturna"
+      ],
+      "analysis": "Bona traslada su experiencia en parquet interior al exterior con un aceite muy concentrado. En terrazas de más de 40 m² junto a piscina, su mayor rendimiento por litro y resistencia química frente al cloro compensan parte de la diferencia de precio inicial, aunque para terrazas medianas de 15–25 m² o baldosas clic de acacia el Xylazel sigue siendo más económico.",
+      "queryES": "bona decking oil 2.5l",
+      "queryUS": "bona decking oil outdoor wood"
+    },
+    {
+      "name": "Bondex Aceite de Teca Exterior",
+      "badge": "Alternativa sólida",
+      "bestFor": "Mantenimiento de tarimas de madera blanda, celosías y mobiliario",
+      "priceRange": "16 € – 24 € (750 ml)",
+      "keySpecs": [
+        "Formulación con ceras naturales y filtros solares UV",
+        "Buena hidrorepelencia inmediata frente a lloviznas",
+        "Disponible en tono teca e incoloro"
+      ],
+      "pros": [
+        "Acabado muy cálido que realza la veta en maderas claras como pino o eucalipto",
+        "Fácil localización en tiendas físicas y Amazon"
+      ],
+      "cons": [
+        "Algo más espeso en días fríos, requiere extender bien para evitar brillos"
+      ],
+      "analysis": "Bondex ofrece un comportamiento muy cercano al de Xylazel, con un punto extra de cera superficial que aporta un efecto gota muy vistoso recién aplicado. No obstante, en tarimas pisables esa cera tiende a desgastarse antes en zonas de paso que la resina penetrante de Xylazel.",
+      "queryES": "bondex aceite de teca",
+      "queryUS": "outdoor teak oil uv protection"
+    }
+  ],
+  "sections": [
+    {
+      "id": "incoloro-miel-o-teca-que-tono-elegir",
+      "heading": "Incoloro, miel o tono teca: qué acabado elegir según tu madera",
+      "level": 2,
+      "paragraphs": [
+        "Xylazel comercializa este aceite en tres acabados principales: incoloro, miel y teca. Aunque muchos usuarios compran el incoloro por miedo a oscurecer su terraza, en exteriores conviene conocer un principio físico básico: el pigmento es la mejor barrera contra el sol.",
+        "El aceite incoloro realza el color natural de la madera recién mojada, pero en terrazas descubiertas sin pérgola los rayos UV degradan la protección en 8 a 10 meses. Las versiones con pigmento ligero (miel para maderas claras como acacia o pino, y teca para ipé o maderas rojizas) filtran mucha más radiación solar y mantienen el tono uniforme entre 12 y 18 meses."
+      ],
+      "bullets": [
+        "Tono Incoloro: ideal bajo porches cubiertos o cuando no quieres alterar nada el color original.",
+        "Tono Miel: perfecto para baldosas clic de acacia o eucalipto algo lavadas por el sol.",
+        "Tono Teca: recomendado para maderas oscuras (ipé, cumarú) o tarimas envejecidas que han perdido saturación."
+      ],
+      "callout": {
+        "label": "Consejo de aplicación",
+        "text": "Si usas la versión pigmentada (miel o teca), agita y remueve la lata cada 15 minutos con un listón hasta el fondo para que el color no quede más oscuro al final de la terraza."
+      }
+    },
+    {
+      "id": "rendimiento-real-m2-por-litro",
+      "heading": "Rendimiento real en m²/L y cálculo de envases para tu terraza",
+      "level": 2,
+      "paragraphs": [
+        "La ficha técnica indica un rendimiento aproximado de 10 a 15 m² por litro y mano, pero la realidad en obra depende por completo de la sequedad y especie de tu tarima. Una madera tropical muy densa como el ipé apenas absorbe producto y puede rendir 15 m²/L, mientras que unas baldosas de acacia resecas tras dos años sin aceite pueden consumir 1 litro cada 8 o 9 m² en la primera mano.",
+        "Para una terraza de 20 m² aplicando dos manos finas la primera vez, necesitarás unos 3 a 3,5 litros en total. En ese caso, comprar directamente la garrafa de 5 litros sale mucho más barato por litro que juntar cuatro botes de 750 ml, y te sobra producto para el repaso del año siguiente."
+      ],
+      "table": {
+        "caption": "Envase recomendado de Xylazel Aceite de Teca según superficie de tarima",
+        "headers": [
+          "Superficie de terraza",
+          "Litros estimados (2 manos)",
+          "Formato óptimo a comprar"
+        ],
+        "rows": [
+          [
+            "Hasta 5 m² (Balcón pequeño)",
+            "0,7 – 1,0 L",
+            "1 bote de 750 ml (o 2 si está muy seca)"
+          ],
+          [
+            "10 – 18 m² (Terraza media)",
+            "2,0 – 3,0 L",
+            "1 envase de 2,5 L"
+          ],
+          [
+            "20 – 35 m² (Porche / Deck jardín)",
+            "3,5 – 5,0 L",
+            "1 garrafa de 5 L"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-previa-tiempos-secado",
+      "heading": "Tiempos de secado, limpieza previa y retirada de exceso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir la lata, la madera debe estar limpia de polvo, verdín y restos de grasa, y completamente seca (48 horas después de lavar). Aplica con brocha ancha o paletina de pelo sintético/mixto siguiendo la veta, cubriendo tres o cuatro tablas de largo completo cada vez para no dejar empalmes marcados.",
+        "Pasados 15 a 20 minutos, pasa un trapo limpio de algodón para retirar cualquier charquito que no haya absorbido la madera. Al tacto seca en unas 4 horas a 20 °C, pero conviene esperar 12 a 24 horas antes de dar una segunda mano si la madera sigue sedienta, y 24 horas antes de pisar con calzado."
+      ]
+    },
+    {
+      "id": "cuando-no-usarlo",
+      "heading": "Dónde NO debes aplicar Xylazel Aceite de Teca",
+      "level": 2,
+      "paragraphs": [
+        "No apliques aceite de teca sobre tarimas de composite WPC (mezcla de fibra de madera y plástico): el composite no tiene poro abierto que absorba el aceite, por lo que el producto quedará pegajoso en la superficie atrapando suciedad.",
+        "Tampoco sirve para maderas barnizadas previamente con barniz marino o lasur filmógeno cerrado, salvo que lijes primero hasta dejar la madera totalmente al desnudo. Y evita usarlo en suelos interiores de parquet doméstico donde existen aceites de curado específico con menor olor y mayor resistencia a la abrasión por calzado."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist rápido antes de comprar Xylazel Aceite de Teca",
+    "paragraphs": [
+      "Mide tu terraza o cuenta las baldosas de 30x30 cm (11 baldosas equivalen a 1 m²) antes de elegir entre el bote de 750 ml, 2,5 L o 5 L; el ahorro por litro de la garrafa de 5 L supera el 35 %.",
+      "Añade a la cesta un paquete de trapos de algodón sin pelusa y una brocha ancha de 70–100 mm con mango roscable a palo de escoba si no quieres pasar dos horas agachado repasando toda la superficie."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Xylazel Aceite de Teca sirve para tarima de composite WPC?",
+      "answer": "No. El composite WPC no absorbe aceites; solo requiere limpieza con agua, jabón neutro y cepillo suave."
+    },
+    {
+      "question": "¿Se puede aplicar en días de mucho calor en verano?",
+      "answer": "Evita aplicarlo a pleno sol con la madera caliente (más de 30 °C), porque el disolvente se evapora demasiado rápido antes de que el aceite penetre en la veta. Hazlo a primera hora de la mañana o al atardecer."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que volver a dar aceite en una tarima exterior?",
+      "answer": "En zonas con sol directo todo el día y lluvia, conviene dar una mano de mantenimiento cada 12 meses (normalmente al empezar la primavera). Bajo porche cubierto puede aguantar 2 años sin problemas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

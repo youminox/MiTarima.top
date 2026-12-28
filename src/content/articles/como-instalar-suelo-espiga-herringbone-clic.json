@@ -1,0 +1,179 @@
+{
+  "id": 94,
+  "slug": "como-instalar-suelo-espiga-herringbone-clic",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cómo Instalar Suelo Laminado o SPC en Espiga (Herringbone)",
+  "metaDescription": "Técnica profesional de eje maestro, lamas A/B y bloques triangulares de arranque para que las puntas de la espiga queden rectas de pared a pared.",
+  "primaryKeyword": "como instalar suelo en espiga clic",
+  "secondaryKeywords": [
+    "replanteo eje central espiga a b",
+    "triangulos arranque herringbone",
+    "trucos tarima espiga"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como instalar suelo en espiga clic con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado espiga y SPC Herringbone A/B",
+    "thicknessOrSpec": "Eje central 45° · Merma 15–18 %",
+    "useCase": "Replanteo y montaje simétrico"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar un suelo en espiga (Herringbone) clic sin que se tuerza, nunca empieces desde una pared lateral. Traza un eje maestro centrado con tiralíneas o láser paralelo a la dirección principal de la luz, arma en el suelo una pirámide de arranque de 3 o 4 filas uniendo lamas izquierdas (A) y derechas (B) en bloque, alinea exactamente sus puntas con el eje central y recorta los triángulos perimetrales al llegar a la pared inicial.",
+  "comparisonTable": {
+    "caption": "Diferencias clave entre instalación lineal clásica e instalación en espiga (Herringbone)",
+    "headers": [
+      "Parámetro técnico",
+      "Colocación lineal estándar (0°)",
+      "Colocación en espiga (Herringbone 45°)",
+      "Impacto en obra"
+    ],
+    "rows": [
+      [
+        "Tipo de lamas",
+        "Todas idénticas (1 solo perfil)",
+        "Lamas A (izquierda) y B (derecha), o clic 4 lados",
+        "Debes alternar A y B en orden exacto"
+      ],
+      [
+        "Desperdicio / Merma",
+        "7 % – 10 %",
+        "15 % – 18 %",
+        "Puntas triangulares de remate no siempre reutilizables"
+      ],
+      [
+        "Punto de arranque",
+        "Esquina izquierda de la pared más larga",
+        "Eje central maestro (pirámide flotante)",
+        "Evita que un error de 1° desvíe el dibujo 8 cm al final"
+      ],
+      [
+        "Exigencia de planimetría",
+        "≤ 3 mm en regla de 2 metros",
+        "≤ 2 mm en regla de 2 metros",
+        "Muchas juntas cortas en V sufren si hay baches"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000",
+      "badge": "Kit Montaje Esencial",
+      "bestFor": "Ajustar las juntas en ángulo y rematar los triángulos perimetrales de espiga sin dañar las pestañas clic",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "Taco de golpeo perfilado para no aplastar el macho/hembra",
+        "Palanca de acero tiralamas para cerrar últimas piezas junto a pared",
+        "30 cuñas separadoras dobles para mantener junta de dilatación de 8–10 mm"
+      ],
+      "pros": [
+        "Imprescindible para cerrar las piezas triangulares finales contra el muro",
+        "Evita marcar los cantos biselados de las lamas cortas de espiga"
+      ],
+      "cons": [
+        "No incluye mazo de goma (necesitarás un mazo blanco de ~500 g aparte)",
+        "En pasillos muy largos conviene añadir un segundo juego de cuñas"
+      ],
+      "analysis": "En un suelo en espiga multiplicas por tres el número de uniones cortas frente a una tarima convencional. El kit Wolfcraft 6931000 aporta el taco de golpeo y la barra tiralamas necesarios para asentar cada punta A/B sin machacar las pestañas, además de las cuñas que fijan la holgura de dilatación una vez llevas la pirámide montada hasta la pared de arranque.",
+      "queryES": "Wolfcraft 6931000 kit instalacion tarima",
+      "queryUS": "Wolfcraft flooring installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "lamas-a-y-b-o-sistema-unidireccional",
+      "heading": "Lamas A y B: cómo distinguirlas y por qué no debes mezclar cajas al azar",
+      "level": 2,
+      "paragraphs": [
+        "En la mayoría de suelos laminados y vinílicos SPC en espiga tradicionales, los paquetes vienen separados o marcados en el reverso como lamas A (izquierda) y lamas B (derecha). Cada tipo tiene las pestañas macho y hembra fresadas en espejo para poder encontrarse a 90° formando el ángulo característico de la V.",
+        "Algunos fabricantes modernos han desarrollado sistemas de clic simétrico en los cuatro lados (como Unizip o similares) donde todas las lamas son iguales, lo que simplifica mucho los pedidos. Si tu suelo usa el sistema clásico A/B, asegúrate al recibir el palé de contar exactamente el mismo número de cajas A que de cajas B, y ten siempre dos pilas separadas a izquierda y derecha mientras trabajas."
+      ],
+      "bullets": [
+        "Calcula siempre entre un 15 % y un 18 % de merma real: en espiga las puntas cortadas a 45° rara vez sirven para el lado opuesto salvo en lamas simétricas.",
+        "Verifica la planimetría del subsuelo con regla de 2 metros: en espiga el límite máximo tolerable es de 2 mm de desnivel."
+      ]
+    },
+    {
+      "id": "trazado-eje-maestro-y-piramide-arranque",
+      "heading": "El secreto del eje maestro: trazar el centro y montar la pirámide de arranque",
+      "level": 2,
+      "paragraphs": [
+        "Las paredes de casi ninguna vivienda están perfectamente escuadradas a 90°. Si empiezas una espiga pegado a una pared lateral que está desviada 1,5 cm en 4 metros, al llegar al otro extremo del salón las puntas de la espiga se verán visiblemente torcidas respecto al pasillo o al ventanal.",
+        "Mide el ancho de la estancia y marca la línea central exacta (eje maestro) paralela a la pared principal o al eje visual de la entrada, usando un nivel láser o un cordel tiralíneas sobre la base aislante. Si el centro exacto dejara unos triángulos minúsculos de menos de 5 cm en las paredes laterales, desplaza el eje paralelo unos centímetros hasta lograr remates equilibrados a ambos lados. A continuación, ensambla en seco un bloque triangular (pirámide) de 3 o 4 filas alternando A y B, y coloca exactamente las puntas centrales de las «V» sobre tu línea láser. Muchos instaladores fijan temporalmente dos trozos de cinta de doble cara bajo un tablón guía recto atornillado/lastrado para que la pirámide no resbale mientras cierra las primeras filas."
+      ],
+      "callout": {
+        "label": "Usa la Calculadora de MiTarima.top",
+        "text": "Antes de encargar un suelo en espiga, introduce tus metros cuadrados en la Calculadora de MiTarima.top seleccionando el factor de merma del 15–18 % para evitar quedarte sin cajas A o B a mitad del salón."
+      }
+    },
+    {
+      "id": "corte-triangulos-pared-inicial-y-avance",
+      "heading": "Cómo cortar los triángulos de la pared inicial sin volverte loco",
+      "level": 2,
+      "paragraphs": [
+        "Una vez tienes montada la franja central estable desde el centro hasta la pared de fondo, llega el momento de rellenar los triángulos que faltan contra la pared de arranque. En lugar de intentar calcular ángulos con el transportador en cada pieza, aplica la técnica directa de la regla paralela.",
+        "Mide la distancia desde las puntas de tu pirámide hasta la pared (descontando los 8–10 mm de junta de dilatación), traslada una línea paralela sobre las lamas montadas o presenta la pieza nueva girada encima de la última fila respetando la orientación A/B, marca los dos puntos de corte en los cantos y corta a 45° con ingletadora o guillotina con tope angular. Encaja el triángulo cortado, coloca las cuñas de dilatación contra la pared y toda la columna central quedará inmovilizada para avanzar hacia izquierda y derecha."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-en-espiga-y-como-evitarlos",
+      "heading": "Tres errores típicos al montar espiga clic (y cómo detectarlos a tiempo)",
+      "level": 2,
+      "paragraphs": [
+        "El primer error es dejar una junta milimétrica sin cerrar al 100 % en el vértice interior de una «V». En espiga, una holgura de apenas 0,3 mm en la fila 2 se multiplica geométricamente y provoca que en la fila 8 las testas ya no casen y quede un escalón abierto. Revisa con el dedo y la vista cada cruce antes de pasar a la siguiente pieza.",
+        "El segundo error es usar una base aislante demasiado blanda (como espuma PE de 3 mm o XPS de 5 mm bajo SPC en espiga). Al haber tantas uniones cortas sometidas a cargas diagonales, una base blanda flexa y rompe los labios del clic en pocos meses. Usa siempre bases de alta densidad (> 200–400 kPa) de 1–1,5 mm para SPC o PUM firme para laminado. El tercer error es olvidar la junta de dilatación de 8–10 mm en los pasos de puerta sin perfil: si la estancia supera los 8 metros de largo o cambia de orientación hacia un pasillo estrecho, respeta los cortes de dilatación que indique el fabricante."
+      ]
+    },
+    {
+      "id": "tiempos-y-herramientas-recomendadas",
+      "heading": "Tiempo real de montaje y herramientas que aceleran el trabajo",
+      "level": 2,
+      "paragraphs": [
+        "Instalar un suelo en espiga clic lleva aproximadamente el doble de tiempo que una tarima recta convencional: cuenta con un ritmo realista de 12 a 18 m² por jornada para una persona con experiencia media, dedicando las dos primeras horas exclusivamente al replanteo del eje y la pirámide inicial.",
+        "Tener una ingletadora con tope fijo a 45° (o una guillotina con guía angular precisa) y unas buenas rodilleras de gel marca una diferencia enorme, porque casi el 50 % de las piezas perimetrales llevan corte diagonal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist previo antes de abrir las cajas de espiga",
+    "paragraphs": [
+      "Comprueba en las etiquetas de todas las cajas que tienes exactamente mitad de cajas A y mitad de cajas B (salvo sistemas unidireccionales) y que comparten el mismo lote de fabricación.",
+      "Revisa la planimetría de la solera con regla de 2 metros: si detectas baches superiores a 2 mm, aplica pasta autonivelante antes de trazar el eje maestro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánta merma hay que pedir para un suelo en espiga?",
+      "answer": "Pide entre un 15 % y un 18 % adicional sobre los metros cuadrados netos de las estancias, frente al 7–10 % de una tarima recta, debido a los cortes triangulares en todo el perímetro."
+    },
+    {
+      "question": "¿Se puede poner suelo en espiga clic sin perfiles de transición en toda la casa?",
+      "answer": "Depende del fabricante y del material (el SPC suele admitir paños continuos algo mayores que el laminado), pero en general al cruzar puertas hacia pasillos estrechos conviene respetar la recomendación de junta de dilatación del fabricante para evitar tensiones diagonales."
+    },
+    {
+      "question": "¿Es más difícil de instalar la espiga de laminado o la de vinílico SPC?",
+      "answer": "El montaje geométrico es idéntico, aunque el SPC clic requiere aún más cuidado al golpear las pestañas con el mazo para no fracturar los labios minerales finos. Usa siempre taco de golpeo de nylon."
+    },
+    {
+      "question": "¿Hacia dónde debe apuntar la punta de la espiga al entrar en una habitación?",
+      "answer": "Por estética y luminosidad, lo más habitual es orientar el eje de las puntas apuntando hacia la ventana principal o en el sentido longitudinal más largo del salón o pasillo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

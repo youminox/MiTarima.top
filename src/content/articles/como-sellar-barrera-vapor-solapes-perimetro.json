@@ -1,0 +1,166 @@
+{
+  "id": 66,
+  "slug": "como-sellar-barrera-vapor-solapes-perimetro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Cómo Colocar y Sellar la Barrera de Vapor sin Filtraciones",
+  "metaDescription": "Solapes mínimos de 20 cm, subida perimetral en forma de bañera antes del rodapié y sellado estanco con cinta aluminizada paso a paso.",
+  "primaryKeyword": "como colocar barrera vapor suelo laminado",
+  "secondaryKeywords": [
+    "solape 20 cm film polietileno",
+    "subir plastico por pared 3 cm",
+    "cinta aluminio uniones"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como colocar barrera vapor suelo laminado con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Arbiton Cinta Aluminio 50 mm"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado HDF y Madera Multicapa",
+    "thicknessOrSpec": "SD >= 75 m / Polietileno >= 0,20 mm (200 micras)",
+    "useCase": "Aislamiento contra humedad ascendente en soleras minerales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para colocar y sellar correctamente una barrera de vapor bajo tarima flotante sobre solera mineral, extiende láminas de polietileno de al menos 0,20 mm (SD >= 75 m) con un solape mínimo de 20 cm entre tiras. Sube el plástico unos 3 a 4 cm por todas las paredes formando una bañera continua, sella todas las uniones longitudinales con cinta aluminizada resistente a la humedad y recorta el sobrante perimetral solo después de montar el suelo y justo antes de fijar el rodapié.",
+  "comparisonTable": {
+    "caption": "Parámetros técnicos obligatorios en la instalación de una barrera de vapor (EN 16354)",
+    "headers": [
+      "Parámetro",
+      "Valor mínimo exigido",
+      "Motivo técnico"
+    ],
+    "rows": [
+      [
+        "Espesor film polietileno (PE)",
+        "0,20 mm (200 micras / galga 800)",
+        "Evita desgarros al pisar y garantiza estanqueidad"
+      ],
+      [
+        "Resistencia al vapor (valor SD)",
+        ">= 75 metros",
+        "Bloquea la difusión de vapor residual desde el hormigón"
+      ],
+      [
+        "Solape entre tiras paralelas",
+        "20 cm (200 mm)",
+        "Impide que el vapor escape por las juntas de unión"
+      ],
+      [
+        "Subida por pared (bañera)",
+        "3 a 5 cm",
+        "Cierra el perímetro por encima de la junta de dilatación"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cinta Aluminizada Estanca 50 mm x 50 m para Barrera de Vapor",
+      "badge": "Accesorio Crítico de Sellado",
+      "bestFor": "Unir solapes de láminas PE y bases aislantes con film metálico integrado sin que se despeguen",
+      "priceRange": "10 € – 16 €",
+      "keySpecs": [
+        "Ancho mínimo recomendado: 50 mm",
+        "Adhesivo acrílico de alta adherencia en frío y humedad",
+        "Rollo de 50 metros lineales (cubre aprox. 60–80 m²)"
+      ],
+      "pros": [
+        "No se reseca ni pierde adherencia con el paso de los años bajo la tarima",
+        "Crea una junta estanca al vapor equivalente a la propia lámina"
+      ],
+      "cons": [
+        "Se rasga con facilidad si la tiras de golpe al despegar el papel siliconado",
+        "No debe sustituirse nunca por cinta de embalaje marrón o cinta de carrocero"
+      ],
+      "analysis": "El fallo más común al colocar una barrera de vapor no está en el plástico, sino en la cinta adhesiva utilizada. La cinta de embalar convencional o la cinta de pintor pierden su pegamento en menos de dos años ante la alcalinidad del cemento y las variaciones térmicas, abriendo chimeneas de humedad justo bajo las juntas del suelo laminado. Usar una cinta aluminizada específica de 50 mm garantiza que los solapes de 20 cm queden herméticos durante toda la vida útil del pavimento.",
+      "queryES": "cinta aluminio barrera vapor tarima",
+      "queryUS": "aluminum foil tape vapor barrier flooring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-es-obligatoria-la-barrera",
+      "heading": "Cuándo es obligatoria la barrera de vapor y cuándo sobra",
+      "level": 2,
+      "paragraphs": [
+        "La norma europea EN 16354 exige instalar barrera de vapor (SD >= 75 m) siempre que la tarima flotante o el parquet multicapa se coloquen sobre un soporte mineral: hormigón, mortero de cemento, pasta autonivelante, anhidrita, terrazo o gres cerámico sobre forjado.",
+        "Por el contrario, jamás debes colocar un plástico impermeable sobre un suelo antiguo de madera maciza, tarima sobre rastreles o tableros OSB. Si encierras madera vieja bajo polietileno, la condensación quedará atrapada y pudrirá el soporte original en cuestión de meses."
+      ]
+    },
+    {
+      "id": "preparacion-y-sentido-de-colocacion",
+      "heading": "Preparación del soporte y sentido de desenrollado",
+      "level": 2,
+      "paragraphs": [
+        "Antes de extender el primer metro de film, aspira a fondo toda la habitación y retira cualquier grumo de yeso, gota de pintura o clavo saliente. Una piedrecita de 2 mm bajo el polietileno puede perforar la lámina cuando empieces a caminar sobre la tarima.",
+        "Desenrolla el plástico en el mismo sentido en que vas a instalar las lamas o perpendicular a ellas, pero procurando minimizar el número de uniones transversales. Si tu base aislante ya trae barrera de vapor integrada (tipo Arbiton Aquastop 3 en 1 con solape autoadhesivo), no dupliques el plástico por debajo."
+      ]
+    },
+    {
+      "id": "solapes-de-20-cm-y-cinta-aluminizada",
+      "heading": "Cómo hacer solapes estancos de 20 cm sin bolsas de aire",
+      "level": 2,
+      "paragraphs": [
+        "Superpón cada tira nueva al menos 20 cm sobre la tira anterior. Alisa bien ambas láminas con la mano o un cepillo suave para que no queden pliegues gruesos que luego provoquen efecto colchón bajo el clic de las lamas.",
+        "Pasa cinta aluminizada de 50 mm a lo largo de todo el borde del solape, presionando firmemente con un trapo seco. Si necesitas unir cabezales al final de un rollo, aplica el mismo solape de 20 cm y sella en cruz."
+      ],
+      "bullets": [
+        "Solape mínimo: 20 cm en láminas de PE separadas",
+        "Ancho de cinta recomendado: 48 a 50 mm (nunca cinta estrecha de 19 mm)",
+        "Evita arrugas de más de 1 mm bajo zonas de paso intenso"
+      ]
+    },
+    {
+      "id": "efecto-banera-en-paredes-y-marcos",
+      "heading": "El remate perimetral en bañera: sube 3 cm antes del rodapié",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico de principiante es cortar el plástico a ras de la pared antes de empezar a montar las filas. La humedad ascendente suele concentrarse precisamente en los encuentros entre solera y tabique; si dejas el borde abierto, el vapor saldrá directo hacia la junta de dilatación perimetral y hinchará los cantos del HDF.",
+        "Sube la lámina de polietileno entre 3 y 5 cm por todas las paredes, pilares y bajantes, sujetándola provisionalmente con pequeños trozos de cinta. Solo cuando hayas terminado de instalar todo el suelo, recorta el plástico sobrante con un cúter al nivel exacto de la cara superior de la tarima para que el rodapié lo tape por completo."
+      ],
+      "callout": {
+        "label": "Paso clave en tuberías",
+        "text": "En tubos de radiador que salen del suelo, haz un corte en cruz justo del diámetro del tubo, sube las solapas alrededor y rodéalas con cinta aluminizada para cerrar el paso al vapor."
+      }
+    },
+    {
+      "id": "calculo-de-metros-y-merma-de-solape",
+      "heading": "Cómo calcular los metros de rollo contando los solapes",
+      "level": 2,
+      "paragraphs": [
+        "Los rollos de polietileno de 2 metros de ancho pierden un 10 % de cobertura útil real al aplicar solapes de 20 cm en cada tira, más otro 3 % o 4 % por la subida perimetral en forma de bañera.",
+        "Si vas a comprar la barrera de vapor junto con tu manta aislante y la tarima, utiliza la Calculadora de MiTarima.top para obtener la superficie neta exacta y sumar automáticamente la merma de solapes y cortes perimetrales sin quedarte corto a mitad de obra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta barrera de vapor debajo de un suelo vinílico SPC?",
+      "answer": "El núcleo SPC es impermeable al agua líquida, pero en soleras minerales de planta baja o con suelo radiante muchos fabricantes siguen exigiendo un film PE de 0,20 mm para igualar la presión de vapor y evitar condensación bajo las lamas."
+    },
+    {
+      "question": "¿Puedo usar plástico de pintor fino para ahorrar dinero?",
+      "answer": "No. El plástico de cubrir muebles suele tener entre 20 y 50 micras (0,02–0,05 mm). Se rasga al pisar durante la instalación y su valor SD es muy inferior a los 75 metros mínimos exigidos."
+    },
+    {
+      "question": "¿Qué ocurre si me olvido de sellar los solapes con cinta?",
+      "answer": "El vapor de agua busca siempre el camino de menor resistencia y se concentra en las tiras sin sellar, pudiendo provocar abombamientos localizados en las juntas de la tarima meses después."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

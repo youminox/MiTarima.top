@@ -1,0 +1,158 @@
+{
+  "id": 110,
+  "slug": "diferencia-espiga-herringbone-vs-punta-hungria-chevron",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Espiga Clásica (Herringbone) vs Punta Hungría (Chevron)",
+  "metaDescription": "Diferencias geométricas, ángulos de corte, porcentaje de desperdicio y efecto visual entre ambos patrones de tendencia en reformas modernas.",
+  "primaryKeyword": "diferencia espiga vs punta hungria chevron",
+  "secondaryKeywords": [
+    "corte 90 grados vs 45 grados",
+    "precio instalacion chevron espiga",
+    "merma parquet espiga"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder diferencia espiga vs punta hungria chevron con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Parquet, Laminado y SPC en Espiga",
+    "thicknessOrSpec": "90° Herringbone vs 45°/60° Chevron",
+    "useCase": "Diseño geométrico, merma y montaje"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-22",
+  "publishedAt": "2027-01-22",
+  "updatedAt": "2027-01-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La diferencia principal entre la espiga clásica (Herringbone) y la punta de Hungría (Chevron) está en el corte de los extremos de cada lama: la espiga utiliza tablillas rectangulares a 90° que se solapan en escalón formando un zigzag entrelazado, mientras que el Chevron lleva los cantos cortos cortados a inglete (45° o 60°) para unirse punta con punta en una línea recta continua. El Chevron genera más merma (18–20 %) y exige mayor precisión de replanteo.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica entre patrón Espiga (Herringbone) y Punta de Hungría (Chevron)",
+    "headers": [
+      "Característica",
+      "Espiga Clásica (Herringbone)",
+      "Punta de Hungría (Chevron)"
+    ],
+    "rows": [
+      [
+        "Ángulo de corte de la lama",
+        "90° (rectángulo estándar)",
+        "45° o 60° (corte en inglete)"
+      ],
+      [
+        "Unión central de las piezas",
+        "Escalonada (testa contra costado)",
+        "A tope punta con punta en línea recta"
+      ],
+      [
+        "Desperdicio / merma recomendada",
+        "15 % – 17 %",
+        "18 % – 22 %"
+      ],
+      [
+        "Dificultad de instalación",
+        "Media-alta (requiere eje central exacto)",
+        "Alta (cualquier desviación de 1 mm se multiplica)"
+      ],
+      [
+        "Sensación visual en la estancia",
+        "Textura tejida clásica, gran dinamismo",
+        "Líneas en V muy limpias que alargan el espacio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000 Kit de Instalación + Escuadra de Replanteo",
+      "badge": "Esencial para Replanteo en Espiga",
+      "bestFor": "Alinear el eje maestro a 45° y mantener juntas perimetrales estables durante el montaje",
+      "priceRange": "24 € – 35 €",
+      "keySpecs": [
+        "Taco de golpeo protector para clics delicados de espiga",
+        "Tirador metálico en Z para remates perimetrales",
+        "Cuñas espaciadoras dobles para perímetros irregulares"
+      ],
+      "pros": [
+        "Evita astillar las esquinas de las lamas A/B al encajar en ángulo",
+        "Imprescindible para cerrar filas contra paredes en diagonal"
+      ],
+      "cons": [
+        "Para Chevron cortado en obra necesitarás además una ingletadora telescópica precisa"
+      ],
+      "analysis": "Instalar un suelo en espiga o Chevron con herramientas improvisadas multiplica el riesgo de descuadres en los clics. Contar con un kit de instalación con taco de impacto rígido y un juego abundante de cuñas perimetrales permite fijar las primeras hileras en V sin que la fila maestra se desplace mientras golpeas las piezas siguientes.",
+      "queryES": "Wolfcraft 6931000 kit instalacion tarima",
+      "queryUS": "Wolfcraft laminate flooring installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "geometria-y-aspecto-visual-en-vivienda",
+      "heading": "Diferencias geométricas y efecto visual en salones y pasillos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque a menudo se confunden ambos nombres, su geometría produce efectos muy distintos en una habitación. En la espiga Herringbone, cada lama es un rectángulo perfecto de 90° en el que el extremo corto de una pieza apoya contra el lateral largo de la siguiente. Esto crea un patrón roto o escalonado muy rico en textura, habitual en palacios y pisos clásicos europeos.",
+        "En la punta de Hungría o Chevron, las lamas vienen cortadas de fábrica (o se cortan en obra) a 45° o 60° en sus extremos cortos, enfrentando piezas izquierdas y derechas punta con punta. El resultado dibuja una flecha continua y simétrica con una línea recta central perfectamente definida que dirige la mirada y aporta un aire más arquitectónico y contemporáneo."
+      ]
+    },
+    {
+      "id": "piezas-izquierda-y-derecha-en-laminado-y-spc",
+      "heading": "Cómo funcionan las lamas A y B en suelos clic modernos",
+      "level": 2,
+      "paragraphs": [
+        "En parquet macizo tradicional encolado, todas las tablillas de espiga se pegaban directamente sobre la solera. Pero si compras suelo laminado o vinílico SPC flotante en espiga, no puedes usar lamas convencionales: necesitas obligatoriamente un producto específico con cajas de lamas A (izquierda) y B (derecha).",
+        "Cada tipo de lama lleva el perfil macho y hembra fresado en distinto orden para poder encajar a 90° entre sí. En el caso del Chevron en formato SPC o laminado, muchas marcas optan por lamas anchas que simulan varias puntas de Hungría fresadas en una sola tabla rectangular para simplificar el montaje flotante."
+      ],
+      "bullets": [
+        "Comprueba antes de abrir las cajas si necesitas pedir igual número de paquetes Tipo A y Tipo B.",
+        "En estancias pequeñas (menos de 12 m²), elige lamas de espiga cortas (50–65 cm) para que el dibujo luzca proporcionado."
+      ]
+    },
+    {
+      "id": "porcentaje-de-merma-y-coste-de-mano-de-obra",
+      "heading": "Porcentaje de merma real y diferencia de presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Mientras una colocación recta convencional apenas genera un 7 % de desperdicio, tanto la espiga como el Chevron disparan los recortes triangulares en todas las paredes del perímetro. En espiga clásica debes calcular entre un 15 % y un 17 % de merma; en punta de Hungría real (pieza a pieza a 45°), la merma sube al 18–22 %.",
+        "Además, la mano de obra profesional suele cobrar entre un 40 % y un 70 % más por metro cuadrado que en una instalación recta debido al tiempo de replanteo con láser y a la cantidad de cortes en ángulo contra rodapiés. Usa nuestra Calculadora de MiTarima.top seleccionando el factor de merma del 15–18 % antes de hacer tu pedido."
+      ],
+      "callout": {
+        "label": "Consejo de replanteo",
+        "text": "Tanto en Herringbone como en Chevron, nunca empieces pegado a una pared lateral: traza primero una línea láser centrada en la habitación (o alineada al eje del pasillo) y monta las tres primeras filas centrales sobre el eje antes de avanzar hacia los muros."
+      }
+    },
+    {
+      "id": "cual-elegir-segun-tamano-de-estancia",
+      "heading": "Cuál elegir según el tamaño de tu salón y presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Elige Herringbone (espiga clásica) si buscas un montaje algo más tolerante en formato clic flotante, menos merma en los bordes y un estilo atemporal que funciona igual de bien en pisos modernos que en edificios clásicos.",
+        "Elige Chevron (punta de Hungría) si dispones de un salón amplio y diáfano donde sus líneas rectas en V puedan lucirse sin quedar cortadas por demasiados muebles, y cuentas con presupuesto para asumir una merma del 20 % e instalación profesional precisa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer espiga con lamas de tarima flotante normales?",
+      "answer": "No. Las lamas de colocación recta tienen el macho en un lado largo y un lado corto, y la hembra en los opuestos; al girarlas 90° no encajan entre sí. Para montaje flotante en espiga debes comprar una colección específica con lamas A y B."
+    },
+    {
+      "question": "¿Qué ángulo es mejor en punta de Hungría: 45° o 60°?",
+      "answer": "El ángulo de 45° crea una V más cerrada, clásica y marcada (como los apartamentos haussmanianos de París), mientras que el ángulo de 60° abre más la punta, alarga visualmente la estancia y resulta algo más suave y contemporáneo."
+    },
+    {
+      "question": "¿Es más ruidosa la tarima en espiga que la recta?",
+      "answer": "Al tener muchas más uniones cortas por metro cuadrado, una espiga flotante mal nivelada puede generar más crujidos si la solera tiene baches. Si instalas espiga o Chevron, exige una planitud inferior a 2 mm en 2 metros y usa una base acústica de alta densidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

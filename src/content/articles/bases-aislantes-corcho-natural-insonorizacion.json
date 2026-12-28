@@ -1,0 +1,216 @@
+{
+  "id": 163,
+  "slug": "bases-aislantes-corcho-natural-insonorizacion",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Bases Aislantes de Corcho Natural para Insonorizar Pisos",
+  "metaDescription": "Comparativa de rollos de corcho portugués de 2 a 4 mm para amortiguar el ruido de impacto hacia vecinos de abajo de forma ecológica.",
+  "primaryKeyword": "base aislante corcho natural tarima",
+  "secondaryKeywords": [
+    "rollo corcho 2mm 4mm suelo laminado",
+    "aislante ecologico acustico parquet",
+    "corcho alta densidad pisadas"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre base aislante corcho natural tarima",
+  "amazonBrandsModels": [
+    "Rollo Corcho Natural 2 mm",
+    "Rollo Corcho 4 mm Alta Densidad",
+    "Corcho + Caucho Acústico"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tarima Laminada y Parquet Flotante",
+    "thicknessOrSpec": "Corcho 2 a 4 mm | Densidad 190-550 kg/m³ | Ecológico",
+    "useCase": "Aislamiento acústico de impacto hacia vecinos inferiores"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-18",
+  "publishedAt": "2027-02-18",
+  "updatedAt": "2027-02-18",
+  "readTime": "7 min de lectura",
+  "wordCount": 1310,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las bases aislantes de corcho natural en rollo de 2 a 4 mm son la mejor solución ecológica para reducir el ruido de pisadas hacia el vecino de abajo bajo tarima laminada y parquet multicapa sin liberar compuestos orgánicos volátiles. Para suelos laminados estándar basta un rollo de corcho puro de 2 mm (200 kg/m³), mientras que en pisos antiguos con forjados resonantes conviene subir a 4 mm o a compuestos de corcho más caucho reciclado.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de bases de corcho natural y compuestos acústicos",
+    "headers": [
+      "Tipo de base",
+      "Espesor",
+      "Densidad",
+      "Reducción impacto",
+      "Uso recomendado"
+    ],
+    "rows": [
+      [
+        "Rollo Corcho Natural 2 mm",
+        "2 mm",
+        "190–220 kg/m³",
+        "17 – 19 dB",
+        "Laminado AC4/AC5 estándar"
+      ],
+      [
+        "Rollo Corcho 4 mm Alta Densidad",
+        "4 mm",
+        "200–240 kg/m³",
+        "19 – 21 dB",
+        "Parquet flotante y viviendas frías"
+      ],
+      [
+        "Corcho + Caucho Acústico",
+        "3 mm",
+        "450–550 kg/m³",
+        "20 – 23 dB",
+        "Máxima insonorización en pisos ruidosos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Rollo Corcho Natural 2 mm",
+      "badge": "Estándar Calidad-Precio",
+      "bestFor": "Tarimas laminadas de 8 a 10 mm en viviendas con solera nivelada",
+      "priceRange": "35 € – 52 € (rollo 10-15 m²)",
+      "keySpecs": [
+        "100 % corcho natural portugués aglomerado sin resinas tóxicas",
+        "Espesor de 2 mm compatible con la mayoría de garantías de laminado",
+        "Densidad aproximada de 200 kg/m³ con gran estabilidad frente a cargas"
+      ],
+      "pros": [
+        "No se aplasta con el peso de armarios ni pierde propiedades con los años",
+        "Fácil de cortar con cúter y extender sin polvo irritante",
+        "Aporta calidez natural al caminar descalzo"
+      ],
+      "cons": [
+        "No incorpora barrera de vapor integrada; requiere film PE en plantas bajas",
+        "Capacidad limitada para disimular baches de más de 1 mm"
+      ],
+      "analysis": "El rollo de corcho natural de 2 mm es el formato más versátil para instalar debajo de tarimas laminadas AC4 o AC5 de 8 mm de espesor. A diferencia de las mantas de polietileno barato de 2 mm que terminan perdiendo volumen bajo las patas de las sillas, el corcho conserva su estructura celular elástica durante décadas. Al pisar, elimina ese sonido agudo y plástico típico del laminado mal aislado, transformándolo en una pisada más sorda y próxima a la madera maciza. Su espesor contenido de 2 mm evita problemas de altura en puertas blindadas o rebajes excesivos. Eso sí, al ser un producto poroso y natural, siempre debes colocar debajo un film de polietileno de 0,2 mm si la solera es de obra nueva o está sobre un local sin calefacción.",
+      "queryES": "rollo corcho natural 2mm base tarima",
+      "queryUS": "2mm natural cork underlayment roll flooring"
+    },
+    {
+      "name": "Rollo Corcho 4 mm Alta Densidad",
+      "badge": "Mayor Confort Térmico",
+      "bestFor": "Parquet multicapa flotante y habitaciones orientadas al norte",
+      "priceRange": "55 € – 80 € (rollo 10 m²)",
+      "keySpecs": [
+        "Espesor de 4 mm con coeficiente de conductividad térmica ~0,045 W/mK",
+        "Reducción de ruido de impacto de hasta 20-21 dB",
+        "Grano fino compacto que facilita el apoyo uniforme de las lamas"
+      ],
+      "pros": [
+        "Excelente aislamiento térmico frente a suelos fríos de terrazo antiguo",
+        "Absorbe ligeras rugosidades superficiales de hasta 1,5 mm",
+        "Producto 100 % biodegradable y libre de emisiones VOC"
+      ],
+      "cons": [
+        "Demasiado grueso y aislante para funcionar bien con suelo radiante",
+        "Exige cepillar puertas si antes había una base fina"
+      ],
+      "analysis": "Cuando buscas tanto reducir las molestias acústicas al piso inferior como cortar la sensación de frío que sube de una solera antigua de terrazo o gres, el rollo de corcho de 4 mm marca una diferencia palpable. Su mayor masa y grosor duplican la barrera térmica frente a los rollos de 2 mm, manteniendo la superficie del parquet o laminado a una temperatura más confortable en invierno. Funciona especialmente bien bajo tarimas laminadas de 10-12 mm y parquets multicapa de 14 mm, cuyos clics robustos no sufren con un soporte de 4 mm. En cambio, no lo utilices nunca bajo suelos vinílicos SPC de 4-5 mm ni encima de calefacción por suelo radiante, ya que frenaría el paso del calor.",
+      "queryES": "rollo corcho 4mm aislante suelo tarima",
+      "queryUS": "4mm cork underlayment roll acoustic flooring"
+    },
+    {
+      "name": "Corcho + Caucho Acústico",
+      "badge": "Máxima Insonorización",
+      "bestFor": "Comunidades exigentes, pasillos con mucho tránsito y niños pequeños",
+      "priceRange": "65 € – 95 € (rollo 10 m²)",
+      "keySpecs": [
+        "Mezcla de gránulos de corcho natural y caucho reciclado de alta densidad (~500 kg/m³)",
+        "Atenuación acústica de impacto superior (20-23 dB)",
+        "Gran resistencia a la compresión sin efecto rebote"
+      ],
+      "pros": [
+        "Frena eficazmente golpes secos, caídas de juguetes y tacones",
+        "Densidad altísima que protege los machihembrados de rotura",
+        "Puede instalarse también en sistemas encolados con adhesivo adecuado"
+      ],
+      "cons": [
+        "Rollo muy pesado de transportar y manipular en obra",
+        "Precio por metro cuadrado superior al corcho puro convencional"
+      ],
+      "analysis": "La combinación de corcho natural con caucho vulcanizado reciclado es el secreto de muchos instaladores cuando un cliente pide la máxima reducción de ruido hacia el vecino de abajo sin levantar el forjado. Al duplicar la densidad frente al corcho puro (llegando a 450-550 kg/m³), este compuesto absorbe frecuencias de impacto más graves —como carreras o caída de objetos— que traspasan las espumas ligeras. Su comportamiento mecánico es muy firme, por lo que las juntas de clic de la tarima no sufren flexión. Ten en cuenta que los rollos de 10 m² pesan cerca de 15 kg y conviene desenrollarlos unas horas antes para que pierdan la curvatura del embalaje.",
+      "queryES": "rollo corcho caucho aislante acustico suelo",
+      "queryUS": "cork rubber acoustic underlayment flooring"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-el-corcho-frente-al-ruido",
+      "heading": "Cómo aísla el corcho el ruido de impacto y el sonido aéreo en la habitación",
+      "level": 2,
+      "paragraphs": [
+        "Conviene distinguir dos fenómenos acústicos cuando caminas sobre un suelo flotante. El primero es el ruido de impacto (ΔLw): las vibraciones que viajan a través del forjado hacia el techo del vecino de abajo. El segundo es el sonido reflejado en la propia estancia (RWS), ese molesto eco seco al pisar con zapatos duros.",
+        "Gracias a su estructura celular llena de microcámaras de aire rodeadas de suberina, el corcho natural actúa como un amortiguador viscoelástico permanente. Reduce entre 17 y 21 dB el ruido de impacto y suaviza el timbre de la pisada dentro de la propia vivienda, sin perder elasticidad con el envejecimiento como ocurre con los foams económicos."
+      ],
+      "bullets": [
+        "Cerca de 40 millones de celdillas gaseosas por centímetro cúbico.",
+        "Sin emisiones de formaldehído, ftalatos ni plastificantes en el ambiente interior.",
+        "Compatible con tarimas laminadas (EN 13329) y parquets flotantes de madera multicapa."
+      ]
+    },
+    {
+      "id": "por-que-necesitas-barrera-de-vapor-con-corcho",
+      "heading": "La barrera de vapor: el paso obligatorio que muchos pasan por alto",
+      "level": 2,
+      "paragraphs": [
+        "El corcho natural es imputrescible frente a salpicaduras ocasionales, pero si lo colocas directamente sobre una solera de hormigón o mortero con humedad residual ascendente, absorbe parte de ese vapor y lo transmite a la cara inferior del tablero HDF de la tarima laminada.",
+        "Por eso, sobre cualquier soporte mineral (cemento, baldosa sobre forjado de planta baja o solera de menos de 2 años), debes extender primero un film de polietileno de al menos 0,20 mm (200 galgas), solapando 20 cm entre tiras y sellando las uniones con cinta impermeable. Solo puedes omitir este plástico si instalas sobre un subsuelo de madera o tableros OSB en plantas altas."
+      ],
+      "callout": {
+        "label": "Dato técnico clave",
+        "text": "Nunca uses cinta adhesiva de papel de pintor para unir las tiras de corcho o el film de vapor; emplea cinta de polipropileno o aluminio resistente a la humedad."
+      }
+    },
+    {
+      "id": "compatibilidad-suelo-radiante-y-vinilo-spc",
+      "heading": "Corcho, suelo radiante y suelos vinílicos SPC: compatibilidades reales",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes calefacción por suelo radiante de agua, el corcho grueso (3-4 mm) es un mal aliado. Su baja conductividad térmica retiene el calor bajo la base y obliga a la caldera a trabajar a mayor temperatura. En esos casos, limita el espesor a un corcho de 2 mm (siempre que la suma de base + tarima no supere 0,15 m²K/W) o elige una manta mineral específica de poliuretano.",
+        "Respecto al suelo vinílico SPC de clic, la mayoría de fabricantes desaconsejan rollos de corcho de 2-4 mm porque resultan demasiado gruesos para sus clics rígidos de 4-5 mm, salvo que uses láminas de corcho ultradensas de 1 mm homologadas expresamente para vinilo."
+      ]
+    },
+    {
+      "id": "como-instalar-rollos-de-corcho-paso-a-paso",
+      "heading": "Cómo colocar correctamente los rollos de corcho en obra",
+      "level": 2,
+      "paragraphs": [
+        "Extiende las tiras de corcho en sentido perpendicular o paralelo al arranque de las lamas, siempre a testa (junta con junta) y sin montar un borde encima del otro. Fija las uniones con cinta adhesiva ancha para que no se desplacen mientras encajas las primeras filas de tarima.",
+        "Al llegar a las paredes, recorta el corcho a ras del muro o déjalo 5 mm separado para que no interfiera con las cuñas de dilatación perimetral. Antes de hacer el pedido, calcula los metros exactos de tu estancia con la Calculadora de MiTarima.top y añade un 5 % extra para recortes en esquinas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir el mejor rollo de corcho en Amazon",
+    "paragraphs": [
+      "Fíjate siempre en tres datos de la ficha del vendedor: el espesor real en milímetros (2 mm para uso general, 4 mm para máximo aislamiento), la densidad en kg/m³ (evita corchos blandos por debajo de 170 kg/m³) y el tamaño del grano. Un grano fino y prensado de 1-2 mm ofrece una superficie más homogénea para apoyar la tarima que un corcho de grano grueso que pueda desmenuzarse en los bordes.",
+      "Comprueba también cuántos metros cuadrados trae cada rollo: muchos vendedores ofrecen rollos de 10 m², 15 m² o incluso 20 m², lo que cambia radicalmente el precio aparente por paquete."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El corcho natural se pudre o atrae insectos debajo de la tarima?",
+      "answer": "No. La suberina natural del corcho repele insectos y hongos en condiciones normales de vivienda seca. Solo podría deteriorarse si hubiera una fuga de agua estancada continua sin barrera de vapor."
+    },
+    {
+      "question": "¿Es mejor un rollo de corcho de 2 mm o una manta XPS de 3 mm?",
+      "answer": "El corcho de 2 mm es superior en durabilidad acústica y sostenibilidad ecológica; el XPS de 3 mm aísla mejor térmicamente y corrige pequeñas irregularidades puntuales de la solera con más facilidad."
+    },
+    {
+      "question": "¿Puedo poner corcho de 4 mm debajo de un suelo vinílico SPC?",
+      "answer": "No es aconsejable. Los suelos SPC tienen lengüetas muy finas que pueden romperse si se apoyan sobre una base de 4 mm con cierta compresibilidad. Para SPC utiliza bases específicas de 1 a 1,5 mm de ultra alta densidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

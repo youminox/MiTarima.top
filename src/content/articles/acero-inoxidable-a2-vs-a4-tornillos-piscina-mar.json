@@ -1,0 +1,174 @@
+{
+  "id": 262,
+  "slug": "acero-inoxidable-a2-vs-a4-tornillos-piscina-mar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Acero Inoxidable A2 vs A4 en Tarimas cerca del Mar o Piscina",
+  "metaDescription": "Cuándo basta el inoxidable A2 (AISI 304) y cuándo es obligatorio pagar por A4 (AISI 316) frente a salitre costero y piscinas de sal.",
+  "primaryKeyword": "acero inoxidable a2 vs a4 tarima piscina mar",
+  "secondaryKeywords": [
+    "tornillos aisi 304 vs 316 salitre",
+    "corrosion piscina cloracion salina",
+    "grapas costa exterior"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder acero inoxidable a2 vs a4 tarima piscina mar con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "SPAX-D Tornillos Tarima Inox A4"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tornillería y Grapas para Tarima Exterior",
+    "thicknessOrSpec": "A2 (AISI 304) vs A4 (AISI 316 con 2–3 % Molibdeno)",
+    "useCase": "Fijación de decks en zonas costeras, piscinas salinas y maderas tánicas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El acero inoxidable A2 (AISI 304) es suficiente para terrazas de interior y jardines urbanos sin cloro salino. Sin embargo, a menos de 1 km del mar, en piscinas de cloración salina o al fijar maderas ricas en taninos (roble, ipe, cumarú, castaño), es obligatorio usar acero inoxidable A4 (AISI 316), cuyo contenido de molibdeno (2–3 %) frena la corrosión por picaduras y evita manchas negras y rotura de cabezas.",
+  "comparisonTable": {
+    "caption": "Comparativa metalúrgica y de resistencia entre tornillos A2 y A4 en tarimas exteriores",
+    "headers": [
+      "Propiedad / Entorno",
+      "Acero Inoxidable A2 (AISI 304)",
+      "Acero Inoxidable A4 (AISI 316)"
+    ],
+    "rows": [
+      [
+        "Composición clave",
+        "18 % Cromo / 8–10 % Níquel",
+        "16–18 % Cromo / 10–14 % Níquel / 2–3 % Molibdeno"
+      ],
+      [
+        "Resistencia a niebla salina",
+        "Baja-media (oxidación superficial en meses)",
+        "Alta (diseñado para ambiente marino)"
+      ],
+      [
+        "Piscinas de cloración salina",
+        "No recomendado (picaduras por cloruros)",
+        "Obligatorio en todo el perímetro húmedo"
+      ],
+      [
+        "Maderas tánicas (Ipe, Roble, Teca)",
+        "Riesgo de manchas azul-negruzcas",
+        "Compatible y estable frente a ácidos tánicos"
+      ],
+      [
+        "Ductilidad ante dilatación",
+        "Buena, pero más propenso a cizallamiento si se corroe",
+        "Excelente resistencia a fatiga y par de apriete"
+      ],
+      [
+        "Diferencia de precio aproximada",
+        "Referencia base (1x)",
+        "+30 % a +45 % respecto a A2"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "SPAX-D Tornillos de Tarima Acero Inoxidable A4 (5,0 x 60 mm)",
+      "badge": "Estándar Marino y Piscina",
+      "bestFor": "Instalación de lamas de madera tropical, pino tratado o rastreles junto a piscinas salinas y primera línea de costa",
+      "priceRange": "32 € – 48 € (caja 200 uds)",
+      "keySpecs": [
+        "Acero inoxidable A4 (AISI 316) resistente a cloruros",
+        "Rosca de fijación bajo cabeza cilíndrica que elimina crujidos",
+        "Huella T-STAR plus T25 para transmisión sin deslizamiento"
+      ],
+      "pros": [
+        "Evita manchas de óxido y corrosión por picaduras en ambientes salinos",
+        "Doble rosca que sujeta firmemente la lama al rastrel sin aplastar la fibra"
+      ],
+      "cons": [
+        "Precio entre un 35 % y un 45 % superior al equivalente en acero A2"
+      ],
+      "analysis": "En obras junto al mar o alrededor de piscinas de electrólisis salina, ahorrar 40 euros en tornillería usando A2 termina costando el desmontaje completo del deck en dos o tres veranos. El modelo SPAX-D en calidad A4 combina la aleación AISI 316 con una geometría pensada para la madera exterior: punta 4CUT que reduce el riesgo de rajado cerca de los extremos y una segunda rosca superior que fija la tabla evitando que se levante con los ciclos de lluvia y sol. En maderas muy densas como el ipe o el cumarú, sigue siendo imprescindible realizar pretaladro y avellanado previo para no partir el vástago durante el atornillado.",
+      "queryES": "SPAX-D tornillos tarima acero inoxidable A4",
+      "queryUS": "SPAX deck screws 316 stainless steel"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-quimica-a2-a4",
+      "heading": "Qué aporta el molibdeno del acero A4 frente al A2",
+      "level": 2,
+      "paragraphs": [
+        "A simple vista, un tornillo A2 (AISI 304) y un tornillo A4 (AISI 316) parecen idénticos. La diferencia está en la adición de entre un 2 % y un 3 % de molibdeno en la aleación A4, un elemento que refuerza la capa pasiva de óxido de cromo frente al ataque de los iones cloruro.",
+        "En presencia de sal marina o agua de piscina salinizada, los cloruros perforan la capa protectora del acero A2 formando microcráteres invisibles llamados corrosión por picaduras (pitting). El tornillo puede seguir pareciendo limpio por fuera mientras su núcleo se debilita hasta partirse justo debajo de la cabeza cuando la madera hincha en invierno."
+      ],
+      "bullets": [
+        "A2 = AISI 304: estándar para terrazas interiores, pérgolas secas y jardines alejados de la costa.",
+        "A4 = AISI 316: obligatorio en atmósferas marinas, spas, saunas húmedas y piscinas salinas."
+      ]
+    },
+    {
+      "id": "distancia-mar-piscina-salina",
+      "heading": "Regla de distancia al mar y efecto de las piscinas de sal",
+      "level": 2,
+      "paragraphs": [
+        "La brisa marina transporta aerosoles salinos mucho más allá de la primera línea de playa. Como criterio técnico conservador en construcción, cualquier tarima situada a menos de 2 kilómetros de la costa (y especialmente a menos de 500 metros con viento dominante de mar) debe montarse íntegramente con tornillería y grapas A4.",
+        "En piscinas privadas de interior geográfico, el agua con cloración salina trabaja habitualmente entre 4.000 y 6.000 ppm de sal disuelta. Cada vez que alguien sale de la piscina, esa agua salada se cuela por las juntas entre lamas hacia los tornillos y rastreles, creando un ambiente tan agresivo como el litoral."
+      ],
+      "callout": {
+        "label": "Regla de obra",
+        "text": "No mezcles nunca metales distintos en una misma fijación. Si usas grapas ocultas de acero A4, utiliza también sus tornillos en A4; combinar una grapa A4 con un tornillo galvanizado o A2 acelera la corrosión galvánica."
+      }
+    },
+    {
+      "id": "maderas-tanicas-manchas-negras",
+      "heading": "Taninos en maderas tropicales y europeas: por qué manchan el A2",
+      "level": 2,
+      "paragraphs": [
+        "Incluso lejos de la costa y sin piscina, especies como el roble europeo, el castaño, el ipe, la teca o la garapa contienen altos niveles de ácidos tánicos naturales. Cuando la lluvia moja la tarima, el tanino reacciona con trazas de hierro presentes en tornillos cincados o aceros inoxidables de menor calidad.",
+        "El resultado son aureolas azul-negruzcas alrededor de cada cabeza de tornillo muy difíciles de eliminar sin lijar o aplicar ácido oxálico. El acero inoxidable A4 resiste mucho mejor esta reacción ácida y mantiene la madera limpia durante toda su vida útil."
+      ]
+    },
+    {
+      "id": "calculo-consumo-tornillos-sobrecoste",
+      "heading": "Cuánto encarece realmente elegir A4 en un proyecto medio",
+      "level": 2,
+      "paragraphs": [
+        "En una tarima de madera o composite con rastreles separados cada 40 cm y lamas de 14,5 cm de ancho, el consumo habitual ronda los 35 tornillos por metro cuadrado si se usa fijación vista doble. En una terraza de 30 m², eso supone unos 1.050 tornillos.",
+        "Pasar de acero A2 a A4 en esas 1.050 unidades representa un sobrecoste aproximado de entre 55 € y 80 € en el presupuesto total de una obra que supera fácilmente los 2.500 €. Puedes estimar el número exacto de lamas, rastreles y fijaciones por metro cuadrado con la Calculadora de MiTarima.top antes de hacer tu pedido."
+      ]
+    },
+    {
+      "id": "cuidado-puntas-atornillado-a4",
+      "heading": "Precauciones al atornillar inoxidable A4 para no partir cabezas",
+      "level": 2,
+      "paragraphs": [
+        "El acero inoxidable austenítico (tanto A2 como A4) es más blando y tiene menor límite elástico que el acero al carbono endurecido. Si intentas meter un tornillo A4 de 5 mm en madera tropical dura sin pretaladro, la fricción puede gripar o degollar el tornillo a mitad de recorrido.",
+        "Utiliza siempre broca con avellanador del diámetro del núcleo del tornillo (habitualmente 3,5 a 4 mm para tornillo de 5 mm), emplea puntas Torx de buena calidad libres de óxido ferrítico y regula el par de apriete del atornillador para no forzar la cabeza."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar tornillos A2 en una tarima de composite WPC cerca de una piscina con cloro tradicional?",
+      "answer": "En piscinas de cloro tradicional bien ventiladas y alejadas del mar, el A2 suele aguantar razonablemente bien si las grapas quedan protegidas bajo la lama. Aun así, en todo el borde directo de piscina donde hay salpicaduras constantes, el salto a A4 ofrece mucha mayor seguridad a largo plazo."
+    },
+    {
+      "question": "¿Cómo sé si un tornillo que ya tengo es A2 o A4?",
+      "answer": "La mayoría de fabricantes profesionales graban la marca A2 o A4 en la cabeza del tornillo o lo indican claramente en la etiqueta de la caja (AISI 304 para A2, AISI 316 para A4). Un imán no sirve para distinguirlos con fiabilidad, ya que ambos son poco o nada magnéticos."
+    },
+    {
+      "question": "¿Existen tornillos con recubrimiento anticorrosivo que sustituyan al A4?",
+      "answer": "Los tornillos de acero al carbono con recubrimientos cerámicos o epoxi funcionan bien en jardines interiores, pero en cuanto la punta o la huella sufren un microarañazo al atornillar, el salitre inicia la oxidación. Frente al mar o en piscinas salinas, el inoxidable A4 macizo sigue siendo insustituible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

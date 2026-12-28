@@ -1,0 +1,212 @@
+{
+  "id": 24,
+  "slug": "wolfcraft-6931000-vs-6945000",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "kits-instalacion-montaje",
+  "title": "Wolfcraft 6931000 vs 6945000: ¿Básico o Set Profesional?",
+  "metaDescription": "Comparamos pieza por pieza el kit básico Wolfcraft 6931000 frente al set completo 6945000 para saber cuál compensa según los m² de tu reforma.",
+  "primaryKeyword": "wolfcraft 6931000 vs 6945000",
+  "secondaryKeywords": [
+    "kit basico vs profesional wolfcraft",
+    "cual kit wolfcraft elegir",
+    "diferencia 6931000 6945000"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) para posicionar en Google y convertir en Amazon ES/US sobre wolfcraft 6931000 vs 6945000",
+  "amazonBrandsModels": [
+    "Wolfcraft 6931000",
+    "Wolfcraft 6945000"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado flotante, Multicapa y Vinilo clic",
+    "thicknessOrSpec": "Comparativa de sets de montaje",
+    "useCase": "Elección según m² y complejidad"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Wolfcraft 6931000 (unos 16 €) trae lo mínimo imprescindible para colocar laminado en 1 o 2 estancias: taco de madera, barra de tracción con fieltro y 20 cuñas. El Wolfcraft 6945000 (unos 50 €) sustituye el taco y la barra por un martillo-tirador de inercia, añade 30 cuñas universales encajables e incluye falsa escuadra y medidor de contornos, compensando claramente en reformas de más de 40 m² o pisos con muchos marcos y tubos.",
+  "comparisonTable": {
+    "caption": "Comparativa pieza por pieza: Wolfcraft 6931000 vs Wolfcraft 6945000",
+    "headers": [
+      "Componente / Criterio",
+      "Wolfcraft 6931000 (Básico)",
+      "Wolfcraft 6945000 (Profesional)"
+    ],
+    "rows": [
+      [
+        "Sistema de golpeo / tracción",
+        "Taco de haya + barra metálica con fieltro",
+        "Martillo-tirador integrado con yunque deslizante"
+      ],
+      [
+        "Cuñas espaciadoras",
+        "20 cuñas estándar apilables",
+        "30 cuñas universales con clip de encaje"
+      ],
+      [
+        "Medición de ángulos (paredes)",
+        "No incluida",
+        "Falsa escuadra con tope de traslado"
+      ],
+      [
+        "Copiado de tubos y marcos",
+        "No incluido",
+        "Medidor de contornos (peine) con bloqueo"
+      ],
+      [
+        "Necesidad de mazo aparte",
+        "Sí, imprescindible",
+        "No para tirar o golpear juntas con el tirador"
+      ],
+      [
+        "Superficie recomendada",
+        "Hasta 30–35 m² (1–2 habitaciones)",
+        "40–120 m² (vivienda completa)"
+      ],
+      [
+        "Precio orientativo",
+        "14 € – 20 €",
+        "45 € – 60 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000",
+      "badge": "Mejor para Habitaciones Sueltas",
+      "bestFor": "Bricolaje puntual de 15 a 35 m² si ya tienes mazo de goma y escuadra",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Taco de impacto de haya con doble perfil fresado",
+        "Barra de tracción de acero con 3 fieltros protectores",
+        "20 cuñas distanciadoras de plástico"
+      ],
+      "pros": [
+        "Precio muy bajo para empezar sin gran inversión",
+        "Barra con fieltro que protege el acabado de la última fila",
+        "Herramientas simples sin piezas móviles que puedan atascarse"
+      ],
+      "cons": [
+        "Exige comprar o tener un mazo de goma",
+        "Solo trae 20 cuñas y ninguna herramienta de medición"
+      ],
+      "analysis": "El Wolfcraft 6931000 es la definición de kit de entrada bien ejecutado. No intenta impresionar con accesorios de relleno, sino ofrecer tres piezas sólidas que aguantan una o varias habitaciones sin romperse. El taco de haya maciza absorbe bien la vibración del mazo y la barra con fieltro evita el típico arañazo en la última tabla pegada al rodapié. Su principal limitación aparece cuando la estancia se complica: si tienes tres marcos de puerta, dos radiadores con tuberías saliendo del suelo y paredes que no están a 90° exactos, tendrás que medir a ojo con el metro o improvisar plantillas de cartón. Además, sus 20 cuñas obligan a ir reciclando separadores en cuanto pasas de 20 m². Para un dormitorio rectangular sencillo es imbatible por precio; para un piso entero se queda justo.",
+      "queryES": "Wolfcraft 6931000",
+      "queryUS": "Wolfcraft 6931000"
+    },
+    {
+      "name": "Wolfcraft 6945000",
+      "badge": "Ganador para Vivienda Completa",
+      "bestFor": "Reformas de pisos completos, pasillos con puertas y paredes descuadradas",
+      "priceRange": "45 € – 60 €",
+      "keySpecs": [
+        "Martillo-tirador de inercia (tira y empuja sin mazo)",
+        "Falsa escuadra + peine medidor de contornos",
+        "30 cuñas universales que se bloquean entre sí"
+      ],
+      "pros": [
+        "El tirador de inercia evita golpear paredes o rodapiés con el mazo",
+        "Ahorra decenas de minutos copiando tubos y ángulos raros",
+        "Las 30 cuñas encajables no resbalan ni se caen al golpear"
+      ],
+      "cons": [
+        "Precio aproximado de 3 veces el del kit básico",
+        "El martillo-tirador ocupa más espacio en la caja de herramientas"
+      ],
+      "analysis": "El Wolfcraft 6945000 está pensado para resolver todos los cuellos de botella reales de una instalación completa en vivienda. La estrella del set es el martillo-tirador de inercia: apoya su uña metálica protegida en el canto de la lama y permite cerrar la junta deslizando el peso cilíndrico hacia atrás o hacia delante, sin necesidad de hacer puntería con un mazo junto al tabique recién pintado. A eso se suman dos herramientas que suelen comprarse aparte y aquí vienen ya integradas: el peine medidor de contornos para clavar el recorte de tubos de calefacción y molduras, y la falsa escuadra para copiar esquinas fuera de escuadra. Con 30 cuñas de acople firme, es el set que evita viajes de urgencia a la ferretería a mitad del sábado.",
+      "queryES": "Wolfcraft 6945000",
+      "queryUS": "Wolfcraft 6945000"
+    }
+  ],
+  "sections": [
+    {
+      "id": "taco-barra-vs-martillo-tirador",
+      "heading": "Taco + barra tradicional frente al martillo-tirador de inercia",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia operativa más grande entre ambos kits está en cómo aplicas la fuerza para cerrar las lamas. Con el 6931000 necesitas dos manos coordinadas: una sujeta el taco o la barra y la otra descarga el mazo de goma. En el centro de la habitación es muy cómodo, pero debajo de un radiador o en un pasillo de 90 cm de ancho apenas tienes ángulo para balancear el brazo.",
+        "El martillo-tirador del 6945000 trabaja de forma lineal, paralelo al suelo. Deslizas el peso por la guía metálica y el impacto se transmite en el eje exacto de la lama, tanto para empujar hacia la junta como para tirar de la última fila. Reduce muchísimo los fallos de puntería y protege los rodapiés o paredes recién lucidas."
+      ]
+    },
+    {
+      "id": "cuñas-estandar-vs-universales",
+      "heading": "20 cuñas simples frente a 30 cuñas encajables: estabilidad en la primera fila",
+      "level": 2,
+      "paragraphs": [
+        "Quien ha montado tarima sabe que el momento más frustrante llega en las tres primeras filas: golpeas una junta y las cuñas simples de plástico se caen o resbalan, cerrando el hueco de dilatación.",
+        "Las 20 cuñas del 6931000 cumplen si las apilas con cuidado, pero las 30 unidades del 6945000 llevan un sistema de encaje dentado más estable y permiten cubrir un perímetro mayor sin andar quitando cuñas de atrás para ponerlas delante."
+      ],
+      "bullets": [
+        "20 cuñas (6931000): suficientes para 1 estancia de 12–18 m².",
+        "30 cuñas (6945000): cubren un salón-comedor de 30–35 m² con holgura."
+      ]
+    },
+    {
+      "id": "valor-medidor-contornos-falsa-escuadra",
+      "heading": "Cuánto valen realmente el peine de contornos y la falsa escuadra",
+      "level": 2,
+      "paragraphs": [
+        "Si compras por separado un medidor de contornos decente con palanca de bloqueo (unos 12–15 €) y una falsa escuadra de calidad (unos 12–18 €), ya has sumado entre 24 y 33 € al precio del kit básico de 16 €.",
+        "En otras palabras: si tu reforma tiene esquinas en chaflán, pilares o tuberías de radiador a la vista, el 6945000 no es realmente más caro que armar el equipo por piezas, y además te llevas el tirador de inercia."
+      ],
+      "callout": {
+        "label": "Regla de ahorro real",
+        "text": "Si ya tienes en tu taller un mazo de goma, falsa escuadra y peine de contornos, quédate con el Wolfcraft 6931000. Si partes de cero y vas a hacer más de 40 m², el 6945000 sale más rentable."
+      }
+    },
+    {
+      "id": "compatibilidad-vinilo-spc-parquet",
+      "heading": "Comportamiento con laminado, vinilo SPC y parquet multicapa",
+      "level": 2,
+      "paragraphs": [
+        "En suelo laminado de 7 a 12 mm ambos kits funcionan con total seguridad. En parquet multicapa flotante de 14 mm, el tirador de inercia del 6945000 aporta un extra de masa que ayuda a cerrar juntas más pesadas sin marcar el barniz de la cara vista.",
+        "En suelos vinílicos SPC de 4 a 5,5 mm, ambos requieren mano suave: el tirador del 6945000 permite dosificar golpes cortos muy controlados en la última fila, mientras que con el taco del 6931000 conviene interponer siempre un recorte de lama."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-proyecto",
+      "heading": "Decisión final según los metros cuadrados de tu vivienda",
+      "level": 2,
+      "paragraphs": [
+        "Elige el Wolfcraft 6931000 si vas a cambiar el suelo de un dormitorio, un despacho o una sala diáfana sin obstáculos complejos y ya dispones de mazo de goma.",
+        "Elige el Wolfcraft 6945000 si vas a pavimentar un piso completo, conectar salón con pasillo o enfrentarte a tabiques antiguos que nunca están a 90°."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar tu kit Wolfcraft",
+    "paragraphs": [
+      "Revisa tu plano antes de hacer el pedido: cuenta cuántas puertas y radiadores vas a rodear y mide las esquinas principales con una escuadra. Ese rápido chequeo te dirá al instante si necesitas las herramientas de copiado del 6945000.",
+      "Y si todavía estás cerrando el presupuesto de material, utiliza la Calculadora de MiTarima.top para estimar cajas de suelo, manta aislante y metros de rodapié con precisión."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Wolfcraft 6945000 elimina por completo la necesidad de tener un mazo de goma?",
+      "answer": "Prácticamente sí para empujar y tirar de las lamas en juntas y bordes, aunque un mazo de goma blanca sigue siendo útil para asentar sistemas de clic vertical (drop-lock) en los testales cortos."
+    },
+    {
+      "question": "¿Puedo usar el peine de contornos del 6945000 para copiar marcos de puertas?",
+      "answer": "Sí, es muy útil cuando decides recortar la lama alrededor de una jamba metálica o de piedra que no puedes rebajar con multiherramienta oscilante."
+    },
+    {
+      "question": "¿Cuál dura más si pienso prestarlo o usarlo en futuras reformas?",
+      "answer": "Ambos son duraderos para uso doméstico. La barra y el taco del 6931000 no tienen partes móviles, mientras que el 6945000 ofrece herramientas de medición reutilizables en carpintería, alicatado y bricolaje general."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6945000"
+  ]
+}

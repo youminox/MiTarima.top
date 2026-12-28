@@ -1,0 +1,231 @@
+{
+  "id": 97,
+  "slug": "huepar-fl360g-nivel-laser-suelos",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Huepar FL360G: Nivel Láser 360° Rasante Especial para Suelos",
+  "metaDescription": "Probamos el Huepar FL360G con ventana inferior a ras de suelo ideal para localizar baches de 2-3 mm en soleras antes de aplicar autonivelante.",
+  "primaryKeyword": "huepar fl360g analisis",
+  "secondaryKeywords": [
+    "nivel laser rasante 8 mm suelo",
+    "huepar especial suelos baldosas",
+    "fl360g opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre huepar fl360g analisis",
+  "amazonBrandsModels": [
+    "Huepar FL360G",
+    "Huepar S04CG",
+    "Bosch UniversalLevel 360"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Soleras, Pasta autonivelante y Tarimas",
+    "thicknessOrSpec": "Láser 360° rasante · 8 mm del suelo",
+    "useCase": "Control de planimetría y baches"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1330,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Huepar FL360G es un nivel láser verde de 360° diseñado específicamente para pavimentos gracias a su ventana emisora situada en la base inferior, proyectando el plano horizontal a tan solo 8 mm del suelo. Esa altura rasante permite detectar de un vistazo baches y crestas de 2–3 mm en soleras antes de echar pasta autonivelante o instalar tarima SPC/laminada, con precisión de ±3 mm a 10 metros y batería recargable USB-C.",
+  "comparisonTable": {
+    "caption": "Huepar FL360G frente a otros niveles láser 360° para instalación de suelos",
+    "headers": [
+      "Modelo",
+      "Altura mínima al suelo",
+      "Planos láser",
+      "Precisión",
+      "Alimentación",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Huepar FL360G",
+        "~8 mm (torreta invertida en base)",
+        "1 horizontal 360° rasante (diodo Osram verde)",
+        "±3 mm a 10 m",
+        "Batería Li-ion 5200 mAh USB-C",
+        "95 € – 125 €"
+      ],
+      [
+        "Huepar S04CG",
+        "~13–15 mm (en base inferior)",
+        "2 horizontales 360° + 2 verticales 360° (16 líneas)",
+        "±2 mm a 10 m",
+        "Li-ion + pilas AA + LCD",
+        "165 € – 215 €"
+      ],
+      [
+        "Bosch UniversalLevel 360",
+        "~70–90 mm (torreta superior)",
+        "1 horizontal 360° + 1 vertical",
+        "±4 mm a 10 m",
+        "4 pilas AA",
+        "130 € – 165 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Huepar FL360G",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Soladores, instaladores de tarima y particulares que necesitan nivelar soleras, fijar cotas de autonivelante o alinear rodapiés",
+      "priceRange": "95 € – 125 €",
+      "keySpecs": [
+        "Plano horizontal verde 360° rasante a 8 mm de la superficie de apoyo",
+        "Diodo láser verde Osram (alcance 30 m interior / 50–60 m con receptor)",
+        "Batería de litio recargable de 5200 mAh con carga directa USB-C y protección IP54"
+      ],
+      "pros": [
+        "A 8 mm del suelo puedes medir baches con una simple regla milimetrada sin trípode",
+        "Muy compacto, sencillo y bastante más barato que un láser 4D de 16 líneas",
+        "Modo pulso compatible con detector para terrazas exteriores a plena luz"
+      ],
+      "cons": [
+        "No proyecta líneas verticales (no sirve para alinear tabiques o muebles altos en vertical)",
+        "Como todo láser de suelo, una mota de arena bajo la base altera la lectura si no limpias el apoyo"
+      ],
+      "analysis": "La mayoría de niveles láser 360° convencionales tienen la torreta arriba, a 8 o 10 centímetros del suelo, lo que obliga a andar sumando y restando alturas incómodas con una regla larga cuando quieres comprobar si una solera tiene baches. El Huepar FL360G invierte esa arquitectura colocando el cono reflector en la parte inferior del chasis: proyecta un anillo verde continuo de 360° a solo 8 mm del pavimento. En obra esto supone una comodidad enorme. Apoyas el FL360G en el centro del salón, sacas una pequeña regla metálica de bolsillo y en tres minutos marcas con tiza los puntos altos (donde la línea marca 5 mm) y las hondonadas (donde la línea marca 14 mm). También incluye una base elevadora y soporte magnético para subir la cota si estás colocando pasta autonivelante de 10 mm o ajustando una línea de rodapié. Con su diodo Osram verde de alta visibilidad y una batería enorme de 5200 mAh recargable por USB-C, cubre dos jornadas completas de nivelación sin cambiar pilas.",
+      "queryES": "Huepar FL360G nivel laser suelos",
+      "queryUS": "Huepar FL360G floor laser level"
+    },
+    {
+      "name": "Huepar S04CG",
+      "badge": "Alternativa 4D Completa",
+      "bestFor": "Reformistas integrales que además de suelos necesitan líneas verticales 360° para escuadras, alicatados y pladur",
+      "priceRange": "165 € – 215 €",
+      "keySpecs": [
+        "16 líneas verdes (2 horizontales 360° + 2 verticales 360°)",
+        "Pantalla LCD de estado de inclinación y Bluetooth",
+        "Precisión de ±2 mm a 10 m con base elevadora de aluminio incluida"
+      ],
+      "pros": [
+        "Permite escuadrar a 90° la primera fila de tarima o espiga gracias a sus dos planos verticales",
+        "Incluye línea horizontal baja cerca del suelo y otra alta para techos"
+      ],
+      "cons": [
+        "Precio notablemente más alto si solo lo quieres para comprobar soleras",
+        "Más voluminoso y delicado ante golpes que el compacto FL360G"
+      ],
+      "analysis": "Si tu reforma incluye alicatado de baños, tabiquería y escuadrado de suelos en espiga, el Huepar S04CG de 16 líneas es mucho más versátil que el FL360G porque añade dos planos verticales a 90° y mayor precisión (±2 mm). Pero si buscas específicamente una herramienta ligera y económica para revisar planimetría de suelos y guiar autonivelantes, el FL360G va directo al grano.",
+      "queryES": "Huepar S04CG nivel laser 4D",
+      "queryUS": "Huepar S04CG 4D laser level"
+    },
+    {
+      "name": "Bosch UniversalLevel 360",
+      "badge": "Alternativa Clásica DIY",
+      "bestFor": "Bricolaje general en paredes (cuadros, estanterías, zócalos) donde no importa la altura rasante",
+      "priceRange": "130 € – 165 €",
+      "keySpecs": [
+        "1 plano horizontal 360° superior + 1 línea vertical frontal",
+        "Precisión de ±4 mm a 10 m",
+        "Alimentación por 4 pilas AA"
+      ],
+      "pros": [
+        "Marca muy conocida con excelente ergonomía y garantía en Europa",
+        "Línea vertical práctica para colgar muebles o guiar cortes"
+      ],
+      "cons": [
+        "Proyecta demasiado alto para inspeccionar baches rasantes en soleras cómodamente",
+        "Menor precisión (±4 mm vs ±3 mm) y sin batería de litio USB-C"
+      ],
+      "analysis": "El Bosch UniversalLevel 360 es un buen nivel doméstico para colgar muebles o nivelar a media pared, pero su arquitectura de torreta superior no está pensada para nivelar pavimentos a ras de suelo como el Huepar FL360G.",
+      "queryES": "Bosch UniversalLevel 360 nivel laser",
+      "queryUS": "Bosch UniversalLevel 360 laser level"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importan-los-8-mm-rasantes",
+      "heading": "Por qué un láser a 8 mm del suelo cambia la forma de revisar soleras",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes de tarima laminada y vinílico SPC exigen una planimetría máxima de 2 a 3 mm de desnivel bajo una regla de 2 metros. Comprobar una vivienda entera de 80 m² moviendo una regla de albañil de 2 metros por decenas de ángulos es lento y deja zonas sin revisar, especialmente en pasillos con quiebros.",
+        "Con el Huepar FL360G apoyado en el suelo, el haz verde a 8 mm de altura crea un plano de referencia absoluto en toda la estancia a la vez. Basta ir apoyando una tarjetita o regla milimetrada vertical en distintos puntos: si en la puerta marca 8 mm, en el centro del salón 15 mm y junto al radiador 6 mm, tienes un mapa topográfico exacto al milímetro en menos de tres minutos, sabiendo exactamente dónde lijar una cresta o dónde verter pasta autonivelante."
+      ],
+      "bullets": [
+        "Altura mínima del haz: ~8 mm desde la base de apoyo",
+        "Rango de autonivelación del péndulo: ±4° (parpadea y pita si el suelo está muy inclinado)",
+        "Rosca inferior de 1/4\" para montarlo en trípode si necesitas nivelar a media altura"
+      ]
+    },
+    {
+      "id": "uso-con-pasta-autonivelante-y-rastreles",
+      "heading": "Cómo usar el FL360G para guiar pasta autonivelante y rastreles de madera",
+      "level": 2,
+      "paragraphs": [
+        "Al aplicar mortero autonivelante, el error clásico es verter el producto sin referencias visuales y terminar con una pendiente suave de 1 cm hacia el pasillo. Antes de amasar los sacos, coloca el Huepar FL360G sobre un pequeño taco o su base elevadora en una esquina seca, y fija tornillos testigo en el suelo o marca el rodapié/pared perimetral usando el haz verde como cota cero.",
+        "En tarimas de exterior sobre rastreles o suelos técnicos interiores, el FL360G resulta igual de valioso: apoyas el láser en el punto más alto de la terraza y calzas todos los rastreles con cuñas plásticas hasta que el haz toque la misma marca en una regla de madera apoyada sobre cada rastrel."
+      ],
+      "callout": {
+        "label": "Modo bloqueo manual para pendientes",
+        "text": "Si estás instalando una tarima de exterior que debe respetar una caída de drenaje del 1,5 % hacia el sumidero, bloquea el péndulo del FL360G en modo manual e inclínalo ligeramente hasta la cota deseada."
+      }
+    },
+    {
+      "id": "visibilidad-diodo-osram-y-autonomia",
+      "heading": "Visibilidad del haz verde Osram y autonomía real de la batería",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano percibe el láser verde (505–520 nm) aproximadamente cuatro veces más brillante que el láser rojo tradicional de la misma potencia. En interiores con luz diurna normal a través de ventanas, la línea del FL360G sigue viéndose nítida a 10–15 metros sobre hormigón gris o cerámica.",
+        "En terrazas abiertas a pleno sol, ningún láser visible a simple vista alcanza 20 metros sin ayuda: para eso el FL360G incluye modo pulso, que reduce ligeramente el brillo continuo para emitir pulsos compatibles con un receptor láser Huepar LR-5RG o LR-6RG (vendido aparte) hasta 50 metros. Su batería interna de 5200 mAh ofrece alrededor de 8–10 horas de uso continuo y permite trabajar enchufado mediante cable USB-C si alguna vez te quedas sin carga."
+      ]
+    },
+    {
+      "id": "limitaciones-y-cuidados-en-obra",
+      "heading": "Limitaciones a tener en cuenta y mantenimiento del péndulo",
+      "level": 2,
+      "paragraphs": [
+        "La principal limitación del Huepar FL360G frente a los modelos 3D o 4D de 12–16 líneas es que solo proyecta un plano horizontal de 360°. No tiene líneas verticales para tirar escuadras de 90° en suelos en espiga ni para plomar marcos de puertas.",
+        "Además, como el prisma emisor está muy cerca del suelo (8 mm), ten precaución al trabajar cerca de polvo de cemento o pasta autonivelante fresca: limpia el cristal protector con un paño de microfibra seco (nunca raspes cemento seco con objetos metálicos) y bloquea siempre el péndulo antes de mover o guardar el nivel en su bolsa acolchada."
+      ]
+    },
+    {
+      "id": "veredicto-para-quien-compensa",
+      "heading": "Veredicto técnico: ¿para quién es el Huepar FL360G?",
+      "level": 2,
+      "paragraphs": [
+        "Si tu trabajo o reforma gira en torno a revisar soleras, nivelar con pasta antes de poner vinilo SPC/laminado, calzar rastreles de terraza o alinear zócalos, el Huepar FL360G es la herramienta más especializada y rentable por debajo de los 120 euros.",
+        "Si en cambio necesitas también líneas verticales de 90° para alicatar paredes o replantear patrones complejos, merece la pena subir el presupuesto hacia un 4D como el Huepar S04CG."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de comprar tu nivel láser para suelos",
+    "paragraphs": [
+      "Comprueba que el paquete incluya la tarjeta objetivo verde reflectante y el cable USB-C. Si vas a nivelar terrazas grandes al aire libre a plena luz del día, añade también el receptor láser compatible con modo pulso.",
+      "Una vez comprobada y nivelada tu solera, calcula exactamente las cajas de pavimento y base aislante necesarias con la Calculadora de MiTarima.top."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la precisión real del Huepar FL360G en una habitación de 6 metros?",
+      "answer": "Con una tolerancia nominal de ±3 mm a 10 metros, en una estancia doméstica de 5–6 metros el margen de error real es inferior a ±1,8 mm, más que suficiente para verificar la exigencia de 2–3 mm de planimetría en suelos flotantes."
+    },
+    {
+      "question": "¿Sirve para exteriores a plena luz del sol?",
+      "answer": "A simple vista el haz verde se ve bien en sombra o al atardecer, pero bajo sol directo pierde visibilidad a partir de 3–4 metros. Para medir rastreles al sol debes activar el modo pulso y usar un receptor láser Huepar compatible."
+    },
+    {
+      "question": "¿Se puede usar mientras se carga por USB-C?",
+      "answer": "Sí, admite funcionamiento conectado a corriente o a un powerbank mediante su puerto USB-C si la batería se agota a mitad de jornada."
+    },
+    {
+      "question": "¿Cómo compruebo que el láser no se ha descalibrado tras un golpe?",
+      "answer": "Colócalo a 5 metros de una pared en una sala vacía, marca la línea en la pared, gira el láser 180° sin moverlo de sitio y vuelve a proyectar: la diferencia entre ambas marcas no debe superar los 3 mm."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": 209,
+  "slug": "reglas-aluminio-2-metros-comprobar-planeidad",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Reglas de Aluminio de 2 Metros para Comprobar Planeidad",
+  "metaDescription": "Herramienta obligatoria antes de poner tarima o SPC: cómo elegir una regla de aluminio reforzada de 2 m con burbujas para aplicar la regla de 2 mm.",
+  "primaryKeyword": "reglas aluminio 2 metros nivelar suelo",
+  "secondaryKeywords": [
+    "regla albanil 2m burbuja",
+    "medir desnivel 2 mm solera",
+    "nivel burbuja largo tarima"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre reglas aluminio 2 metros nivelar suelo",
+  "amazonBrandsModels": [
+    "Stabila Tipo 70 200 cm",
+    "Rubi Regla Aluminio",
+    "Stanley FatMax 180-200 cm"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Reglas y Niveles de 200 cm para Planeidad",
+    "thicknessOrSpec": "Longitud 200 cm / Tolerancia ≤ 0,5 mm/m / Perfil reforzado",
+    "useCase": "Verificar la regla de 2 mm por cada 2 metros antes de instalar tarima o SPC"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Antes de colocar tarima flotante o suelo vinílico SPC, todos los fabricantes exigen comprobar la planeidad del soporte con una regla recta de 2 metros de longitud: no debe haber huecos ni crestas superiores a 2–3 mm bajo la regla. Para esta tarea, los niveles largos reforzados como el Stabila Tipo 70 de 200 cm o las reglas rectangulares de aluminio grueso de Rubi evitan lecturas falsas por flexión.",
+  "comparisonTable": {
+    "caption": "Comparativa de reglas y niveles de 2 metros recomendados para comprobar soleras",
+    "headers": [
+      "Modelo",
+      "Longitud",
+      "Tipo de perfil",
+      "Burbujas integradas",
+      "Precisión / Uso"
+    ],
+    "rows": [
+      [
+        "Stabila Tipo 70 200 cm",
+        "200 cm",
+        "Aluminio rectangular liso",
+        "1 horizontal + 1 vertical",
+        "± 0,5 mm/m (uso profesional)"
+      ],
+      [
+        "Rubi Regla de Aluminio 200 cm",
+        "200 cm",
+        "Aluminio extrusionado con nervio",
+        "Sin burbujas o con 2 fiolas",
+        "Maestreado y detección de cejas"
+      ],
+      [
+        "Stanley FatMax Nivel 180–200 cm",
+        "180 / 200 cm",
+        "Perfil I-Beam / caja reforzada",
+        "3 burbujas alta visibilidad",
+        "± 0,5 mm/m (antigolpes)"
+      ],
+      [
+        "Sola AV 200 cm Nivel Tubo",
+        "200 cm",
+        "Aluminio anodizado 750 g/m",
+        "2 burbujas acrílicas irrompibles",
+        "± 0,5 mm/m (muy ligero)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Stabila Nivel de Burbuja Tipo 70 (200 cm)",
+      "badge": "Máxima Precisión",
+      "bestFor": "Comprobar planeidad de soleras, nivelado de pasta autonivelante y montaje de puertas",
+      "priceRange": "58 € – 78 €",
+      "keySpecs": [
+        "Longitud exacta de 200 cm con perfil liso de aluminio",
+        "Precisión de medición de 0,5 mm/m en posición normal",
+        "Tapas protectoras plásticas en ambos extremos"
+      ],
+      "pros": [
+        "Garantía de rectitud real de fábrica que no se tuerce como reglas baratas",
+        "Fácil de limpiar si toca polvo de mortero o pasta niveladora",
+        "Burbujas selladas que nunca pierden calibración por golpes moderados"
+      ],
+      "cons": [
+        "No tiene asas ergonómicas integradas (el modelo Tipo 80 sí, más caro)",
+        "Precio superior a una regla simple de albañil sin burbujas"
+      ],
+      "analysis": "El Stabila Tipo 70 de 200 cm es la herramienta de referencia cuando quieres saber con certeza milimétrica si tu suelo antiguo de terrazo o la solera de cemento cumple las tolerancias de Quick-Step, Pergo o cualquier marca de SPC. Muchas reglas económicas de bazar de 2 metros llegan ya ligeramente arqueadas de fábrica o se doblan al apoyarlas en el maletero del coche, arruinando la medición. Stabila calibra y sella sus burbujas bajo control estricto y ofrece una cara de apoyo perfectamente rectificada a lo largo de los dos metros.",
+      "queryES": "stabila tipo 70 nivel 200 cm",
+      "queryUS": "stabila 70 78 inch 200cm spirit level"
+    },
+    {
+      "name": "Rubi Regla de Aluminio Reforzada 200 cm",
+      "badge": "Mejor para Raspar y Nivelar",
+      "bestFor": "Detectar bultos en solera, extender mortero autonivelante y comprobar juntas",
+      "priceRange": "28 € – 42 €",
+      "keySpecs": [
+        "Perfil rectangular de aluminio extrusionado con nervadura interna",
+        "Cantos vivos rectificados para arrastrar pasta o detectar luces",
+        "Longitud 200 cm (disponible también en 150 y 250 cm)"
+      ],
+      "pros": [
+        "Muy económica y robusta para trabajar directamente sobre cemento rugoso",
+        "Permite raspar pequeñas crestas de yeso o mortero al localizar el bulto",
+        "Ligera para barrer toda la habitación en diagonal en pocos minutos"
+      ],
+      "cons": [
+        "Las versiones básicas de albañil no llevan burbujas para comprobar pendiente",
+        "Sus cantos vivos pueden rayar un suelo ya terminado si se arrastran"
+      ],
+      "analysis": "Si solo necesitas comprobar la planeidad local (que no haya hoyos ni chepas de más de 2 mm en 2 metros) y quizá extender algo de pasta niveladora en zonas hundidas antes de poner tarima, una regla de aluminio con nervio interior de Rubi es la compra más práctica. Al tener un perfil hueco reforzado, soporta perfectamente el trabajo sucio de obra sin miedo a manchar burbujas ni estropear un nivel caro de carpintería.",
+      "queryES": "rubi regla aluminio 200 cm",
+      "queryUS": "aluminum screed straight edge 200cm 78 inch"
+    },
+    {
+      "name": "Stanley FatMax Nivel Caja Reforzada 180–200 cm",
+      "badge": "Más Resistente a Golpes",
+      "bestFor": "Obras integrales donde el nivel viaja con otras herramientas pesadas",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Chasis de aluminio de sección cerrada reforzada",
+        "Burbujas acrílicas macizas con precisión ± 0,5 mm/m",
+        "Empuñaduras bimaterial y topes de goma antigolpes"
+      ],
+      "pros": [
+        "Soporta caídas accidentales sobre hormigón sin perder rectitud",
+        "Asas cómodas para levantarlo y cambiarlo de posición con una mano",
+        "Superficie mecanizada en las caras de apoyo para contacto exacto"
+      ],
+      "cons": [
+        "Ligeramente más pesado que el Stabila Tipo 70 o el Sola AV",
+        "La versión más común en Amazon ES es 180 cm (verifica 200 cm si buscas exactitud)"
+      ],
+      "analysis": "La serie FatMax de Stanley está pensada para resistir el maltrato real de una reforma completa. Sus topes de goma absorben golpes si el nivel resbala contra una pared, y sus asas integradas hacen mucho más cómodo ir rastreando el suelo en cuadrícula por un salón de 40 m² sin agacharse tanto.",
+      "queryES": "stanley fatmax nivel 200 cm 180 cm",
+      "queryUS": "stanley fatmax 78 inch box beam level"
+    },
+    {
+      "name": "Sola AV 200 cm Nivel de Aluminio Anodizado",
+      "badge": "Alternativa Ligera Austriaca",
+      "bestFor": "Particular y profesional que valora ligereza y lectura clara de burbuja",
+      "priceRange": "42 € – 56 €",
+      "keySpecs": [
+        "Perfil tubular de aluminio anodizado oro/plata (750 g/m)",
+        "Burbujas PATENTADAS Sola Focus con lente de aumento",
+        "Tolerancia estándar 0,50 mm/m"
+      ],
+      "pros": [
+        "Muy fácil de leer incluso en habitaciones con poca luz de obra",
+        "Ligero pero con excelente rigidez longitudinal",
+        "Buen equilibrio precio-calidad frente a Stabila"
+      ],
+      "cons": [
+        "Sin asas en la gama AV básica",
+        "Menos stock puntual en algunos almacenes locales frente a Stanley"
+      ],
+      "analysis": "Sola compite de tú a tú con Stabila en precisión austriaca. Su modelo AV de 200 cm ofrece un peso muy contenido que se agradece cuando tienes que medir en diagonal por seis habitaciones seguidas, y su burbuja con lupa de contraste se lee a la primera aunque todavía no hayas instalado las lámparas de techo.",
+      "queryES": "sola nivel 200 cm aluminio",
+      "queryUS": "sola 78 inch spirit level aluminum"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-regla-2mm-en-2-metros",
+      "heading": "Qué es exactamente la regla de los 2 mm en 2 metros y por qué importa",
+      "level": 2,
+      "paragraphs": [
+        "Casi todos los fabricantes de tarima laminada y suelo vinílico SPC especifican la misma exigencia en su hoja de garantía: el soporte debe ser plano dentro de una tolerancia de 2 a 3 mm medidos con una regla de 2 metros de longitud en cualquier dirección. Eso significa que si apoyas la regla en el suelo, el hueco máximo que puede quedar por debajo (o el escalón si bascula sobre un bulto) no debe superar el grosor de una moneda de 2 euros.",
+        "Es importante distinguir entre planeidad y nivelación. Un piso antiguo puede tener una ligera caída general hacia una esquina (estar desnivelado 1 cm de punta a punta) y aun así ser perfectamente plano si esa pendiente es suave y continua. Los clics se rompen por los bultos y hoyos locales abruptos, no por una pendiente uniforme."
+      ],
+      "bullets": [
+        "Laminado HDF 8–12 mm sobre base estándar: tolera hasta 2–3 mm en 2 metros.",
+        "Vinílico SPC rígido 4–6 mm: mucho más exigente; máximo 1,5–2 mm en 2 metros y 0 mm en escalones de baldosas.",
+        "Parquet flotante multicapa: máximo 2 mm en 2 metros para evitar crujidos."
+      ]
+    },
+    {
+      "id": "como-medir-solera-con-regla-y-galgas",
+      "heading": "Cómo inspeccionar una habitación completa en 10 minutos",
+      "level": 2,
+      "paragraphs": [
+        "Barre y aspira primero el soporte para que ningún grano de arena falsee el apoyo de la regla. Coloca la regla de 2 metros en paralelo a la pared principal y pasa una linterna a ras de suelo por el lado opuesto: cualquier hueco aparecerá inmediatamente como un haz de luz.",
+        "Cuando veas luz debajo de la regla, desliza una cuña calibrada o monedas apiladas (una moneda de 1 euro mide aprox. 2,3 mm; una de 50 céntimos, 2,4 mm; una de 10 céntimos, 1,9 mm) para saber la profundidad real del hoyo. Marca el contorno con tiza o rotulador en el suelo para saber dónde aplicar pasta niveladora."
+      ],
+      "callout": {
+        "label": "No olvides las diagonales",
+        "text": "Mide siempre en cuadrícula y en las dos diagonales de la habitación, especialmente junto a los marcos de puertas y en el centro de antiguos tabiques derribados, donde suelen quedar resaltes de mortero."
+      }
+    },
+    {
+      "id": "diferencia-regla-2m-vs-nivel-laser",
+      "heading": "Regla de aluminio de 2 metros frente a nivel láser 360°",
+      "level": 2,
+      "paragraphs": [
+        "Muchos aficionados creen que teniendo un nivel láser ya no necesitan una regla larga de 2 metros. En realidad son herramientas complementarias: el láser proyecta un plano horizontal perfecto en toda la casa para saber si una habitación cae 2 cm respecto a otra, pero detectar rápidamente una chepa puntual de 3 mm en medio del pasillo es diez veces más rápido apoyando la regla de 2 metros y mirando si bascula."
+      ],
+      "table": {
+        "caption": "Cuándo usar regla de 2 metros frente a nivel láser",
+        "headers": [
+          "Tarea de comprobación",
+          "Regla aluminio 2 m",
+          "Nivel láser 360°"
+        ],
+        "rows": [
+          [
+            "Detectar hoyos y chepas locales (regla 2 mm)",
+            "Ideal (lectura directa)",
+            "Lento (requiere ir midiendo con metro)"
+          ],
+          [
+            "Comprobar pendiente total entre salón y pasillo",
+            "Limitado",
+            "Ideal (plano continuo)"
+          ],
+          [
+            "Verificar juntas de baldosas levantadas (cejas)",
+            "Ideal",
+            "No práctico"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidados-para-no-doblar-regla",
+      "heading": "Cómo guardar y transportar una regla de 2 metros sin torcerla",
+      "level": 2,
+      "paragraphs": [
+        "Una regla de aluminio de 2 metros es una herramienta de precisión larga y relativamente esbelta. Si la apoyas inclinada contra una pared durante meses o la cargas en el coche con cajas pesadas encima en el centro, puede coger una ligera flecha permanente.",
+        "Guárdala siempre colgada verticalmente por su orificio superior o apoyada plana en toda su longitud sobre una superficie recta, y comprueba antes de cada obra si sigue recta trazando una línea a lápiz sobre un tablero y girando la regla 180 grados para ver si coincide."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué elegir según tu presupuesto y tipo de reforma",
+    "paragraphs": [
+      "Si solo vas a comprobar un piso antes de colocar tarima o SPC y no necesitas comprobar plomos verticales de paredes o muebles, una regla de aluminio nervada de 200 cm (como la Rubi) te costará menos de la mitad y te servirá además para raspar rebabas. Si estás equipando tu taller o quieres una herramienta multiusos para puertas, estanterías y suelos, invierte en un nivel de burbuja de 200 cm de marca reconocida (Stabila Tipo 70, Sola AV o Stanley FatMax).",
+      "Evita las reglas plegables o extensibles baratas para medir planeidad: las bisagras centrales introducen tolerancias de 1 a 2 mm que invalidan por completo la prueba."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un nivel corto de 60 u 80 cm para comprobar la planeidad antes de poner tarima?",
+      "answer": "No es suficiente. Un nivel corto solo detecta baches muy bruscos, pero puede apoyar entero dentro de un hoyo ancho de 1,5 metros sin mostrar ningún hueco ni desnivel. Por eso la norma exige una regla de 2 metros."
+    },
+    {
+      "question": "¿Qué hago si encuentro un hoyo de 4 mm bajo la regla de 2 metros?",
+      "answer": "En un hoyo de 4 mm nunca intentes compensarlo poniendo doble base aislante de espuma, porque al pisar cederá y romperá el clic. Rellena la zona marcada con mortero autonivelante o pasta niveladora de cemento rápido hasta dejarlo por debajo de 2 mm."
+    },
+    {
+      "question": "¿Cuántos metros de error admite una base aislante gruesa de 5 mm?",
+      "answer": "Una base de XPS de 5 mm puede absorber pequeñas irregularidades puntuales de hasta 2–3 mm (como juntas de gres anchas), pero no corrige ondas ni hoyos largos de 4–6 mm medidos con regla de 2 metros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

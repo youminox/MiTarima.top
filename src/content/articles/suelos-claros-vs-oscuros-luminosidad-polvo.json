@@ -1,0 +1,185 @@
+{
+  "id": 88,
+  "slug": "suelos-claros-vs-oscuros-luminosidad-polvo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Suelos Claros vs Suelos Oscuros: Luminosidad y Polvo Diario",
+  "metaDescription": "Comparativa honesta del día a día: por qué los tonos medios y claros disimulan polvo y arañazos mucho mejor que el wengué o el blanco puro.",
+  "primaryKeyword": "suelo claro vs suelo oscuro ventajas desventajas",
+  "secondaryKeywords": [
+    "suelo nogal wengue se nota polvo",
+    "roble claro pisos pequenos",
+    "mantenimiento diario color"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder suelo claro vs suelo oscuro ventajas desventajas con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado, SPC y Parquet",
+    "thicknessOrSpec": "Acabado mate · Veta media",
+    "useCase": "Elección práctica de tono y limpieza"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los suelos claros y medios (roble natural, miel, beige arena) disimulan mucho mejor el polvo diario, las huellas de pies descalzos y los microarañazos que los suelos muy oscuros (wengué, nogal oscuro, antracita) o el blanco puro. Además, un tono roble claro mate refleja entre un 45 % y un 60 % de la luz natural, ampliando visualmente pisos pequeños frente al 10–15 % de los tonos oscuros.",
+  "comparisonTable": {
+    "caption": "Comportamiento real en el hogar según tonalidad y acabado del pavimento",
+    "headers": [
+      "Tonalidad del suelo",
+      "Visibilidad de polvo y pelusas",
+      "Visibilidad de arañazos claros",
+      "Reflectancia lumínica (LRV)",
+      "Recomendado para"
+    ],
+    "rows": [
+      [
+        "Blanco puro / gris muy pálido liso",
+        "Media-alta (se ven pelos oscuros y manchas)",
+        "Muy baja",
+        "65 % – 75 %",
+        "Espacios con poca luz, sin mascotas oscuras"
+      ],
+      [
+        "Roble claro / natural con veta suave",
+        "Muy baja (el más sufrido en el día a día)",
+        "Muy baja",
+        "42 % – 55 %",
+        "Todo tipo de viviendas, familias y mascotas"
+      ],
+      [
+        "Roble medio / miel / tostado",
+        "Baja",
+        "Baja-media",
+        "28 % – 40 %",
+        "Salones luminosos y estilo atemporal"
+      ],
+      [
+        "Nogal oscuro / Wengué / Antracita",
+        "Muy alta (las motas grises resaltan al instante)",
+        "Alta (el HDF o capa clara delata cada rayón)",
+        "8 % – 16 %",
+        "Estancias muy amplias y luminosas con robot aspirador diario"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bona Spray Mop",
+      "badge": "Aliado Limpieza Diaria",
+      "bestFor": "Mantener suelos oscuros y claros sin marcas de fregona, velos ni cercos a contraluz",
+      "priceRange": "35 € – 48 €",
+      "keySpecs": [
+        "Cabezal giratorio con mopa de microfibra lavable de alta densidad",
+        "Pulverizador integrado con limpiador de pH neutro sin residuos",
+        "Secado rápido en segundos sin dejar huellas de agua"
+      ],
+      "pros": [
+        "Elimina las marcas de pisadas y velos que tanto destacan a contraluz en suelos oscuros",
+        "No requiere cubo ni exceso de agua que hinche juntas"
+      ],
+      "cons": [
+        "Los recambios originales son algo más caros que una fregona común",
+        "Si hay mucho polvo suelto conviene pasar primero aspirador o mopa seca"
+      ],
+      "analysis": "Si finalmente te enamoras de un suelo oscuro o satinado, el mayor enemigo no será la suciedad real sino el velo opaco y las marcas de secado que deja la fregona tradicional a contraluz. La Bona Spray Mop con su limpiador específico para laminados y vinílicos pulveriza la dosis justa de producto de pH neutro y seca de forma uniforme sin dejar cercos, devolviendo al instante el aspecto limpio a la superficie.",
+      "queryES": "Bona Spray Mop suelo laminado vinilico",
+      "queryUS": "Bona Spray Mop hard surface floor cleaner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-suelo-oscuro-esclavo-del-polvo",
+      "heading": "Por qué un suelo wengué o nogal oscuro parece sucio a las pocas horas de aspirar",
+      "level": 2,
+      "paragraphs": [
+        "El polvo doméstico común está compuesto en gran medida por fibras textiles claras, piel muerta, polen y partículas minerales de color gris claro o blanquecino. Sobre un pavimento oscuro (wengué, roble ahumado intenso o pizarra antracita), ese polvo crea un contraste cromático inmediato, especialmente cuando entra luz rasante por una ventana.",
+        "Lo mismo ocurre con las huellas de pies descalzos, las gotas de agua seca en la cocina y los arañazos superficiales: cuando la pata de una silla raya la capa de melamina o poliuretano superior, la microfractura dispersa la luz en blanco. En un roble claro esa raya pasa casi inadvertida; en un suelo negro o chocolate oscuro brilla como una línea blanca permanente."
+      ],
+      "bullets": [
+        "El contraste visual es el factor decisivo: las motas de polvo miden 0,1–0,5 mm pero destacan al máximo sobre fondos con LRV < 15 %.",
+        "En viviendas con perros o gatos de pelo claro, los suelos oscuros obligan a pasar el aspirador a diario.",
+        "Por el contrario, un suelo blanco nuclear delata al instante pelos oscuros, restos de barro y migas."
+      ]
+    },
+    {
+      "id": "efecto-luminosidad-tamano-estancia",
+      "heading": "Impacto real en la luz y sensación espacial de pisos pequeños",
+      "level": 2,
+      "paragraphs": [
+        "El suelo representa entre el 25 % y el 35 % del campo visual cuando entras en una habitación. En arquitectura interior se utiliza el índice LRV (Light Reflectance Value) para medir cuánta luz devuelve una superficie: un roble claro natural suele moverse entre el 45 % y el 55 %, mientras que un nogal oscuro absorbe casi el 85 % de la luz incidente.",
+        "En pisos interiores, pasillos sin ventana o salones de menos de 20 m², colocar una tarima oscura reduce drásticamente la luminosidad rebotada hacia el techo y hace que los zócalos y paredes parezcan más próximos. Si además las puertas y muebles son de tonos medios, el conjunto puede resultar agobiante. Los tonos roble claro, fresno o beige arena multiplican la luz de las ventanas y permiten que las paredes blancas respiren."
+      ]
+    },
+    {
+      "id": "papel-clave-del-brillo-y-veta",
+      "heading": "Más allá del color: por qué el acabado mate y la veta media lo cambian todo",
+      "level": 2,
+      "paragraphs": [
+        "Dos suelos del mismo color pueden comportarse de forma opuesta según su nivel de brillo y el diseño de su veta. Un acabado satinado o brillante (gloss > 25–30 %) actúa como un espejo a contraluz: refleja la ventana y convierte cualquier huella de zapatilla, gota de agua o microarañazo en una mancha evidente.",
+        "Por el contrario, un acabado ultramate (brillo < 8–10 %) con poro sincronizado y una veta natural con ligeros nudos y variaciones tonales camufla sorprendentemente bien el trote diario. Si te encanta la elegancia del nogal o del roble tostado, elige siempre un modelo con acabado mate sedoso y veta marcada en lugar de un tono oscuro liso y uniforme."
+      ],
+      "callout": {
+        "label": "Consejo antes de comprar cajas",
+        "text": "Pide una muestra física de la lama y colócala en el suelo de tu salón junto al ventanal tanto de mañana como de noche con luz artificial. Las pantallas de móvil aclaran y saturan los tonos reales de la madera."
+      }
+    },
+    {
+      "id": "como-combinar-puertas-y-rodapies",
+      "heading": "Cómo combinar el tono del suelo con puertas de paso y rodapiés",
+      "level": 2,
+      "paragraphs": [
+        "Si mantienes puertas antiguas de sapelly o roble amarillento y no vas a cambiarlas, poner un suelo gris ceniza muy frío suele crear un choque cromático incómodo. En esos casos funcionan mejor los robles naturales cálidos o los tonos miel neutros que enlazan sin estridencias.",
+        "Con puertas y rodapiés lacados en blanco, prácticamente cualquier tonalidad encaja bien: un roble claro aporta estética nórdica luminosa, mientras que un roble medio o tostado genera un contraste clásico muy equilibrado sin caer en el mantenimiento exigente del wengué. Cuando tengas definido el modelo, recuerda calcular tus metros cuadrados más la merma exacta con la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "guia-rapida-segun-tu-estilo-de-vida",
+      "heading": "Resumen práctico: qué tono elegir según tu hogar",
+      "level": 2,
+      "paragraphs": [
+        "Para familias con niños pequeños, mascotas o poco tiempo para pasar la mopa a diario, el ganador indiscutible es el roble claro o medio con acabado mate y veta natural. Es el punto dulce donde ni el polvo claro ni los restos oscuros destacan a primera vista.",
+        "Reserva los suelos muy oscuros exclusivamente para estancias amplias con grandes ventanales, techos altos y rutina de aspiración frecuente (como un robot aspirador programado cada día), y evita los blancos puros lisos en recibidores o cocinas de mucho tránsito."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Tres comprobaciones visuales antes de cerrar el pedido",
+    "paragraphs": [
+      "Mira la ficha técnica para confirmar el grado de brillo (busca siempre «mate» o «extramate») y la presencia de bisel en V en los cuatro lados (V4), ya que el bisel acentúa el dibujo de tabla auténtica tanto en tonos claros como oscuros.",
+      "Valora la orientación de tu vivienda: los pisos orientados al norte agradecen tonos cálidos claros (roble arena o miel), mientras que los pisos muy soleados orientados al sur admiten sin problemas robles medios o tostados sin perder luminosidad."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es el color de tarima más sufrido y fácil de mantener limpio?",
+      "answer": "El roble claro natural o roble medio con acabado mate y veta moderada. Al combinar matices beige, miel suave y veta marrón clara, camufla tanto el polvo gris como pequeños pelos o microarañazos."
+    },
+    {
+      "question": "¿Los suelos grises siguen siendo buena opción o se pasan de moda?",
+      "answer": "Los grises muy fríos y artificiales están perdiendo terreno frente a los tonos «greige» (mezcla de gris y beige cálido) y robles naturales desaturados, que resultan más acogedores y fáciles de combinar con muebles de madera."
+    },
+    {
+      "question": "¿Se notan más los arañazos en un suelo laminado oscuro o en un vinílico SPC oscuro?",
+      "answer": "En ambos se notan mucho más que en tonos claros porque la raya blanca superficial contrasta contra el fondo oscuro. Sin embargo, en algunos SPC de baja calidad el núcleo claro puede asomar en golpes profundos, mientras que ciertos laminados oscuros llevan capa protectora más dura (AC5) frente al roce fino."
+    },
+    {
+      "question": "¿Qué color de rodapié queda mejor con un suelo claro?",
+      "answer": "El rodapié blanco lacado (de 7 a 10 cm de altura) es la opción más limpia y actual porque enmarca las paredes, continúa el blanco de los marcos de puertas y aporta sensación de mayor altura al techo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

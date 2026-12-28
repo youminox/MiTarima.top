@@ -1,0 +1,229 @@
+{
+  "id": 135,
+  "slug": "jouplast-plots-regulables-tarima-exterior",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tarima-exterior-deck",
+  "title": "Jouplast Plots Regulables: Nivelación de Rastreles sin Obra",
+  "metaDescription": "Cómo nivelar una terraza con pendiente sobre tela asfáltica usando pedestales regulables Jouplast de 20 a 230 mm con carga certificada de 1 tonelada.",
+  "primaryKeyword": "jouplast plots regulables tarima exterior",
+  "secondaryKeywords": [
+    "pedestales niveladores rastreles terraza",
+    "instalar deck sobre tela asfaltica",
+    "plots jouplast opiniones"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre jouplast plots regulables tarima exterior",
+  "amazonBrandsModels": [
+    "Jouplast Plot 50-80 mm",
+    "Jouplast Plot 20-30 mm",
+    "Buzon Pedestal"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Rastreles de madera, aluminio y tarima exterior",
+    "thicknessOrSpec": "Polipropileno reciclado · Carga > 1.000 kg/plot",
+    "useCase": "Nivelación en terrazas con pendiente sin perforar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-04",
+  "publishedAt": "2027-02-04",
+  "updatedAt": "2027-02-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los plots regulables Jouplast son el sistema más seguro y rápido para nivelar rastreles de tarima exterior sobre terrazas con pendiente o impermeabilizadas con tela asfáltica sin hacer un solo taladro. Fabricados en polipropileno resistente a heladas y rayos UV con carga certificada superior a 1 tonelada por apoyo, permiten ajustar la altura al milímetro girando su tuerca incluso con el rastrel ya apoyado encima.",
+  "comparisonTable": {
+    "caption": "Gama Jouplast frente a alternativas de pedestales regulables en Amazon",
+    "headers": [
+      "Modelo / Gama",
+      "Rango de altura habitual",
+      "Carga certificada",
+      "Tipo de cabezal",
+      "¿Autonivelante en pendiente?",
+      "Perfil de proyecto"
+    ],
+    "rows": [
+      [
+        "Jouplast Plot 50–80 mm (Rastrel)",
+        "50 a 80 mm (extensible hasta 230 mm en gama)",
+        "> 1.000 kg por plot",
+        "Lengüeta lateral para atornillar rastrel",
+        "No (base plana; admite cuña de pendiente)",
+        "Terrazas domésticas y profesionales con mejor relación calidad-precio"
+      ],
+      [
+        "Jouplast Plot 20–30 mm (Bajo)",
+        "20 a 30 mm (también 8–20 mm fijo)",
+        "> 1.000 kg por plot",
+        "Lengüeta lateral para rastrel",
+        "No",
+        "Balcones con poca altura disponible hasta la puerta"
+      ],
+      [
+        "Buzon Pedestal (Gama PB/DPH)",
+        "18 a > 500 mm con extensiones",
+        "Hasta 1.300 kg",
+        "Cabezal universal o fijación rastrel",
+        "Sí (modelos DPH hasta 5 % de pendiente)",
+        "Obra pública, grandes cubiertas y pendientes muy fuertes"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Jouplast Plot Regulable 50–80 mm para Rastrel (Pack / Unidad)",
+      "badge": "Estándar de instalador",
+      "bestFor": "Nivelar tarimas de madera o composite WPC sobre terrazas con pendiente estándar",
+      "priceRange": "2,20 € – 3,50 € / unidad (packs de 20 a 60 uds)",
+      "keySpecs": [
+        "Regulación milimétrica continua de 50 a 80 mm mediante tuerca roja/negra",
+        "Resistencia a compresión superior a 1.000 kg por pedestal (norma DTU 43.1)",
+        "Resistente de -30 °C a +60 °C, heladas, rayos UV y ácidos"
+      ],
+      "pros": [
+        "Permite corregir la altura sin levantar el rastrel gracias a la tuerca central",
+        "No requiere taladrar la tela asfáltica ni la lámina EPDM",
+        "Lengüeta lateral preperforada para atornillar firmemente el rastrel"
+      ],
+      "cons": [
+        "No incluye cabezal autonivelante de serie (en pendientes > 2 % requiere calzo)",
+        "Necesitas calcular cuántos plots de cada rango de altura pide tu desnivel"
+      ],
+      "analysis": "Instalar rastreles directamente sobre una terraza impermeabilizada usando cuñas de madera o tacos de goma improvisados es una receta segura para pudrir los listones y acumular suciedad en los sumideros. Los plots regulables Jouplast de 50–80 mm solucionan el problema elevando toda la estructura sobre apoyos de polipropileno reciclado de 20 cm de diámetro de base, repartiendo el peso sin punzonar la tela asfáltica ni el PVC de cubierta. Su diseño de tres piezas (base perforada para drenaje, tuerca de ajuste manual y cabezal con aleta lateral) te permite apoyar el rastrel de pino tratado o aluminio, atornillarlo a la aleta y girar la rosca central con la mano hasta dejarlo exactamente a nivel con el láser 360°. Al elevar el deck 5–8 cm del suelo, garantizas ventilación continua por debajo de las tablas y dejas espacio libre para pasar cables de iluminación exterior o mangueras de riego.",
+      "queryES": "jouplast plot regulable 50 80 mm",
+      "queryUS": "jouplast adjustable deck pedestal 50-80mm"
+    },
+    {
+      "name": "Jouplast Plot Bajo 20–30 mm para Rastrel",
+      "badge": "Para balcones con poca altura",
+      "bestFor": "Terrazas donde el umbral de la puerta ventana deja menos de 7 cm libres",
+      "priceRange": "1,90 € – 2,90 € / unidad",
+      "keySpecs": [
+        "Altura mínima de 20 mm y máxima de 30 mm",
+        "Misma base estable de apoyo y aleta de atornillado lateral",
+        "Compatible con rastreles de 30–45 mm de altura"
+      ],
+      "pros": [
+        "Salva balcones bajos donde un plot de 50 mm bloquearía la apertura de la puerta",
+        "Mantiene la ventilación y evita el contacto directo del rastrel con el agua",
+        "Se combina con la gama de 50–80 mm en terrazas con caída pronunciada"
+      ],
+      "cons": [
+        "Margen de regulación de solo 10 mm por unidad",
+        "Exige medir muy bien la pendiente antes de pedir"
+      ],
+      "analysis": "En muchos pisos urbanos, la altura disponible desde el punto más alto de la terraza hasta el marco inferior de la puerta corredera es de apenas 6 o 7 cm. Si sumas 22 mm de tabla de tarima más 30 mm de rastrel, solo te quedan 15–25 mm para el apoyo. El Jouplast de 20–30 mm resuelve esa zona alta junto a la fachada, combinándose perfectamente con plots de 40–60 mm o 50–80 mm conforme la terraza cae hacia el desagüe.",
+      "queryES": "jouplast plot 20 30 mm",
+      "queryUS": "jouplast low height deck pedestal 20-30mm"
+    },
+    {
+      "name": "Buzon Pedestal Profesional Regulable",
+      "badge": "Gama alta obras complejas",
+      "bestFor": "Grandes cubiertas técnicas o terrazas con pendientes fuertes (> 3 %)",
+      "priceRange": "5 € – 9 € / unidad",
+      "keySpecs": [
+        "Cabezal corrector de pendiente integrado (hasta 5 %) en serie DPH",
+        "Capacidad de carga superior a 1.300 kg",
+        "Extensiones modulables para alturas extremas"
+      ],
+      "pros": [
+        "El cabezal basculante absorbe la inclinación de la solera automáticamente",
+        "Robustez industrial para tarimas pesadas de piedra o madera tropical",
+        "Sistema de bloqueo antidesenroscado"
+      ],
+      "cons": [
+        "Cuesta más del doble por unidad que Jouplast",
+        "Sobredimensionado para una terraza doméstica de 20–40 m²"
+      ],
+      "analysis": "Buzon es la referencia en obra civil y cubiertas invertidas de gran formato gracias a sus cabezales correctores de pendiente integrados. Sin embargo, para terrazas residenciales con pendientes habituales del 1 % al 2 %, Jouplast ofrece la misma durabilidad frente a la intemperie a menos de la mitad de coste por metro cuadrado.",
+      "queryES": "buzon pedestal regulable terraza",
+      "queryUS": "buzon adjustable deck pedestal"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-calcular-altura-y-cantidad-de-plots",
+      "heading": "Cómo calcular cuántos plots necesitas y qué rangos de altura pedir",
+      "level": 2,
+      "paragraphs": [
+        "La regla estándar en tarimas de madera o composite WPC exige apoyar cada rastrel sobre plots separados entre sí un máximo de 50 a 60 cm (en rastreles de aluminio reforzado se puede ampliar según fabricante). A su vez, la separación lateral entre rastreles suele ser de 40 cm (35 cm en WPC hueco o diagonal).",
+        "En una retícula estándar de 40 cm entre rastreles y 50 cm entre plots, el consumo es de aproximadamente 5 a 6 plots por metro cuadrado (más un 10 % extra para remates y perímetros). Mide la cota en la parte más alta junto a la puerta y en la parte más baja junto al sumidero: así sabrás si necesitas combinar plots de 20–30 mm arriba con plots de 50–80 mm abajo."
+      ],
+      "bullets": [
+        "Superficie 20 m² → unos 105 a 120 plots en total.",
+        "Descuenta siempre el grosor del rastrel (30–45 mm) y el grosor de la lama (20–25 mm) de la altura libre hasta la puerta.",
+        "Si vas a apoyar sobre tela asfáltica desnuda, coloca una alfombrilla o disco de goma EPDM bajo cada plot para mayor protección."
+      ],
+      "callout": {
+        "label": "Tip de nivelación rápida",
+        "text": "Coloca primero los plots de las esquinas y los extremos de cada rastrel a la altura marcada por el nivel láser, atornilla el rastrel y luego sube los plots intermedios girando la tuerca hasta que toquen suavemente la parte inferior del listón."
+      }
+    },
+    {
+      "id": "instalacion-sobre-tela-asfaltica-sin-taladros",
+      "heading": "Montaje flotante sobre tela asfáltica sin comprometer la impermeabilización",
+      "level": 2,
+      "paragraphs": [
+        "El mayor error en cubiertas transitables es atornillar los rastreles al forjado atravesando la lámina impermeable: en dos inviernos tendrás goteras en el techo del vecino de abajo. Con el sistema Jouplast, toda la estructura descansa por gravedad sobre las bases anchas de 20 cm de diámetro.",
+        "El peso propio de la tarima, los rastreles y el mobiliario de terraza mantiene el conjunto completamente inmóvil. El rastrel únicamente se atornilla a la aleta vertical del cabezal del plot con dos tornillos cortos de acero inoxidable A2/A4, sin tocar jamás el suelo inferior."
+      ]
+    },
+    {
+      "id": "atencion-a-las-pendientes-fuertes",
+      "heading": "Qué hacer si tu terraza tiene más de un 2 % de caída",
+      "level": 2,
+      "paragraphs": [
+        "La cabeza de los plots Jouplast estándar es fija (perpendicular al eje del pedestal). En pendientes normales del 1 % al 1,5 % (1 a 1,5 cm por metro), el propio rastrel asienta sin problemas.",
+        "Si tu terraza tiene una pendiente acusada superior al 2,5 %, añade un disco nivelador de pendiente o calza ligeramente la base del plot para que no apoye solo sobre un borde de la arista y toda la superficie del cabezal trabaje plana contra el rastrel."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-acceso-a-desagues",
+      "heading": "Ventajas de acceso a sumideros y cableado bajo la tarima",
+      "level": 2,
+      "paragraphs": [
+        "Al quedar elevada la tarima sobre pedestales, el agua de lluvia atraviesa las juntas entre tablas y corre libremente por la solera original hacia los desagües sin estancarse contra la madera.",
+        "Conviene dejar una trampilla registrable (atornillando un par de tablas sobre un marco independiente) justo encima del sumidero principal para poder limpiarlo de hojas una vez al año en dos minutos."
+      ]
+    },
+    {
+      "id": "veredicto-jouplast",
+      "heading": "Veredicto: por qué Jouplast es la elección más sensata",
+      "level": 2,
+      "paragraphs": [
+        "Jouplast ofrece resistencia certificada francesa, tolerancia a temperaturas extremas y un precio por unidad muy competitivo frente a marcas de obra civil como Buzon.",
+        "Para cualquier terraza particular o ático donde necesites salvar una pendiente o igualar el nivel del salón con el exterior sin obras de albañilería, es la solución más limpia y duradera."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Antes de pedir tus plots regulables",
+    "paragraphs": [
+      "Mide siempre el punto más alto y el más bajo de tu terraza con un nivel láser o manguera de agua antes de comprar todos los plots de la misma medida.",
+      "Elige tornillería de acero inoxidable (A2 en interior/ciudad, A4 cerca del mar) de longitud adecuada para no atravesar el rastrel ni dañar la aleta del plot."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Los plots Jouplast hacen ruido o crujen al caminar?",
+      "answer": "No si los plots intermedios quedan bien ajustados tocando el rastrel sin holguras y el rastrel está atornillado a la pestaña lateral. Si prefieres amortiguar aún más el sonido sobre hormigón o cerámica, añade bandas de goma acústica bajo los rastreles o bajo la base del plot."
+    },
+    {
+      "question": "¿Sirven para rastreles de aluminio o solo de madera?",
+      "answer": "Sirven perfectamente tanto para rastreles de madera tratada (pino autoclave clase 4 o madera tropical) como para rastreles de aluminio usando tornillos autotaladrantes inoxidables."
+    },
+    {
+      "question": "¿Cuánto peso aguanta una terraza montada sobre plots?",
+      "answer": "Cada plot resiste más de 1.000 kg de compresión vertical. Con 5 o 6 plots por metro cuadrado, la estructura soporta sin problemas maceteros grandes, pérgolas ligeras, mesas y hasta jacuzzis si se refuerza el paso entre rastreles según cálculo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

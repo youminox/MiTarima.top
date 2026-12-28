@@ -1,0 +1,163 @@
+{
+  "id": 248,
+  "slug": "integracion-interior-exterior-igualar-salon-terraza",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "suelos-vinilicos-laminados",
+  "title": "Integración Interior-Exterior: Igualar Salón y Terraza",
+  "metaDescription": "Cómo coordinar la dirección de las tablas y la temperatura de color entre el suelo laminado o SPC interior y la tarima composite de tu terraza.",
+  "primaryKeyword": "integrar suelo salon con terraza exterior",
+  "secondaryKeywords": [
+    "indoor outdoor living tarima",
+    "combinar roble interior con wpc",
+    "continuidad terraza atico"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder integrar suelo salon con terraza exterior con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Laminado/SPC interior + Tarima WPC exterior",
+    "thicknessOrSpec": "Alineación longitudinal | Subtono cálido/neutro | Cota puerta",
+    "useCase": "Continuidad visual entre salón y terraza o ático"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para lograr continuidad visual real entre salón y terraza sin poner laminado en el exterior (donde se pudriría), combina un suelo vinílico SPC o laminado roble natural en el interior con baldosas o lamas WPC de subtono cálido equivalente en el exterior. Alinea las tablas en la misma dirección perpendicular al ventanal y resuelve la transición con un perfil de aluminio anodizado o umbral impermeable.",
+  "comparisonTable": {
+    "caption": "Combinaciones técnicas recomendadas entre pavimento interior y exterior",
+    "headers": [
+      "Suelo interior",
+      "Suelo exterior equivalente",
+      "Dirección de lamas",
+      "Diferencia de cota típica"
+    ],
+    "rows": [
+      [
+        "Laminado Roble Natural (mate)",
+        "WPC Teca o Roble Miel ranurado",
+        "Paralelas hacia el ventanal",
+        "Compensada con rastrel 20-30 mm"
+      ],
+      [
+        "SPC Roble Ahumado / Gris",
+        "WPC Gris Antracita o Pizarra",
+        "Continuidad longitudinal",
+        "Mínima con baldosa clic 22 mm"
+      ],
+      [
+        "Parquet Roble Aceitado",
+        "Madera Ipe o Acacia aceitada",
+        "Mismo sentido de veta",
+        "Igualada con plots regulables"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casaria Baldosas Exterior WPC 30x30",
+      "badge": "Acople Rápido en Terrazas",
+      "bestFor": "Terrazas de piso y áticos donde se busca igualar el tono madera del salón sin obra",
+      "priceRange": "38 € – 52 € (pack 11 uds / 1 m²)",
+      "keySpecs": [
+        "Formato 30 × 30 cm con lamas paralelas de WPC",
+        "Disponible en marrón teca, antracita y gris claro",
+        "Altura total aproximada de 22 mm con rejilla drenante"
+      ],
+      "pros": [
+        "Permite orientar las lamas en la misma dirección exacta que el laminado del salón",
+        "No requiere rastreles complejos si el suelo de la terraza ya tiene baldosa con caída",
+        "Resistente a heladas, lluvia y sol sin cambiar de tono drásticamente"
+      ],
+      "cons": [
+        "Las uniones transversales cada 30 cm son más visibles que en una lama larga de 2,2 m",
+        "No nivela pendientes pronunciadas de más de 1,5 % por sí sola"
+      ],
+      "analysis": "Cuando el ventanal del salón da a una terraza pavimentada con gres antiguo, las baldosas clic Casaria WPC 30×30 permiten conseguir el efecto de continuidad interior-exterior en una tarde. El secreto está en elegir el acabado marrón claro o teca si dentro tienes roble natural, y alinear las tiras de la baldosa paralelas a las lamas del salón para que la vista siga las líneas hacia fuera sin cortes bruscos.",
+      "queryES": "Casaria baldosas exterior WPC 30x30",
+      "queryUS": "Casaria WPC interlocking deck tiles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-usar-mismo-material",
+      "heading": "Por qué no puedes sacar el mismo laminado o SPC a la terraza",
+      "level": 2,
+      "paragraphs": [
+        "Aunque algunos suelos vinílicos SPC se anuncian como 100 % resistentes al agua, eso se refiere a humedad doméstica interior, no a intemperie. Bajo el sol directo de verano, un SPC interior supera fácilmente los 55-60 °C, deformándose por dilatación térmica y perdiendo el color por radiación UV en pocos meses.",
+        "La tarima laminada HDF aún resiste menos: la lluvia y el rocío nocturno hinchan el tablero en cuestión de días. La integración real se consigue coordinando materiales diseñados para cada entorno, no forzando un suelo de interior fuera."
+      ]
+    },
+    {
+      "id": "regla-temperatura-color-y-veta",
+      "heading": "Temperatura de color y acabado mate: cómo acertar en el tono",
+      "level": 2,
+      "paragraphs": [
+        "El ojo humano perdona una ligera diferencia de textura entre un laminado interior liso y un WPC exterior ranurado, pero detecta al instante un choque entre tonos cálidos (rojizos o miel) y tonos fríos (grises ceniza). Pide siempre muestras físicas y míralas juntas junto al cristal del ventanal con luz natural de mediodía.",
+        "Evita acabados satinados o brillantes en el interior si vas a poner WPC mate fuera; un roble mate cepillado en el salón armoniza mucho mejor con la estética natural del composite o la acacia exterior."
+      ],
+      "bullets": [
+        "Roble claro nórdico interior → WPC tono Arena, Miel o Acacia clara.",
+        "Roble tostado / rústico interior → WPC tono Teca o Nogal.",
+        "Suelo hormigón o gris pizarra interior → WPC Antracita o Gris Basalto."
+      ]
+    },
+    {
+      "id": "alineacion-de-las-lamas-perpendicular",
+      "heading": "La dirección de las tablas: el truco óptico que agranda el salón",
+      "level": 2,
+      "paragraphs": [
+        "Si las lamas del salón van paralelas al ventanal y las de la terraza van perpendiculares, el cristal actúa como una barrera visual que encoge ambas estancias. Instalar tanto el suelo interior como las tablas exteriores en la misma dirección longitudinal (apuntando hacia el exterior a través del ventanal) multiplica la sensación de amplitud.",
+        "Antes de comprar el material de ambas zonas, mide por separado el salón y la terraza en nuestra Calculadora de MiTarima.top para ajustar el 5-10 % de merma según el sentido de colocación elegido."
+      ]
+    },
+    {
+      "id": "cota-de-puerta-y-perfil-transicion",
+      "heading": "Cómo resolver el escalón de la carpintería y el drenaje",
+      "level": 2,
+      "paragraphs": [
+        "Las terrazas suelen estar entre 2 y 5 cm más bajas que el suelo del salón por seguridad frente a lluvias intensas. Si utilizas tarima exterior sobre plots regulables, puedes subir el pavimento exterior hasta quedar casi a ras del perfil inferior de la puerta corredera, dejando siempre una rejilla o canaleta de drenaje lineal de al menos 15 mm entre la primera tabla y el marco.",
+        "En el interior, remata el encuentro contra la guía de la corredera con un perfil en L de aluminio anodizado del mismo tono que la carpintería, dejando los 8-10 mm reglamentarios de junta de dilatación sellados con silicona neutra elástica."
+      ],
+      "callout": {
+        "label": "Seguridad frente a lluvia",
+        "text": "Nunca dejes la tarima exterior más alta que el vierteaguas o el carril de desagüe de la puerta del salón: ante una tormenta fuerte, el agua debe poder evacuar por debajo de las tablas sin rebasar la junta de la carpintería."
+      }
+    },
+    {
+      "id": "iluminacion-y-mobiliario-coordinado",
+      "heading": "Iluminación cálida y mobiliario para reforzar la continuidad",
+      "level": 2,
+      "paragraphs": [
+        "La percepción del color entre el interior y el exterior cambia drásticamente de noche si usas luz fría (5000 K) en la terraza y luz cálida (2700-3000 K) en el salón. Instala balizas o apliques exteriores en el mismo rango cálido de 2700-3000 K para que ambos suelos mantengan el mismo matiz roble al caer la tarde."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo poner baldosas de gres porcelánico imitación madera fuera y laminado dentro?",
+      "answer": "Sí, es una alternativa muy duradera si tienes obra húmeda disponible. Sin embargo, el porcelánico exige adhesivo cementoso y sube el peso en áticos, mientras que el WPC o las baldosas modulares se instalan en seco y ofrecen una pisada más cálida descalzo."
+    },
+    {
+      "question": "¿Se decolora el WPC exterior haciendo que deje de combinar con el salón?",
+      "answer": "El WPC de primera generación aclara un 10-15 % los primeros tres meses y luego se estabiliza. Los modelos modernos encapsulados (coextruidos) mantienen el color prácticamente intacto durante años."
+    },
+    {
+      "question": "¿Qué ancho de lama exterior queda mejor con un laminado estándar de 19 cm?",
+      "answer": "Las lamas de tarima exterior WPC suelen medir entre 14 y 15 cm de ancho, una proporción muy equilibrada junto a lamas interiores de 19 cm. Si usas baldosas 30×30 cm, elige las de 3 o 4 listones por pieza para mantener la escala visual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-suelos-vinilicos-autoadhesivos-losetas",
+    "mejores-lamas-vinilicas-spc-clic-impermeables",
+    "gerflor-senso-self-adhesive",
+    "gerflor-senso-autoadhesivo-vs-senso-clic"
+  ]
+}

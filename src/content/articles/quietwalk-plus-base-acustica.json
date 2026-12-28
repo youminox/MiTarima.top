@@ -1,0 +1,231 @@
+{
+  "id": 83,
+  "slug": "quietwalk-plus-base-acustica",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "bases-aislantes-acustica",
+  "title": "QuietWalk Plus: Análisis de la Base Acústica de Fibra Densa",
+  "metaDescription": "Revisión de QuietWalk Plus, la manta líder en Amazon.com por absorción acústica, compresión controlada y gestión del vapor en pisos flotantes.",
+  "primaryKeyword": "quietwalk plus underlayment opiniones",
+  "secondaryKeywords": [
+    "base fibra reciclada acustica",
+    "quietwalk amazon laminado madera",
+    "aislante antihumedad tarima"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre quietwalk plus underlayment opiniones",
+  "amazonBrandsModels": [
+    "QuietWalk Plus",
+    "Roberts AirGuard",
+    "Arbiton Multiprotec 1000"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado, Madera ingeniería y Vinílico grueso",
+    "thicknessOrSpec": "Fibra reciclada ~3 mm · IIC 71 / STC 66",
+    "useCase": "Aislamiento acústico y gestión de vapor"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "QuietWalk Plus es una manta acústica de fibra sintética reciclada de aproximadamente 3 mm (1/8\") con barrera de vapor integrada y sistema DriWick para gestionar la humedad residual del soporte. Destaca en Amazon.com por su alta calificación acústica (IIC 71 / STC 66 en ensayo sobre forjado con falso techo), su tacto firme sin efecto esponja y su compatibilidad con suelos radiantes y tarimas flotantes o encoladas.",
+  "comparisonTable": {
+    "caption": "QuietWalk Plus frente a sus competidores directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Composición",
+      "Espesor",
+      "Aislamiento acústico",
+      "Barrera de vapor",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "QuietWalk Plus",
+        "Fibras sintéticas recicladas densas",
+        "~3,0 mm (1/8\")",
+        "IIC 71 / STC 66 (ΔIIC ~21 dB)",
+        "Film integrado + solape adhesivo",
+        "50 € – 75 € (rollo 100 sq ft / ~9,3 m²)"
+      ],
+      [
+        "Roberts AirGuard 5-in-1",
+        "Espuma EVA/PE con microcanales",
+        "~2,0 mm",
+        "IIC 68 / STC 66",
+        "Film PE integrado con tira adhesiva",
+        "38 € – 55 € (rollo 100 sq ft)"
+      ],
+      [
+        "Arbiton Multiprotec 1000",
+        "Poliuretano mineral (PUM)",
+        "1,5 mm",
+        "IS ~16–20 dB · RWS ~30 %",
+        "Film Aquastop integrado (SD > 75 m)",
+        "55 € – 75 € (rollo 8 m²)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "QuietWalk Plus",
+      "badge": "Analizado al Detalle",
+      "bestFor": "Viviendas en edificios plurifamiliares que buscan apagar el ruido a hueco y proteger contra vapor en soleras",
+      "priceRange": "50 € – 75 €",
+      "keySpecs": [
+        "Espesor aproximado de 3 mm (0,125\") de fibra reciclada no tejida",
+        "Tecnología DriWick que permite dispersar y evaporar condensación sin pudrirse",
+        "Válida para instalación flotante, encolado simple o doble encolado"
+      ],
+      "pros": [
+        "Absorción acústica excelente tanto en pisada interior como hacia el piso inferior",
+        "No se aplasta con el tiempo ni cede bajo muebles pesados gracias a la fibra densa",
+        "Incluye pestaña de solape y cinta adhesiva incorporada para sellar rápido"
+      ],
+      "cons": [
+        "Los 3 mm son excesivos para suelos vinílicos SPC finos (< 4,5 mm) sin base rígida",
+        "Al cortar con cúter genera algo más de pelusa sintética que el poliuretano"
+      ],
+      "analysis": "QuietWalk Plus se ha consolidado como una de las bases más recomendadas en Estados Unidos y en importación por una razón física muy concreta: sustituye las espumas de burbuja cerrada que suenan a plástico por un fieltro denso de fibras recicladas orientadas aleatoriamente. Esa estructura fibrosa rompe las ondas sonoras de media y alta frecuencia, eliminando el eco metálico tan típico de los suelos laminados baratos. Además, incorpora una lámina superior impermeable con solape adhesivo (Lip & Tape) que bloquea el paso de vapor hacia la cara inferior de la tarima. Su tecnología DriWick en la cara inferior está pensada para que pequeñas trazas de humedad del hormigón puedan dispersarse lateralmente y secarse sin formar bolsas de agua ni moho. A diferencia de otras mantas, soporta tanto montaje flotante como instalación encolada en tarima de ingeniería, manteniendo una estabilidad de compresión muy alta.",
+      "queryES": "QuietWalk Plus base aislante acustica",
+      "queryUS": "QuietWalk Plus underlayment"
+    },
+    {
+      "name": "Roberts AirGuard 5-in-1",
+      "badge": "Alternativa Económica",
+      "bestFor": "Presupuestos más ajustados en laminado estándar sobre hormigón seco",
+      "priceRange": "38 € – 55 €",
+      "keySpecs": [
+        "Espuma de celda cerrada de 2 mm con microperforaciones inferiores",
+        "Clasificación IIC 68 / STC 66",
+        "Tira adhesiva y solape de 7,5 cm integrado"
+      ],
+      "pros": [
+        "Más ligera, limpia de cortar y fácil de desenrollar en habitaciones pequeñas",
+        "Buen precio por metro cuadrado frente a fieltros de alta densidad"
+      ],
+      "cons": [
+        "Sensación ligeramente menos maciza al pisar con calzado duro que QuietWalk Plus",
+        "Menor capacidad de absorber pequeñas irregularidades del soporte"
+      ],
+      "analysis": "Roberts AirGuard es la alternativa directa más popular en Amazon cuando buscas reducir el presupuesto por metro cuadrado manteniendo una barrera de vapor decente y un montaje rápido. Sus 2 mm de espuma con microcanales permiten cierta ventilación bajo el film, pero al tener menor masa que el fieltro prensado de QuietWalk Plus, la atenuación del ruido de pisada dentro de la propia estancia es un escalón inferior.",
+      "queryES": "Roberts AirGuard 5 in 1 underlayment",
+      "queryUS": "Roberts AirGuard 5 in 1 underlayment"
+    },
+    {
+      "name": "Arbiton Multiprotec 1000",
+      "badge": "Alternativa Europea PUM",
+      "bestFor": "Suelo radiante exigente y máxima disponibilidad en Amazon España y Europa",
+      "priceRange": "55 € – 75 €",
+      "keySpecs": [
+        "Poliuretano mineral (PUM) de 1,5 mm con certificación EN 16354",
+        "Resistencia térmica ultrabaja (~0,006 m²K/W)",
+        "Resistencia a la compresión CS > 300 kPa"
+      ],
+      "pros": [
+        "Máxima eficiencia en calefacción por suelo radiante",
+        "Disponible de forma habitual en distribuidores españoles sin costes de importación"
+      ],
+      "cons": [
+        "Al medir solo 1,5 mm no disimula irregularidades de la solera",
+        "No admite instalación encolada directa como QuietWalk Plus"
+      ],
+      "analysis": "Para compradores en España que prefieren evitar esperas o precios de importación de rollos americanos, el Arbiton Multiprotec 1000 es el equivalente técnico más sólido. Su poliuretano mineral ofrece una pisada igual de silenciosa y sólida dentro de la habitación, y gana claramente si la vivienda cuenta con suelo radiante de agua o eléctrico gracias a su bajísima resistencia térmica.",
+      "queryES": "Arbiton Multiprotec 1000 base aislante",
+      "queryUS": "Arbiton Multiprotec 1000 underlayment"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura-fibra-reciclada-y-driwick",
+      "heading": "Qué hace diferente a la fibra densa de QuietWalk Plus frente a la espuma",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de rollos económicos del mercado están fabricados en polietileno expandido (PE) o poliestireno extruido (XPS). Ambos funcionan reteniendo aire en microburbujas, pero con el paso de los años y el tránsito constante en pasillos o frente al sofá, esas celdas tienden a aplastarse y perder espesor. QuietWalk Plus emplea un proceso de termo-fusión con fibras sintéticas recicladas de alta densidad que recupera su forma tras las cargas puntuales y no se desgrana.",
+        "Además, el fabricante ha diseñado el reverso fibroso con tecnología DriWick: en lugar de sellar por completo el hormigón con un plástico fino pegado a la solera donde la condensación queda atrapada en gotas, las fibras inferiores absorben y dispersan microcantidades de vapor hacia las zonas perimetrales mientras el film superior bloquea la humedad para que jamás alcance el tablero HDF del laminado o la madera de ingeniería."
+      ],
+      "bullets": [
+        "Espesor nominal: 3 mm (1/8 de pulgada), ideal para laminados de 8–12 mm y madera multicapa",
+        "Valor R térmico aproximado: 0,50 (compatible con sistemas de suelo radiante certificados)",
+        "Cero compuestos orgánicos volátiles (VOC) y certificación ambiental GreenCircle"
+      ]
+    },
+    {
+      "id": "rendimiento-acustico-iic-stc-real",
+      "heading": "Rendimiento acústico en obra: IIC 71, STC 66 y sonido de pisadas",
+      "level": 2,
+      "paragraphs": [
+        "En las pruebas de laboratorio norteamericanas ASTM, QuietWalk Plus alcanza un índice IIC 71 (Impact Insulation Class) y STC 66 (Sound Transmission Class) sobre forjado de hormigón de 6 pulgadas con falso techo acústico, y alrededor de ΔIIC 21 dB de mejora directa sobre la losa desnuda. Traducido a un piso real con vecinos abajo, amortigua eficazmente el golpe seco de tacones, juguetes que caen al suelo y el trote de mascotas.",
+        "Pero donde el usuario nota la diferencia desde el primer día es en el confort interior. Al caminar con zapatillas de suela dura o zapatos de calle sobre un laminado de 8 mm instalado encima de QuietWalk Plus, desaparece el chasquido hueco agudo. El suelo suena sordo y compacto, reduciendo la fatiga en las articulaciones gracias a una mínima elasticidad controlada."
+      ],
+      "callout": {
+        "label": "Compatibilidad con suelo vinílico SPC",
+        "text": "No instales QuietWalk Plus de 3 mm bajo lamas SPC finas (4–5 mm) salvo que el fabricante del vinilo lo autorice expresamente. Para SPC rígido fino usa bases específicas de 1–1,5 mm con > 300 kPa para no forzar las uniones clic."
+      }
+    },
+    {
+      "id": "instalacion-flotante-encolado-sellado-juntas",
+      "heading": "Cómo instalar QuietWalk Plus paso a paso sin puentes de humedad",
+      "level": 2,
+      "paragraphs": [
+        "Desenrolla la manta en sentido perpendicular o paralelo a la dirección prevista de las lamas, manteniendo siempre el film plástico brillante hacia arriba y las fibras oscuras en contacto con el hormigón o el tablero existente. No solapes las tiras de fibra una encima de otra, ya que crearías un escalón de 3 mm muy visible bajo el pavimento; júntalas a testa perfectamente alineadas.",
+        "Cada rollo incluye una solapa plástica transparente de unos 7–8 cm y una tira adhesiva autoadhesiva. Retira el protector de la cinta y presiona firme sobre la tira contigua para garantizar la continuidad de la barrera de vapor. En los encuentros con muros y pilares, sube el sobrante unos 2 cm por la pared y recórtalo a ras una vez instalado el rodapié."
+      ]
+    },
+    {
+      "id": "comparativa-rollos-espana-vs-usa",
+      "heading": "Disponibilidad en España vs Estados Unidos y formato de rollos",
+      "level": 2,
+      "paragraphs": [
+        "QuietWalk Plus se comercializa principalmente en rollos de 100 pies cuadrados (aprox. 9,29 m², 3 ft × 33,3 ft) y rollos profesionales de 360 sq ft (aprox. 33,4 m²). En Amazon.com es un superventas con stock constante y precio muy competitivo. En España y Europa, sin embargo, suele encontrarse mediante importación con costes de envío variables, por lo que conviene comparar el precio final por metro cuadrado.",
+        "Si el coste puesto en casa supera los 7–8 €/m², alternativas europeas con idéntica filosofía de alta densidad —como las mantas de poliuretano mineral Arbiton Multiprotec o las planchas de fibra de madera Steico de 4–5 mm— ofrecen un rendimiento acústico equivalente sin sobrecostes logísticos."
+      ]
+    },
+    {
+      "id": "para-quien-si-y-para-quien-no",
+      "heading": "Conclusión práctica: cuándo merece la pena elegir QuietWalk Plus",
+      "level": 2,
+      "paragraphs": [
+        "Elige QuietWalk Plus si estás instalando tarima laminada de 8 a 12 mm, madera de ingeniería o bambú sobre solera de hormigón o contrapiso de madera y quieres el mejor equilibrio entre silencio interior, protección al vecino inferior y resistencia al aplastamiento a largo plazo. También es una opción sobresaliente si vas a encolar parquet flotante sobre la manta siguiendo el método de doble encolado aprobado por el fabricante.",
+        "Descarta este modelo si vas a colocar suelo vinílico SPC clic de 4 o 5 mm (especialmente si ya trae base IXPE integrada, ya que nunca se deben sumar dos mantas) o si tienes calefacción por suelo radiante de baja temperatura donde un poliuretano mineral de 1,5 mm transmite el calor con mayor rapidez."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Claves para acertar con la base acústica de fibra densa",
+    "paragraphs": [
+      "Calcula siempre un 5 % extra sobre los metros cuadrados netos de la habitación para cubrir recortes perimetrales de la manta. Si compras rollos estándar de 100 sq ft (9,29 m²), divide el total de tu vivienda entre 9 y redondea al entero superior.",
+      "Verifica antes de desenrollar que la solera esté limpia de restos de yeso, mortero suelto y humedad activa: aunque QuietWalk Plus integra barrera de vapor, ninguna manta sustituye a una solera correctamente curada por debajo del 2 % CM o al uso de imprimación epoxi en sótanos húmedos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede poner QuietWalk Plus sobre un suelo vinílico SPC con base IXPE ya pegada?",
+      "answer": "No. Si tu suelo vinílico SPC ya incluye manta acústica preadherida en el reverso, nunca debes añadir QuietWalk Plus ni ninguna otra espuma debajo. El exceso de amortiguación provoca que las pestañas del clic se partan al caminar."
+    },
+    {
+      "question": "¿Qué lado de QuietWalk Plus va hacia arriba?",
+      "answer": "El lado del film plástico liso (con las líneas de cuadrícula o marca impresa) debe quedar hacia arriba, mirando hacia las lamas del suelo. Las fibras recicladas quedan abajo en contacto directo con la solera."
+    },
+    {
+      "question": "¿Sirve QuietWalk Plus para calefacción por suelo radiante?",
+      "answer": "Sí, es apta para suelos radiantes hidrónicos y eléctricos siempre que el fabricante del pavimento autorice su uso y la temperatura superficial no supere los 27 °C. No obstante, para máxima eficiencia energética del radiante, el poliuretano mineral de 1,5 mm ofrece menor resistencia térmica."
+    },
+    {
+      "question": "¿Cuánto ruido reduce hacia el piso de abajo?",
+      "answer": "En ensayos ASTM sobre forjado de hormigón ofrece una mejora aproximada de ΔIIC 21 dB y alcanza IIC 71 en ensamblajes con techo acústico, reduciendo de forma muy clara el ruido de pisadas y caídas de objetos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

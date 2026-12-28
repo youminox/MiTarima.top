@@ -1,0 +1,169 @@
+{
+  "id": 138,
+  "slug": "como-reparar-golpes-desconchones-cera-dura-fundida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "Cómo Reparar Golpes y Desconchones con Cera Fundida Paso a Paso",
+  "metaDescription": "Técnica profesional de mezcla de dos tonos (base clara + veta oscura), raspado a ras sin rayar y sellado mate para que el golpe desaparezca.",
+  "primaryKeyword": "como usar kit cera fundida reparar tarima",
+  "secondaryKeywords": [
+    "mezclar tonos cera madera",
+    "dibujar veta reparacion parquet",
+    "nivelar cera dura espatula"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como usar kit cera fundida reparar tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Picobello G309 Kit Cera Dura Fundida"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Suelo laminado, Parquet y Vinílico SPC",
+    "thicknessOrSpec": "Cera dura termofusible (~80–110 °C)",
+    "useCase": "Reparación invisible de golpes y astillados"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-05",
+  "publishedAt": "2027-02-05",
+  "updatedAt": "2027-02-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para reparar un golpe o desconchón en tarima con cera dura fundida y que pase inadvertido, nunca rellenes el hueco con una sola barrita de color plano. Limpia las astillas sueltas, funde un tono base ligeramente más claro que tu suelo, nivela en rasante con el cepillo-espátula plástico tras 15 segundos de enfriado, dibuja dos o tres vetas finas con un tono más oscuro y sella el brillo con el estropajo mate del kit.",
+  "comparisonTable": {
+    "caption": "Qué reparador elegir según la profundidad y el tipo de daño en el suelo",
+    "headers": [
+      "Tipo de daño",
+      "Profundidad",
+      "Producto adecuado",
+      "Durabilidad en zona de paso"
+    ],
+    "rows": [
+      [
+        "Arañazo superficial en barniz",
+        "< 0,3 mm (no llega al tablero)",
+        "Rotulador retocador o cera blanda",
+        "Media (se desgasta con fregado)"
+      ],
+      [
+        "Golpe o desconchón puntual (caída objeto)",
+        "0,5 a 4 mm (se ve el HDF o madera)",
+        "Cera dura fundida (termoplástica)",
+        "Muy alta (resiste pisadas y fregona)"
+      ],
+      [
+        "Astillado en esquina de clic o junta",
+        "1 a 3 mm en borde",
+        "Cera dura fundida en dos fases + sellado",
+        "Alta si la junta no tiene movimiento vertical"
+      ],
+      [
+        "Hinchamiento por agua o lama partida",
+        "> 5 mm o deformación",
+        "Sustitución completa de la lama",
+        "La cera no repara hinchamientos"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Picobello G309 Kit Profesional de Cera Dura Fundida",
+      "badge": "Kit completo recomendado",
+      "bestFor": "Mezclar tonos exactos y reparar desconchones profundos en laminado, SPC y parquet",
+      "priceRange": "34 € – 46 €",
+      "keySpecs": [
+        "10 barras de cera dura termoplástica mezclables en caliente",
+        "Fundidor térmico a pilas con punta biselada de precisión",
+        "Espátula-rascador ranurada, estropajos mate/brillo y paño limpiador"
+      ],
+      "pros": [
+        "La cera dura solidifica en segundos con gran resistencia mecánica",
+        "Permite mezclar varios colores directamente en la punta caliente",
+        "El rascador con muescas nivela al ras sin rayar la melamina"
+      ],
+      "cons": [
+        "Exige un par de pruebas en un retal para coger el punto a la mezcla",
+        "Las pilas alcalinas incluidas duran poco si haces muchas reparaciones"
+      ],
+      "analysis": "A diferencia de las ceras blandas de barra que se hunden al apoyar la pata de una silla o se salen al pasar la fregona, un kit de cera dura termofusible como el Picobello G309 funde resinas poliamídicas a unos 90–100 °C que se adhieren mecánicamente al fondo del desconchón. Al incluir diez tonos de madera combinables junto a un rascador ranurado específico, permite lograr un acabado prácticamente invisible en cuestión de diez minutos sin tener que desmontar medio salón para cambiar una lama.",
+      "queryES": "picobello g309 kit reparacion cera",
+      "queryUS": "picobello hard wax laminate repair kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-del-desconchon",
+      "heading": "Paso 1: limpiar el cráter y eliminar fibras levantadas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cae un cuchillo, un martillo o una maceta sobre la tarima laminada, el impacto suele dejar bordes de melamina levantados hacia arriba alrededor del agujero. Si fundes la cera directamente encima sin sanear esos bordes, el relieve quedará sobresaliendo y se verá a contraluz.",
+        "Presiona suavemente los bordes levantados hacia abajo con el extremo redondeado de un destornillador o recorta con mucho cuidado las astillas sueltas usando un cúter plano. Aspira el polvo y limpia el interior del golpe con un bastoncillo humedecido en alcohol para desengrasar."
+      ]
+    },
+    {
+      "id": "tecnica-mezcla-de-dos-tonos",
+      "heading": "Paso 2: fundir y mezclar el tono base (el truco de los dos colores)",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente de los principiantes es elegir una única barra de cera parecida al suelo y rellenar el agujero. Al secar, ese parche monocromo se ve como un lunar artificial. En la madera real —y en los laminados que la imitan— conviven siempre un fondo claro y unas vetas más oscuras.",
+        "Enciende el fundidor térmico, toma pequeñas porciones de dos barras (por ejemplo, roble claro + un toque de ocre o blanco) y mézclalas directamente en la punta caliente antes de dejar caer gotas dentro del desconchón. Rellena el hueco ligeramente en exceso (debe sobresalir unos 0,5 mm en forma de cúpula) para compensar la mínima contracción al enfriar."
+      ],
+      "bullets": [
+        "No mantengas la punta caliente pegada al laminado ni al vinilo SPC: trabaja dejando gotear la cera fundida desde 5 mm arriba.",
+        "Si te falta cantidad, puedes añadir otra gota caliente encima sin problema."
+      ],
+      "callout": {
+        "label": "Regla de oro cromática",
+        "text": "Si dudas entre dos tonos de mezcla, quédate ligeramente más claro en el relleno base. Es facilísimo oscurecer después dibujando vetas, pero imposible aclarar un parche demasiado oscuro sin vaciarlo."
+      }
+    },
+    {
+      "id": "nivelado-a-ras-sin-rayar",
+      "heading": "Paso 3: nivelar a ras sin rayar el suelo circundante",
+      "level": 2,
+      "paragraphs": [
+        "Espera entre 15 y 20 segundos a que la cera pierda el brillo líquido y pase a estado sólido templado (si raspas en caliente se hunde; si esperas diez minutos estará durísima). Toma el cepillo-espátula plástico incluido en el kit y apoya las ranuras laterales planas sobre la cera.",
+        "Realiza pasadas cortas y firmes hacia delante y atrás manteniendo la espátula totalmente paralela al suelo. Las virutas sobrantes irán saliendo limpiamente hasta dejar el parche al 100 % enrasado con la tabla, sin arañar la melamina ni el barniz."
+      ]
+    },
+    {
+      "id": "dibujo-de-veta-y-ajuste-de-brillo",
+      "heading": "Paso 4: dibujar la veta y matizar el brillo a contraluz",
+      "level": 2,
+      "paragraphs": [
+        "Una vez enrasado el tono base, la reparación ya estará al nivel del suelo pero se verá demasiado lisa. Con la punta fina del fundidor caliente, toma una mínima gota de cera marrón oscuro o gris (del color de las vetas de tu lama) y traza una o dos líneas finas siguiendo exactamente la dirección de la veta original, o haz un pequeño surco superficial con la punta de un alfiler y rellénalo con el tono oscuro.",
+        "Vuelve a pasar la espátula plástica a ras. Por último, pasa suavemente el estropajo abrasivo fino (gris/blanco) incluido en el kit para igualar el grado de brillo mate de la reparación con el resto de la tabla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Consejos antes de tu primera reparación",
+    "paragraphs": [
+      "Haz una primera prueba de mezcla y raspado sobre un retal sobrante de tu tarima guardado en el trastero o debajo de un mueble; en cinco minutos habrás cogido el punto exacto de temperatura y color.",
+      "Si el daño afecta a varias lamas enteras por un accidente grave y necesitas calcular material de reposición, usa la calculadora de MiTarima.top para comprobar si te alcanza con tus cajas de reserva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede usar cera dura fundida en suelos vinílicos SPC?",
+      "answer": "Sí, funciona muy bien en desconchones de SPC. La única precaución es no apoyar la punta metálica caliente directamente sobre el PVC del suelo para no derretir el borde; deja caer la gota fundida desde arriba."
+    },
+    {
+      "question": "¿Aguanta el fregado diario y el paso de sillas?",
+      "answer": "Sí. La cera dura termoplástica es resistente al agua, a los limpiadores neutros de tarima y al tránsito peatonal normal."
+    },
+    {
+      "question": "¿Qué hago si el color me ha quedado demasiado oscuro tras nivelar?",
+      "answer": "Con la punta del rascador o un cúter plano puedes vaciar superficialmente 0,5 mm de la cera aplicada y volver a rellenar la capa superior con una mezcla más clara."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

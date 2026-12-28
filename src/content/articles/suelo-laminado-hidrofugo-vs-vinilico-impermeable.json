@@ -1,0 +1,177 @@
+{
+  "id": 192,
+  "slug": "suelo-laminado-hidrofugo-vs-vinilico-impermeable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "herramientas-corte-tarima",
+  "title": "Suelo Laminado Hidrófugo vs Vinílico 100% Impermeable",
+  "metaDescription": "Hasta dónde resiste realmente un laminado hidrófugo con juntas selladas y cuándo es obligatorio apostar por vinílico SPC en zonas húmedas.",
+  "primaryKeyword": "suelo laminado hidrofugo vs vinilico impermeable",
+  "secondaryKeywords": [
+    "tarima resistente agua 24h 72h",
+    "poner laminado en bano o cocina",
+    "spc vs hdf hidrofugo"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder suelo laminado hidrofugo vs vinilico impermeable con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Wolfcraft VLC 800 Guillotina Laminado y Vinilo"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Laminado Hidrófugo HDF vs Vinílico SPC",
+    "thicknessOrSpec": "Test NALFA 24–72 h (< 8 % hinchamiento) vs 0 % absorción SPC",
+    "useCase": "Elección técnica segura para cocinas, baños, lavaderos y plantas bajas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un suelo laminado hidrófugo resiste agua estancada en superficie entre 24 y 72 horas (según ensayo NALFA, con hinchamiento inferior al 8 %) gracias a su tablero HDF de alta densidad y juntas selladas, siendo válido para cocinas domésticas y aseos sin ducha. Sin embargo, no es impermeable: ante humedad ascendente de solera, fugas bajo lavavajillas o baños con ducha diaria, el vinílico SPC con núcleo mineral (0 % hinchamiento) sigue siendo obligatorio.",
+  "comparisonTable": {
+    "caption": "Laminado hidrófugo HDF frente a suelo vinílico SPC 100 % impermeable",
+    "headers": [
+      "Parámetro técnico",
+      "Laminado Hidrófugo (24–72 h)",
+      "Vinílico SPC Clic (Núcleo mineral)",
+      "Laminado Estándar (no hidrófugo)"
+    ],
+    "rows": [
+      [
+        "Composición del núcleo",
+        "HDF alta densidad + resinas hidrofugas",
+        "PVC + 65–70 % carbonato cálcico",
+        "HDF estándar (~850 kg/m³)"
+      ],
+      [
+        "Hinchamiento por agua (24 h)",
+        "4 – 8 % en bordes",
+        "0 % (no absorbe agua)",
+        "15 – 25 % (irreversible)"
+      ],
+      [
+        "Resistencia a humedad inferior",
+        "Baja (exige film PE SD > 75 m)",
+        "Total (no se pudre ni deforma)",
+        "Muy baja"
+      ],
+      [
+        "Resistencia superficial a rayaduras",
+        "Muy alta (AC4 / AC5 corindón)",
+        "Media-Alta (capa PU 0,30–0,55 mm)",
+        "Alta (AC4 / AC5)"
+      ],
+      [
+        "Uso en baño con ducha",
+        "Solo con sellado estricto perimetral",
+        "Apto y recomendado",
+        "Prohibido"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft VLC 800 Guillotina para Laminado y Vinilo SPC",
+      "badge": "Corte Limpio Sin Polvo",
+      "bestFor": "Cortar tanto tarima laminada hidrófuga (hasta 11 mm) como lamas vinílicas SPC (hasta 6 mm) en interior",
+      "priceRange": "125 € – 155 €",
+      "keySpecs": [
+        "Cuchilla dentada especial para tableros HDF de alta densidad y núcleo mineral SPC",
+        "Ancho máximo de corte de 465 mm y cortes angulares de 0 a 180°",
+        "Corte silencioso sin polvo en suspensión dentro de la vivienda"
+      ],
+      "pros": [
+        "Sirve para ambos materiales si combinas laminado en salón y SPC en baños",
+        "Evita el polvo fino de PVC y resinas hidrofugas que genera una sierra eléctrica"
+      ],
+      "cons": [
+        "No realiza cortes longitudinales estrechos ni curvas; exige caladora de apoyo"
+      ],
+      "analysis": "Tanto los laminados hidrófugos modernos (más densos que los antiguos AC3) como el SPC con alta carga mineral desgastan rápidamente las sierras convencionales y generan polvo molesto. La Wolfcraft VLC 800 corta limpiamente ambos materiales por cizalla sin ruido, permitiendo trabajar dentro de un piso amueblado a cualquier hora.",
+      "queryES": "Wolfcraft VLC 800 guillotina laminado vinilo",
+      "queryUS": "Wolfcraft VLC 800 laminate vinyl cutter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-laminado-hidrofugo-24h-72h",
+      "heading": "Qué significa realmente 'resistente al agua 24 h o 72 h' en un laminado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un fabricante anuncia un laminado hidrófugo 24 h o 72 h, hace referencia a pruebas de laboratorio (como el estándar norteamericano NALFA o la norma europea ISO 4760) en las que se coloca un cilindro con agua sobre una unión en T durante ese tiempo sin que el bisel se hinche de forma visible al secarse.",
+        "Esto se consigue mediante tres barreras combinadas: un tablero HDF prensado a mayor densidad (> 900 kg/m³) con colas melamínicas repelentes, un recubrimiento hidrofóbico en el perfil del clic y un fresado de alta presión que cierra la junta superior casi herméticamente. Pero sigue siendo fibra de madera: si el agua entra por debajo o se estanca varios días, acabará hinchándose."
+      ],
+      "bullets": [
+        "Protege de arriba hacia abajo (derrames de vasos, fregona húmeda, salpicaduras).",
+        "No protege de abajo hacia arriba (fugas de tuberías o capilaridad de solera)."
+      ]
+    },
+    {
+      "id": "por-que-el-vinilico-spc-es-100-impermeable",
+      "heading": "Por qué el vinílico SPC es inmune al agua pero más sensible al rayado que un AC5",
+      "level": 2,
+      "paragraphs": [
+        "El suelo vinílico SPC (Stone Plastic Composite) sustituye por completo la fibra de madera por una mezcla extruida de polvo de piedra caliza y polímeros de PVC. Puedes sumergir una lama SPC en un cubo de agua durante un mes y su variación dimensional será exactamente del 0 %.",
+        "Sin embargo, esa ventaja hídrica tiene una contrapartida mecánica: la superficie del SPC es poliuretano sobre PVC, más blanda frente a arena de obra o arrastre de muebles metálicos que la capa de corindón (óxido de aluminio) de un laminado AC5. Por eso, en salones con perros grandes o mucho tránsito sin agua, el laminado suele envejecer mejor frente a micro-arañazos."
+      ],
+      "callout": {
+        "label": "Punto crítico en baños con laminado hidrófugo",
+        "text": "Si decides poner laminado hidrófugo en un baño, los fabricantes exigen rellenar todo el perímetro de dilatación con cordón de espuma PE y sellarlo con silicona neutra elástica. Si omites ese sellado, pierdes la garantía ante humedad."
+      }
+    },
+    {
+      "id": "donde-poner-cada-uno-en-casa",
+      "heading": "Mapa de estancias: dónde basta el laminado hidrófugo y dónde es obligatorio el SPC",
+      "level": 2,
+      "paragraphs": [
+        "En una cocina abierta al salón donde quieres mantener la continuidad estética exacta del mismo suelo, un laminado hidrófugo de calidad (72 h) con sellado perimetral en el zócalo de los muebles funciona perfectamente y soporta mejor la caída de sartenes o el roce de taburetes.",
+        "En cambio, apuesta sin dudar por vinílico SPC 100 % impermeable en baños completos con ducha o bañera (especialmente con niños que salpican al salir), cuartos de lavadora, sótanos, casas de planta baja sobre terreno sin cámara de aire y segundas residencias cerradas en invierno con humedad ambiental alta."
+      ]
+    },
+    {
+      "id": "calculo-material-y-corte-limpio",
+      "heading": "Cálculo de cajas y precauciones al instalar cerca de fuentes de agua",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si eliges laminado hidrófugo como SPC, respeta siempre una junta perimetral de dilatación de 8 a 10 mm y utiliza la Calculadora de MiTarima.top para sumar el 8–10 % de merma en cortes.",
+        "No olvides que en el laminado hidrófugo sobre solera de cemento es obligatorio extender primero un film barrera de vapor de polietileno de 200 galgas (0,2 mm) con los solapes encintados, mientras que el SPC no sufre por el vapor inferior pero sí agradece una base de alta densidad (> 300 kPa) para proteger sus lengüetas finas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Decisión rápida: laminado hidrófugo o vinílico SPC",
+    "paragraphs": [
+      "Elige laminado hidrófugo (24–72 h) cuando busques máxima resistencia a arañazos en toda la vivienda incluyendo una cocina abierta, te guste el tacto más cálido y robusto de la madera prensada de 8–12 mm y no tengas riesgo de fugas ocultas.",
+      "Elige vinílico SPC cuando la prioridad absoluta sea la estanqueidad en baños completos, lavaderos, plantas bajas húmedas o viviendas donde el suelo vaya a sufrir charcos frecuentes sin secarse al instante."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner laminado hidrófugo en el baño si pongo silicona alrededor?",
+      "answer": "Sí, en baños de uso cuidadoso siempre que el fabricante autorice el modelo para zonas húmedas y selles todo el perímetro (paredes, plato de ducha, inodoro) con cordón de espuma y silicona neutra. Aun así, el SPC ofrece mayor tranquilidad en baños familiares."
+    },
+    {
+      "question": "¿Un laminado hidrófugo aguanta una fuga de la lavadora durante un fin de semana?",
+      "answer": "No. Si el agua se filtra por debajo del suelo a través de la junta de la pared y empapa la parte inferior del tablero durante 48–72 horas, el laminado acabará hinchándose. Solo el SPC soporta una inundación sin deformarse."
+    },
+    {
+      "question": "¿El SPC suena más hueco que el laminado hidrófugo?",
+      "answer": "Al ser más delgado y rígido, el SPC sin una buena base IXPE o de poliuretano mineral puede sonar seco al taconeo, aunque un laminado mal apoyado también suena a tambor. Una base de alta densidad iguala mucho el confort acústico."
+    },
+    {
+      "question": "¿Cuál transmite mejor el calor del suelo radiante?",
+      "answer": "El vinílico SPC tiene una resistencia térmica menor (0,03–0,05 m²K/W) que un laminado de 8–10 mm (0,06–0,08 m²K/W), por lo que responde algo más rápido en calefacción radiante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

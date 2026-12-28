@@ -1,0 +1,181 @@
+{
+  "id": 57,
+  "slug": "por-que-nunca-clavar-pegar-rodapie-a-tarima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Por Qué NUNCA Debes Clavar ni Pegar el Rodapié a la Tarima",
+  "metaDescription": "El fallo de montaje que anula la garantía del fabricante y abomba el centro del salón al bloquear el movimiento libre del suelo flotante.",
+  "primaryKeyword": "pegar rodapie a pared o al suelo tarima",
+  "secondaryKeywords": [
+    "nunca fijar zocalo a suelo flotante",
+    "error bloquea dilatacion laminado",
+    "altura correcta fijacion pared"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder pegar rodapie a pared o al suelo tarima con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Fijación de Rodapiés",
+    "thicknessOrSpec": "100 % a pared / 0 % al suelo",
+    "useCase": "Libertad de dilatación flotante"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El rodapié siempre debe pegarse o clavarse exclusivamente a la pared vertical, jamás al suelo de tarima flotante ni con adhesivo en la base inferior del zócalo. Si fijas el rodapié a las lamas, bloqueas la junta de dilatación perimetral de 8–10 mm, anulas de inmediato la garantía del fabricante y provocas que el suelo se abombe en el centro o abra sus juntas al cambiar la humedad.",
+  "comparisonTable": {
+    "caption": "Métodos correctos e incorrectos de fijación de rodapiés sobre tarima flotante",
+    "headers": [
+      "Método de fijación",
+      "Punto de anclaje",
+      "¿Permite dilatar al suelo?",
+      "Estado de la garantía",
+      "Resultado a medio plazo"
+    ],
+    "rows": [
+      [
+        "Adhesivo polímero MS en cara trasera",
+        "100 % a la pared",
+        "Sí (desliza libre bajo el zócalo)",
+        "Válida",
+        "Acabado limpio sin clavos vistos"
+      ],
+      [
+        "Puntas sin cabeza o clips atornillados",
+        "100 % a la pared",
+        "Sí (espacio libre inferior)",
+        "Válida",
+        "Desmontable en versión con clips"
+      ],
+      [
+        "Adhesivo en base del zócalo o silicona al suelo",
+        "Pega pared + tarima",
+        "NO (bloqueo total)",
+        "Anulada",
+        "Abombamiento o crujidos al cambiar de estación"
+      ],
+      [
+        "Clavos en diagonal atravesando la lama",
+        "Clava tarima al suelo/pared",
+        "NO (fija el perímetro)",
+        "Anulada",
+        "Rotura de clics y levantamiento central"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Pattex SP101 Polímero MS Adhesivo de Montaje",
+      "badge": "Fijación Segura a Pared",
+      "bestFor": "Adherir rodapiés exclusivamente a la pared vertical sin manchar ni bloquear la tarima",
+      "priceRange": "9 € – 14 € (cartucho 280 ml)",
+      "keySpecs": [
+        "Fijación elástica de alta resistencia válida para yeso, ladrillo, pladur y azulejo",
+        "Agarre inicial inmediato que evita tener que clavar hacia el suelo",
+        "Libre de disolventes y apto para zócalos de MDF, madera y PVC"
+      ],
+      "pros": [
+        "Permite controlar exactamente la línea de adhesivo a 3–4 cm del suelo",
+        "No daña la pintura ni requiere taladrar cada 40 cm"
+      ],
+      "cons": [
+        "Requiere aplicar el cordón en la zona media-alta del rodapié, nunca en el canto inferior",
+        "Las paredes muy polvorientas deben cepillarse antes de pegar"
+      ],
+      "analysis": "Muchos aficionados aplican cola por error en la base inferior del rodapié o sellan después todo el encuentro inferior con silicona contra la tarima para tapar pequeñas rendijas, inmovilizando el pavimento. Con Pattex SP101 aplicado en cordón vertical o en zigzag en la mitad superior de la cara trasera del zócalo, el rodapié queda soldado firmemente al tabique mientras el suelo laminado o SPC conserva su libertad de deslizamiento por debajo.",
+      "queryES": "Pattex SP101 adhesivo montaje rodapies",
+      "queryUS": "Pattex SP101 polymer mounting adhesive"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-llama-suelo-flotante-y-que-ocurre-al-fijarlo",
+      "heading": "Qué ocurre físicamente cuando bloqueas un suelo flotante por el perímetro",
+      "level": 2,
+      "paragraphs": [
+        "La tarima laminada, el parquet flotante y el vinílico SPC clic se llaman «flotantes» precisamente porque no van pegados ni clavados a la solera: todo el paño de la habitación funciona como una única balsa rígida que se expande y contrae varios milímetros con los cambios de humedad y temperatura.",
+        "De nada sirve haber dejado 10 mm de junta de dilatación con cuñas durante el montaje si al final pegas el rodapié a las lamas, lo clavas en diagonal atravesando el borde de la tarima o rellenas con silicona rígida el encuentro entre el rodapié y el suelo. Al primer pico de humedad de verano o calefacción invernal, las tablas empujan contra ese punto fijo, no pueden deslizarse bajo el zócalo y liberan la tensión levantándose en forma de ola en mitad de la estancia."
+      ]
+    },
+    {
+      "id": "donde-aplicar-exactamente-el-adhesivo-o-los-clavos",
+      "heading": "Dónde aplicar exactamente el adhesivo o los clavos en el rodapié",
+      "level": 2,
+      "paragraphs": [
+        "Al pegar un rodapié de 8 a 12 cm de altura con adhesivo de montaje, aplica el cordón en la cara trasera que toca la pared, manteniendo una distancia de seguridad de al menos 20–30 mm respecto al borde inferior que apoya sobre la tarima. Así, al presionar el zócalo contra el tabique, el adhesivo aplastado nunca rebosará por debajo pegando el suelo.",
+        "Si además refuerzas con puntas sin cabeza (con clavadora neumática o manual) o utilizas clips ocultos, dispara siempre en horizontal hacia la pared en el tercio superior del rodapié, nunca en ángulo hacia abajo en dirección al pavimento."
+      ],
+      "callout": {
+        "label": "Precaución con la silicona inferior",
+        "text": "Si el suelo tiene una pequeña irregularidad de 1–2 mm y queda una rendija bajo el rodapié, no la selles pegando el zócalo a la tarima con cola dura. En todo caso, ajusta el suelo o usa un cordón fino de silicona neutra muy elástica solo si es imprescindible en baños."
+      }
+    },
+    {
+      "id": "cuanto-espacio-dejar-entre-rodapie-y-suelo",
+      "heading": "¿Debe apoyar el rodapié fuerte contra la tarima o quedar 1 mm libre?",
+      "level": 2,
+      "paragraphs": [
+        "Al instalar el rodapié, apóyalo suavemente sobre la superficie de la tarima sin hacer presión hacia abajo con el peso del cuerpo mientras lo fijas a la pared. Algunos instaladores profesionales incluso colocan un separador fino de cartulina (0,5 mm) debajo mientras atornillan o pegan, para garantizar que la tarima pueda deslizarse lateralmente sin rozamiento excesivo.",
+        "En la práctica diaria, simplemente apoyar el zócalo a su peso propio sobre la tarima y fijarlo a la pared es suficiente para que el suelo trabaje libre y el encuentro visual quede completamente cerrado."
+      ],
+      "bullets": [
+        "Comprueba que retiraste todas las cuñas plásticas del perímetro antes de pegar el zócalo.",
+        "En paredes de pladur o yeso con pintura plástica vieja, rasca o lija suavemente la franja donde irá el adhesivo.",
+        "Calcula los metros lineales exactos de rodapié y cartuchos de adhesivo en la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "alternativas-con-clips-ocultos-para-desmontar-facil",
+      "heading": "Sistemas de clips ocultos: fijación a pared sin adhesivo y desmontable",
+      "level": 2,
+      "paragraphs": [
+        "Si prevés pasar cables de red, antena o altavoces detrás del rodapié en el futuro, existen zócalos de PVC y MDF compatibles con clips metálicos o plásticos atornillados cada 40–50 cm directamente a la pared.",
+        "Este sistema mantiene el rodapié totalmente separado de la tarima flotante y permite desencajar una tira en segundos sin romper la pintura del tabique."
+      ]
+    },
+    {
+      "id": "como-corregir-un-rodapie-ya-pegado-al-suelo",
+      "heading": "Qué hacer si el instalador anterior ya pegó el rodapié a la tarima",
+      "level": 2,
+      "paragraphs": [
+        "Si notas crujidos o un inicio de abombamiento y sospechas que el rodapié está pegado al suelo con silicona dura o cola, pasa la cuchilla de un cúter largo por la junta inferior para cortar el cordón de adhesivo.",
+        "En caso de que estuviera clavado en diagonal contra las lamas, retira las tiras afectadas con espátula ancha, corta los clavos sobresalientes y vuelve a fijar el zócalo solo a la pared."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Regla de oro en tres segundos",
+    "paragraphs": [
+      "El rodapié pertenece a la pared, no al suelo: pégalo en los dos tercios superiores de su cara trasera contra el tabique y deja la base inferior libre.",
+      "Así proteges la garantía del fabricante y evitas el 90 % de los abombamientos estacionales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo poner silicona en la parte de abajo del rodapié en el baño?",
+      "answer": "En baños con vinílico SPC sí suele sellarse la junta inferior con silicona neutra elástica sanitaria para evitar filtraciones de agua bajo el zócalo; esa elasticidad permite el mínimo movimiento del SPC, pero no lo hagas en laminado de salón."
+    },
+    {
+      "question": "¿Qué hago si la pared está tan torcida que el rodapié no pega en algunos tramos?",
+      "answer": "Usa un adhesivo polímero MS con buen poder de relleno (como Pattex SP101) combinado con algunas puntas o tornillos con taco en los puntos donde la pared se hunde, siempre en horizontal contra el muro."
+    },
+    {
+      "question": "¿Cuántos cartuchos de adhesivo necesito para una habitación de 20 m²?",
+      "answer": "Una habitación de 20 m² tiene unos 16–18 metros lineales de rodapié (descontando puerta), por lo que necesitarás 2 cartuchos de 280 ml."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

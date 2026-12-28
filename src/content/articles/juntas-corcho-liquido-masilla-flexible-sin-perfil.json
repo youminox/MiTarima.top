@@ -1,0 +1,172 @@
+{
+  "id": 204,
+  "slug": "juntas-corcho-liquido-masilla-flexible-sin-perfil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "rodapies-perfiles-adhesivos",
+  "title": "Juntas de Corcho Líquido y Masilla Flexible sin Perfiles",
+  "metaDescription": "Cuándo se puede sustituir el perfil metálico por cordón de corcho líquido o masilla parquet y en qué casos sigue siendo obligatorio el perfil.",
+  "primaryKeyword": "corcho liquido juntas dilatacion parquet",
+  "secondaryKeywords": [
+    "rematar suelo sin poner perfiles",
+    "masilla elastica encontro azulejo",
+    "durabilidad corcho proyectado"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder corcho liquido juntas dilatacion parquet con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Parquet Pegado, Multicapa y Remates Perimetrales",
+    "thicknessOrSpec": "Elasticidad 15–25 % / Juntas 6–10 mm",
+    "useCase": "Encuentros limpios sin perfil metálico con gres, chimeneas o ventanales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El corcho líquido y las masillas elásticas de poliuretano o polímero MS permiten rematar encuentros entre madera y cerámica o ventanales sin instalar perfiles metálicos, siempre que la junta sea de 6 a 10 mm y el suelo esté pegado a la solera o tenga un movimiento moderado. En tarimas flotantes con paños grandes superiores a 8 metros o pasos de puerta continuos, el perfil en T sigue siendo obligatorio.",
+  "comparisonTable": {
+    "caption": "Corcho líquido frente a masilla acrílica parquet y perfil metálico",
+    "headers": [
+      "Solución de junta",
+      "Capacidad de compresión",
+      "Estética",
+      "Apto para flotante grande",
+      "Lijable / Barnizable"
+    ],
+    "rows": [
+      [
+        "Corcho líquido (ej. Bostik / Wakol)",
+        "Hasta 20–25 % (en junta 8–10 mm)",
+        "Natural granulado, muy discreto",
+        "Solo encuentros cortos o perimetrales",
+        "Sí, tras curado completo"
+      ],
+      [
+        "Masilla polímero MS / Poliuretano",
+        "Hasta 25 %",
+        "Lisa, en varios tonos madera",
+        "Sí en encuentros con gres/ventanal",
+        "Solo algunas MS pintables"
+      ],
+      [
+        "Masilla acrílica para parquet",
+        "7 – 12 % (baja elasticidad)",
+        "Lisa mate, imitación madera",
+        "No (se fisura en flotante)",
+        "Sí"
+      ],
+      [
+        "Perfil de dilatación en T",
+        "Absorción mecánica libre (10–12 mm)",
+        "Banda visible de 30–38 mm",
+        "Sí, obligatorio en paños > 8–10 m",
+        "No aplica"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bostik Cork Granulado Corcho Líquido en Cartucho 300 ml",
+      "badge": "Estándar Profesional",
+      "bestFor": "Encuentros de parquet pegado o tarima frente a gres, marcos de ventanales y pilares",
+      "priceRange": "14 € – 20 €",
+      "keySpecs": [
+        "Base de gránulos de corcho natural con ligante elástico",
+        "Cartucho estándar de 300 ml (rinde aprox. 3 m en junta de 10x10 mm)",
+        "Sin disolventes agresivos y apto para lijado suave"
+      ],
+      "pros": [
+        "Se integra visualmente mucho mejor que un perfil metálico o silicona",
+        "Permite compresión y recuperación sin despegarse de los bordes",
+        "Admite barnizado o aceitado posterior en parquet natural"
+      ],
+      "cons": [
+        "Requiere encintar ambos bordes con cinta de carrocero para no manchar",
+        "Tarda entre 24 y 48 horas en curar en profundidad según espesor"
+      ],
+      "analysis": "El corcho líquido en cartucho de Bostik es el recurso favorito de los parquetistas cuando el propietario exige eliminar perfiles metálicos en el encuentro entre una tarima y una cocina de baldosa o frente a una puerta corredera de terraza. Su mezcla de corcho triturado y resina elástica absorbe los micro-movimientos estacionales sin agrietarse como haría una masilla acrílica convencional. Aplicándolo con pistola estándar y alisando con espátula húmeda antes de retirar la cinta de carrocero, se consigue una línea limpia al ras del pavimento.",
+      "queryES": "corcho liquido cartucho juntas parquet",
+      "queryUS": "liquid cork floor expansion joint sealant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-corcho-liquido-masilla",
+      "heading": "Diferencia técnica entre corcho líquido, masilla acrílica y polímero MS",
+      "level": 2,
+      "paragraphs": [
+        "No todas las pastas que se venden para juntas de madera cumplen la misma función. La masilla acrílica para parquet está diseñada para rellenar grietas estáticas entre tablillas pegadas o tapar cabezas de clavo; su capacidad de movimiento rara vez supera el 10 %, por lo que si la usas en una junta de dilatación flotante se rajará al primer cambio de estación.",
+        "El corcho líquido combina gránulos de corcho natural (compresibles de forma natural) con un elastómero flexible que recupera su forma. Por su parte, las masillas de polímero MS o poliuretano ofrecen elasticidad similar (hasta un 25 %) con un acabado completamente liso y uniforme en tonos roble, nogal, gris o negro."
+      ],
+      "bullets": [
+        "Corcho líquido: ideal en parquet pegado, corcho y encuentros rústicos o clásicos.",
+        "Polímero MS coloreado: perfecto en tarima laminada y suelo vinílico SPC junto a ventanales o platos de ducha.",
+        "Masilla acrílica: prohibida en juntas de dilatación perimetrales."
+      ]
+    },
+    {
+      "id": "cuando-si-y-cuando-no-quitar-perfil",
+      "heading": "Cuándo puedes prescindir del perfil y cuándo es un error grave",
+      "level": 2,
+      "paragraphs": [
+        "Sustituir el perfil por un cordón elástico funciona muy bien en encuentros donde el suelo no necesita deslizar varios milímetros a lo largo de un pasillo. Por ejemplo, frente a un ventanal que da al jardín (donde no cabe un rodapié), alrededor de una chimenea de piedra o en la transición recta de un salón pequeño hacia una cocina embaldosada.",
+        "Sin embargo, si tienes un suelo laminado flotante instalado de forma continua en un salón de 40 m² y quieres dividirlo en la puerta hacia un pasillo de 8 metros usando solo corcho líquido, la fuerza de empuje del tablero HDF comprimirá el cordón más allá de su límite elástico (25 %) y acabará expulsándolo hacia arriba o levantando las lamas."
+      ],
+      "callout": {
+        "label": "Cálculo rápido de junta",
+        "text": "Una junta rellena con corcho líquido de 10 mm puede comprimirse unos 2,5 mm de forma segura. Si un paño de 10 metros dilata 4–5 mm hacia ese lado, necesitas un perfil en T libre, no masilla."
+      }
+    },
+    {
+      "id": "aplicacion-paso-a-paso-junta-limpia",
+      "heading": "Cómo aplicar corcho líquido o masilla flexible sin manchar el suelo",
+      "level": 2,
+      "paragraphs": [
+        "El secreto de una junta invisible o profesional está en la preparación previa. Aspira a fondo la ranura de 8–10 mm hasta llegar al soporte firme y asegúrate de que no queden restos de base aislante asomando. Si el hueco es muy profundo (por ejemplo en un suelo de 12 mm sobre base de 5 mm), introduce primero un cordón celular de polietileno (fondo de junta) para que la masilla trabaje solo en los 8–10 mm superiores y no se pegue al fondo.",
+        "Protege ambos lados de la ranura con cinta de carrocero de buena calidad exactamente al ras del borde. Extruye el cordón de forma continua, presiona suavemente con una espátula ligeramente humedecida en agua jabonosa neutra para compactarlo y retira las cintas antes de que forme piel (en los primeros 5–10 minutos)."
+      ],
+      "bullets": [
+        "Usa fondo de junta si la profundidad supera los 10 mm para ahorrar producto y evitar roturas por adherencia a tres caras.",
+        "Respeta 24–48 horas de secado antes de pisar con fuerza o pasar la fregona.",
+        "Si vas a medir todo el perímetro para comprar cartuchos, calcula tus metros lineales con la calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-durabilidad",
+      "heading": "Durabilidad real y cómo renovar la junta con los años",
+      "level": 2,
+      "paragraphs": [
+        "Una junta de corcho líquido bien ejecutada dura entre 5 y 8 años en zonas de tránsito medio antes de oscurecerse por suciedad superficial o perder parte de su elasticidad. En zonas de cocina o entradas muy expuestas al sol, las masillas de polímero MS mantienen mejor el color y repelen manchas de grasa con mayor facilidad.",
+        "Cuando toque renovarla en el futuro, basta con cortar el cordón envejecido con un cúter afilado pegado a ambos bordes, aspirar el canal y aplicar un cordón nuevo sin tocar ninguna lama del suelo."
+      ]
+    }
+  ],
+  "buyersGuide": null,
+  "faqs": [
+    {
+      "question": "¿Se puede usar silicona normal de baño para la junta del suelo?",
+      "answer": "No es recomendable. La silicona acética tradicional ataca barnices y ceras, no se puede lijar ni barnizar encima y atrapa muchísimo polvo en su superficie ligeramente pegajosa. Usa siempre corcho líquido, poliuretano o polímero MS específico para parquet."
+    },
+    {
+      "question": "¿Cuántos metros lineales rinde un cartucho de 300 ml?",
+      "answer": "En una junta estándar de 10 mm de ancho por 10 mm de profundidad, un cartucho de 300 ml rinde exactamente unos 3 metros lineales. Si colocas fondo de junta y dejas 8 mm de profundidad por 8 mm de ancho, alcanzarás unos 4,5 metros por cartucho."
+    },
+    {
+      "question": "¿Puedo poner corcho líquido en un suelo vinílico SPC?",
+      "answer": "En vinilo SPC suele quedar mejor y aguantar mejor la humedad una masilla de polímero MS en el tono exacto del suelo (gris, roble o antracita), ya que el corcho granulado tiene un aspecto más natural pensado para madera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-adhesivos-montaje-pegar-rodapies-zocalos",
+    "mejores-rodapies-zocalos-pvc-blancos-pasacables",
+    "pattex-sp101-polimero-ms",
+    "pattex-sp101-vs-sikaflex-11-fc"
+  ]
+}

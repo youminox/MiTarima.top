@@ -1,0 +1,156 @@
+{
+  "id": 272,
+  "slug": "como-comprobar-humedad-madera-parquet-antes-pegar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "nivelacion-humedad-soporte",
+  "title": "Qué Porcentaje de Humedad Debe Tener la Madera del Parquet",
+  "metaDescription": "Rangos óptimos de equilibrio higroscópico (7–11% en interior) según clima costero o seco continental para evitar juntas abiertas en invierno.",
+  "primaryKeyword": "humedad correcta madera parquet instalacion",
+  "secondaryKeywords": [
+    "rango 7 11 por ciento madera",
+    "equilibrio higroscopico parquet",
+    "evitar grietas invierno"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder humedad correcta madera parquet instalacion con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Bosch UniversalHumid Medidor de Humedad"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Parquet Macizo, Multicapa y Tarima de Madera",
+    "thicknessOrSpec": "7 % – 11 % de Humedad Interna (Equilibrio Higroscópico)",
+    "useCase": "Control previo a la instalación para evitar grietas y abombamientos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La madera para parquet y tarima interior debe instalarse con una humedad interna situada entre el 7 % y el 11 % (idealmente 8–9 % en climas secos continentales con calefacción y 9–11 % en zonas costeras húmedas). Si la madera supera el 12 % al colocarla, encogerá al encender la calefacción en invierno abriendo grietas entre tablas; si está por debajo del 6 %, hinchará y podrá abombarse en verano.",
+  "comparisonTable": {
+    "caption": "Rangos recomendados de humedad de la madera según clima y tipo de vivienda",
+    "headers": [
+      "Clima / Condición de la vivienda",
+      "Humedad relativa ambiente (HR)",
+      "Humedad ideal de la madera",
+      "Riesgo si se instala fuera de rango"
+    ],
+    "rows": [
+      [
+        "Interior seco / Meseta con calefacción",
+        "35 % – 45 % HR",
+        "7,0 % – 8,5 %",
+        "> 10 % provoca fendas y juntas abiertas en invierno"
+      ],
+      [
+        "Clima templado estándar",
+        "45 % – 60 % HR",
+        "8,5 % – 10,0 %",
+        "Equilibrio más estable durante todo el año"
+      ],
+      [
+        "Zona costera / Atlántica húmeda",
+        "60 % – 75 % HR",
+        "9,5 % – 11,5 %",
+        "< 7 % provoca dilatación rápida y tejas (cupping)"
+      ],
+      [
+        "Sobre calefacción por suelo radiante",
+        "35 % – 50 % HR",
+        "7,0 % – 9,0 % (máx. 9 %)",
+        "Cualquier exceso de humedad acelera el alabeo"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch UniversalHumid Medidor de Humedad para Madera",
+      "badge": "Control Rápido de Madera",
+      "bestFor": "Comprobar el porcentaje de humedad de las lamas de parquet antes de abrir y pegar cajas en obra",
+      "priceRange": "38 € – 52 €",
+      "keySpecs": [
+        "Medición por pines de resistencia eléctrica con 2 grupos de densidad de madera",
+        "Indicador LED semáforo (verde, ámbar, rojo) + lectura digital en %",
+        "Autocomprobación de calibración integrada en la tapa protectora"
+      ],
+      "pros": [
+        "Lectura instantánea precisa en tableros macizos y capas nobles gruesas",
+        "Muy fácil de usar sin menús complejos"
+      ],
+      "cons": [
+        "Deja dos micropuntos de las agujas (medir siempre por la cara trasera o canto de la lama)"
+      ],
+      "analysis": "Confiar a ojo en que las cajas de parquet vienen secas de almacén es uno de los riesgos más caros en carpintería de suelos. El medidor Bosch UniversalHumid permite pinchar por la cara oculta varias tablas de distintos paquetes nada más recibir el palé y confirmar si están dentro del rango de 7 a 11 %. Su selector de grupo de maderas (A para maderas densas como roble, haya o fresno; B para coníferas blandas como pino o abeto) ajusta la curva de conductividad para darte una lectura fiable en segundos.",
+      "queryES": "Bosch UniversalHumid medidor humedad madera",
+      "queryUS": "Bosch wood moisture meter pin"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equilibrio-higroscopico-madera",
+      "heading": "Qué es el equilibrio higroscópico y por qué la madera nunca deja de moverse",
+      "level": 2,
+      "paragraphs": [
+        "La madera es un material higroscópico: absorbe vapor de agua cuando el aire de la vivienda está húmedo y lo libera cuando el ambiente se reseca. Con el tiempo, alcanza un punto de equilibrio llamado contenido de humedad de equilibrio (EMC) en función de la temperatura y la humedad relativa de la habitación.",
+        "La norma europea EN 13226 / EN 13489 establece que los pavimentos de madera deben salir de fábrica entre un 7 % y un 11 % de humedad. Sin embargo, un transporte en camión húmedo o un almacenamiento en obra recién enyesada puede elevar ese porcentaje por encima del 13 % antes de empezar a instalar."
+      ]
+    },
+    {
+      "id": "como-medir-correctamente-en-obra",
+      "heading": "Cómo medir las lamas paso a paso sin dañar la cara vista",
+      "level": 2,
+      "paragraphs": [
+        "Nunca pinches la cara barnizada o aceitada de una tabla de parquet. Toma al menos 5 o 6 lamas de diferentes cajas del lote, dales la vuelta e introduce las agujas del medidor por el reverso o por el canto en sentido paralelo a la veta de la madera.",
+        "En suelos multicapa (como roble de 14 mm sobre base de abeto o contrachapado), ten en cuenta que las agujas medirán la capa trasera si pinchas desde abajo; para conocer la humedad de la capa noble superior sin marcarla, pincha en el canto lateral de la tabla donde termina la chapa de roble."
+      ],
+      "callout": {
+        "label": "Regla de aclimatación",
+        "text": "Deja las cajas cerradas (o ligeramente abiertas por los extremos si la humedad ambiental es estable entre 45 % y 60 %) en la habitación donde se van a instalar durante al menos 48–72 horas antes de empezar a pegar o montar."
+      }
+    },
+    {
+      "id": "diferencia-humedad-madera-vs-solera",
+      "heading": "No confundas la humedad de la madera con la humedad de la solera",
+      "level": 2,
+      "paragraphs": [
+        "Que las tablas de parquet marquen un 8,5 % perfecto no sirve de nada si el mortero de cemento de debajo sigue húmedo. Una solera cementosa debe estar por debajo del 2,0 % CM (1,8 % CM en suelo radiante) antes de recibir madera.",
+        "Si pegas parquet seco al 8 % sobre un recrecido al 3,5 %, la cara inferior de cada lama absorberá humedad del mortero, se hinchará más rápido que la cara superior barnizada y las tablas se arquearán en forma de teja (efecto barquillo)."
+      ]
+    },
+    {
+      "id": "control-humedad-vivienda-habitada",
+      "heading": "Cómo evitar grietas en invierno dentro de casa",
+      "level": 2,
+      "paragraphs": [
+        "Incluso un parquet instalado al 8 % perfecto sufrirá ligeras mermas si en enero la calefacción mantiene la casa a 23 °C con una humedad relativa del aire inferior al 25 %. En esas condiciones extremas, la madera baja al 5 % de humedad y aparecen microjuntas entre tablillas.",
+        "Mantener la vivienda entre un 40 % y un 60 % de humedad relativa mediante humidificadores en invierno o ventilación controlada protege tanto la madera como las vías respiratorias. Si estás planificando tu reforma de parquet y quieres estimar la superficie y merma total, usa la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un medidor de humedad de madera para comprobar si el cemento está seco?",
+      "answer": "Un medidor de pines básico calibrado para madera no da valores porcentuales reales en hormigón, solo una orientación relativa de seco o húmedo. Para soleras de obra nueva o suelo radiante se necesita un medidor capacitivo de profundidad o una prueba de carburo (CM)."
+    },
+    {
+      "question": "¿Qué hago si el parquet que acabo de recibir marca un 13 % de humedad?",
+      "answer": "No lo instales todavía. Apila las lamas con listones separadores entre capas en la habitación ventilada y templada (sin corrientes directas de estufas) y vuelve a medir cada 4 días hasta que baje por debajo del 10 %."
+    },
+    {
+      "question": "¿El suelo laminado HDF también tiene que estar entre el 7 % y el 11 %?",
+      "answer": "Los tableros HDF de suelo laminado salen de fábrica más secos (alrededor del 5–7 %), por eso es suficiente aclimatar las cajas cerradas durante 48 horas a temperatura ambiente (18–22 °C) antes de montar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-humedad-madera-solera-parquet",
+    "mejores-niveles-laser-360-instalar-suelos",
+    "bosch-universalhumid",
+    "bosch-universalhumid-vs-klein-tools-et140"
+  ]
+}

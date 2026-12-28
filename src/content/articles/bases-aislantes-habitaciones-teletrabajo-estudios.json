@@ -1,0 +1,169 @@
+{
+  "id": 258,
+  "slug": "bases-aislantes-habitaciones-teletrabajo-estudios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "bases-aislantes-acustica",
+  "title": "Suelos Silenciosos para Teletrabajo y Estudios en Casa",
+  "metaDescription": "Cómo combinar bases de alta densidad, parquet o SPC y ruedas de poliuretano para reducir reverberación y ruido de sillas durante videollamadas.",
+  "primaryKeyword": "suelo silencioso teletrabajo estudio casa",
+  "secondaryKeywords": [
+    "absorcion reverberacion acustica",
+    "base aislante estudio grabacion casa",
+    "combinar tarima y corcho"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder suelo silencioso teletrabajo estudio casa con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Suelos acústicos para despachos y estudios domésticos",
+    "thicknessOrSpec": "Reducción impacto ΔLw 19–22 dB | Alta densidad ≥ 200 kg/m³",
+    "useCase": "Despachos de teletrabajo, podcasts y estudios musicales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-06",
+  "publishedAt": "2027-04-06",
+  "updatedAt": "2027-04-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 970,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para conseguir un despacho o estudio silencioso sin efecto tambor durante videollamadas ni quejas de los vecinos al rodar la silla, evita la tarima laminada hueca sobre espuma barata de 2 mm. La combinación ganadora es un suelo vinílico SPC o laminado grueso (10-12 mm) apoyado sobre una base mineral de poliuretano de alta densidad (PUM) o corcho aglomerado de 4 mm, acompañado de ruedas de poliuretano blando y alfombra textil.",
+  "comparisonTable": {
+    "caption": "Comportamiento acústico de distintas combinaciones de suelo para estudios",
+    "headers": [
+      "Combinación de pavimento + base",
+      "Ruido reflejado en sala (eco)",
+      "Ruido de impacto al vecino (ΔLw)",
+      "Resistencia a silla con ruedas"
+    ],
+    "rows": [
+      [
+        "Laminado 8 mm + espuma PE 2 mm",
+        "Alto (efecto tambor)",
+        "14 – 16 dB (bajo)",
+        "Media (se marca si cede la espuma)"
+      ],
+      [
+        "Laminado 10-12 mm + base PUM 1,8 mm",
+        "Muy bajo (pisada sólida)",
+        "19 – 21 dB (alto)",
+        "Muy alta (≥ 400 kPa)"
+      ],
+      [
+        "Parquet flotante 14 mm + corcho 4 mm",
+        "Bajo y cálido",
+        "18 – 20 dB (alto)",
+        "Media-Alta (usar protector PC)"
+      ],
+      [
+        "Vinilo SPC 5 mm + base alta densidad 1,5 mm",
+        "Muy bajo",
+        "18 – 20 dB (alto)",
+        "Alta (requiere base ≥ 250 kPa)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Multiprotec Vinyl Click 1,5 mm (o PUM equivalente)",
+      "badge": "Silencio y Firmeza para Sillas",
+      "bestFor": "Despachos con suelo vinílico SPC o laminado donde ruedan sillas pesadas a diario",
+      "priceRange": "36 € – 48 € (rollo 6 m²)",
+      "keySpecs": [
+        "Poliuretano mineral (PUM) de densidad extrema (~1000 kg/m³)",
+        "Resistencia a compresión superior a 400 kPa (CS3)",
+        "Aislamiento acústico de pisada y baja resistencia térmica (apto radiante)"
+      ],
+      "pros": [
+        "Elimina por completo el sonido hueco de clic-clac al caminar o mover la silla",
+        "Soporta cargas puntuales de escritorios y sillas sin aplastarse jamás",
+        "Muy fina (1,5 mm), ideal para no tener que rebajar la puerta del estudio"
+      ],
+      "cons": [
+        "No absorbe desniveles grandes del suelo (exige solera plana)",
+        "Rollos más pesados de manipular que la espuma XPS ligera"
+      ],
+      "analysis": "En una habitación de teletrabajo, el sonido molesto no solo baja al vecino: el tamborileo de los tacones o las ruedas de la silla rebota hacia el micrófono del ordenador. Una base de poliuretano mineral (PUM) de alta masa como la gama Arbiton Multiprotec actúa como un amortiguador sólido que desacopla el pavimento de la solera sin crear cámara de aire resonante, logrando una pisada muda y firme incluso bajo sillas giratorias.",
+      "queryES": "Arbiton Multiprotec base aislante acustica",
+      "queryUS": "high density polyurethane underlayment vinyl plank"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ruido-aereo-vs-ruido-impacto-en-despachos",
+      "heading": "Dos ruidos distintos: el eco en tu micrófono y el ruido de ruedas al vecino",
+      "level": 2,
+      "paragraphs": [
+        "Cuando se habla de suelo silencioso en un estudio doméstico se mezclan dos fenómenos físicos diferentes. El primero es el ruido de pisada reflejado hacia arriba (drum sound): una tarima laminada fina sobre espuma blanda deja micro-huecos de aire debajo que actúan como caja de resonancia, amplificando cualquier golpe hacia el techo y el micrófono.",
+        "El segundo es el ruido de impacto transmitido hacia el forjado inferior (ΔLw en decibelios): las vibraciones de las ruedas de la silla o de un pedal de guitarra viajan por el hormigón hasta el salón del vecino de abajo."
+      ]
+    },
+    {
+      "id": "la-masa-de-la-base-es-la-clave",
+      "heading": "Por qué las bases minerales densas (PUM) vencen a las espumas ligeras",
+      "level": 2,
+      "paragraphs": [
+        "Para cortar la resonancia hacia arriba, necesitas masa y contacto continuo en la cara inferior de la lama. Las bases de poliuretano con carga mineral (PUM, entre 800 y 1000 kg/m³) o el caucho/corcho de alta densidad absorben la vibración al instante en lugar de rebotarla.",
+        "Si vas a reformar tu habitación de trabajo, ten en cuenta que el suelo SPC de 5-6 mm o un laminado de 10-12 mm con bisel en V reduce notablemente la sonoridad frente a las lamas finas de 7 mm. Calcula los metros cuadrados exactos de tu estudio en la Calculadora de MiTarima.top añadiendo un 5 % extra para cortes."
+      ]
+    },
+    {
+      "id": "ruedas-poliuretano-y-alfombra-acustica",
+      "heading": "El complemento barato definitivo: ruedas de poliuretano y textil",
+      "level": 2,
+      "paragraphs": [
+        "Ningún suelo duro (ni madera ni cerámica ni SPC) absorbe la reverberación de la voz en una habitación vacía: el sonido rebota en el pavimento y las paredes paralelas. Colocar una alfombra de pelo corto o tejido plano fuera del radio de la silla —o combinar una alfombrilla rígida de policarbonato transparente bajo la silla y alfombra acústica en el resto de la sala— reduce el tiempo de reverberación (RT60) de forma drástica.",
+        "Además, cambiar las 5 ruedas de plástico duro de tu silla de oficina por ruedas de poliuretano blando (tipo patín) cuesta unos 18-25 € y elimina el 90 % del traqueteo al desplazarte por la mesa durante una llamada."
+      ],
+      "bullets": [
+        "Sustituye ruedas de nylon duro por ruedas de poliuretano blando de 75 mm.",
+        "Usa topes de goma gruesa bajo patas de monitores de estudio o mesas elevables.",
+        "Asegúrate de dejar 8-10 mm de junta de dilatación perimetral para que el suelo no toque la pared y transmita vibraciones."
+      ],
+      "callout": {
+        "label": "Tip para estudios de música",
+        "text": "Si grabas voz o instrumentos, evita que las estanterías pesadas toquen el suelo flotante y las paredes a la vez: la vibración del suelo puede puentear hacia los tabiques."
+      }
+    },
+    {
+      "id": "junta-perimetral-y-zocalos-desacoplados",
+      "heading": "Desacoplar los rodapiés para evitar puentes acústicos",
+      "level": 2,
+      "paragraphs": [
+        "De poco sirve invertir en una base acústica de alta densidad si al terminar apoyas el rodapié a presión contra la tarima o rellenas la junta de dilatación con mortero o silicona rígida. Cualquier contacto sólido entre el pavimento flotante y el tabique transmite las pisadas por vía estructural.",
+        "Deja siempre 8-10 mm libres en todo el perímetro, coloca el rodapié a 1 mm por encima del suelo (o sobre una junta elástica de espuma fina) y sella el encuentro solo si es necesario con cordón acrílico flexible."
+      ]
+    },
+    {
+      "id": "cuidado-con-suelo-radiante-en-despachos",
+      "heading": "Compatibilidad con suelo radiante y alfombras térmicas",
+      "level": 2,
+      "paragraphs": [
+        "Si tu estudio dispone de calefacción por suelo radiante, comprueba que la suma de la resistencia térmica del suelo + la base aislante no supere 0,15 m²K/W. Las bases minerales PUM de 1,5 mm como Arbiton Multiprotec (R ≈ 0,006 m²K/W) son las mejores aliadas porque amortiguan el ruido de impacto sin frenar el paso del calor en invierno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El corcho natural de 4 mm sirve para reducir el ruido en un estudio?",
+      "answer": "Sí, el corcho natural es un excelente aislante acústico frente a vibraciones y ofrece una pisada muy cálida. Solo asegúrate de elegir corcho aglomerado de alta densidad (≥ 200 kg/m³) y no usarlo bajo suelos SPC muy finos de 4 mm sin consultar la ficha."
+    },
+    {
+      "question": "¿Es más silencioso el suelo vinílico SPC o la tarima laminada?",
+      "answer": "A igualdad de base aislante buena, el suelo vinílico SPC tiene menos sonido hueco agudo ('taconeo') que el laminado estándar de 8 mm, porque el PVC mineral es más elástico superficialmente que la melamina dura."
+    },
+    {
+      "question": "¿Puedo poner dos mantas aislantes juntas para aislar el doble?",
+      "answer": "No. Poner doble manta provoca flexión excesiva en las juntas del clic, lo que acaba rompiendo las lengüetas y generando aún más ruido de crujidos al caminar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}

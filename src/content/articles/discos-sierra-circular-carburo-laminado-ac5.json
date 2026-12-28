@@ -1,0 +1,240 @@
+{
+  "id": 253,
+  "slug": "discos-sierra-circular-carburo-laminado-ac5",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "herramientas-corte-tarima",
+  "title": "Discos de Sierra Circular de Carburo para Suelo Laminado AC5",
+  "metaDescription": "Cómo elegir discos con 48 a 80 dientes ATB o carburo para cortar tarima AC5/AC6 y perfiles de aluminio en ingletadora sin quemar el borde.",
+  "primaryKeyword": "discos sierra circular suelo laminado",
+  "secondaryKeywords": [
+    "disco 60 dientes melamina laminado",
+    "hoja carburo pcd tarima",
+    "bosch freud disco laminado"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre discos sierra circular suelo laminado",
+  "amazonBrandsModels": [
+    "Bosch Expert for Laminate",
+    "Freud LU79R",
+    "CMT Orange Chrome 281"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Discos de sierra para laminado AC5/AC6, SPC y perfiles",
+    "thicknessOrSpec": "Carburo HM / PCD | 48 a 80 dientes TCG o ATB | Eje 20/30 mm",
+    "useCase": "Cortes limpios sin astillado en ingletadora y sierra circular"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1320,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los suelos laminados AC5 y AC6 llevan corindón (óxido de aluminio) en su capa superior, un abrasivo que mella un disco estándar de madera en menos de 20 cortes y provoca astillados y quemaduras. Para cortar tarima AC5 en ingletadora o sierra circular necesitas un disco de carburo micrograno con dentado trapezoidal plano (TCG / HLTCG) de 48 a 80 dientes —como Bosch Expert for Laminate, Freud LU79R o CMT 281—, o bien diamante policristalino (PCD) en obra profesional.",
+  "comparisonTable": {
+    "caption": "Comparativa de discos de sierra para tarima laminada AC5, vinilo y perfiles",
+    "headers": [
+      "Modelo de disco",
+      "Geometría de diente",
+      "Nº dientes típico",
+      "Material principal",
+      "Uso ideal"
+    ],
+    "rows": [
+      [
+        "Bosch Expert for Laminate",
+        "HLTCG (trapezoidal plano)",
+        "48 – 64 dientes",
+        "Carburo Microteq alta densidad",
+        "Tarima AC5/AC6 y tableros HPL"
+      ],
+      [
+        "Freud LU79R (Thin Kerf)",
+        "TCG / ATB alta densidad",
+        "60 – 80 dientes",
+        "Carburo TiCo recubierto Perma-SHIELD",
+        "Ingletadora fina y laminado sin astillas"
+      ],
+      [
+        "CMT Orange Chrome 281",
+        "TCG (0° / negativo)",
+        "60 – 80 dientes",
+        "Carburo cromo antiadherente",
+        "Laminado, melamina y perfiles aluminio"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Bosch Expert for Laminate",
+      "badge": "Ganador Específico AC5/AC6",
+      "bestFor": "Cortes limpios sin astillas en tarima laminada de alta abrasión y suelos HPL",
+      "priceRange": "32 € – 54 € (según diámetro 165 / 216 / 254 mm)",
+      "keySpecs": [
+        "Dentado HLTCG (High-Low Triple Chip Grind) específico para laminados",
+        "Dientes de carburo Microteq fabricados por Bosch con alta resistencia al desgaste",
+        "Recubrimiento Proteqtion anticorrosión y ranuras antivibración"
+      ],
+      "pros": [
+        "Aguanta viviendas enteras de AC5/AC6 sin perder filo ni quemar el HDF",
+        "Corte limpio por ambas caras incluso sin cinta de carrocero",
+        "Disponible en diámetros clave para sierra de mano (165 mm) e ingletadora (216/254 mm)"
+      ],
+      "cons": [
+        "No está pensado para cortar madera maciza gruesa al hilo (para eso existen discos de 24 dientes)",
+        "Precio superior a los discos estándar Bosch Optiline"
+      ],
+      "analysis": "La serie Bosch Expert for Laminate (antes Top Precision) está diseñada expresamente para resistir el óxido de aluminio presente en el overlay de las tarimas AC5 y AC6. Su secreto reside en la geometría de diente HLTCG: un diente trapezoidal ligeramente más alto abre primero la dura película de melamina y el diente plano siguiente limpia los bordes del canal sin arrancar fibras del papel decorativo. En ingletadoras de 216 mm (formato habitual en reformas domésticas), un disco de 64 dientes deja un corte de fábrica perfecto en testas y rodapiés lacados sin necesidad de repasar con lija.",
+      "queryES": "Bosch Expert for Laminate disco sierra 216mm",
+      "queryUS": "Bosch laminate circular saw blade 60 tooth"
+    },
+    {
+      "name": "Freud LU79R",
+      "badge": "Mejor Corte Ultrafino",
+      "bestFor": "Ingletadoras a batería y cortes de precisión en melamina y laminados",
+      "priceRange": "45 € – 68 € (10 pulgadas / 254 mm)",
+      "keySpecs": [
+        "Kerf fino (Thin Kerf) que exige menos par al motor y desperdicia menos polvo",
+        "Recubrimiento rojo Perma-SHIELD antiadherente y anticalentamiento",
+        "Carburo TiCo de alta densidad formulado por Freud"
+      ],
+      "pros": [
+        "El recubrimiento rojo evita que las resinas del HDF o el PVC del SPC se peguen al disco",
+        "Corte silencioso gracias a sus ranuras láser rellenas de polímero antivibración",
+        "Ideal para sierras circulares inalámbricas de 18V"
+      ],
+      "cons": [
+        "Ejes en medidas americanas (5/8\") en algunos modelos de Amazon.com (revisar arandela)",
+        "El kerf fino requiere no forzar el avance lateral en cortes curvos o gruesos"
+      ],
+      "analysis": "Freud es sinónimo de carpintería de precisión, y su serie LU79R (especialmente en versiones de 60 y 80 dientes) brilla cuando necesitas cortar tanto lamas de tarima laminada como rodapiés lacados en blanco a 45 grados sin que salte ni una micra de laca en la ingleteadora. Su cuerpo delgado (Thin Kerf) reduce la fricción y el calentamiento del tablero HDF, evitando ese olor a madera quemada que aparece cuando un disco grueso se frena en mitad de una lama de 12 mm.",
+      "queryES": "Freud disco sierra 60 dientes melamina laminado",
+      "queryUS": "Freud LU79R thin kerf melamine laminate blade"
+    },
+    {
+      "name": "CMT Orange Chrome 281",
+      "badge": "Mejor Polivalente (Laminado + Perfiles Aluminio)",
+      "bestFor": "Instaladores que cortan tarima, zócalos PVC y perfiles de transición metálicos",
+      "priceRange": "36 € – 58 €",
+      "keySpecs": [
+        "Dentado TCG (trapezoidal plano) con ángulo de ataque negativo (-5° o 0°)",
+        "Recubrimiento cromado de baja fricción contra resinas y adhesivos",
+        "Válido para melamina, laminado, plásticos duros y aluminio fino"
+      ],
+      "pros": [
+        "Permite cortar el perfil de transición de aluminio con la misma ingletadora sin cambiar disco",
+        "Cuerpo cromado que resiste el óxido y limpia el serrín con facilidad",
+        "Excelente equilibrio y concentricidad a altas revoluciones"
+      ],
+      "cons": [
+        "Con el aluminio conviene avanzar despacio y sujetar bien el perfil con sargento",
+        "En tarima AC6 muy abrasiva dura algo menos que un disco específico PCD"
+      ],
+      "analysis": "La serie CMT 281 Orange Chrome destaca por su enorme versatilidad en obra. Gracias a su dentado TCG y recubrimiento cromado industrial, no solo corta con limpieza tarimas laminadas y rodapiés de MDF o PVC, sino que también permite seccionar los perfiles de aluminio anodizado de dilatación y desnivel sin tener que sacar la sierra de metal aparte. El ángulo de ataque contenido evita que el disco enganche violentamente piezas pequeñas o perfiles huecos durante el descenso de la ingletadora.",
+      "queryES": "CMT 281 disco sierra circular laminado aluminio",
+      "queryUS": "CMT 281 non-ferrous laminate saw blade"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-ac5-destruye-discos-normales",
+      "heading": "Por qué una tarima AC5 mella un disco de carpintería normal en minutos",
+      "level": 2,
+      "paragraphs": [
+        "Un disco estándar de 24 o 40 dientes que viene de serie con la ingletadora está pensado para pino, abeto o tablero aglomerado blando. En cambio, una tarima laminada AC5 o AC6 lleva en su superficie superior partículas minerales de óxido de aluminio (corindón), el mismo compuesto usado en las hojas de lija.",
+        "Al cortar 15 o 20 lamas, esas partículas redondean el filo del carburo estándar. En cuanto el diente pierde filo, empieza a golpear la melamina en lugar de cortarla, astillando los bordes y quemando el tablero HDF por fricción."
+      ]
+    },
+    {
+      "id": "geometria-atb-vs-tcg-y-numero-dientes",
+      "heading": "Geometría ATB vs TCG y cuántos dientes elegir según el diámetro",
+      "level": 2,
+      "paragraphs": [
+        "La geometría ATB (dientes alternos biselados) corta muy bien madera maciza y rodapiés, pero sus puntas afiladas se despuntan rápido contra el laminado abrasivo. Para tarima AC5/AC6 y vinilo SPC, la geometría ganadora es TCG o HLTCG (un diente trapezoidal seguido de un diente plano), que reparte el impacto de entrada.",
+        "En cuanto al número de dientes, busca un equilibrio según el diámetro de tu máquina: en sierras circulares de mano de 165 mm bastan 48 dientes; en ingletadoras de 216 mm lo ideal son 60-64 dientes; y en discos de 254 mm (10 pulgadas) apunta a 72-80 dientes."
+      ],
+      "table": {
+        "caption": "Guía rápida de dientes recomendados según diámetro de sierra",
+        "headers": [
+          "Diámetro de disco",
+          "Máquina habitual",
+          "Dientes recomendados (AC5)",
+          "Velocidad de avance"
+        ],
+        "rows": [
+          [
+            "165 mm",
+            "Sierra circular de mano / incisión",
+            "48 dientes TCG/ATB",
+            "Media-constante"
+          ],
+          [
+            "216 mm",
+            "Ingletadora telescópica estándar",
+            "60 – 64 dientes TCG",
+            "Suave sin forzar"
+          ],
+          [
+            "254 mm (10\")",
+            "Ingletadora grande / sierra mesa",
+            "72 – 80 dientes TCG",
+            "Suave y continua"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "trucos-corte-limpio-y-mantenimiento",
+      "heading": "Trucos para evitar astillados y limpiar la resina del disco",
+      "level": 2,
+      "paragraphs": [
+        "Recuerda siempre la dirección de entrada del diente: en una sierra circular de mano, los dientes entran por abajo y salen por arriba, por lo que debes cortar la lama boca abajo (cara decorativa mirando al suelo) para que cualquier micro-astilla quede en el reverso oculto. En la ingletadora, el disco baja desde arriba, así que la lama se apoya boca arriba.",
+        "Cuando notes que el disco empieza a oler a quemado tras cortar 60 o 70 m², muchas veces no está mellado sino sucio de resinas y adhesivos del HDF pegados a los dientes. Límpialo con limpiador de hornos o alcohol isopropílico y un cepillo de latón: volverá a cortar como nuevo. Y si estás planificando la compra de materiales, recuerda calcular las cajas y el margen de corte en la Calculadora de MiTarima.top."
+      ],
+      "callout": {
+        "label": "Seguridad con SPC y PVC",
+        "text": "Si vas a cortar suelo vinílico SPC con disco de sierra, hazlo al aire libre o con aspiración conectada y mascarilla FFP2: el corte mecánico del PVC genera polvo fino plástico y puede fundirse si avanzas demasiado lento."
+      }
+    },
+    {
+      "id": "diametro-eje-y-angulo-de-ataque",
+      "heading": "Compatibilidad de eje, anillos reductores y ángulo de ataque",
+      "level": 2,
+      "paragraphs": [
+        "Antes de pulsar comprar en Amazon, verifica el diámetro exacto del eje de tu ingletadora o sierra circular. En Europa el estándar más común en ingletadoras de 216 y 254 mm es el eje de 30 mm (con anillos reductores a 25,4 mm o 20 mm), mientras que muchas sierras de mano de 165 mm usan eje de 20 mm y las máquinas americanas emplean eje de 5/8 de pulgada (15,87 mm).",
+        "Fíjate también en el ángulo de ataque del diente (hook angle): para ingletadoras telescópicas, un ángulo neutro (0°) o ligeramente negativo (-5°) evita que el disco tire bruscamente de la lama hacia delante al empezar el corte, mejorando tanto la seguridad como la limpieza del borde en tableros AC5."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist antes de comprar tu disco en Amazon",
+    "paragraphs": [
+      "Comprueba dos medidas exactas en el manual de tu máquina antes de pedir: el diámetro exterior (por ejemplo, 165, 190, 216 o 254 mm) y el diámetro del eje interior o buje (en Europa suelen ser 20 mm o 30 mm, y muchos discos incluyen anillos reductores).",
+      "Si solo vas a instalar una vivienda de 50-80 m², un disco de carburo TCG como Bosch Expert for Laminate o Freud LU79R te sobrará en durabilidad y cuesta una tercera parte que un disco de diamante PCD."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve un disco de laminado AC5 para cortar los rodapiés de MDF lacados en blanco?",
+      "answer": "Sí, perfectamente. De hecho, los discos de 60 a 80 dientes TCG cortan el MDF lacado con un acabado tan limpio que las ingletes a 45 grados cierran sin astillar la laca blanca."
+    },
+    {
+      "question": "¿Cuándo merece la pena comprar un disco de diamante PCD?",
+      "answer": "Un disco PCD (diamante policristalino) cuesta entre 120 y 200 € y dura hasta 20 veces más que el carburo. Solo compensa si eres instalador profesional que corta cientos de metros al mes; para una o dos reformas particulares, un disco de carburo micrograno de 35-50 € es mucho más rentable."
+    },
+    {
+      "question": "¿Puedo usar un disco de madera de 80 dientes en suelo vinílico SPC?",
+      "answer": "Sí, siempre que mantengas un avance constante sin detener el disco en mitad del corte para que el calor no derrita el vinilo sobre los dientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-guillotinas-cortar-tarima-flotante-suelo-laminado",
+    "mejores-multiherramientas-oscilantes-cortar-marcos-puertas",
+    "wolfcraft-vlc-800",
+    "wolfcraft-lc-600"
+  ]
+}

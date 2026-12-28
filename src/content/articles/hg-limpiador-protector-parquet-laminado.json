@@ -1,0 +1,218 @@
+{
+  "id": 187,
+  "slug": "hg-limpiador-protector-parquet-laminado",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "mantenimiento-reparacion-parquet",
+  "title": "HG Limpiador para Parquet y Laminado: Análisis de Fórmulas",
+  "metaDescription": "Diferenciamos el limpiador diario neutro HG frente al abrillantador protector de película HG para elegir sin dejar residuos en tu suelo.",
+  "primaryKeyword": "hg limpiador parquet laminado opiniones",
+  "secondaryKeywords": [
+    "hg limpiador abrillantador madera",
+    "quitar grasa suelo laminado",
+    "hg productos parquet amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) para posicionar en Google y convertir en Amazon ES/US sobre hg limpiador parquet laminado opiniones",
+  "amazonBrandsModels": [
+    "HG Limpiador Diario Laminado",
+    "HG Limpiador Parquet",
+    "Bona Recambio 4L"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Limpiadores y Protectores para Parquet y Laminado",
+    "thicknessOrSpec": "Fórmulas concentradas 1 L / Neutro vs Polímero Protector",
+    "useCase": "Limpieza sin velos y renovación puntual del brillo en suelos de madera y HDF"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1320,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro del catálogo de HG conviene distinguir con precisión entre el limpiador diario concentrado (sin película, pH neutro, ideal para laminados mate y uso semanal) y el limpiador abrillantador o protector de película (con emulsión polimérica que sella micro-arañazos en parquet barnizado). Usar el abrillantador como friegasuelos diario acaba creando capas opacas; alternarlos correctamente o elegir la fórmula neutra evita velos y huellas.",
+  "comparisonTable": {
+    "caption": "Comparativa de fórmulas HG frente a Bona para parquet y suelo laminado",
+    "headers": [
+      "Producto",
+      "Tipo de fórmula",
+      "Deja película",
+      "Dilución / Uso",
+      "Suelos compatibles"
+    ],
+    "rows": [
+      [
+        "HG Limpiador Diario Laminado (Ref. 73 / 74)",
+        "Concentrado neutro sin ceras",
+        "No (acabado original)",
+        "50 ml en 5 L de agua",
+        "Laminado clic, vinilo y tarima"
+      ],
+      [
+        "HG Limpiador Abrillantador Parquet (Ref. 52)",
+        "Limpiador + emulsión protectora",
+        "Sí (capa polimérica fina)",
+        "50–100 ml en 5 L o puro",
+        "Parquet barnizado y tarima madera"
+      ],
+      [
+        "Bona Limpiador Parquet Recambio 4L",
+        "Listo al uso (pH neutro)",
+        "No (0 % residuos)",
+        "Directo en spray / mopa",
+        "Parquet barnizado y aceitado"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HG Limpiador Diario para Suelos Laminados (Concentrado 1 L)",
+      "badge": "Modelo Analizado",
+      "bestFor": "Limpieza semanal de suelos laminados AC4/AC5 mate o satinados sin dejar cercos ni película pegajosa",
+      "priceRange": "10 € – 15 € (botella 1 L ≈ 20 lavados)",
+      "keySpecs": [
+        "Fórmula concentrada de pH neutro (50 ml por cada medio cubo de 5 litros)",
+        "Sin ceras, aceites ni polímeros filmógenos que alteren el brillo mate",
+        "Secado rápido con mínima humedad residual cuando se escurre bien la fregona"
+      ],
+      "pros": [
+        "Respeta el acabado mate o sincronizado de los laminados modernos sin sacar brillos artificiales",
+        "Un solo envase de 1 litro rinde alrededor de 20 fregados completos en un piso de 80 m²",
+        "Elimina huellas de pisadas y suciedad diaria sin necesidad de aclarado posterior"
+      ],
+      "cons": [
+        "Si te pasas con la dosis por encima de 50 ml en 5 L puede dejar ligero velo en suelos muy oscuros",
+        "No elimina manchas antiguas de cera ni repara arañazos profundos"
+      ],
+      "analysis": "El error más habitual al comprar productos HG en Amazon es confundir el bote de limpieza diaria con el protector abrillantador. El HG Limpiador Diario para Laminados es un detergente concentrado neutro pensado estrictamente para limpiar sin añadir capas sobre el tablero HDF. Su gran ventaja frente a los limpiadores multiusos domésticos es la ausencia de jabones grasos y siliconas: cuando se dosifica según la etiqueta (medio tapón o 50 ml en 5 litros de agua tibia) y se pasa con mopa bien escurrida, la superficie seca en menos de tres minutos sin cercos blanquecinos. En laminados de color wengué, nogal oscuro o negro mate, conviene respetar a rajatabla la dilución mínima o incluso bajar a 35 ml para evitar cualquier rastro de tensioactivo al trasluz.",
+      "queryES": "HG limpiador suelos laminados 1L",
+      "queryUS": "HG laminate cleaner daily concentrated"
+    },
+    {
+      "name": "HG Limpiador Abrillantador y Protector para Parquet (1 L)",
+      "badge": "Para Parquet Barnizado",
+      "bestFor": "Parquet de madera natural barnizado que ha perdido frescura o presenta micro-rayas superficiales",
+      "priceRange": "12 € – 17 € (botella 1 L)",
+      "keySpecs": [
+        "Contiene emulsión polimérica protectora que aporta brillo satinado y sella micro-marcas",
+        "Apto para uso diluido como mantenimiento ocasional o puro en tratamiento protector",
+        "Compatible con decapantes HG específicos en caso de renovación futura"
+      ],
+      "pros": [
+        "Devuelve uniformidad visual a zonas de paso desgastadas sin necesidad de acuchillar",
+        "Protege el barniz original frente al roce leve de sillas y suciedad fina"
+      ],
+      "cons": [
+        "No debe usarse sobre laminados mate ni sobre parquet aceitado o encerado",
+        "El uso semanal repetido acumula exceso de película y acaba atrayendo suciedad"
+      ],
+      "analysis": "El HG Limpiador Abrillantador para Parquet juega en otra liga técnica respecto al limpiador diario: incorpora una resina polimérica en dispersión acuosa que deposita una micro-película protectora sobre el barniz de la madera. En un parquet de roble barnizado con diez años de uso, disimula muy bien los caminos de paso mates entre el sofá y la cocina. Sin embargo, exige criterio de aplicación: úsalo de forma puntual cada 4 o 6 semanas, nunca en cada fregado, y jamás lo apliques en suelos laminados con acabado mate natural porque cambiaría su textura y generaría zonas desiguales.",
+      "queryES": "HG limpiador abrillantador parquet 1L",
+      "queryUS": "HG parquet gloss cleaner polish"
+    },
+    {
+      "name": "Bona Limpiador para Parquet y Suelos de Madera (Recambio 4 L)",
+      "badge": "Alternativa Sin Dilución",
+      "bestFor": "Quienes prefieren pulverizar directamente con mopa spray sin llenar cubos de agua",
+      "priceRange": "26 € – 34 € (garrafa 4 L)",
+      "keySpecs": [
+        "Producto listo para usar sin diluir; pH neutro 7,0 certificado GREENGUARD Gold",
+        "Cero residuos sólidos: no acumula película tras cientos de aplicaciones",
+        "Especialmente seguro en parquet aceitado, barnizado y tarimas sensibles al agua"
+      ],
+      "pros": [
+        "Elimina el riesgo de exceso de agua que hincha las juntas del laminado o parquet",
+        "Secado casi instantáneo ideal para limpiezas rápidas diarias"
+      ],
+      "cons": [
+        "Menor poder desengrasante en cocinas muy sucias que un concentrado con agua tibia",
+        "Requiere disponer de botella pulverizadora o mopa con depósito"
+      ],
+      "analysis": "Si comparas HG con Bona, la diferencia no está solo en la química sino en el método de trabajo. Mientras HG apuesta por el formato concentrado económico para cubo y fregona tradicional, Bona ofrece una solución lista al uso pensada para mopa pulverizadora. Para pisos con parquet natural aceitado o tarimas laminadas sin junta sellada donde cualquier exceso de agua supone un riesgo de hinchamiento, la garrafa de 4 litros de Bona aporta un margen de seguridad superior y evita errores de dosificación.",
+      "queryES": "Bona limpiador parquet recambio 4L",
+      "queryUS": "Bona hardwood floor cleaner 128 oz refill"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-limpiador-vs-protector",
+      "heading": "Limpiador diario frente a abrillantador protector: no los confundas en la cesta",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de opiniones negativas sobre limpiadores de parquet proceden de aplicar una fórmula con polímeros protectores creyendo que es un jabón neutro corriente. Cuando aplicas un protector cada tres días, las capas de resina se superponen sin curar bien, se marcan las pisadas de zapatillas y el suelo adquiere un aspecto turbio.",
+        "La regla técnica es sencilla: utiliza el limpiador neutro diario para retirar polvo y manchas cada semana, y reserva los protectores de película únicamente para parquet barnizado cuando necesite recuperar uniformidad visual cada uno o dos meses."
+      ],
+      "bullets": [
+        "Suelo laminado mate o SPC: usa siempre limpiador diario sin abrillantadores.",
+        "Parquet barnizado antiguo: limpiador neutro semanal + protector puntual cada 6–8 semanas.",
+        "Parquet al aceite o cera natural: descarta cualquier producto con polímeros acrílicos."
+      ],
+      "callout": {
+        "label": "Prueba del dedo",
+        "text": "Si tras secarse el suelo notas que la suela de goma chirría más de lo normal o quedan marcas blancas al pasar una uña, tienes exceso de película acumulada y necesitas un lavado neutro o decapado suave."
+      }
+    },
+    {
+      "id": "dosificacion-y-humedad-segura",
+      "heading": "Dosificación exacta y control de humedad para no hinchar las juntas",
+      "level": 2,
+      "paragraphs": [
+        "Un tablero HDF laminado o una tarima de madera natural no sufren por el pH de HG Limpiador Diario, sino por el exceso de agua líquida que penetra por los biseles V4 si la fregona gotea. Escurre siempre la mopa hasta que quede apenas húmeda al tacto.",
+        "En cuanto a la dosis, 50 ml en 5 litros equivalen aproximadamente a un vaso pequeño de chupito. Duplicar la cantidad no limpia el doble: solo deja más tensioactivos en la superficie que luego atraen el polvo más rápido."
+      ]
+    },
+    {
+      "id": "como-quitar-capas-viejas-de-cera",
+      "heading": "Cómo actuar si ya tienes velos opacos por haber usado mal el producto",
+      "level": 2,
+      "paragraphs": [
+        "Si tu suelo laminado o parquet tiene manchas opacas o pegajosas por haber acumulado exceso de abrillantadores, no intentes taparlo con otra capa nueva. Primero suspende el producto filmógeno y realiza dos limpiezas con agua tibia y un chorro mínimo de limpiador neutro.",
+        "En parquets barnizados muy cargados de cera vieja, será necesario utilizar un removedor o decapante específico compatible antes de volver a dejar el barniz limpio y empezar de cero."
+      ]
+    },
+    {
+      "id": "compatibilidad-con-mascotas-y-suelo-radiante",
+      "heading": "Uso en viviendas con suelo radiante, niños y mascotas",
+      "level": 2,
+      "paragraphs": [
+        "Si tienes calefacción por suelo radiante, friega siempre cuando el pavimento esté frío o a temperatura templada (por debajo de 22 °C). Si aplicas cualquier limpiador sobre una tarima caliente a 27 °C, el agua se evapora al instante y concentra los restos de detergente formando cercos inmediatos.",
+        "Deja secar completamente la estancia durante 10 minutos antes de permitir que perros o gatos caminen por encima para evitar huellas de almohadillas sobre el producto aún húmedo."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cuál elegir según el tipo de suelo de tu casa",
+    "paragraphs": [
+      "Si tienes suelo laminado, vinílico SPC o parquet mate moderno, compra directamente el HG Limpiador Diario para Laminados (o Bona si prefieres formato spray sin cubo) y olvídate de los abrillantadores.",
+      "Solo si tienes parquet de madera maciza o multicapa barnizado en brillo o satinado con micro-desgastes visibles te compensará tener también el HG Protector Abrillantador para aplicarlo de forma muy espaciada."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar HG Limpiador Laminado en suelo vinílico SPC?",
+      "answer": "Sí, su fórmula neutra sin ceras ni aceites es segura sobre la capa de poliuretano de los suelos vinílicos SPC y LVT, aunque para suciedad grasa muy incrustada en cocina conviene cepillar suavemente la veta."
+    },
+    {
+      "question": "¿El HG Limpiador Parquet deja el suelo resbaladizo?",
+      "answer": "El limpiador diario neutro no altera el agarre del suelo. El abrillantador protector sí aporta una película más lisa; si se aplica en exceso puede resultar algo más deslizante con calcetines."
+    },
+    {
+      "question": "¿Hay que aclarar con agua después de usar HG?",
+      "answer": "No es necesario si respetas la dosis de 50 ml por cada 5 litros de agua y escurres bien la mopa. Si te has pasado de producto y notas cercos, haz una pasada solo con agua limpia."
+    },
+    {
+      "question": "¿Sirve para tarima flotante de madera aceitada?",
+      "answer": "Para madera aceitada es preferible usar un jabón específico enriquecido con aceites naturales (como Osmo Wash and Care o Bona Suelos Aceitados) en lugar de limpiadores pensados para laminado sintético."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mopas-limpiadores-parquet-suelo-laminado",
+    "mejores-kits-reparacion-cera-parquet-tarima",
+    "bona-spray-mop-parquet",
+    "bona-spray-mop-laminados-vinilicos"
+  ]
+}

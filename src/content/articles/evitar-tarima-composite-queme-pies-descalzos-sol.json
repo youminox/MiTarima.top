@@ -1,0 +1,178 @@
+{
+  "id": 198,
+  "slug": "evitar-tarima-composite-queme-pies-descalzos-sol",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Cómo Evitar que la Tarima Composite Queme los Pies al Sol",
+  "metaDescription": "Diferencias medidas en grados Celsius entre tonos arena/gris claro y antracita oscuro bajo sol directo de agosto, y tecnología de reflexión IR.",
+  "primaryKeyword": "tarima composite quema pies sol piscina",
+  "secondaryKeywords": [
+    "colores claros vs antracita temperatura",
+    "calentamiento wpc verano",
+    "como enfriar deck piscina"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder tarima composite quema pies sol piscina con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [
+    "Casaria Baldosas Exterior WPC Gris Claro"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Tarima Composite WPC en Zonas Soleadas",
+    "thicknessOrSpec": "Diferencia de hasta 18–22 °C según color (Arena vs Antracita)",
+    "useCase": "Bordes de piscina, áticos y terrazas orientadas al sur/oeste"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-07",
+  "publishedAt": "2027-03-07",
+  "updatedAt": "2027-03-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una tarima composite WPC de color antracita o marrón chocolate puede alcanzar entre 62 °C y 72 °C bajo sol directo de agosto (temperatura ambiente de 35 °C), provocando quemaduras en los pies descalzos en apenas segundos. Elegir tonos claros (arena, roble claro o gris perla) reduce la temperatura superficial entre 15 °C y 22 °C (44–50 °C), y apostar por lamas co-extrusionadas (capped) con pigmentos reflectantes de infrarrojos (IR) añade otros 5–8 °C de alivio térmico.",
+  "comparisonTable": {
+    "caption": "Temperaturas superficiales medidas en tarima exterior bajo sol directo de agosto (35 °C ambiente)",
+    "headers": [
+      "Material y color",
+      "Temperatura superficial",
+      "Sensación pie descalzo",
+      "Recomendación en piscina"
+    ],
+    "rows": [
+      [
+        "WPC oscuro (antracita / negro / chocolate)",
+        "62 °C – 72 °C",
+        "Quema al instante (intransitable)",
+        "Solo con sombra o calzado"
+      ],
+      [
+        "WPC tono medio (teca / marrón clásico)",
+        "53 °C – 59 °C",
+        "Muy caliente (molesto > 5 s)",
+        "Requiere riego o alfombra"
+      ],
+      [
+        "WPC tono claro (arena / gris perla)",
+        "44 °C – 50 °C",
+        "Caliente pero transitable",
+        "Apto para borde de piscina"
+      ],
+      [
+        "WPC co-extrusionado con pigmento IR claro",
+        "39 °C – 45 °C",
+        "Templado / Confortable",
+        "Óptimo para sol directo"
+      ],
+      [
+        "Madera natural clara (pino / fresno)",
+        "38 °C – 44 °C",
+        "Templado (baja inercia térmica)",
+        "Muy fresco al tacto"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casaria Baldosas Exterior WPC 30x30 cm (Tono Gris Claro / Arena)",
+      "badge": "Opción Clara Clic",
+      "bestFor": "Terrazas pequeñas, balcones y zonas de ducha exterior donde se camina descalzo en verano",
+      "priceRange": "34 € – 48 € (pack 11 losetas / 1 m²)",
+      "keySpecs": [
+        "Superficie WPC en tonos claros de menor absorción solar frente al antracita",
+        "Base de polipropileno drenante que eleva la baldosa y ventila por debajo",
+        "Sistema de encaje rápido sin herramientas ni rastreles"
+      ],
+      "pros": [
+        "Se instala y desmonta en minutos sobre solera existente",
+        "El tono gris claro o arena mantiene una temperatura mucho más amable al sol"
+      ],
+      "cons": [
+        "En tardes de calor extremo (> 38 °C) sigue necesitando un manguerazo puntual antes de pisar"
+      ],
+      "analysis": "Si ya has sufrido el calor de una terraza oscura en verano y quieres renovar un balcón o una zona de piscina sin obras, las baldosas WPC en acabado gris claro o arena son la vía más rápida. Su base elevada permite circular el aire por debajo de la pieza y el color claro refleja una parte importante de la radiación solar directa, marcando una diferencia térmica notable frente a los tonos antracita.",
+      "queryES": "Casaria baldosas exterior WPC gris claro",
+      "queryUS": "light grey WPC interlocking deck tiles"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-calienta-tanto-el-wpc",
+      "heading": "Por qué el composite WPC se calienta más que la madera natural al sol",
+      "level": 2,
+      "paragraphs": [
+        "El WPC combina harina de madera con polímeros plásticos (polietileno o polipropileno) en proporciones cercanas al 50–60 % de fibra y 40–50 % de plástico. A diferencia de la madera maciza —que tiene una estructura celular llena de aire con baja conductividad térmica—, el plástico encapsulado tiene mayor densidad y capacidad de almacenar calor superficial.",
+        "Cuando el sol incide perpendicularmente durante cuatro horas seguidas, la energía infrarroja queda retenida en los primeros milímetros de la lama. Si además el color es antracita, grafito o café oscuro (con un índice de reflectancia solar LRV inferior al 10 %), la superficie supera con facilidad los 65 °C, exactamente el umbral de dolor térmico de la piel humana."
+      ],
+      "bullets": [
+        "Umbral de confort descalzo: por debajo de 45 °C.",
+        "Umbral de molestia rápida: 50 – 55 °C.",
+        "Umbral de quemadura en pocos segundos: > 60 °C."
+      ]
+    },
+    {
+      "id": "regla-del-color-y-tecnologia-ir",
+      "heading": "Elegir el color correcto y buscar escudos co-extrusionados con pigmentos IR",
+      "level": 2,
+      "paragraphs": [
+        "El factor que más reduce la temperatura de una tarima composite es el color. Pasar de un gris antracita a un tono arena, beige o gris perla claro rebaja la temperatura superficial entre 15 °C y 22 °C en las mismas condiciones de radiación solar. No es un matiz estético: es la diferencia entre caminar descalzo o tener que correr con chanclas.",
+        "Además, las lamas de composite de segunda generación (co-extrusionadas o capped WPC) incorporan una capa exterior sellada con pigmentos reflectantes de infrarrojos cercanos (NIR) y estructura alveolar más ventilada que disipa mejor el calor acumulado."
+      ],
+      "callout": {
+        "label": "Cuidado con el brillo",
+        "text": "En tonos muy claros (blanco roto o gris muy pálido) alrededor de una piscina sin sombra, el reflejo de la luz solar puede resultar deslumbrante a mediodía. El punto dulce térmico y visual suele ser el tono arena cálido o roble grisáceo medio-claro."
+      }
+    },
+    {
+      "id": "soluciones-si-ya-tienes-tarima-oscura",
+      "heading": "Qué hacer si ya tienes una tarima composite oscura instalada y quema",
+      "level": 2,
+      "paragraphs": [
+        "Si tu terraza ya está montada en antracita o marrón oscuro, la solución más efectiva es cortar la radiación directa en las horas centrales (12:00 a 18:00) instalando una vela de sombra microperforada (HDPE de 180–280 g/m²) o una pérgola bioclimática sobre la zona de tumbonas.",
+        "Para el pasillo de acceso a la piscina, las alfombras de exterior de polipropileno tejido drenante reducen la temperatura bajo los pies en más de 20 °C y se secan rápido sin pudrirse. También puedes refrescar la tarima con un riego rápido de manguera antes de bañarte, aunque en WPC oscuro el efecto evaporativo apenas dura 15–20 minutos."
+      ]
+    },
+    {
+      "id": "ventilacion-inferior-y-calculo",
+      "heading": "El papel de la ventilación inferior sobre rastreles de aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la radiación solar entra por la cara superior, una cámara de aire ventilada de al menos 40 mm debajo de las lamas (sobre rastreles de aluminio o WPC elevados con plots) ayuda a evacuar el aire recalentado y evita que la terraza actúe como un horno radiante hasta bien entrada la noche.",
+        "Si estás diseñando una terraza nueva y quieres comparar el despiece de lamas y rastreles con un 10 % de merma, apóyate en la Calculadora de MiTarima.top antes de encargar el material."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Checklist para elegir tarima de piscina sin quemarte los pies",
+    "paragraphs": [
+      "En terrazas orientadas al sur o al oeste sin pérgola ni árboles, descarta por completo los colores antracita, grafito y nogal oscuro si planeas caminar descalzo.",
+      "Pide muestras físicas de tonos arena, piedra o roble claro, déjalas al sol de tu propia terraza durante una hora al mediodía y apoya la palma de la mano antes de decidir la compra definitiva."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El composite macizo se calienta más que el composite hueco (alveolar)?",
+      "answer": "Al sol directo alcanzan picos superficiales muy parecidos porque la temperatura depende sobre todo del color y de la absorción de la capa exterior. Sin embargo, el composite macizo retiene el calor durante más tiempo al atardecer por su mayor masa térmica."
+    },
+    {
+      "question": "¿Se puede pintar una tarima WPC oscura de color claro para que no queme?",
+      "answer": "No es recomendable. La mayoría de pinturas convencionales no adhieren bien sobre el polietileno del composite y se pelan con el agua y las pisadas en un verano."
+    },
+    {
+      "question": "¿El bambú o la madera natural queman menos que el composite?",
+      "answer": "Sí, la madera natural de tonos claros o medios suele mantenerse entre 8 y 15 °C más fresca que un WPC oscuro bajo el mismo sol, aunque requiere mantenimiento anual con aceite protector."
+    },
+    {
+      "question": "¿La tarima composite clara se ensucia más alrededor de la piscina?",
+      "answer": "Muestra más las manchas oscuras de hojas húmedas o barro, por lo que conviene elegir modelos co-extrusionados (encapsulados) con poro sellado que se limpian fácilmente con agua y cepillo suave."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 40,
+  "slug": "guia-paso-a-paso-instalar-tarima-flotante-clic",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-instalacion-montaje",
+  "title": "Cómo Instalar Tarima Flotante Clic Paso a Paso (Guía Completa)",
+  "metaDescription": "Manual ilustrado de principio a fin: preparación del soporte, barrera de vapor, primera fila, trabado de juntas, remates y colocación de zócalos.",
+  "primaryKeyword": "como instalar tarima flotante paso a paso",
+  "secondaryKeywords": [
+    "colocar suelo laminado principiantes",
+    "guia completa poner piso flotante",
+    "herramientas y orden montaje"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder como instalar tarima flotante paso a paso con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima Laminada y SPC Clic",
+    "thicknessOrSpec": "Montaje flotante completo",
+    "useCase": "Guía maestra de obra"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1120,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para instalar tarima flotante clic correctamente debes seguir siete fases en orden: aclimatar las cajas cerradas 48 horas, verificar que el desnivel de la solera sea inferior a 2 mm cada 2 metros, extender la barrera de vapor y la base aislante, replantear la primera fila dejando 8–10 mm de junta perimetral, trabar las testas al menos 30–40 cm entre filas, rebajar marcos de puertas y fijar el rodapié siempre a la pared.",
+  "comparisonTable": {
+    "caption": "Fases de instalación de tarima flotante y tolerancias técnicas obligatorias",
+    "headers": [
+      "Fase del montaje",
+      "Parámetro crítico",
+      "Valor o tolerancia exigida",
+      "Error frecuente a evitar"
+    ],
+    "rows": [
+      [
+        "1. Aclimatación",
+        "Tiempo y temperatura en estancia",
+        "48 h en horizontal a 18–24 °C",
+        "Abrir las cajas días antes o apilarlas de pie"
+      ],
+      [
+        "2. Planimetría soporte",
+        "Desnivel máximo con regla",
+        "≤ 2 mm en 2 metros",
+        "Colocar sobre baches esperando que la manta los tape"
+      ],
+      [
+        "3. Junta perimetral",
+        "Separación a paredes y tubos",
+        "8–10 mm (laminado) / 5–6 mm (SPC)",
+        "Apoyar lamas contra el tabique sin cuñas"
+      ],
+      [
+        "4. Trabado de juntas",
+        "Distancia mínima entre testas",
+        "≥ 30–40 cm entre filas contiguas",
+        "Alinear juntas en H o usar recortes menos de 30 cm"
+      ],
+      [
+        "5. Fijación rodapié",
+        "Superficie de agarre",
+        "100 % a la pared (adhesivo o clavo)",
+        "Clavar o pegar el zócalo al suelo flotante"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Wolfcraft 6931000 Kit de Instalación de Laminado",
+      "badge": "Kit Básico Obligatorio",
+      "bestFor": "Mantener juntas de dilatación exactas y cerrar filas sin dañar el machihembrado clic",
+      "priceRange": "18 € – 26 €",
+      "keySpecs": [
+        "30 cuñas separadoras estables para pared de arranque y laterales",
+        "Taco de golpeo ergonómico para proteger el perfil clic al ajustar",
+        "Palanca tiralamas de acero con base de fieltro para la última fila"
+      ],
+      "pros": [
+        "Evita astillar las lengüetas al golpear directamente con el martillo",
+        "Permite cerrar la última tabla pegada a la pared sin espacio para el taco"
+      ],
+      "cons": [
+        "Para salones amplios conviene añadir un segundo juego de cuñas",
+        "Necesitarás aparte una maza blanca de goma"
+      ],
+      "analysis": "Intentar montar tarima flotante golpeando directamente los cantos con un martillo o usando trozos de madera improvisados como cuñas acaba rompiendo los labios del sistema clic y dejando juntas abiertas. El kit Wolfcraft 6931000 incluye las tres piezas mecánicas imprescindibles: 30 cuñas firmes que no ceden al ajustar, un taco de impacto con ranura para repartir el golpe sobre toda la longitud de la lama y una palanca tiralamas metálica protegida con fieltro para encajar las últimas tablas junto a la pared.",
+      "queryES": "Wolfcraft 6931000 kit colocacion laminado",
+      "queryUS": "Wolfcraft 6931000 laminate flooring installation kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "preparacion-del-soporte-humedad-y-aclimatacion",
+      "heading": "Paso 1 y 2: Aclimatación del material y revisión del soporte",
+      "level": 2,
+      "paragraphs": [
+        "Antes de abrir ningún paquete, deja las cajas cerradas en posición horizontal dentro de la habitación donde se van a instalar durante al menos 48 horas (entre 18 °C y 24 °C y humedad relativa del 40–65 %). En tarimas laminadas de fibra HDF, esta pausa equilibra la humedad interna del tablero y evita dilataciones imprevistas tras el montaje.",
+        "Mientras el material se aclimata, retira rodapiés antiguos, barre y aspira a fondo la solera y comprueba la planimetría con un nivel o regla de 2 metros. Si detectas depresiones superiores a 2 mm en 2 metros (3 mm máximo en laminado grueso, 2 mm estrictos en SPC), deberás nivelar previamente con mortero autonivelante. En soleras minerales de hormigón o mortero, comprueba que la humedad residual sea inferior al 2,0 % CM."
+      ]
+    },
+    {
+      "id": "barrera-de-vapor-y-base-aislante",
+      "heading": "Paso 3: Extender la barrera de vapor y la base aislante",
+      "level": 2,
+      "paragraphs": [
+        "Sobre cualquier soporte mineral (hormigón, mortero, gres o terrazo en planta baja), es obligatorio colocar un film de polietileno de al menos 0,2 mm (200 micras) como barrera antihumedad, solapando las láminas 20 cm y sellando la unión con cinta adhesiva impermeable. Sube el plástico 2–3 cm por la pared para recortarlo luego al ras del rodapié.",
+        "A continuación extiende las planchas o rollos de base aislante (foam, XPS o poliuretano-mineral) en sentido perpendicular o paralelo al que llevarán las lamas, sin montar nunca una plancha encima de otra. Si tu vinílico SPC ya trae manta IXPE pegada de fábrica, omite la base adicional para no romper el clic."
+      ]
+    },
+    {
+      "id": "replanteo-y-colocacion-de-la-primera-fila",
+      "heading": "Paso 4: Replanteo de anchura y colocación de la primera fila",
+      "level": 2,
+      "paragraphs": [
+        "Mide el ancho total de la estancia y divídelo entre el ancho útil de una lama para comprobar cuánto medirá la última fila. Si el cálculo da menos de 5 cm, recorta longitudinalmente la primera fila unos centímetros para repartir el ancho y conseguir tiras estables en ambos extremos.",
+        "Empieza de izquierda a derecha colocando las lamas con el lado macho (lengüeta) mirando hacia la pared y separadas mediante cuñas de 8 a 10 mm. Encaja primero las uniones cortas de testa entre las piezas de la primera fila, comprueba su alineación recta con un cordel y asegúrate de que las cuñas mantengan firme esa línea maestra."
+      ],
+      "callout": {
+        "label": "Consejo de instalador",
+        "text": "Mezcla lamas de tres o cuatro cajas distintas al mismo tiempo conforme avanzas; así repartes de forma natural las variaciones de tono y evitas que se repitan dos vetas idénticas seguidas."
+      }
+    },
+    {
+      "id": "trabado-de-juntas-y-avance-por-filas",
+      "heading": "Paso 5: Trabado de juntas, cortes y avance fila a fila",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza el retal sobrante del final de la primera fila para arrancar la segunda, siempre que mida al menos 30–40 cm de largo. La distancia entre juntas transversales de dos filas contiguas nunca debe bajar de 30 cm para garantizar la estabilidad estructural del pavimento.",
+        "Introduce la segunda fila inclinando la lama unos 20–30 grados sobre la ranura de la fila anterior y bájala suavemente mientras presionas. Para cerrar las juntas longitudinales o de testa sin dañar los cantos, apoya el taco de golpeo y da toques controlados con la maza blanca de goma."
+      ],
+      "bullets": [
+        "Evita instalar piezas finales más cortas de 30 cm en los extremos de fila.",
+        "Rebaja los marcos de puertas usando un retal y la base como guía de altura.",
+        "En pasillos de más de 8–10 metros de largo, prevé un perfil de dilatación.",
+        "Para calcular las cajas exactas con su 7–10 % de merma usa la Calculadora de MiTarima.top."
+      ]
+    },
+    {
+      "id": "remate-de-ultima-fila-y-colocacion-de-rodapies",
+      "heading": "Paso 6 y 7: Última fila con tiralamas y fijación del rodapié",
+      "level": 2,
+      "paragraphs": [
+        "Para cortar a medida las tablas de la última fila, coloca la lama nueva exactamente encima de la penúltima fila instalada, pon otra pieza encima empujada contra la pared (descontando 10 mm para la junta) y traza la línea de corte. Una vez cortada la tira longitudinal, encájala en ángulo y ciérrala con la palanca tiralamas apoyada contra la pared.",
+        "Por último, retira todas las cuñas separadoras del perímetro sin excepción, instala los perfiles de transición en los cambios de pavimento o pasos de puerta y fija los rodapiés directamente a la pared con adhesivo de montaje polímero MS o puntas sin cabeza, sin pegarlos ni clavarlos jamás sobre la tarima."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Herramientas básicas para terminar en un fin de semana",
+    "paragraphs": [
+      "Con una guillotina manual o sierra de calar, un kit de instalación con cuñas y tiralamas, una multiherramienta para los marcos de puertas y una regla de 2 metros, una persona puede instalar entre 20 y 35 m² al día.",
+      "Dedica el 30 % del tiempo inicial a limpiar, nivelar y replantear la primera fila: si el arranque está recto y nivelado, el resto de la habitación avanza rápido y sin juntas abiertas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo hay que esperar para pisar la tarima recién puesta?",
+      "answer": "La tarima flotante clic se puede pisar y amueblar inmediatamente al terminar la última fila, ya que no lleva adhesivos de curado. Si has nivelado con mortero antes, sí debes respetar el secado previo de la solera."
+    },
+    {
+      "question": "¿Es obligatorio poner plástico debajo de la tarima?",
+      "answer": "Sí sobre soleras minerales de hormigón, mortero o baldosas en planta baja o semisótano para frenar la humedad ascendente. Solo se omite sobre suelos de madera existentes en pisos altos ventilados."
+    },
+    {
+      "question": "¿Qué hago si queda una pequeña holgura en una junta al cerrar?",
+      "answer": "No fuerces con golpes secos; revisa si hay una viruta de serrín dentro de la ranura clic, límpiala con un pincel o aspirador y vuelve a encajar la lama."
+    },
+    {
+      "question": "¿Puedo instalar tarima en toda la casa sin juntas en las puertas?",
+      "answer": "Solo si el fabricante autoriza la longitud total continua (normalmente hasta 8–10 m en laminado) y no hay cambios fuertes de temperatura entre estancias; de lo contrario, coloca un perfil de transición bajo la puerta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-instalacion-tarima-flotante-suelo-laminado",
+    "mejores-rodilleras-profesionales-gel-instalar-suelos",
+    "wolfcraft-6931000",
+    "wolfcraft-6931000-vs-6945000"
+  ]
+}

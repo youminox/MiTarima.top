@@ -1,0 +1,160 @@
+{
+  "id": 150,
+  "slug": "como-aceitar-recuperar-tarima-madera-agrisada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tarima-exterior-deck",
+  "title": "Cómo Recuperar una Tarima de Madera Agrisada y Aplicar Aceite",
+  "metaDescription": "Proceso en 3 pasos (limpieza desgrisadora, secado 48h y saturado fino retirando sobrantes) para devolver la vida a la acacia, ipé o cumarú.",
+  "primaryKeyword": "recuperar tarima madera exterior agrisada",
+  "secondaryKeywords": [
+    "cada cuanto aplicar aceite teca",
+    "desgrisador acido oxalico madera",
+    "lijado suave deck antes aceite"
+  ],
+  "searchIntentSummary": "Intención informativa técnica para responder recuperar tarima madera exterior agrisada con tablas, medidas reales y recomendación contextual",
+  "amazonBrandsModels": [],
+  "floorSpecBadge": {
+    "floorType": "Tarima exterior de Ipé, Teca, Cumarú, Acacia y Pino tratado",
+    "thicknessOrSpec": "Limpieza desgrisadora + secado 48 h + aceite con filtro UV",
+    "useCase": "Restauración de decks agrisados por sol y lluvia sin barnices"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para recuperar una tarima exterior de madera agrisada sin dañar la veta, aplica un limpiador desgrisador con base de ácido oxálico (nunca lejía ni hidrolimpiadora a máxima presión pegada a la madera), deja secar al menos 48 horas hasta que la humedad baje del 15 % y nutre con dos manos finas de aceite de teca o aceite protector con filtro UV, retirando siempre el exceso con un trapo limpio a los 15–20 minutos para evitar zonas pegajosas.",
+  "comparisonTable": {
+    "caption": "Frecuencia de mantenimiento y rendimiento según especie de madera exterior",
+    "headers": [
+      "Especie de madera",
+      "Porosidad y absorción",
+      "Frecuencia de aceitado (sol directo)",
+      "Rendimiento orientativo"
+    ],
+    "rows": [
+      [
+        "Ipé / Cumarú (alta densidad)",
+        "Baja (madera muy aceitosa)",
+        "Cada 12 meses (1–2 manos muy finas)",
+        "14 – 18 m² / litro"
+      ],
+      [
+        "Teca / Iroko",
+        "Media",
+        "Cada 12 – 18 meses",
+        "12 – 15 m² / litro"
+      ],
+      [
+        "Acacia / Eucalipto",
+        "Media-Alta",
+        "Cada 6 – 12 meses",
+        "10 – 13 m² / litro"
+      ],
+      [
+        "Pino tratado en autoclave",
+        "Alta (muy absorbente)",
+        "Cada 12 meses (2 manos generosas)",
+        "8 – 11 m² / litro"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Xylazel Aceite de Teca Exterior con Filtro UV (5 L / 750 ml)",
+      "badge": "Nutrición sin película",
+      "bestFor": "Devolver el tono cálido y proteger tarimas de acacia, teca e ipé tras el desgrisado",
+      "priceRange": "16 € (750 ml) – 68 € (5 L)",
+      "keySpecs": [
+        "Formulación con aceites naturales y resinas hidrofugantes con filtro solar UV",
+        "Acabado a poro abierto que no forma película ni se desconcha con el paso del tiempo",
+        "Secado al tacto en 4 horas y repintado tras 12–24 horas"
+      ],
+      "pros": [
+        "Penetra en la fibra en lugar de crear una costra plástica como los barnices",
+        "Fácil mantenimiento anual sin necesidad de lijar toda la terraza",
+        "Disponible en incoloro, miel y tono teca para igualar maderas castigadas"
+      ],
+      "cons": [
+        "El aceite incoloro protege menos contra el agrisado UV que las versiones ligeramente pigmentadas"
+      ],
+      "analysis": "Una vez eliminado el tono gris ceniza con el limpiador desgrisador, la madera queda con el poro abierto y desprotegida frente al agua y la radiación ultravioleta. El aceite de teca Xylazel penetra en la estructura celular de maderas tropicales y europeas, repeliendo la lluvia y devolviendo la elasticidad a la superficie sin plastificarla ni volverse resbaladiza junto a la piscina.",
+      "queryES": "xylazel aceite de teca exterior",
+      "queryUS": "penofin penetrating deck oil hardwood"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-agrisa-madera-exterior",
+      "heading": "Por qué la madera se vuelve gris y por qué prohibir la lejía y la Karcher pegada",
+      "level": 2,
+      "paragraphs": [
+        "El color gris plateado de una tarima exterior no significa que la madera esté podrida: es el resultado de la fotodegradación de la lignina superficial por los rayos UV del sol combinada con el lavado de la lluvia y la colonización de hongos superficiales. Las fibras internas a medio milímetro de profundidad siguen intactas y conservan su color original.",
+        "El error más destructivo al intentar limpiarla es usar lejía doméstica o acercar la lanza de una hidrolimpiadora a 150 bares a cinco centímetros de las lamas. El chorro concentrado arranca las fibras blandas de primavera y deja la madera astillada y rugosa; la lejía quema la celulosa y blanquea el poro dejando un aspecto artificial."
+      ],
+      "bullets": [
+        "Si usas hidrolimpiadora, mantén la boquilla de abanico a mínimo 30 cm de distancia y a baja presión.",
+        "Nunca apliques aceite directamente sobre una madera agrisada: solo oscurecerás la suciedad gris.",
+        "Evita los barnices cerrados en tarimas pisables: acaban cuarteando por debajo y obligan a acuchillar."
+      ],
+      "callout": {
+        "label": "Dato práctico",
+        "text": "Un limpiador desgrisador específico a base de ácido oxálico disuelve la capa gris oxidada en 15 minutos sin levantar el repelo de la fibra."
+      }
+    },
+    {
+      "id": "paso-1-limpieza-desgrisadora-y-lijado",
+      "heading": "Paso 1: Limpieza desgrisadora y lijado suave de mantenimiento",
+      "level": 2,
+      "paragraphs": [
+        "Comienza barriendo hojas y tierra acumulada entre las juntas de las lamas con una espátula fina para asegurar el drenaje. Humedece la tarima con manguera y extiende el producto desgrisador (gel o solución de ácido oxálico) con brocha ancha o rodillo siguiendo el sentido de la veta.",
+        "Deja actuar entre 15 y 20 minutos sin dejar que se seque al sol y frota con un cepillo de cerdas duras de nailon (nunca estropajo metálico de acero, que reacciona con los taninos dejando manchas negras). Aclara con abundante agua limpia. Si alguna zona presenta astillas levantadas, pasa una lija suave de grano 100 o 120 a favor de veta una vez seca."
+      ]
+    },
+    {
+      "id": "paso-2-secado-48h-control-humedad",
+      "heading": "Paso 2: El secado obligatorio de 48 horas antes de nutrir",
+      "level": 2,
+      "paragraphs": [
+        "La paciencia entre el lavado y el aceitado marca la duración del tratamiento. Si aplicas aceite sobre madera húmeda, el agua atrapada en los poros repele el aceite y provoca manchas blanquecinas y pelados prematuros.",
+        "Espera entre 48 y 72 horas de tiempo seco y ventilado tras el aclarado. Si tienes un medidor de humedad de madera con clavijas, comprueba que la lectura superficial esté por debajo del 15 %. Programa el trabajo en días templados (15 °C a 25 °C) evitando aplicar aceite a pleno sol de mediodía."
+      ]
+    },
+    {
+      "id": "paso-3-aplicacion-aceite-retirar-sobrante",
+      "heading": "Paso 3: Saturado fino con aceite y retirada obligatoria del sobrante",
+      "level": 2,
+      "paragraphs": [
+        "Remueve bien la lata de aceite (especialmente si lleva pigmento protector UV, que tiende a depositarse en el fondo) y aplica una primera mano fina con brocha plana o aplicador de fieltro ancho siguiendo la dirección de las tablas. No encharques las ranuras antideslizantes.",
+        "Espera exactamente 15 a 20 minutos para que el poro absorba lo que necesite y pasa un trapo de algodón que no suelte pelusa por toda la superficie para retirar el aceite brillante que no haya penetrado. Si dejas exceso en la superficie, se polimerizará creando una película pegajosa que atrapa polvo y huellas de zapatos. Calcula los litros exactos necesarios midiendo tu terraza con la Calculadora de MiTarima.top."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor el aceite de teca incoloro o con pigmento tono miel/teca?",
+      "answer": "Los aceites con un ligero pigmento translúcido protegen mucho más tiempo frente al agrisado solar que los aceites 100 % incoloros, porque los óxidos minerales del pigmento actúan como pantalla física contra los rayos UV."
+    },
+    {
+      "question": "¿Puedo usar aceite de linaza cocido en lugar de aceite para tarima?",
+      "answer": "No es aconsejable en exteriores húmedos. El aceite de linaza puro tarda días en secar, oscurece mucho la madera y favorece la aparición de moho negro superficial en climas húmedos."
+    },
+    {
+      "question": "¿Cuándo se puede volver a pisar la terraza tras aceitar?",
+      "answer": "Tras retirar el sobrante, conviene esperar 24 horas antes de pisar con calzado y 48 horas antes de volver a apoyar macetas pesadas o muebles de jardín."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-baldosas-exterior-composite-wpc-clic",
+    "mejores-aceites-teca-protectores-tarima-exterior",
+    "casaria-baldosas-exterior-wpc-30x30",
+    "deuba-baldosas-madera-acacia-30x30"
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": 195,
+  "slug": "film-polietileno-barrera-vapor-200-galgas",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "bases-aislantes-acustica",
+  "title": "Film Barrera de Vapor de Polietileno (SD > 75 m) para Soleras",
+  "metaDescription": "Qué lámina antihumedad de polietileno de 200 galgas (0.2 mm) colocar sobre hormigón o plantas bajas antes de la base aislante y la tarima.",
+  "primaryKeyword": "film barrera vapor tarima flotante",
+  "secondaryKeywords": [
+    "plastico antihumedad suelo laminado",
+    "polietileno 0.2 mm sd 75 m",
+    "evitar humedad planta baja"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) para posicionar en Google y convertir en Amazon ES/US sobre film barrera vapor tarima flotante",
+  "amazonBrandsModels": [
+    "Arbiton Foil Barrier SD100",
+    "Film PE 200 Galgas Obra",
+    "Roberts Moisture Barricade"
+  ],
+  "floorSpecBadge": {
+    "floorType": "Lámina Barrera de Vapor Polietileno (PE)",
+    "thicknessOrSpec": "0,2 mm (200 µm / 200 galgas) | SD > 75–100 m",
+    "useCase": "Bloqueo obligatorio de humedad residual en hormigón, soleras y plantas bajas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "7 min de lectura",
+  "wordCount": 1320,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Sobre cualquier solera de hormigón, mortero de cemento, terrazo en planta baja o calefacción por suelo radiante, los fabricantes de tarima laminada y parquet exigen una barrera de vapor de polietileno de al menos 0,20 mm de espesor (200 µm / 8 mil) con un valor SD superior a 75 metros. Solapada 20 cm y sellada con cinta hermética, evita que el vapor ascendente hinche el tablero HDF y valide la garantía oficial.",
+  "comparisonTable": {
+    "caption": "Comparativa de láminas barrera de vapor de polietileno disponibles en Amazon",
+    "headers": [
+      "Producto",
+      "Espesor real",
+      "Valor SD (resistencia vapor)",
+      "Formato de rollo",
+      "Uso principal"
+    ],
+    "rows": [
+      [
+        "Arbiton Foil Barrier SD100",
+        "0,20 mm (LDPE virgen)",
+        "SD > 100 m",
+        "2 x 12,5 m (25 m²)",
+        "Soleras, suelo radiante y garantía oficial"
+      ],
+      [
+        "Film Polietileno 200 Galgas Obra (0,2 mm)",
+        "0,20 mm (200 micras)",
+        "SD > 75 m",
+        "2 x 25 m / 4 x 25 m",
+        "Grandes superficies y reformas"
+      ],
+      [
+        "Roberts Moisture Barricade (8 mil)",
+        "0,20 mm (8 mil)",
+        "Alta barrera ASTM E96",
+        "100 / 200 sq ft",
+        "Laminados y parquets en EE. UU. / ES"
+      ],
+      [
+        "Cinta Aluminio / PE Sellado Vapor (50 mm)",
+        "Adhesivo acrílico hermético",
+        "Sellado de solapes",
+        "Rollo 50 m",
+        "Unión estanca entre tiras de film"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Arbiton Foil Barrier SD100 (Rollo 25 m²)",
+      "badge": "Estándar Certificado",
+      "bestFor": "Instalaciones de suelo laminado y parquet flotante que exigen valor SD certificado para mantener la garantía",
+      "priceRange": "18 € – 26 € (rollo 25 m²)",
+      "keySpecs": [
+        "Polietileno LDPE de 0,20 mm con certificado técnico SD > 100 metros",
+        "Ancho útil de 2 metros por 12,5 metros de longitud (25 m² brutos)",
+        "Resistencia térmica despreciable (R ≈ 0,001 m²K/W), 100 % apta para suelo radiante"
+      ],
+      "pros": [
+        "Cumple holgadamente los requisitos de marcas como Quick-Step, Pergo, Egger o Kronospan",
+        "Material homogéneo sin poros ni micro-fisuras por estiramiento irregular",
+        "Tamaño manejable para subir a pisos sin cargar bobinas industriales de 20 kg"
+      ],
+      "cons": [
+        "Coste por metro cuadrado algo más alto que el plástico agrícola o de pintor genérico",
+        "No incluye cinta adhesiva de unión en el propio rollo"
+      ],
+      "analysis": "A menudo se subestima la importancia de la barrera de vapor y se sustituye por un plástico fino de pintor de 0,03 mm. Eso invalida la garantía de la tarima al instante: los plásticos finos tienen microperforaciones y un valor SD inferior a 10 m, incapaces de frenar la presión de vapor de una solera de hormigón. El Arbiton Foil Barrier SD100 ofrece un espesor real calibrado de 0,20 mm y un certificado SD superior a 100 metros, manteniendo una resistencia térmica nula para no frenar el suelo radiante.",
+      "queryES": "Arbiton Foil Barrier SD100 barrera vapor",
+      "queryUS": "Arbiton Foil Barrier vapor barrier underlayment"
+    },
+    {
+      "name": "Film de Polietileno 200 Galgas / 0,20 mm para Construcción",
+      "badge": "Mejor Precio Grandes Obras",
+      "bestFor": "Viviendas completas de más de 70 m², locales y plantas bajas con presupuesto optimizado",
+      "priceRange": "22 € – 38 € (rollo 50–100 m²)",
+      "keySpecs": [
+        "Espesor real de 200 galgas (0,20 mm / 200 micras) en polietileno de baja densidad",
+        "Disponible en anchos de 2 m o 4 m plegado para cubrir habitaciones con menos juntas",
+        "Alta resistencia mecánica al rasgado durante el tránsito de instaladores"
+      ],
+      "pros": [
+        "Coste por metro cuadrado muy bajo (en torno a 0,40–0,60 €/m²)",
+        "Al venir en anchos de 4 metros reduce a la mitad el número de solapes que encintar",
+        "Soporta perfectamente pisadas y herramientas sin perforarse sobre hormigón fratasado"
+      ],
+      "cons": [
+        "Algunos rollos genéricos usan polietileno reciclado con olor inicial o espesor algo irregular",
+        "Las bobinas de 100 m² son pesadas y aparatosas en habitaciones pequeñas"
+      ],
+      "analysis": "En obras de más de 60–80 m², comprar rollos pequeños de 25 m² sale caro cuando un rollo profesional de polietileno de 200 galgas (asegúrate de que indique claramente 0,20 mm o 200 micras) cubre toda la casa por menos de 35 euros. La ventaja práctica del formato ancho de 4 metros es que en muchos dormitorios cubres toda la estancia de una sola pieza sin uniones intermedias. Recuerda verificar que la solera esté limpia de piedrecillas puntiagudas antes de desenrollar para no pinchar el film al pisar.",
+      "queryES": "film polietileno 200 galgas 0.2 mm suelo",
+      "queryUS": "6 mil 8 mil polyethylene vapor barrier roll flooring"
+    },
+    {
+      "name": "Roberts Moisture Barricade (Barrera Antihumedad 8 mil)",
+      "badge": "Referencia En EE. UU.",
+      "bestFor": "Instalaciones de laminado y madera de ingeniería sobre losas de hormigón en sótano o planta baja",
+      "priceRange": "24 € – 35 € (rollo 9,3–18,5 m²)",
+      "keySpecs": [
+        "Película de polietileno de alta densidad de 8 mil (0,20 mm) con solapa adhesiva integrada",
+        "Cumple norma ASTM E96 de baja permeancia al vapor de agua",
+        "Compatible con cualquier base aislante acústica sin barrera integrada"
+      ],
+      "pros": [
+        "Tira autoadhesiva incorporada en el borde para sellar solapes rápido sin cinta extra",
+        "Material muy resistente al desgarro en esquinas y pilares"
+      ],
+      "cons": [
+        "Precio superior por metro cuadrado en importación europea frente a Arbiton"
+      ],
+      "analysis": "Roberts Moisture Barricade es un clásico en el mercado norteamericano para proteger tarimas sobre losas de hormigón. Su gran comodidad en obra es la pestaña autoadhesiva incorporada en el borde de solape, que acelera el montaje cuando trabajas solo y garantiza un cierre continuo entre tiras sin depender de cintas de carrocero que se despegan con el polvo.",
+      "queryES": "Roberts Moisture Barricade barrera vapor",
+      "queryUS": "Roberts Moisture Barricade polyethylene film"
+    },
+    {
+      "name": "Cinta Adhesiva de Aluminio / Polietileno para Barreras de Vapor (50 mm x 50 m)",
+      "badge": "Complemento Obligatorio",
+      "bestFor": "Sellar herméticamente los solapes de 20 cm entre láminas de polietileno y reparaciones",
+      "priceRange": "8 € – 14 € (rollo 50 m)",
+      "keySpecs": [
+        "Adhesivo acrílico de alta tenacidad resistente a la humedad y envejecimiento",
+        "Ancho de 50 mm para cubrir cómodamente el borde del solape",
+        "Compatible con PE, láminas metalizadas y bases aislantes XPS"
+      ],
+      "pros": [
+        "No se despega ni se reseca bajo el suelo con los años como la cinta de embalar normal",
+        "Un solo rollo de 50 metros alcanza para sellar una vivienda completa"
+      ],
+      "cons": [
+        "Si el film tiene polvo de obra encima pierde agarre; pasa un trapo antes de pegar"
+      ],
+      "analysis": "De nada sirve invertir en un film certificado SD100 si luego unes las tiras con cinta de pintor o cinta marrón de embalar cajas. En dos años el adhesivo barato se cristaliza, se suelta y el vapor de agua escapa por toda la unión justo debajo de las juntas del laminado. Usar una cinta específica de aluminio o polietileno hermético cuesta menos de 12 euros y sella todo el perímetro como un único vaso estanco.",
+      "queryES": "cinta aluminio sellado barrera vapor 50 mm",
+      "queryUS": "vapor barrier seam tape aluminum 2 inch"
+    }
+  ],
+  "sections": [
+    {
+      "id": "cuando-es-obligatoria-barrera-vapor",
+      "heading": "Cuándo es obligatoria la barrera de vapor y cuándo está prohibida",
+      "level": 2,
+      "paragraphs": [
+        "La regla técnica es tajante: el film de polietileno de 0,20 mm (SD > 75 m) es obligatorio siempre que instales suelo laminado o parquet flotante sobre cualquier soporte mineral (hormigón, mortero de cemento, anhidrita, terrazo o baldosa cerámica sobre losa), y especialmente sobre suelo radiante y en plantas bajas.",
+        "Por el contrario, está estrictamente prohibido colocar una barrera de vapor cerrada encima de un subsuelo de madera (tablones antiguos sobre rastreles, tarima vieja o tablero OSB sobre cámara ventilada). Si encierras la madera vieja bajo un plástico hermético, la humedad natural quedará atrapada y pudrirá el subsuelo."
+      ],
+      "bullets": [
+        "Soporte mineral (hormigón, gres, terrazo): SÍ, obligatoria.",
+        "Suelo radiante por agua: SÍ, obligatoria (salvo que la base aislante ya incorpore barrera SD > 75 m).",
+        "Sobre madera vieja o vigas: NO, nunca pongas plástico cerrado encima."
+      ],
+      "callout": {
+        "label": "Si tu base ya lleva barrera integrada",
+        "text": "Bases como Arbiton Multiprotec o Secura Aquastop Smart ya integran film barrera de vapor SD > 75 m en su cara superior. En esos casos no hace falta añadir un segundo plástico debajo, salvo que el fabricante de tu tarima exija doble protección en planta baja húmeda."
+      }
+    },
+    {
+      "id": "que-significa-sd-75-y-200-galgas",
+      "heading": "Qué significan exactamente '200 galgas' y 'valor SD > 75 metros'",
+      "level": 2,
+      "paragraphs": [
+        "En España se llama coloquialmente 'galgas' al grosor del plástico: 200 galgas equivalen a 50 micras en algunos catálogos antiguos de agricultura, pero en construcción el estándar real para barrera de vapor bajo tarima son 200 micras reales (0,20 mm, equivalente a 800 galgas españolas o 8 mil en EE. UU.). Fíjate siempre en que indique 0,20 mm (200 µm).",
+        "El valor SD mide la resistencia al paso de vapor de agua comparada con una capa de aire estanco. Un SD = 75 m significa que la lámina frena el vapor igual que 75 metros de aire quieto. Por debajo de SD 75 m, los fabricantes de laminados anulan la garantía frente a abarquillamiento de bordes."
+      ]
+    },
+    {
+      "id": "como-colocar-solapes-y-subir-por-pared",
+      "heading": "Cómo colocar el film: solape de 20 cm y subida en cubeta por la pared",
+      "level": 2,
+      "paragraphs": [
+        "Barre y aspira a fondo la solera para retirar cualquier piedrecilla que pueda perforar el plástico al caminar. Extiende la primera tira dejando que suba entre 3 y 5 cm por la pared (como una cubeta), y coloca la siguiente tira montando exactamente 20 cm sobre la anterior.",
+        "Sella toda la línea de solape con cinta hermética de vapor. Una vez instalada la tarima flotante y justo antes de atornillar o pegar el rodapié, recorta el sobrante de plástico que asoma por la pared con un cúter bien afilado a ras del suelo."
+      ]
+    },
+    {
+      "id": "calculo-metros-film-por-solapes",
+      "heading": "Por qué debes sumar un 15 % extra de film frente a los m² del suelo",
+      "level": 2,
+      "paragraphs": [
+        "Si tu salón mide 30 m² netos, no compres un rollo justo de 30 m². Entre el solape obligatorio de 20 cm en cada tira y los 4–5 cm de subida perimetral en todas las paredes, el consumo real de lámina sube entre un 12 % y un 15 %.",
+        "Calcula primero la superficie neta y la merma de tu tarima en la Calculadora de MiTarima.top y añade ese margen extra al pedir tu rollo de polietileno."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué film barrera de vapor elegir",
+    "paragraphs": [
+      "Para reformas de habitaciones o pisos hasta 50 m² donde quieras la máxima tranquilidad con la garantía de tu tarima, elige el Arbiton Foil Barrier SD100 acompañado de un rollo de cinta de aluminio o PE para sellar juntas.",
+      "Para casas completas de más de 70 m², un rollo de polietileno certificado de 0,20 mm (200 µm) en ancho de 2 o 4 metros te ahorrará dinero y reducirá las uniones que encintar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el plástico de pintor o de embalar como barrera de vapor?",
+      "answer": "No. El plástico de cubrir muebles suele tener entre 0,02 y 0,05 mm, se rasga al pisar y deja pasar el vapor de agua. Necesitas polietileno de al menos 0,20 mm (200 µm) con valor SD > 75 m."
+    },
+    {
+      "question": "¿Pongo el plástico debajo o encima de la base aislante?",
+      "answer": "Siempre debajo de la base aislante (directamente en contacto con la solera de hormigón), para proteger también a la propia base aislante de la humedad ascendente."
+    },
+    {
+      "question": "¿El suelo vinílico SPC necesita film barrera de vapor?",
+      "answer": "El SPC es impermeable y no se hincha por vapor, por lo que técnicamente no lo necesita por su propio material. Sin embargo, si hay una base de madera debajo o el fabricante lo pide sobre solera muy húmeda para evitar condensación y malos olores, sigue sus instrucciones específicas."
+    },
+    {
+      "question": "¿Puedo poner la barrera de vapor si la solera todavía está mojada?",
+      "answer": "No. La barrera de vapor frena la humedad residual normal de una solera ya curada (< 2 % CM), pero nunca sustituye al secado de una solera recién vertida ni arregla una filtración activa de agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-bases-aislantes-tarima-flotante-suelo-laminado",
+    "mejores-bases-aislantes-suelo-vinilico-spc-clic",
+    "arbiton-secura-extra-aquastop-smart-5mm",
+    "arbiton-multiprotec-vinyl-click-1-5mm"
+  ]
+}
