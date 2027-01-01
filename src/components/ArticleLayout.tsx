@@ -179,7 +179,7 @@ export default function ArticleLayout({
 
           {showImage && article.image ? (
             <header className="grid items-center gap-8 rounded-[2.25rem] border border-[#100d0c]/12 bg-[#100d0c] p-6 text-[#ece0d8] sm:p-10 lg:grid-cols-12">
-              <div className="space-y-4 lg:col-span-7">
+              <div className="min-w-0 space-y-4 lg:col-span-7">
                 <div className="flex flex-wrap items-center gap-2">
                   {cluster && (
                     <Link
@@ -218,7 +218,7 @@ export default function ArticleLayout({
                 </div>
               </div>
 
-              <div className="lg:col-span-5">
+              <div className="min-w-0 lg:col-span-5">
                 <div className="overflow-hidden rounded-[1.5rem] border border-white/15 bg-[#1e1917] shadow-2xl">
                   <img
                     src={article.image}
@@ -304,7 +304,7 @@ export default function ArticleLayout({
           )}
 
           <div className="mt-10 grid gap-10 lg:grid-cols-12">
-            <div className="space-y-10 lg:col-span-8">
+            <div className="min-w-0 space-y-10 lg:col-span-8">
               <section className="rounded-[1.75rem] border-l-4 border-[#c8101a] bg-white p-6 shadow-sm sm:p-7">
                 <p className="font-mono text-xs font-bold uppercase tracking-wider text-[#c8101a]">
                   {article.type === "transactional"
@@ -517,7 +517,7 @@ export default function ArticleLayout({
               </section>
             </div>
 
-            <aside className="space-y-6 lg:col-span-4">
+            <aside className="min-w-0 space-y-6 lg:col-span-4">
               <div className="sticky top-24 space-y-6">
                 {tocItems.length > 0 && (
                   <nav
