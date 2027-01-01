@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelFloorScrollFilm from "@/components/home/RavelFloorScrollFilm";
 import RavelFloorShowcaseSection from "@/components/home/RavelFloorShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import FlooringCalculator from "@/components/FlooringCalculator";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Flooring, Skirting, Waste & Budget Calculator */}
       <FlooringCalculator publishedSlugs={publishedSlugs} />
+
+      {/* 3.5. Live Amazon ES / Hybrid Star Products Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
